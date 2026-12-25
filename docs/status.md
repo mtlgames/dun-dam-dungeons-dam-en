@@ -39,3 +39,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
   proportional; say if you want either changed.
   (not blocking) D11, D12: the staff roll's "Carmctt" and "Exective Producer" are corrected to "Carmatt" and "Executive
   Producer"; facility names are short full words (Clinic, Depot, Lab). Say if you want either changed.
+  (not blocking) D13: Ela's fake-out line in event 041 is played as startled slapstick, tamer than the Japanese, because
+  Ela looks like a child.
