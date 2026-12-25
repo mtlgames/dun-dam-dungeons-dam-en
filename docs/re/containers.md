@@ -8,13 +8,23 @@ NitroFS root, no folders: 46 `.fbe`, 11 `.fbec`, `FontData.NFTR`, `EffectDataLis
 (overlay06 is the largest: 274048 bytes + 96 bss). Only overlays 5, 6, 10 and 12 hold text. ARM9 (640376 bytes,
 loads at `0x02000000`, entry `0x02000800`) is not compressed.
 
-## FBE archive (verified)
-`"FBE\x10"`, u32 total size, u32 0x10, u32 count, then `count` pairs (u32 offset from the file start, u32 size);
-data is 16-byte aligned. Entries nest. No names.
+## FBE archive (verified: all 6,455 archives repack byte-identically)
+`"FBE\x10"`, u32 total size, u32 alignment (`0x4` in 6,448 archives, `0x10` in 7: `CharaCellData`,
+`CharaCellTblData`, `DataBase`, `NPTutorial`, `StatusDataBase`, `WeaponCellData`, `WeaponCellTblData`), u32 count,
+then `count` pairs (u32 offset from the file start, u32 size); header table and each entry are zero-padded to that
+alignment. Entries nest. No names.
 
-## .fbec (verified: all 11 decompress)
-One NDS BIOS stream over an FBE: LZ11 (`0x11`), 4-bit Huffman (`0x24`) or RLE (`0x30`). Re-inserting an edited one
-needs a compressor for its type, or proof that the loader takes another type (guess: it goes by the header byte).
+## .fbec and nested compressed streams (verified: all 850 streams repack byte-identically)
+NDS BIOS streams, both as top-level `.fbec` files (11) and nested inside `.fbe` archives (839):
+- `0x11` LZ11 (825 streams): VRAM-safe (`disp >= 2`), oldest-first greedy longest match.
+- `0x24` 4-bit Huffman (2 streams: `DungeonObj.fbec`, `Effect2D.fbec`): BFS-serialized tree, MSB-first LE u32 words.
+- `0x30` RLE (23 streams: `TitleData.fbec`, 22 in `FaceInfoList.fbe`): greedy runs of 3..130 bytes.
+
+Verified in ARM9: `0x02071aa4` (`MI_UncompressAny`) dispatches on `header & 0xF0` (`0x10` LZ10/LZ11 via `0x02008918`,
+`0x20` Huffman via `0x02008a18`, `0x30` RLE via `0x02008b10`, `0x80` Diff via `0x02008b7c`). `0x02008918` reads only
+the 24-bit size header (`r5 >> 8`). Every stream in the ROM has zero trailing padding bytes.
+`tools/fbe.py` implements matching encoders for all three types; `tests/test_build.py` unpacks and repacks every
+archive and compressed stream from scratch and asserts the rebuilt NDS image is byte-identical.
 
 ## Leaf types
 | Magic | What |
