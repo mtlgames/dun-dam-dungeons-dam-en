@@ -21,13 +21,14 @@ JOBS = {
 
 def run(name):
     start = time.monotonic()
-    r = subprocess.run([*PY, *JOBS[name]], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
-                       encoding="utf-8", errors="replace")
+    # stdin=DEVNULL: a harness may start this with an invalid stdin handle, which Popen fails to duplicate (WinError 6)
+    r = subprocess.run([*PY, *JOBS[name]], cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                       stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
     return name, r.returncode, time.monotonic() - start, r.stdout
 
 
 def main():
-    build = subprocess.run([*PY, "tools/build.py"], cwd=ROOT)
+    build = subprocess.run([*PY, "tools/build.py"], cwd=ROOT, stdin=subprocess.DEVNULL)
     if build.returncode:
         return build.returncode
     bad = 0
