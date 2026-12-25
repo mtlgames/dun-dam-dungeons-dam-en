@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 import gfx  # noqa: E402
 import gfx_en  # noqa: E402
+import leafcache  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not gfx.ROM.exists(), reason="needs the ROM")
 
@@ -50,6 +51,16 @@ def test_english_tiles_show_the_english_images():
                 continue
             assert shown[cell].tobytes() == expect.tobytes(), f"{key}:{cell}"
         assert all(want[c].tobytes() != gfx_en.originals(key)[c].tobytes() for c in want), key
+
+
+def test_the_mission_list_lines_move():
+    old = dict(leafcache.leaves(gfx_en.MISSION_ROW.split("/")[0]))[gfx_en.MISSION_ROW]
+    new = gfx_en.move_lines(old)
+    changed = sum(a != b for a, b in zip(old, new))
+    assert changed == 2 * 15 * len(gfx_en.MISSION_LINES)
+    assert sorted(new) == sorted(old)  # pixels only change places
+    with pytest.raises(ValueError):
+        gfx_en.move_lines(new)  # the lines are no longer where they were
 
 
 def test_title_buttons_have_no_japanese_pixels_left():

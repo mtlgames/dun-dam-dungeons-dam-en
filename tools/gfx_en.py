@@ -433,7 +433,7 @@ def images(key):
 
 MISSION_ROW = "CommonInterface.fbe/037/002"  # tiles of the mission list's rows (8bpp, 64x32 objects, 128 B a step)
 # upright lines moved for the English columns (tools/engine.py, MISSION_LIST): (tile number of the object, from x, to x)
-MISSION_LINES = [(32, 3, 32), (16, 31, 46)]
+MISSION_LINES = [(32, 3, 32), (48, 17, 22), (16, 31, 54)]
 ROW_PLATE, ROW_LINE = 31, 28
 
 

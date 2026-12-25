@@ -47,23 +47,10 @@ NAME_ENTRY = [
     (0x020E81CC, 0xE3A03050, 0xE3A03080),
     (0x020E8200, 0xE3A0A059, 0xE3A0A041),
 ]
-# The hero's record has 12 bytes for the name (flags follow), too short for 8 two-byte letters. Its setter, rewritten in
-# place, stores full-width letters and digits (82 xx) as ASCII; symbols (81 xx) stay two bytes. Stops at 11 bytes.
-HERO_NAME = [
-    (0x020341FC, 0x059F1028, 0x059F1038),  # ldreq r1, [pc, #0x38]   (cmp r1, #0 stays; the next function's literal)
-    (0x02034200, 0xE3A03000, 0xE3A0300B),  # mov r3, #11
-    (0x02034204, 0xE19020D3, 0xE4D02001),  # loop: ldrb r2, [r0], #1
-    (0x02034208, 0xE3520000, 0xE3520082),  # cmp r2, #0x82
-    (0x0203420C, 0x0A000003, 0x04D02001),  # ldrbeq r2, [r0], #1
-    (0x02034210, 0xE7C12003, 0x004223A2),  # subeq r2, r2, r2, lsr #7     small letters: one less
-    (0x02034214, 0xE2833001, 0x0242201F),  # subeq r2, r2, #0x1f
-    (0x02034218, 0xE353000B, 0xE4C12001),  # strb r2, [r1], #1
-    (0x0203421C, 0xBAFFFFF8, 0xE3520000),  # cmp r2, #0
-    (0x02034220, 0xE3A00000, 0x12533001),  # subsne r3, r3, #1
-    (0x02034224, 0xE7C10003, 0x1AFFFFF6),  # bne loop
-    (0x02034228, 0xE12FFF1E, 0xE5C13000),  # strb r3, [r1]          the end mark when all 11 bytes are used
-    (0x0203422C, 0x020ACB78, 0xE12FFF1E),  # bx lr
-]
+# The hero's record has 12 bytes for the name (flags follow), too short for 8 two-byte letters. Its setter branches to
+# set_name (PAD below), which stores full-width letters and digits as ASCII; kana and symbols stay two bytes. At most
+# NAME_BYTES, the original's 5 two-byte letters, so every column and buffer made for a Japanese name still holds it.
+NAME_BYTES = 10
 # A recruit's record has 16 bytes: 8 two-byte letters fill it and leave no end mark. The hire screen copied the finished
 # name (r0) with strcpy; it now goes through the hero's setter and is stored as ASCII too.
 RECRUIT_NAME = [
@@ -109,13 +96,19 @@ NAME_IN_USE = [
 # width the original had (a two-byte blank is 13 px) with one-byte blanks of 1-12 px (tools/font_en.py, BLANKS).
 PAD_FUNC = 0x02047E34
 RESIDENT = 0x020F1CA0      # where PAD lies: the start of the resident block (tools/insert.py, ARENA_LO)
-LONG_NAMES = 18            # the item list: its name field holds 32 bytes, so English names may pass 18
+# Names are copied whole up to MIN_CUT bytes ("Survey Inflow" in a 10-byte column; every caller's buffer holds 14), and
+# up to NAME_FIELD in the item list (LONG_NAMES), whose names reach 34.
+MIN_CUT, LONG_NAMES, NAME_FIELD = 14, 18, 36
 #
 # Four more functions pad inline, in a buffer whose next column starts at byte N (item lists: count and price). They call
-# FIX instead: the blanks fill exactly N bytes, as wide as N bytes of Japanese blanks would have made the line.
+# FIX instead: the blanks fill exactly N bytes, up to a width in pixels; a longer name pushes the columns right.
+SQUAD_CUT = "ｽ".encode("cp932")[0]   # "'s " in the squad name (tools/font_en.py, LIGATURES)
+SQUAD_NAME_FUNC = 0x02035FF0         # r0 squad, r1 buffer, r2 name source
 PAD = f"""
     b pad_name                  @ RESIDENT
-    b fix_name                  @ RESIDENT + 4: r0 NUL-terminated buffer, r1 = N; returns N (or the length, if longer)
+    b fix_name                  @ RESIDENT + 4: r0 NUL-terminated buffer, r1 = N, r2 = px; returns max(N, length)
+    b set_name                  @ RESIDENT + 8: r0 name, r1 record or 0 (flags of cmp r1, #0 still set)
+    b leader_name               @ RESIDENT + 12: r0 squad, r1 buffer
 pad_name:
     push {{r4, r5, r6, r7, r8, lr}}
     cmp r0, #0
@@ -127,8 +120,10 @@ pad_name:
     add r3, r3, r2, lsl #3
     lsr r3, r3, #1              @ target px: 13 for every two bytes
     mov r8, r2
+    cmp r8, #{MIN_CUT}
+    movlt r8, #{MIN_CUT}
     cmp r2, #{LONG_NAMES}
-    moveq r8, #31
+    moveq r8, #{NAME_FIELD}
     mov r4, #0                  @ bytes
     mov r5, #0                  @ px
     adr r7, widths
@@ -146,7 +141,7 @@ copy:
     bhs two
 one:
     sub r12, r6, #0x20
-    cmp r12, #95
+    cmp r12, #192
     ldrblo r12, [r7, r12]
     movhs r12, #7
     strb r6, [r1, r4]
@@ -182,9 +177,7 @@ done:
     pop {{r4, r5, r6, r7, r8, pc}}
 fix_name:
     push {{r4, r5, r6, r7, r8, lr}}
-    add r3, r1, r1, lsl #2
-    add r3, r3, r1, lsl #3
-    lsr r3, r3, #1              @ target px
+    mov r3, r2                  @ target px
     mov r4, #0                  @ bytes
     mov r5, #0                  @ px
     adr r7, widths
@@ -200,7 +193,7 @@ measure:
     bhs wide
 narrow:
     sub r12, r6, #0x20
-    cmp r12, #95
+    cmp r12, #192
     ldrblo r12, [r7, r12]
     movhs r12, #7
     add r4, r4, #1
@@ -225,6 +218,69 @@ fill:
 filled:
     mov r0, r4
     pop {{r4, r5, r6, r7, r8, pc}}
+set_name:
+    moveq r1, #0x02000000       @ no record given: the hero's, 0x020acb78
+    orreq r1, r1, #0x000ac000
+    orreq r1, r1, #0x00000b00
+    orreq r1, r1, #0x00000078
+    mov r3, #{NAME_BYTES}                  @ bytes left
+letter:
+    ldrb r2, [r0], #1
+    cmp r2, #0
+    beq named
+    cmp r2, #0x81
+    blo single
+    cmp r2, #0xa0
+    blo double
+    cmp r2, #0xe0
+    blo single
+double:
+    ldrb r12, [r0], #1
+    cmp r2, #0x82
+    bne keep
+    cmp r12, #0x9f              @ 82 4f-9a: full-width digits and letters; from 9f: hiragana
+    bhs keep
+    sub r12, r12, r12, lsr #7   @ small letters: one less
+    sub r2, r12, #0x1f
+single:
+    subs r3, r3, #1
+    blt named
+    strb r2, [r1], #1
+    b letter
+keep:
+    subs r3, r3, #2
+    blt named
+    strb r2, [r1], #1
+    strb r12, [r1], #1
+    b letter
+named:
+    mov r2, #0
+    strb r2, [r1]
+    bx lr
+leader_name:
+    push {{r4, lr}}
+    mov r4, r1
+    mov r2, #0
+    bl {SQUAD_NAME_FUNC}
+seek:
+    ldrb r2, [r4]
+    cmp r2, #0
+    popeq {{r4, pc}}
+    cmp r2, #{SQUAD_CUT}
+    beq cut
+    cmp r2, #0x81
+    blo next
+    cmp r2, #0xa0
+    addlo r4, r4, #1
+    cmp r2, #0xe0
+    addhs r4, r4, #1
+next:
+    add r4, r4, #1
+    b seek
+cut:
+    mov r2, #0
+    strb r2, [r4]
+    pop {{r4, pc}}
 widths:
 """
 # the item list cut the padded name at 18 bytes itself; PAD ends the string
@@ -241,46 +297,83 @@ SQUAD_COLUMN = [(0x020F058C + 4 * i, old, new) for i, (old, new) in enumerate(zi
     struct.unpack("<4I", b"%s            \0\0"), struct.unpack("<4I", b"%s" + b"\xbc" * 7 + bytes(7))))]
 
 
-# Mission list: mission at 8, squads at 78 and 162 (14 * 5 or 11, + 8). Mission names need 92 px: mission at 4, squads at
-# 100 and 178 (13 * 6 or 12, + 22); tools/gfx_en.py moves the two upright lines of the row sprite to match.
+def branch_link(at, to):
+    return branch(at, to) | 0x01000000
+
+
+# Mission list: mission at 8, squads at 78 and 162 (14 * 5 or 11, + 8); in the other rows columns at 8, 92 and 176.
+# Dungeon names need 81 px and mission names 92 px: mission at 4, then 89 and 184, with squads at 100 and 184
+# (14 * 6 or 12, + 16). That leaves 72 px for a squad, so this list shows the leader's name alone (leader_name).
+# tools/gfx_en.py moves the upright lines of the row sprite to match.
 def mission_row(mul_eq):
     """The four words that compute a squad's x, from the `moveq r1` on (the mul at mul_eq + 0xc stays)."""
-    return [(mul_eq, 0x03A01005, 0x03A01006), (mul_eq + 4, 0x13A0100B, 0x13A0100C), (mul_eq + 8, 0xE3A0000E, 0xE3A0000D)]
+    return [(mul_eq, 0x03A01005, 0x03A01006), (mul_eq + 4, 0x13A0100B, 0x13A0100C)]  # moveq/movne r1, #6/#12
 
 
 MISSION_LIST = (mission_row(0x0207881C) + mission_row(0x020788B8)
-                + [(at, 0xE2801008, 0xE2801016) for at in (0x0207882C, 0x020788C8)]          # add r1, r0, #22
-                + [(at, 0xE3A01008, 0xE3A01004) for at in (0x020787F0, 0x02078894, 0x0207891C)])  # mov r1, #4
+                + [(at, 0xE2801008, 0xE2801010) for at in (0x0207882C, 0x020788C8)]          # add r1, r0, #16
+                + [(at, 0xE3A01008, 0xE3A01004)                                              # mov r1, #4
+                   for at in (0x020787F0, 0x02078894, 0x0207891C, 0x020789C0, 0x02078A60, 0x02078B10)]
+                + [(at, 0xE3A0105C, 0xE3A01059) for at in (0x02078944, 0x020789D4, 0x02078A80, 0x02078B28)]  # #89
+                + [(at, 0xE3A010B0, 0xE3A010B8) for at in (0x02078968, 0x020789F8, 0x02078AA8, 0x02078B50)]  # #184
+                + [(at, old, branch_link(at, RESIDENT + 12)) for at, old in (
+                    (0x0207880C, 0xEBFEF5F7), (0x020788B0, 0xEBFEF5CE), (0x0207895C, 0xEBFEF5A3),
+                    (0x020789F0, 0xEBFEF57E), (0x02078AA0, 0xEBFEF552), (0x02078B48, 0xEBFEF528))])
 
 
 # Daily report, building rows: three digits go behind the 6-letter label (tools/insert.py, REPORT_TEMPLATE).
 REPORT_DIGITS = [(0x020B9AE8, 0xE2800004, 0xE2800006)]  # add r0, r0, #4 -> #6
 
 
-def call_fix(at, first_words, buffer, size, after):
-    """Four words over the head of an inline padding loop: FIX(buffer, size), then on past the loop. `buffer` is the
-    instruction that sets r0."""
-    new = [buffer, 0xE3A01000 | size, branch(at + 8, RESIDENT + 4) | 0x01000000, branch(at + 12, after)]
+def call_fix(at, first_words, buffer, px, after):
+    """Five words over the head of an inline padding loop: FIX(buffer, NAME_FIELD, px), then on past the loop. `buffer`
+    is the instruction that sets r0."""
+    new = [buffer, 0xE3A01000 | NAME_FIELD, 0xE3A02000 | px, branch_link(at + 12, RESIDENT + 4), branch(at + 16, after)]
     return [(at + 4 * i, old, word) for i, (old, word) in enumerate(zip(first_words, new))]
 
 
+# The item lists' rows: name, then count and/or price at fixed bytes of a 64-byte record. The name field grows to
+# NAME_FIELD bytes; the columns stand at the old pixel widths (c988 169, ca00 195), ca68's at 160 instead of 143.
+def moved(sites, old, new=NAME_FIELD):
+    """Words whose low byte is a column's byte offset `old` (+ a few), moved with the column to `new`."""
+    return [(at, word, word - old + new) for at, word in sites]
+
+
+ITEM_COLUMNS = (
+    moved([(0x0206C998, 0xE350001A), (0x0206C9CC, 0xE284001A), (0x0206C9E0, 0xE5C40020), (0x0206C9E8, 0xE5C40021),
+           (0x0206C9F0, 0xE5C40022), (0x0206CB00, 0xE280001A), (0x0206CB18, 0xE5C0101A)], 0x1A)
+    + moved([(0x0206CA10, 0xE350001E), (0x0206CA44, 0xE284001E), (0x0206CA58, 0xE5C40021)], 0x1E)
+    + moved([(0x0206CA7C, 0xE3500016), (0x0206CAB0, 0xE2860016), (0x0206CAC8, 0xE286001A), (0x0206CAD0, 0xE5C63019),
+             (0x0206CADC, 0xE5C60020), (0x0206CAE4, 0xE5C60021), (0x0206CAEC, 0xE5C60022)], 0x16))
+
+# Padded labels and names that the caller cut at the old byte width; PAD ends the string. The building list's names
+# ("Laboratory") also get a 10-byte column.
+PAD_CUTS = ([(at, old, 0xE1A00000) for at, old in (
+    (0x020D7EC8, 0xE5CD000A), (0x020B90A8, 0xE5CD100E), (0x020B90C8, 0xE5CD000E), (0x020B90F4, 0xE5CD000E),
+    (0x020B9120, 0xE5CD000E), (0x020B914C, 0xE5CD000E))]
+    + [(0x020D7EBC, 0xE3A02006, 0xE3A0200A)])
+
 MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 = 0xE1A00004, 0xE1A00006, 0xE284000C
-LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000)
+LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000, 0xE7C43000)
 PATCHES = {  # module (overlay number): [(address, old word, new word)]
-    "arm9": UNALIGNED_CODES + HERO_NAME + MISSION_LIST + [(PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT))]
-    + call_fix(0x0206C9A0, LOOP_R4, MOV_R0_R4, 0x1A, 0x0206C9C8)
-    + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000), MOV_R0_R4, 0x1E, 0x0206CA40)
-    + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000), MOV_R0_R6, 0x16, 0x0206CAAC),
+    "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS
+    + [(PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT)),
+       (0x020341FC, 0x059F1028, branch(0x020341FC, RESIDENT + 8))]           # the hero's setter: set_name
+    + call_fix(0x0206C9A0, LOOP_R4, MOV_R0_R4, 169, 0x0206C9C8)
+    + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000, 0xE7C43000), MOV_R0_R4, 195, 0x0206CA40)
+    + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000, 0xE7C63000), MOV_R0_R6, 160, 0x0206CAAC),
     5: REPORT_DIGITS,
-    6: NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN
-    + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000), ADD_R0_R4_12, 0x1C, 0x020B6F2C),
+    6: NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS
+    + moved([(0x020B6EFC, 0xE350001C)], 0x1C)
+    + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000, 0xE2800002), ADD_R0_R4_12, 182, 0x020B6F2C),
 }
 
 
 def resident(font):
-    """The code the patches jump to, with the advance of every ASCII glyph of the English font (nftr.Font) behind it."""
+    """The code the patches jump to, with the advance of every one-byte glyph (ASCII, half-width kana: the blanks and
+    ligatures) of the English font (nftr.Font) behind it."""
     code = bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(PAD, RESIDENT)[0])
-    widths = bytes(font.widths(font.cmap[c])[2] for c in range(0x20, 0x7F))
+    widths = bytes(font.widths(font.cmap[c])[2] if c in font.cmap else 0 for c in range(0x20, 0xE0))
     return code + widths + bytes(-len(widths) % 4)
 
 

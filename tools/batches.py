@@ -74,6 +74,8 @@ LITERAL_BREAKS = {"myu0_turitest_038", "myu0_turitest_039"}
 # Widest text a code draws, in px: the hero's or a recruit's name (8 letters on the name screen), an inserted unit or
 # mission name, a number per digit.
 DRAWN = {"{var:04}": 56, "{ctl:0": 90, "%s": 90, "%S": 56, "%d": 24, "%D": 24}
+# "Height %8s", "Inflow %8s": filled with a database string that is always shorter than its field ("30m", "5 lines")
+SHORT_FIELDS = {"overlay06@0x020eec20", "overlay06@0x020eec2c"}
 BOXES = ROOT / "docs/boxes.tsv"
 LIMITS = ROOT / "docs/box_limits.tsv"  # id<TAB>px<TAB>lines: strings with a box of their own (menus in the program code)
 _font = _boxes = None
@@ -204,7 +206,10 @@ def width(line, entry):
     for m in list(TOKEN.finditer(line)) + list(PRINTF.finditer(line)):
         digits = re.search(r"\d+", m[0]) if m[0][0] == "%" else None
         one = next((v for k, v in DRAWN.items() if m[0].startswith(k) or m[0][0] == "%" and m[0][-1] == k[-1]), 0)
-        drawn += int(digits[0]) * font_en.DIGIT if digits else one  # "%8s", "%2d": a number in a fixed field
+        field = int(digits[0]) * font_en.DIGIT if digits else 0  # "%2d": a number in a fixed field
+        # "%8s": the width is a minimum, the string may be wider
+        short = entry["id"] in SHORT_FIELDS
+        drawn += max(one, field) if not field or m[0][-1] in "sS" and not short else field
     return drawn + font().width(PRINTF.sub("", TOKEN.sub("", line)))
 
 

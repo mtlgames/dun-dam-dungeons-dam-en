@@ -14,6 +14,9 @@ import engine  # noqa: E402
 import extract  # noqa: E402
 import fbe  # noqa: E402
 import insert  # noqa: E402
+import leafcache  # noqa: E402
+import name_screen  # noqa: E402
+import romcheck  # noqa: E402
 import textcodec  # noqa: E402
 
 
@@ -104,6 +107,38 @@ def test_control_codes_are_read_at_odd_addresses(orig, documents):
                 raw = bytes.fromhex(digits)  # ctl: number, argument as halfwords; end: argument count, then the number
                 high += [e["id"]] if any(raw[1::2] if kind == "ctl" else raw[2:]) else []
     assert not high, high[:5]
+
+
+@pytest.fixture(scope="module")
+def english(orig, documents):
+    """The English build, as tools/build.py makes it."""
+    return build.build(orig, insert.english(documents), documents, font=True)
+
+
+def test_english_build_writes_only_the_allowed_places(orig, english):
+    assert romcheck.check(orig, english) == []
+
+
+def test_english_build_holds_the_engine_patches_and_the_name_screen(english):
+    modules = romcheck.modules(ndspy.rom.NintendoDSRom(english))
+    for key, words in engine.PATCHES.items():
+        base, data = modules["arm9" if key == "arm9" else f"overlay{key:02d}"][:2]
+        for address, _, new in words:
+            assert struct.unpack_from("<I", data, address - base)[0] == new, hex(address)
+    base, data = modules["overlay06"][:2]
+    for (first, third), (kana, latin) in zip(name_screen.TAB_POINTERS, name_screen.TAB_LABELS):
+        labels = [struct.unpack_from("<I", data, at)[0] for at in (first, third)]
+        assert labels[0] != kana and labels[1] != latin  # they changed places
+    leaves = dict(fbe.rom_leaves(ndspy.rom.NintendoDSRom(english)))
+    assert leaves[name_screen.KANA] != dict(leafcache.leaves(name_screen.FILE))[name_screen.KANA]
+
+
+def test_romcheck_sees_a_stray_leaf_inside_an_allowed_file(orig):
+    rom = ndspy.rom.NintendoDSRom(orig)
+    name = name_screen.FILE
+    stray = next(p for p, _ in leafcache.leaves(name) if p not in (name_screen.KANA, name_screen.LATIN))
+    changed = insert.rebuild(name, rom.getFileByName(name), {stray: lambda old: old[::-1]})
+    assert romcheck.leaf_errors(name, rom.getFileByName(name), changed, {name_screen.KANA})
 
 
 def test_a_page_splits_into_its_lines():

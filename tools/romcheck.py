@@ -4,7 +4,8 @@
 
 Files move when they grow, so the two images are compared part by part:
 - ARM7, the file list and the number of overlays are the same;
-- a data file may differ only if it holds script text, a redrawn sprite, the font or the name screen;
+- a data file may differ only if it holds script text, a redrawn sprite, the font or the name screen, and inside it
+  (decoded leaf by leaf) the same leaves exist and only those differ;
 - in ARM9 and the overlays a byte may differ only in an engine patch (tools/engine.py), a code string's own room, a
   pointer slot of a code string, the two literals of the resident block, or past the old autoload list (the block)."""
 import struct
@@ -14,6 +15,7 @@ from pathlib import Path
 import ndspy.rom
 
 import engine
+import fbe
 import gfx_en
 import insert
 import name_screen
@@ -29,10 +31,22 @@ def base_name(path):
     return path.split("/")[0].split("~")[0]
 
 
+def allowed_leaves(documents):
+    paths = {d["source"] for d in documents if d["format"] != "code"}
+    return paths | set(gfx_en.leaves()) | {gfx_en.MISSION_ROW, name_screen.KANA, name_screen.LATIN, *name_screen.MAPS}
+
+
 def allowed_files(documents):
-    paths = [d["source"] for d in documents if d["format"] != "code"]
-    paths += list(gfx_en.leaves()) + [gfx_en.MISSION_ROW]
-    return {base_name(p) for p in paths} | {nftr.NAME, name_screen.FILE}
+    return {base_name(p) for p in allowed_leaves(documents)} | {nftr.NAME}
+
+
+def leaf_errors(name, old, new, may):
+    """Lines about leaves of the file `name` that appeared, vanished or changed without being meant to."""
+    a, b = dict(fbe.walk(name, old)), dict(fbe.walk(name, new))
+    if a.keys() != b.keys():
+        return [f"{name}: the leaves differ: {sorted(a.keys() ^ b.keys())[:5]}"]
+    stray = [path for path in a if a[path] != b[path] and path not in may]
+    return [f"{name}: {len(stray)} leaves differ that should not, first {stray[0]}"] if stray else []
 
 
 def code_ranges(documents, modules):
@@ -51,6 +65,8 @@ def code_ranges(documents, modules):
     for key, words in engine.PATCHES.items():
         name = key if key == "arm9" else f"overlay{key:02d}"
         out[name] += [(at, at + 4) for at, _, _ in words]
+    base = modules["overlay06"][0]
+    out["overlay06"] += [(base + at, base + at + 4) for pair in name_screen.TAB_POINTERS for at in pair]
     out["arm9"] += [(insert.MODULE_PARAMS, insert.MODULE_PARAMS + 8), (insert.ARENA_LO_AT, insert.ARENA_LO_AT + 4)]
     return out
 
@@ -73,10 +89,15 @@ def check(original, built):
         return errors + ["the file list or the overlays differ"]
     overlay_files = {m[2] for name, m in old.items() if name != "arm9"}
     names = {a.filenames.firstID + i: n for i, n in enumerate(a.filenames.files)}
-    may = allowed_files(documents)
+    may, leaves = allowed_files(documents), allowed_leaves(documents)
     for i, (x, y) in enumerate(zip(a.files, b.files)):
-        if x != y and i not in overlay_files and names.get(i) not in may:
-            errors.append(f"file {i} ({names.get(i)}) differs")
+        if x == y or i in overlay_files:
+            continue
+        name = names.get(i)
+        if name not in may:
+            errors.append(f"file {i} ({name}) differs")
+        elif name != nftr.NAME:
+            errors += leaf_errors(name, x, y, leaves)
     ranges = code_ranges(documents, old)
     list_at = struct.unpack_from("<I", a.arm9, insert.MODULE_PARAMS - a.arm9RamAddress)[0] - a.arm9RamAddress
     for name, (base, x, *_) in old.items():

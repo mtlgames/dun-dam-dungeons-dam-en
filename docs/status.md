@@ -20,10 +20,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Scene states after an engine patch:** `python -X utf8 tools/debug/regen.py regen tools/debug/scenes.tsv --rom
   build/dun-dam_en.nds --warp tools/debug/warp.lua --out DIR --jobs 10 --frames 1500 --var TOWN_PRESSES=26`; old states
   carry old code.
+- **Phase 7 review** (`.harness/reviews/...phase7.md`): every Critical, Important and Minor finding fixed, and two it
+  missed (typed kana names were stored as garbage; the dam works menu cut "Survey Inflow"). Seen on screen: mission
+  list rows of every kind, forge list with the longest prefix + item + `+9`, building repair list, squad names. The
+  mission list and building list rows were forced with exec hooks (locked at that story point).
+- **`explore.py` reads files from `build/marker.nds` unless given `--rom`**; pass the ROM the state was made with.
 - **Next, phase 8**, to look at first:
-  - Not seen on screen yet: longest prefix + item + `＋N` (prefixes end in a blank, "Sharp Longsword+1"), full parties of
-    8-letter names, skill lists, the daily report's dam, loot and item-choice pages (036:24 `%-6S:` columns), the mission
-    list's Details view and its invasion rows (x 4, 92, 176), wireless menus (`code_overlay12`).
+  - Not seen on screen yet: the dam works menu (`0x020b9044`: "Survey Inflow" is 5 px wider than its column), sell and
+    refine lists with prefixed items, full parties of 8-letter names, skill lists, the daily report's dam, loot and
+    item-choice pages (036:24 `%-6S:` columns), the mission list's Details view, wireless menus (`code_overlay12`).
   - `KIN` boxes of `tools/debug/measure.py` were set by hand: confirm `ResultPhase.fbe/035`:43, 44, 62 and all of 036.
   - Japanese drawn as pictures can still turn up where the survey didn't look (end of `docs/re/graphics.md`).
   - The name screen's kana pages are Japanese on purpose (D14).

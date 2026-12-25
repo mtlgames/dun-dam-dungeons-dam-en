@@ -1,8 +1,8 @@
 """insert_check.py: phase 7's check (insert, fit, check).
 
 Builds (redrawn graphics go in through the build), then: the build writes nothing outside the allowed places
-(tools/romcheck.py), the tests and the text lint pass (tools/check.py), the build boots (emu.py --smoke), and every line
-of docs/polish.md is ticked."""
+(tools/romcheck.py), the tests and the text lint pass (tools/check.py), the width gate passes (boxes.py over
+docs/boxes.tsv), the build boots (emu.py --smoke), and every line of docs/polish.md is ticked."""
 import subprocess
 import sys
 from pathlib import Path
@@ -15,6 +15,7 @@ STEPS = [
     ("build", ["tools/build.py"]),
     ("romcheck", ["tools/romcheck.py"]),
     ("check", ["tools/check.py"]),
+    ("boxes", ["tools/box_check.py", "--text-only"]),
     ("smoke", [f"{SCRIPTS}/emu.py", "build/dun-dam_en.nds", "--out", "work/qa/smoke", "--route", "tools/routes/boot.txt",
                "--smoke"]),
 ]

@@ -38,6 +38,9 @@ REDRAWN = {
 ADDED = dict(zip("$*+`", "ｦｧｨｩ"))
 # Blanks of 0..12 px (bytes 0xB0..0xBC), for the column padding of tools/engine.py.
 BLANKS = "ｰｱｲｳｴｵｶｷｸｹｺｻｼ"
+# Several characters in one glyph, drawn as the characters would be: "'s Squad" is 5 bytes as "ｽｾｿd", so a squad name
+# fits the 16-byte buffers made for a Japanese one (tools/insert.py, SQUAD_NAME).
+LIGATURES = {"ｽ": "'sｳ", "ｾ": "Sq", "ｿ": "ua"}
 
 
 def with_shadow(rows, font):
@@ -71,6 +74,20 @@ def build(data):
     for px, ch in enumerate(BLANKS):
         font.set_pixels(font.glyph(ch), with_shadow([], font))
         font.set_widths(font.glyph(ch), 0, 0, px)
+    for lig, chars in LIGATURES.items():
+        grid, pen = [[0] * font.cell_w for _ in range(font.cell_h)], 0
+        for c in chars:
+            g = font.glyph(c)
+            left, _, advance = font.widths(g)
+            for y, row in enumerate(font.pixels(g)):
+                for x, v in enumerate(row):
+                    if v and (v == INK or not grid[y][pen + left + x]):
+                        grid[y][pen + left + x] = v
+            pen += advance
+        if pen > font.cell_w:
+            raise ValueError(f"font_en.py: {chars!r} is {pen} px, a glyph holds {font.cell_w}")
+        font.set_pixels(font.glyph(lig), grid)
+        font.set_widths(font.glyph(lig), 0, pen, pen)
     # Full-width letters, digits and signs (typed names, numbers the code prints in full width) look like the ASCII ones.
     for code in range(0x21, 0x7F):
         wide = chr(code + 0xFEE0)

@@ -65,8 +65,9 @@ KIN = {
     224: ((r"arm9@0x0209bb90|overlay06@0x020ee(c38|f4c)|overlay06@0x020ef158|overlay12@0x020bd(6ac|728)"), 3),
     220: ((r"overlay06@0x020ee(f00)|overlay06@0x020ef584"), 2),  # the same message box; the source has at most two lines
 }
-# Mission names stand in the mission list at x = 4 with the squad at x = 100 (tools/engine.py, MISSION_LIST).
-KIN[93] = (r"arm9@0x0209b(948|954|960|96c|984|990|99c|9cc|9f0|a2c|a38|a44)", 1)
+# Mission names stand in the mission list's second column, x = 89 to 181 (tools/engine.py, MISSION_LIST).
+KIN[92] = (r"arm9@0x0209b(960|96c|984|990|99c|9cc|9f0|a2c|a38|a44)", 1)
+KIN[81] = (r"arm9@0x0209b(948|954)", 1)      # "Town Defense", "Repair Work": the first column, x = 4 to 85
 # The same for a table whose record fields go to different boxes: (group, field number): pixels.
 FIELDS = {
     ("myu0_DataBase_015", 0): 80,     # skill name: the 80x80 party panel

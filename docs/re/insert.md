@@ -20,7 +20,7 @@ Code: `tools/build.py` → `tools/insert.py` (text), `tools/engine.py` (code pat
 |---|---|
 | `UNALIGNED_CODES` (arm9) | A control code after an odd number of one-byte letters sits at an odd address; the expander (`0x020316c8`) read halfwords there, got a wrong number and called a garbage address (freeze). It reads bytes now. |
 | `NAME_ENTRY` (ov6) | Name screen: 8 letters instead of 5. |
-| `HERO_NAME` (arm9) | The hero's record holds 12 bytes. The setter `0x020341f8` stores typed full-width letters and digits as ASCII. Symbols stay two bytes: four or more of them cut an 8-letter name short. |
+| `0x020341fc` (arm9) | The hero's record holds 12 bytes. The setter `0x020341f8` branches to `set_name` (resident block): full-width letters and digits are stored as ASCII; kana and symbols stay two bytes. At most 10 bytes, whole characters, so a name fits every 10-byte column and 16-byte squad buffer. |
 | `RECRUIT_NAME` (ov6) | A recruit's 16-byte record had no room for the end mark after 8 two-byte letters; the name goes through the same setter. |
 | `NAME_IN_USE` (ov6) | The check for a name in use compares with strcmp: it gets the ASCII form too. |
 
@@ -64,7 +64,9 @@ keyboards, whose keys are not numbered.
 |---|---|
 | Lists padded a name to N bytes with two-byte blanks (func `0x02047e34`, and four inline loops at `0x0206c9a0`, `0x0206ca18`, `0x0206ca84`, `0x020b6f04`). An odd-length English name cut one in half (stray signs), and columns moved with the letters. Both now pad by pixels, with blanks of 0-12 px (bytes `B0`-`BC`, glyphs in `font_en.py`). The routine lies at the start of the resident block. | `engine.py` PAD, `tests/test_resident.py` |
 | Member list: the squad column is 7 blanks of 12 px instead of 12 spaces. | `engine.py` SQUAD_COLUMN |
-| Mission list: text at x 4, 100 and 178, and the row sprite's two lines moved. | `engine.py` MISSION_LIST, `gfx_en.py` MISSION_LINES |
+| Mission list: mission at x 4; squads at 100 and 184 (rest, town defence); in the other rows columns at 4, 89 and 184. The row sprite's three lines moved. Only 72 px are left for a squad, so this list shows the leader's name without "'s Squad" (`leader_name`). | `engine.py` MISSION_LIST, `gfx_en.py` MISSION_LINES |
+| Item lists (`0x0206c988`, `0206ca00`, `0206ca68`, `020b6f04`): prefix + item + `+N` reaches 34 bytes and 174 px. The name field of the 64-byte row record is 36 bytes (count and price moved behind it); a name wider than its column pushes them right. | `engine.py` ITEM_COLUMNS, `call_fix` |
+| PAD copies a name whole up to 14 bytes (36 in the item list); the callers that cut it at the old width no longer do ("Laboratory", "Survey Inflow"). The building list's column is 10 bytes. | `engine.py` PAD_CUTS |
 | Name screen: Latin keyboard first, symbol keys blank, 8 cells on the wall. | `name_screen.py` |
 | Daily report: building rows take 6-letter labels. | `engine.py` REPORT_DIGITS, `insert.py` REPORT_TEMPLATE |
-| "Name's Squad" has a 3 px gap: the party panel is 80 px. | `insert.py` SQUAD_NAME |
+| "Name's Squad" is built in 16-byte buffers (mission list, `0x0207919c`, party panels, two structs of overlay 10): the suffix is stored in 4 bytes with ligature glyphs (`font_en.py` LIGATURES), its gap 3 px for the 80 px party panel. | `insert.py` SQUAD_SUFFIX, `font_en.py` |

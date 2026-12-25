@@ -16,6 +16,8 @@ MAPS = (LEAF + "002", LEAF + "003")
 BLANK = b"\x81\x40"          # the full-width space, the keyboard's own blank key
 ROWS, FIRST_CELL, OLD_FIRST, CELLS = (1, 2), 8, 11, 8
 TAB_POINTERS = ((0x38C1C, 0x38C24), (0x395B0, 0x395B8))  # overlay 6 file offsets: first and third tab label
+# the labels they point at, "かな" and "英数"; the build may have moved a longer English one to the resident block
+TAB_LABELS = ((0x020F15C4, 0x020F15D4), (0x020F15E8, 0x020F15F8))
 
 
 def latin_page(old):
@@ -38,7 +40,11 @@ def widen(old):
 def swap_tabs(rom):
     overlay = rom.loadArm9Overlays([6])[6]
     data = bytearray(rom.files[overlay.fileID])
-    for a, b in TAB_POINTERS:
+    for (a, b), labels in zip(TAB_POINTERS, TAB_LABELS):
+        for at, label in zip((a, b), labels):
+            found = struct.unpack_from("<I", data, at)[0]
+            if found != label and found < insert.ARENA_LO:
+                raise ValueError(f"name_screen.py: overlay 6 + {at:#x} holds {found:#010x}, expected {label:#010x}")
         data[a:a + 4], data[b:b + 4] = data[b:b + 4], data[a:a + 4]
     rom.files[overlay.fileID] = bytes(data)
 
