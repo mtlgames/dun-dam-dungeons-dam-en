@@ -57,6 +57,14 @@ keyboards, whose keys are not numbered.
 - **Item names in lists** may be prefix + name + `＋N` (`%s%s＋%D`) in about 130 px: prefixes 48 px, names short. The
   game joins the two without a blank (func `0x02065194`, second format `%s%s` at `0x0209B58C`), so each English prefix
   (`DataBase.fbe/028`, field 0) ends in one: "Sharp ".
-- **Name keyboard**: page 3 (`NameEntryData/006`, Latin) should come up first in place of page 1; letters and digits
-  only. The tiles behind the 8 cells are 8 wide at tiles 8-23.
 - Skill names (`DataBase/015` field 0) share an 80 px panel; the Japanese runs over it in 10 cases.
+
+## Layout changes of phase 7 (verified on screen from cold boots)
+| What | Where |
+|---|---|
+| Lists padded a name to N bytes with two-byte blanks (func `0x02047e34`, and four inline loops at `0x0206c9a0`, `0x0206ca18`, `0x0206ca84`, `0x020b6f04`). An odd-length English name cut one in half (stray signs), and columns moved with the letters. Both now pad by pixels, with blanks of 0-12 px (bytes `B0`-`BC`, glyphs in `font_en.py`). The routine lies at the start of the resident block. | `engine.py` PAD, `tests/test_resident.py` |
+| Member list: the squad column is 7 blanks of 12 px instead of 12 spaces. | `engine.py` SQUAD_COLUMN |
+| Mission list: text at x 4, 100 and 178, and the row sprite's two lines moved. | `engine.py` MISSION_LIST, `gfx_en.py` MISSION_LINES |
+| Name screen: Latin keyboard first, symbol keys blank, 8 cells on the wall. | `name_screen.py` |
+| Daily report: building rows take 6-letter labels. | `engine.py` REPORT_DIGITS, `insert.py` REPORT_TEMPLATE |
+| "Name's Squad" has a 3 px gap: the party panel is 80 px. | `insert.py` SQUAD_NAME |

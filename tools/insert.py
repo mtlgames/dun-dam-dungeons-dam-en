@@ -32,6 +32,9 @@ NAME_LENGTH = 8
 # The daily report's building rows: the game writes a label ("Damage" or "Repair", ResultPhase 036) over the start of this
 # template, then three digits at byte 6 (tools/engine.py, REPORT_DIGITS): two more blanks keep the "%" behind them.
 REPORT_TEMPLATE = "ResultPhase.fbe/021@0x4d7"
+# "%s's Squad" is drawn in the 80 px party panel, where "Meralda's Squad" is 82 px. A 3 px blank (ｳ, tools/font_en.py)
+# for the 4 px space leaves only the last shadow outside; names of 8 wide letters still run over.
+SQUAD_NAME = "arm9@0x0209a4c0"
 FULL_WIDTH = {c: c + 0xFEE0 for c in range(0x21, 0x7F)} | {0x20: 0x3000}
 
 
@@ -47,6 +50,8 @@ def stored(entry, text):
     """The text as the game stores it."""
     if entry["id"] == REPORT_TEMPLATE:
         text = text.replace("%", "  %")
+    if entry["id"] == SQUAD_NAME:
+        text = text.replace(" ", "ｳ")
     if entry["box"].startswith(BREAK_CODE):
         text = text.replace("\n", "{var:00}")
     if not is_name(entry):

@@ -22,3 +22,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - graphics.md §Edit and re-import: 4bpp cells can stack objects of two palette rows; compare and test the lettering objects on their own (or index them +16), since a flattened cell hides leftover Japanese pixels that share the plate's index.
 - translation.md §Review: a blank at the end of a suggested fix (", " between names) is lost by `.strip()` in a report parser and by the file-write tool at a line's end; check such rows with `cat -A` or repr.
 - translation.md §Story pass: a verdict file can be written by hand after the fixes; keep the hash of the text each report was written about and let the phase check compare it with the chapter as it stands.
+- pipeline.md §Width gate: lists can pad a name to a byte count with two-byte blanks (strcpy-and-fill, or an inline loop); after a one-byte name of odd length the last blank is cut in half and drawn as stray signs. Search for references to the full-width space and pad by pixels instead.
+- emulator-qa.md §Debug tool: a savestate holds the old ARM9 code, so after an engine patch regenerate the state before exploring from it.
