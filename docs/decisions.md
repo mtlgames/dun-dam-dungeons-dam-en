@@ -15,3 +15,4 @@ D1-D7 come from the owner's standing answers for unattended runs (2026-12-25).
 | D5 | 2026-12-25 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards). The Japanese logo stays only if it has no official English version. |
 | D6 | 2026-12-25 | Specs and plans | need approval, pre-approved | Pre-approved; go through every checkpoint without asking. Never create a GitHub release or change the repo's visibility. |
 | D7 | 2026-12-25 | Review agent; existing saves | - | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py`. No saves provided: build the debug tool. |
+| D8 | 2026-12-25 | Title logo ダン←ダム and the Acquire company logo | redraw, keep | Keep both (unattended default under D5): the game's logo already carries the official English "DUNGEONS & DAM"; 株式会社アクワイア is a company mark. |

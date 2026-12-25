@@ -2,13 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon is next (phase 0, setup, done 2026-12-25). Last build: byte-identical to the original.
-- **Done:** repo wired (hooks, guard, `rom.sha1`), DeSmuME QA fork and xdelta3 in `tools/`, build/check/setup scripts, boot route from a cold boot to the prologue's first lines, container identity test (`tests/test_build.py`).
-- **Next:** phase 1, `docs/re/`. First look at the files (64 in the NitroFS root, no folders; 13 ARM9 overlays; roles are guesses until proven):
-  - 46 `.fbe` (magic `FBE\x10`, 39 MB) and 11 `.fbec` (first bytes `30 E0 93 01 08 "FBE"`: looks like a compressed `.fbe`, scheme unknown): probably the graphics and data containers, one per game mode (`WMode.fbe`, `TitleData.fbec`).
-  - `FontData.NFTR`: the font. No obvious script file by name, so the text may be in the `.fbe` files, the overlays or arm9 (640376 bytes as stored).
-  - `EffectDataList.cbin` (magic `MYU0`), `sound_data.sdat`: sound, 4 `.mods`: Mobiclip movies (the opening has no Japanese in the ten frames seen; check all four).
-  - Japanese seen so far: title logo, main menu buttons (drawn, green/grey plates), prologue text on the top screen (font text over a picture). The prompts "PUSH START" and "NEXT" are already English.
-  - Not looked up yet: earlier fan patches and official English names. Nintendo's page: https://www.nintendo.co.jp/ds/software/cddj/ ; a review: https://rpgamer.com/game/dungeons-and-dam/
+- **Phase:** 2. Debug tool is next (phases 0 and 1 done 2026-12-25). Last build: byte-identical to the original.
+- **Done:** repo wired; boot route from a cold boot to the prologue; container identity test; recon in `docs/re/`
+  (containers, text, graphics survey), check `python -X utf8 tools/recon_check.py`; readers `tools/fbe.py`
+  (containers, compression, strings) and `tools/gfx.py sweep` (graphics sheets).
+- **Next:** phase 2, the debug tool: reach any scene, menu or ending from a cold boot, plus a string viewer. Leads:
+  dialogue lives in `EventScriptPack.fbe` (AI33 script + YMDH strings per scene), shop and unit talk in
+  `ShopScriptPack`/`CharaScriptPack`. Find the code that picks an EventScriptPack entry (overlays 6/10/12 hold the
+  text-bearing game code); warp with a DeSmuME Lua script. Set the phase-2 `check` in `status.json` when starting.
+- **Later, noted now:** phase 3/4 need an FBE writer and compressors for LZ11, 4-bit Huffman and RLE (`.fbec`);
+  phase 4 must also extract kanji-only strings from ARM9/overlays and measure the DataBase name field width;
+  phase 5: does the font renderer use glyph widths, and where does the longer ARM9 text go.
 - **Open bugs:** none.
-- **Waiting on the user:** (not blocking) keyboard input in the DeSmuME window was not tried by hand; scripted input works (`emu.py --selfcheck`). To test: open `tools/desmume/`'s exe, load the ROM and press the Start key.
+- **Waiting on the user:** (not blocking) keyboard input in the DeSmuME window was not tried by hand; scripted input
+  works (`emu.py --selfcheck`). To test: open `tools/desmume/`'s exe, load the ROM and press the Start key.
+  (not blocking) D8: the title logo stays Japanese because it already carries "DUNGEONS & DAM"; say if you want it
+  redrawn.

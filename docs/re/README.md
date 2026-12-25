@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| containers.md | FBE archives, compression, leaf types, free space | verified; free space for code strings is a guess |
+| text.md | encoding, control codes, string storage and pointers, text ranges, font | storage verified; code meanings guessed |
+| graphics.md | drawn Japanese: what to redraw and where | static sweep; readings to confirm on screen |
