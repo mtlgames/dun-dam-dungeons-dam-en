@@ -27,7 +27,7 @@ end
 -- cold boot -> logos, movie, title, "new game": ends with the first event script loading (frame ~950)
 local function boot() L.load_route(ROOT .. "tools/routes/boot.txt") end
 local function to_town_menu()
-  press(8, "a", 24)
+  press(8, "a", tonumber(TOWN_PRESSES or 24))  -- English takes longer to type out: regen.py passes its own count
   L.press("-", 60)
 end
 

@@ -25,7 +25,8 @@ _run = scene_states.emu_run
 
 
 def emu_run(rom, out, *args):
-    return _run(rom, out, "--debugger", "--timeout", "600", *args)
+    presses = 24 if Path(rom).name == Path(ORIGINAL).name else 26  # warp.lua, through the town tutorial: English 25-28
+    return _run(rom, out, "--debugger", "--timeout", "600", "--var", f"TOWN_PRESSES={presses}", *args)
 
 
 scene_states.emu_run = emu_run

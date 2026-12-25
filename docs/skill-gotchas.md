@@ -13,3 +13,9 @@ One line each: the skill reference file it belongs in, then the fact.
 - pipeline.md §Width gate: one table often feeds two boxes (skill name / effect, button / map label), so a per-group limit is too coarse; keep per-string limits beside `boxes.tsv`.
 - emulator-qa.md §DeSmuME: when another job takes all cores, headless tours run into their frame timeouts; raising the priority of this repo's own emulator processes fixed it.
 - emulator-qa.md §DeSmuME: savestates carry the old text, so a changed string needs a cold-boot warp, and heap addresses in the scene list move with the size of the English text.
+- graphics.md §Survey: an NDS sprite set with transfer data (offset at +0x24 of the RECN) shows only cell 0 in a plain sweep; its other cells need the per-cell tile offset.
+- graphics.md §Survey: sweep every archive and look at the sheets; a bar in a sub-archive nobody listed stayed Japanese until a cold-boot shot of each menu showed it. Shoot the menus at the end of phase 6, not first in phase 8.
+- translation.md §Review: `batches.py fix --since` skips lines whose English only got re-wrapped by a merge; hash the words, not the line breaks.
+- translation.md §Glossary: a term inside a longer one (squad in "Formation") fails lint in merged lines; check longer terms first and take their text out before the shorter ones.
+- pipeline.md §Marker: marker numbers depend on which entries are translatable, so turning a `keep` entry into `done` shifts every later number and the box limits read from the draw logs go to the wrong strings.
+- emulator-qa.md §Debug tool: a warp that presses A a fixed number of times stops short on the translated build, where text takes longer to type out; make the count depend on the ROM.

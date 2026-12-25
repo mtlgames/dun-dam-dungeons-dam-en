@@ -22,6 +22,7 @@ ScriptResource, MiniMapData, ItemIconData, TestData.
 | G10 | `ResultPhase.fbe/014` | 取得アイテム名, 種類, 入手数 | item report column headers |
 | G11 | `ResultPhase.fbe/015` :0-:1 | 取得, 破棄 | item keep/discard badges |
 | G12 | `TownObject.fbe/043/000` :2-:18 | フィア, ゴーチ, エルカ, エルア, アリサ, マリア, ダイド, クロヴェ, カーマット, マクサ, カージィ, グレン, メーネ, エーデル, オブリ, トリニティ, サヤノ | town name plates |
+| G13 | `DayPhaseData.fbe/004~11/000` | 達成度 | completion bar of the Bestiary (seen in a cold-boot shot on 2026-12-26; the first survey missed it, the file's other sprites hold no Japanese) |
 
 ## Kept as they are
 - Title logo ダン←ダム (title screen and opening movie): it carries the official English "DUNGEONS & DAM" (D8).

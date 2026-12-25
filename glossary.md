@@ -181,6 +181,7 @@ Official romaji spellings from the game's own staff roll (`Ending.fbe/003`).
 | 鍛冶屋さん | smith / Smithy | | no -san when general | |
 | 巫女さん | priestess / Priestess-san | |  | |
 | 銃姫と銀の秘薬 | Princess & Silver Remedy | | event title, 140 px | |
+| 薬の知識 | Medicine Lore | | skill name | |
 | 強硬派 | hardliner | | | |
 | 転送陣 | transfer circle | | | |
 | 死霊 | wraith | | | |

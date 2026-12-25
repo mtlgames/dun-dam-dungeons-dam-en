@@ -18,6 +18,7 @@ from gfx_font import BIG, SMALL
 ROOT = Path(__file__).resolve().parents[1]
 TEXTS = ROOT / "gfx" / "texts.tsv"
 EN = ROOT / "gfx" / "en"
+BARS = {"CommonInterface.fbe/019": 1, "DayPhaseData.fbe/004~11/000": 2}  # lettering objects before the bar's own
 
 
 # --- the original art ---
@@ -146,8 +147,10 @@ def button(img, en, key, cell):
 def money(img, en, key, cell):
     name, ncer, tiles = split(key)
     shift, table = gfx.cells(files(name)[ncer])
-    img.paste(gfx.draw_cell(table[cell][1:], shift, files(name)[tiles]), (0, 0))  # without the lettering object
-    ink, w = fit(en, 30, [dict(font=BIG, space=3), dict(font=SMALL)])
+    objs = table[cell][:BARS[key]]
+    img.paste(gfx.draw_cell(table[cell][len(objs):], shift, files(name)[tiles]), (0, 0))  # without the lettering
+    room = max(o[0] + o[2] for o in objs) - min(o[0] for o in table[cell]) - 8  # from x 7 to the outline's end
+    ink, w = fit(en, room, [dict(font=BIG, space=3), dict(font=SMALL)])
     x, y = 6 + 1, 1
     put(img, around(ink), x, y, 1)
     put(img, ink, x, y, 52)
@@ -357,8 +360,8 @@ def write(key, images, old):
         now = gfx.draw_cell(objs, shift, tiles[start:start + size])
         if image.size != now.size:
             raise ValueError(f"{key}:{cell} is {image.size}, the cell is {now.size}")
-        # WMode: only the four lettering objects change; the money bar: only its lettering object
-        own = 4 if name == "WMode.fbe" else 1 if key.endswith("/019") else len(objs)
+        # WMode: only the four lettering objects change; the two bars: only their lettering objects
+        own = 4 if name == "WMode.fbe" else BARS.get(key, len(objs))
         below = gfx.draw_cell(objs[own:], shift, tiles[start:start + size]) if own < len(objs) else None
         x0, y0 = min(o[0] for o in objs), min(o[1] for o in objs)
         if below:

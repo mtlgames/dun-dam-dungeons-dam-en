@@ -64,7 +64,8 @@ def findings(name):
     path = next(p for p in (REVIEW / f"{name}.md", STORY / "reports" / f"{name}.md") if p.exists())
     rows = []
     for line in path.read_text(encoding="utf-8").splitlines():
-        cells = [c.strip().strip("`") for c in line.strip(" -*`").split("||")]
+        # list markers only in front: a line of English may end in "--"
+        cells = [c.strip().strip("`") for c in line.lstrip(" -*`").rstrip(" *`").split("||")]
         if len(cells) == 4 and cells[0] in ("CRITICAL", "IMPORTANT", "MINOR"):
             rows.append(tuple(cells))
     return rows

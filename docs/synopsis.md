@@ -3,7 +3,7 @@
 Made from a full read of the Japanese script (2026-12-26). `scripts:` lines feed `batches.py chapters`. The hero's name is
 typed by the player (`{var:04}`). Numbers are event scripts.
 
-## The story in short
+### The story in short
 Soixante is a town around a great dam and an old mine. Every night monsters pour out of the mine, now a living dungeon.
 Gorch, the ex-adventurer who made the town what it is, vanishes on the first night, so his adopted **son, the hero**,
 commands the defence, with his foster **sister Vier** (Gorch's daughter), the tavern keeper **Macsa** and the priestess
@@ -21,7 +21,7 @@ Late reveals, in order. Never hint at one before its scene:
 7. **210** She survives as a red jewel, the Ruber Core, and can still talk. It ends as family comedy.
 Side stories are played while Gorch is still missing: do not hint in them that he is alive.
 
-## Who is who
+### Who is who
 - **Hero** M, commander, adopted by Gorch. **Vier** F, his older foster sister, in love with him. **Gorch** M, father.
 - **Macsa** M, tavern keeper, master swordsman, retainer. **Carzii** M, the hero's best friend, a mage in full plate, the
   mayor's son, in love with Vier. **Elca** F, priestess of the Water God. **Ela** M, her little brother.

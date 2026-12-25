@@ -108,6 +108,8 @@ def limits(found, entries):
         name, _, n = ident.rpartition(":")
         if name == "EventScriptPack.fbe/001/210~11/001" and int(n) < 192:  # epilogue cards: each entry is one line of a card
             out[ident] = MESSAGE, 1
+    for n in (45, 256):  # the corrected staff-roll lines: the roll spans the screen (its `%DEFAULT RIGHT 256 16`)
+        out[f"Ending.fbe/003:{n}"] = SCREEN, 1
     return out
 
 
