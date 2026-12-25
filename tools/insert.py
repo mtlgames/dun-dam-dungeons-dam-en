@@ -29,6 +29,9 @@ NAME_BOXES = {"myu0_name_entry_007"}
 # leaves the field blank and the screen can't be left) and the records of the eleven party members with their own names
 NAME_IDS = {"arm9@0x0209a4b8", "overlay06@0x020f0540", "overlay06@0x020f1608"} | {f"DataBase.fbe/013:{i}" for i in range(83, 94)}
 NAME_LENGTH = 8
+# The daily report's building rows: the game writes a label ("Damage" or "Repair", ResultPhase 036) over the start of this
+# template, then three digits at byte 6 (tools/engine.py, REPORT_DIGITS): two more blanks keep the "%" behind them.
+REPORT_TEMPLATE = "ResultPhase.fbe/021@0x4d7"
 FULL_WIDTH = {c: c + 0xFEE0 for c in range(0x21, 0x7F)} | {0x20: 0x3000}
 
 
@@ -42,6 +45,8 @@ def is_name(entry):
 
 def stored(entry, text):
     """The text as the game stores it."""
+    if entry["id"] == REPORT_TEMPLATE:
+        text = text.replace("%", "  %")
     if entry["box"].startswith(BREAK_CODE):
         text = text.replace("\n", "{var:00}")
     if not is_name(entry):

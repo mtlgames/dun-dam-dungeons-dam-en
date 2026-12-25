@@ -253,6 +253,10 @@ MISSION_LIST = (mission_row(0x0207881C) + mission_row(0x020788B8)
                 + [(at, 0xE3A01008, 0xE3A01004) for at in (0x020787F0, 0x02078894, 0x0207891C)])  # mov r1, #4
 
 
+# Daily report, building rows: three digits go behind the 6-letter label (tools/insert.py, REPORT_TEMPLATE).
+REPORT_DIGITS = [(0x020B9AE8, 0xE2800004, 0xE2800006)]  # add r0, r0, #4 -> #6
+
+
 def call_fix(at, first_words, buffer, size, after):
     """Four words over the head of an inline padding loop: FIX(buffer, size), then on past the loop. `buffer` is the
     instruction that sets r0."""
@@ -267,6 +271,7 @@ PATCHES = {  # module (overlay number): [(address, old word, new word)]
     + call_fix(0x0206C9A0, LOOP_R4, MOV_R0_R4, 0x1A, 0x0206C9C8)
     + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000), MOV_R0_R4, 0x1E, 0x0206CA40)
     + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000), MOV_R0_R6, 0x16, 0x0206CAAC),
+    5: REPORT_DIGITS,
     6: NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN
     + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000), ADD_R0_R4_12, 0x1C, 0x020B6F2C),
 }
