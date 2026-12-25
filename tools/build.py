@@ -29,10 +29,11 @@ OUT = ROOT / "build" / "dun-dam_en.nds"
 def build(orig, texts=None, documents=None, font=False):
     """The finished image as bytes, from the original image. font: the English font and the engine changes."""
     rom = ndspy.rom.NintendoDSRom(orig)
-    if texts:
-        insert.apply(rom, texts, documents)
+    english = font_en.build(rom.getFileByName(nftr.NAME)) if font else b""
+    if texts or font:
+        insert.apply(rom, texts or {}, documents or [], engine.resident(nftr.Font(english)) if font else b"")
     if font:
-        rom.setFileByName(nftr.NAME, font_en.build(rom.getFileByName(nftr.NAME)))
+        rom.setFileByName(nftr.NAME, english)
         engine.apply(rom)
         graphics(rom)
     return ndsrom.save(rom, orig)

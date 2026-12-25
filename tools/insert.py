@@ -223,8 +223,9 @@ def add_autoload(arm9, base, block):
     return bytes(out)
 
 
-def apply(rom, texts, documents):
-    """Write `texts` into the ndspy ROM. Returns the size of the resident string block."""
+def apply(rom, texts, documents, resident=b""):
+    """Write `texts` into the ndspy ROM. `resident` (tools/engine.py) lies at the start of the resident block, before
+    the strings. Returns the size of that block."""
     known = {e["id"] for d in documents for e in d["entries"]}
     if set(texts) - known:
         raise InsertError(f"unknown ids: {sorted(set(texts) - known)[:5]}")
@@ -244,6 +245,8 @@ def apply(rom, texts, documents):
     for k, o in overlays.items():
         modules[f"overlay{k:02d}"] = (o.ramAddress, bytearray(o.data))
     block = Block(ARENA_LO)
+    block.data += resident
+    _pad(block.data, 4)
     code([d for d in touched if d["format"] == "code"], texts, modules, block)
     for k, o in overlays.items():
         data = bytes(modules[f"overlay{k:02d}"][1])

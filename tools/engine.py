@@ -1,6 +1,8 @@
 """Code changes the English text needs (docs/re/insert.md, Engine patches): same-size instruction edits."""
 import struct
 
+import keystone
+
 # The control-code expander reads the code number and its argument as halfwords. Japanese is two bytes per character, so
 # a code always sat at an even address; after an odd count of one-byte letters the read is unaligned, gives a wrong
 # number, and the game calls a garbage address (the town's dam scene froze). All numbers are below 256: read one byte.
@@ -101,8 +103,168 @@ NAME_IN_USE = [
     (0x020E7E58, 0xEB000249, 0xEBFFFA6E),  # OK pressed: bl stub
     (0x020E8758, 0xEB000009, 0xEBFFF82E),  # suggested name: bl stub
 ]
-PATCHES = {"arm9": UNALIGNED_CODES + HERO_NAME,
-           6: NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE}  # module (overlay number): [(address, old word, new word)]
+# Lists line their columns up by padding a name to a fixed number of bytes (func 0x02047e34: r0 name, r1 out, r2 bytes)
+# with two-byte blanks. After a one-byte name of odd length the last blank was cut in half and drawn as stray signs, and
+# proportional letters put the next column anywhere. The function now jumps to PAD below, which pads by pixels to the
+# width the original had (a two-byte blank is 13 px) with one-byte blanks of 1-12 px (tools/font_en.py, BLANKS).
+PAD_FUNC = 0x02047E34
+RESIDENT = 0x020F1CA0      # where PAD lies: the start of the resident block (tools/insert.py, ARENA_LO)
+LONG_NAMES = 18            # the item list: its name field holds 32 bytes, so English names may pass 18
+#
+# Four more functions pad inline, in a buffer whose next column starts at byte N (item lists: count and price). They call
+# FIX instead: the blanks fill exactly N bytes, as wide as N bytes of Japanese blanks would have made the line.
+PAD = f"""
+    b pad_name                  @ RESIDENT
+    b fix_name                  @ RESIDENT + 4: r0 NUL-terminated buffer, r1 = N; returns N (or the length, if longer)
+pad_name:
+    push {{r4, r5, r6, r7, r8, lr}}
+    cmp r0, #0
+    cmpne r1, #0
+    popeq {{r4, r5, r6, r7, r8, pc}}
+    cmp r2, #0
+    pople {{r4, r5, r6, r7, r8, pc}}
+    add r3, r2, r2, lsl #2
+    add r3, r3, r2, lsl #3
+    lsr r3, r3, #1              @ target px: 13 for every two bytes
+    mov r8, r2
+    cmp r2, #{LONG_NAMES}
+    moveq r8, #31
+    mov r4, #0                  @ bytes
+    mov r5, #0                  @ px
+    adr r7, widths
+copy:
+    cmp r4, r8
+    bge pad
+    ldrb r6, [r0, r4]
+    cmp r6, #0
+    beq pad
+    cmp r6, #0x81
+    blo one
+    cmp r6, #0xa0
+    blo two
+    cmp r6, #0xe0
+    bhs two
+one:
+    sub r12, r6, #0x20
+    cmp r12, #95
+    ldrblo r12, [r7, r12]
+    movhs r12, #7
+    strb r6, [r1, r4]
+    add r4, r4, #1
+    add r5, r5, r12
+    b copy
+two:
+    add r12, r4, #2
+    cmp r12, r8
+    bgt pad
+    strb r6, [r1, r4]
+    add r4, r4, #1
+    ldrb r6, [r0, r4]
+    strb r6, [r1, r4]
+    add r4, r4, #1
+    add r5, r5, #13
+    b copy
+pad:
+    subs r12, r3, r5
+    ble done
+    cmp r4, r8
+    bge done
+    cmp r12, #12
+    movgt r12, #12
+    add r6, r12, #0xb0
+    strb r6, [r1, r4]
+    add r4, r4, #1
+    add r5, r5, r12
+    b pad
+done:
+    mov r6, #0
+    strb r6, [r1, r4]
+    pop {{r4, r5, r6, r7, r8, pc}}
+fix_name:
+    push {{r4, r5, r6, r7, r8, lr}}
+    add r3, r1, r1, lsl #2
+    add r3, r3, r1, lsl #3
+    lsr r3, r3, #1              @ target px
+    mov r4, #0                  @ bytes
+    mov r5, #0                  @ px
+    adr r7, widths
+measure:
+    ldrb r6, [r0, r4]
+    cmp r6, #0
+    beq fill
+    cmp r6, #0x81
+    blo narrow
+    cmp r6, #0xa0
+    blo wide
+    cmp r6, #0xe0
+    bhs wide
+narrow:
+    sub r12, r6, #0x20
+    cmp r12, #95
+    ldrblo r12, [r7, r12]
+    movhs r12, #7
+    add r4, r4, #1
+    add r5, r5, r12
+    b measure
+wide:
+    add r4, r4, #2
+    add r5, r5, #13
+    b measure
+fill:
+    cmp r4, r1
+    bge filled
+    subs r12, r3, r5
+    movlt r12, #0
+    cmp r12, #12
+    movgt r12, #12
+    add r6, r12, #0xb0
+    strb r6, [r0, r4]
+    add r4, r4, #1
+    add r5, r5, r12
+    b fill
+filled:
+    mov r0, r4
+    pop {{r4, r5, r6, r7, r8, pc}}
+widths:
+"""
+# the item list cut the padded name at 18 bytes itself; PAD ends the string
+LIST_CUT = [(0x020C2BDC, 0xE5CD501A, 0xE1A00000)]  # strb r5, [sp, #0x1a] -> nop
+
+
+def branch(at, to):
+    return 0xEA000000 | (to - at - 8) // 4 & 0xFFFFFF
+
+
+# The member list is "%s            " (name, then the squad behind the portrait): 12 spaces of 7 px in the original, 4 px
+# in the English font, which put the squad under the portrait. Seven blanks of 12 px (byte 0xBC) are the same 84 px.
+SQUAD_COLUMN = [(0x020F058C + 4 * i, old, new) for i, (old, new) in enumerate(zip(
+    struct.unpack("<4I", b"%s            \0\0"), struct.unpack("<4I", b"%s" + b"\xbc" * 7 + bytes(7))))]
+
+
+def call_fix(at, first_words, buffer, size, after):
+    """Four words over the head of an inline padding loop: FIX(buffer, size), then on past the loop. `buffer` is the
+    instruction that sets r0."""
+    new = [buffer, 0xE3A01000 | size, branch(at + 8, RESIDENT + 4) | 0x01000000, branch(at + 12, after)]
+    return [(at + 4 * i, old, word) for i, (old, word) in enumerate(zip(first_words, new))]
+
+
+MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 = 0xE1A00004, 0xE1A00006, 0xE284000C
+LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000)
+PATCHES = {  # module (overlay number): [(address, old word, new word)]
+    "arm9": UNALIGNED_CODES + HERO_NAME + [(PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT))]
+    + call_fix(0x0206C9A0, LOOP_R4, MOV_R0_R4, 0x1A, 0x0206C9C8)
+    + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000), MOV_R0_R4, 0x1E, 0x0206CA40)
+    + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000), MOV_R0_R6, 0x16, 0x0206CAAC),
+    6: NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN
+    + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000), ADD_R0_R4_12, 0x1C, 0x020B6F2C),
+}
+
+
+def resident(font):
+    """The code the patches jump to, with the advance of every ASCII glyph of the English font (nftr.Font) behind it."""
+    code = bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(PAD, RESIDENT)[0])
+    widths = bytes(font.widths(font.cmap[c])[2] for c in range(0x20, 0x7F))
+    return code + widths + bytes(-len(widths) % 4)
 
 
 def patch(data, base, words):

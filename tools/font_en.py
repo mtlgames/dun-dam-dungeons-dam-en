@@ -36,6 +36,8 @@ REDRAWN = {
 }
 # The added characters take the glyphs of these half-width kana.
 ADDED = dict(zip("$*+`", "ｦｧｨｩ"))
+# Blanks of 0..12 px (bytes 0xB0..0xBC), for the column padding of tools/engine.py.
+BLANKS = "ｰｱｲｳｴｵｶｷｸｹｺｻｼ"
 
 
 def with_shadow(rows, font):
@@ -66,6 +68,9 @@ def build(data):
         else:
             font.set_widths(g, 0, width, width)
     font.set_widths(font.cmap[0x20], 0, 0, SPACE)
+    for px, ch in enumerate(BLANKS):
+        font.set_pixels(font.glyph(ch), with_shadow([], font))
+        font.set_widths(font.glyph(ch), 0, 0, px)
     # Full-width letters, digits and signs (typed names, numbers the code prints in full width) look like the ASCII ones.
     for code in range(0x21, 0x7F):
         wide = chr(code + 0xFEE0)
