@@ -11,6 +11,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **How phase 6 was proven:** `python -X utf8 tools/translate_check.py` (lint, a full review report per batch with every
   serious finding dealt with, story verdicts, every survey row redrawn). The reports and verdicts are in `work/`
   (gitignored), so the check runs only on this machine.
+- **Phase checks run by the harness** may start with an invalid stdin handle: every `subprocess` call in one needs
+  `stdin=subprocess.DEVNULL`, or it fails with WinError 6 there and passes in a terminal.
 - **Tools of phase 6:** `tools/review.py` (reviews through the review agent, `fixes` takes a report over; my own wording
   for lines that didn't fit: `work/tl/own.tsv`), `tools/consist.py` (same Japanese, different English),
   `tools/debug/lines.py` (JP | EN in context), `tools/debug/measure.py --limits` (`KIN` holds the limits set by hand).

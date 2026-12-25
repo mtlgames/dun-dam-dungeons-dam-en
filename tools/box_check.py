@@ -44,7 +44,8 @@ def export():
 
 
 def run(*cmd):
-    return subprocess.run([sys.executable, "-X", "utf8", *map(str, cmd)], cwd=ROOT).returncode
+    return subprocess.run([sys.executable, "-X", "utf8", *map(str, cmd)], cwd=ROOT,
+                          stdin=subprocess.DEVNULL).returncode  # stdin: see tools/setup_check.py
 
 
 def main():

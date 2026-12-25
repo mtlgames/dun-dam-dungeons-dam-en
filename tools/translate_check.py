@@ -23,7 +23,9 @@ ROOT = review.ROOT
 
 def run(*command):
     """(exit code, output) of a script."""
-    done = subprocess.run([sys.executable, "-X", "utf8", *command], cwd=ROOT, encoding="utf-8", capture_output=True)
+    # stdin=DEVNULL: a harness may start this with an invalid stdin handle, which Popen fails to duplicate (WinError 6)
+    done = subprocess.run([sys.executable, "-X", "utf8", *command], cwd=ROOT, encoding="utf-8", stdin=subprocess.DEVNULL,
+                          capture_output=True)
     return done.returncode, (done.stdout + done.stderr).strip()
 
 
