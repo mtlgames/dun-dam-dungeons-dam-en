@@ -5,20 +5,15 @@
   {
    "id": "CharaScriptPack.fbe/001/007~11/001:0",
    "ptr": 0,
-   "jp": "「やっぱり戦闘じゃ",
+   "jp": "「やっぱり戦闘じゃ\n敏捷さが勝負を分けるわね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/007~11/001:1",
-   "ptr": 1,
-   "jp": "敏捷さが勝負を分けるわね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/007~11/001:2",

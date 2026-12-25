@@ -8,26 +8,22 @@
    "jp": "アイネス",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/256~11/001:1",
    "ptr": 1,
-   "jp": "「薬の元よりも、そこから薬を作",
+   "jp": "「薬の元よりも、そこから薬を作\nる事の方が手間がかかるの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/256~11/001:2",
-   "ptr": 2,
-   "jp": "る事の方が手間がかかるの」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "アイネス",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/256~11/001:3",

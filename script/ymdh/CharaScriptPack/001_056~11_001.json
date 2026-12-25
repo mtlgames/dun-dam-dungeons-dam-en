@@ -8,35 +8,23 @@
    "jp": "ランスロット",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/056~11/001:1",
    "ptr": 1,
-   "jp": "「この良くできた剣を、俺は合図",
+   "jp": "「この良くできた剣を、俺は合図\nソードと名付けて愛用する事にし\nた」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/056~11/001:2",
-   "ptr": 2,
-   "jp": "ソードと名付けて愛用する事にし",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/056~11/001:3",
-   "ptr": 3,
-   "jp": "た」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ランスロット",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/056~11/001:4",

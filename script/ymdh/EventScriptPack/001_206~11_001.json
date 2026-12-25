@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -17,35 +17,24 @@
    "jp": "「ふう……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/206~11/001:2",
    "ptr": 2,
-   "jp": "迷宮の魔力源となっていた",
+   "jp": "迷宮の魔力源となっていた\n魔物を撃破したのを確認し、\n{var:04}は安堵のため息をつく。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/206~11/001:3",
-   "ptr": 3,
-   "jp": "魔物を撃破したのを確認し、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/206~11/001:4",
-   "ptr": 4,
-   "jp": "{var:04}は安堵のため息をつく。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/206~11/001:5",
@@ -53,7 +42,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -62,35 +51,24 @@
    "jp": "「……これで大丈夫かな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/206~11/001:7",
    "ptr": 7,
-   "jp": "水晶玉には迷宮内に残るゲートの",
+   "jp": "水晶玉には迷宮内に残るゲートの\n消失と、魔物たちの撤退の様子が\n映っていた……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/206~11/001:8",
-   "ptr": 8,
-   "jp": "消失と、魔物たちの撤退の様子が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/206~11/001:9",
-   "ptr": 9,
-   "jp": "映っていた……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/206~11/001:10",
@@ -98,7 +76,7 @@
    "jp": "『深淵の門』を攻略した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {

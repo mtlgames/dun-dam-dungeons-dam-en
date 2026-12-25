@@ -8,26 +8,22 @@
    "jp": "サン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/117~11/001:1",
    "ptr": 1,
-   "jp": "「アクセス！",
+   "jp": "「アクセス！\nキャリアチェンジ！！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/117~11/001:2",
-   "ptr": 2,
-   "jp": "キャリアチェンジ！！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "サン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/117~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "サン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/117~11/001:4",
    "ptr": 4,
-   "jp": "電脳戦士モバイラー",
+   "jp": "電脳戦士モバイラー\nロードコンプリート！！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/117~11/001:5",
-   "ptr": 5,
-   "jp": "ロードコンプリート！！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "サン",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/117~11/001:6",
@@ -62,26 +54,22 @@
    "jp": "サン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/117~11/001:7",
    "ptr": 7,
-   "jp": "助けが要るときはいつでも呼んで",
+   "jp": "助けが要るときはいつでも呼んで\nくれ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/117~11/001:8",
-   "ptr": 8,
-   "jp": "くれ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "サン",
+   "lines": [
+    7,
+    8
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/117~11/001:9",

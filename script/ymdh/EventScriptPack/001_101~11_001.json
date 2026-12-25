@@ -5,20 +5,15 @@
   {
    "id": "EventScriptPack.fbe/001/101~11/001:0",
    "ptr": 0,
-   "jp": "深夜、{var:04}はゴーチの元を",
+   "jp": "深夜、{var:04}はゴーチの元を\n訪れていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:1",
-   "ptr": 1,
-   "jp": "訪れていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:2",
@@ -26,7 +21,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -35,8 +30,9 @@
    "jp": "「父さん」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:4",
@@ -44,7 +40,7 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -53,8 +49,9 @@
    "jp": "「おお、{var:04}。どうした？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:6",
@@ -62,7 +59,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -71,8 +68,9 @@
    "jp": "「ええ、相談があって」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:8",
@@ -80,44 +78,36 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:9",
    "ptr": 9,
-   "jp": "「ん？　珍しいな……。",
+   "jp": "「ん？　珍しいな……。\nいいぜ、話してみろ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:10",
-   "ptr": 10,
-   "jp": "いいぜ、話してみろ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:11",
    "ptr": 11,
-   "jp": "{var:04}は少し間を置いて、",
+   "jp": "{var:04}は少し間を置いて、\n呼吸を正してから言った。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:12",
-   "ptr": 12,
-   "jp": "呼吸を正してから言った。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:13",
@@ -125,26 +115,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:14",
    "ptr": 14,
-   "jp": "「……テレードと決着を",
+   "jp": "「……テレードと決着を\nつけます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:15",
-   "ptr": 15,
-   "jp": "つけます」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:16",
@@ -152,7 +138,7 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -161,8 +147,9 @@
    "jp": "「そうか……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:18",
@@ -170,26 +157,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:19",
    "ptr": 19,
-   "jp": "「それで、地底側の動きに",
+   "jp": "「それで、地底側の動きに\n怪しい部分があります」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:20",
-   "ptr": 20,
-   "jp": "怪しい部分があります」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:21",
@@ -197,7 +180,7 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -206,8 +189,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:23",
@@ -215,35 +199,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:24",
    "ptr": 24,
-   "jp": "「父さんがまだ動けないのも、",
+   "jp": "「父さんがまだ動けないのも、\nこの治療室が必要なのも知って\nいます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:25",
-   "ptr": 25,
-   "jp": "この治療室が必要なのも知って",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:26",
-   "ptr": 26,
-   "jp": "います。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    24,
+    25,
+    26
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:27",
@@ -251,26 +223,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:28",
    "ptr": 28,
-   "jp": "だけど、僕は姉さんを守るために",
+   "jp": "だけど、僕は姉さんを守るために\n動きたいと思っています」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:29",
-   "ptr": 29,
-   "jp": "動きたいと思っています」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    28,
+    29
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:30",
@@ -278,7 +246,7 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -287,26 +255,23 @@
    "jp": "「ああ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:32",
    "ptr": 32,
-   "jp": "{var:04}は悲壮な決意を込めて、",
+   "jp": "{var:04}は悲壮な決意を込めて、\n次の言葉を口にした。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:33",
-   "ptr": 33,
-   "jp": "次の言葉を口にした。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:34",
@@ -314,35 +279,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:35",
    "ptr": 35,
-   "jp": "「……もし彼等が姉さんを",
+   "jp": "「……もし彼等が姉さんを\n犠牲にしようとしたなら、\n僕は彼等を討ちます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:36",
-   "ptr": 36,
-   "jp": "犠牲にしようとしたなら、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:37",
-   "ptr": 37,
-   "jp": "僕は彼等を討ちます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    35,
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:38",
@@ -350,26 +303,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:39",
    "ptr": 39,
-   "jp": "例え彼等が父さんを人質と",
+   "jp": "例え彼等が父さんを人質と\nしてきてもです」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:40",
-   "ptr": 40,
-   "jp": "してきてもです」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:41",
@@ -377,7 +326,7 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -386,8 +335,9 @@
    "jp": "「それでいい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:43",
@@ -395,7 +345,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -404,8 +354,9 @@
    "jp": "「……すいません、父さん」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:45",
@@ -413,26 +364,22 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:46",
    "ptr": 46,
-   "jp": "「何言ってやがる！",
+   "jp": "「何言ってやがる！\nオレの息子ならしゃきっとしろい！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:47",
-   "ptr": 47,
-   "jp": "オレの息子ならしゃきっとしろい！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    46,
+    47
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:48",
@@ -440,35 +387,23 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:49",
    "ptr": 49,
-   "jp": "守るってのは難しいことだ。",
+   "jp": "守るってのは難しいことだ。\n何でもかんでも守れるなんてこと\nはねぇ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:50",
-   "ptr": 50,
-   "jp": "何でもかんでも守れるなんてこと",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:51",
-   "ptr": 51,
-   "jp": "はねぇ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    49,
+    50,
+    51
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:52",
@@ -476,35 +411,23 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:53",
    "ptr": 53,
-   "jp": "なら自分で決めたたった一つを",
+   "jp": "なら自分で決めたたった一つを\n守るのに全力を尽くす、それが\n生き方ってもんだ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:54",
-   "ptr": 54,
-   "jp": "守るのに全力を尽くす、それが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:55",
-   "ptr": 55,
-   "jp": "生き方ってもんだ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    53,
+    54,
+    55
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:56",
@@ -512,7 +435,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -521,8 +444,9 @@
    "jp": "「父さん……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:58",
@@ -530,26 +454,22 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:59",
    "ptr": 59,
-   "jp": "「お前は出来た息子だよ。",
+   "jp": "「お前は出来た息子だよ。\nオレにはもったいないくらいのな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:60",
-   "ptr": 60,
-   "jp": "オレにはもったいないくらいのな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    59,
+    60
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:61",
@@ -557,7 +477,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -566,53 +486,38 @@
    "jp": "「……ありがとうございます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:63",
    "ptr": 63,
-   "jp": "{var:04}には、ゴーチの言葉が",
+   "jp": "{var:04}には、ゴーチの言葉が\n嬉しかった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:64",
-   "ptr": 64,
-   "jp": "嬉しかった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    63,
+    64
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:65",
    "ptr": 65,
-   "jp": "そして、それと同時にこれが",
+   "jp": "そして、それと同時にこれが\n今生の別れになるかも知れない\nということが悲しかった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:66",
-   "ptr": 66,
-   "jp": "今生の別れになるかも知れない",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:67",
-   "ptr": 67,
-   "jp": "ということが悲しかった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    65,
+    66,
+    67
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:68",
@@ -620,7 +525,7 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -629,35 +534,24 @@
    "jp": "「なあ、{var:04}」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:70",
    "ptr": 70,
-   "jp": "目に熱いものを感じながら、",
+   "jp": "目に熱いものを感じながら、\nそれを隠して{var:04}は\n返事をする。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:71",
-   "ptr": 71,
-   "jp": "それを隠して{var:04}は",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:72",
-   "ptr": 72,
-   "jp": "返事をする。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    70,
+    71,
+    72
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:73",
@@ -665,7 +559,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -674,8 +568,9 @@
    "jp": "「……何ですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:75",
@@ -683,26 +578,22 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:76",
    "ptr": 76,
-   "jp": "「もしまた一緒に暮らせたなら、",
+   "jp": "「もしまた一緒に暮らせたなら、\n今度こそオレの酒に付き合えよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:77",
-   "ptr": 77,
-   "jp": "今度こそオレの酒に付き合えよ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    76,
+    77
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:78",
@@ -710,7 +601,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -719,8 +610,9 @@
    "jp": "「……はい！　わかりました」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:80",
@@ -728,53 +620,38 @@
    "jp": "果たされないかもしれない約束。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:81",
    "ptr": 81,
-   "jp": "だが、{var:04}はこの約束を",
+   "jp": "だが、{var:04}はこの約束を\n心に刻み込んだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:82",
-   "ptr": 82,
-   "jp": "心に刻み込んだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    81,
+    82
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:83",
    "ptr": 83,
-   "jp": "そんな{var:04}にゴーチは満足",
+   "jp": "そんな{var:04}にゴーチは満足\nすると、今までよりも重々しい\n口調で話題を変えた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:84",
-   "ptr": 84,
-   "jp": "すると、今までよりも重々しい",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:85",
-   "ptr": 85,
-   "jp": "口調で話題を変えた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    83,
+    84,
+    85
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:86",
@@ -782,26 +659,22 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:87",
    "ptr": 87,
-   "jp": "「……{var:04}、お前に一つ",
+   "jp": "「……{var:04}、お前に一つ\n伝えておくことがある」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/101~11/001:88",
-   "ptr": 88,
-   "jp": "伝えておくことがある」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    87,
+    88
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/101~11/001:89",

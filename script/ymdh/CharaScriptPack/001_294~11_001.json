@@ -8,26 +8,22 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/294~11/001:1",
    "ptr": 1,
-   "jp": "「コフーコフー（おはようッス、",
+   "jp": "「コフーコフー（おはようッス、\n昨日も掘って来たッスよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/294~11/001:2",
-   "ptr": 2,
-   "jp": "昨日も掘って来たッスよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/294~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/294~11/001:4",
    "ptr": 4,
-   "jp": "炎の迷宮からは火薬が取れるみた",
+   "jp": "炎の迷宮からは火薬が取れるみた\nいッスね。吸魔穴でも取れた白い、\n粉、あれは火薬作るのに使うッス。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/294~11/001:5",
-   "ptr": 5,
-   "jp": "いッスね。吸魔穴でも取れた白い、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/294~11/001:6",
-   "ptr": 6,
-   "jp": "粉、あれは火薬作るのに使うッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/294~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/294~11/001:8",
    "ptr": 8,
-   "jp": "火薬は帝国じゃそこそこ売れンス",
+   "jp": "火薬は帝国じゃそこそこ売れンス\nけど、こっちじゃサッパリッス。\n一攫千金は遠いッス）」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/294~11/001:9",
-   "ptr": 9,
-   "jp": "けど、こっちじゃサッパリッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/294~11/001:10",
-   "ptr": 10,
-   "jp": "一攫千金は遠いッス）」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/294~11/001:11",

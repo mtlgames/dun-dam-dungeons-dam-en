@@ -8,26 +8,22 @@
    "jp": "ウサコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/204~11/001:1",
    "ptr": 1,
-   "jp": "「ここには消える壁とか無いから、",
+   "jp": "「ここには消える壁とか無いから、\n純粋に仕事にうちこめるわね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/204~11/001:2",
-   "ptr": 2,
-   "jp": "純粋に仕事にうちこめるわね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ウサコ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/204~11/001:3",

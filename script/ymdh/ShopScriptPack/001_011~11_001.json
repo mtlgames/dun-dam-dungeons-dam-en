@@ -8,26 +8,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:1",
    "ptr": 1,
-   "jp": "「……大丈夫",
+   "jp": "「……大丈夫\nちゃんとできてる……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/011~11/001:2",
-   "ptr": 2,
-   "jp": "ちゃんとできてる……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "「……部隊は？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:5",
@@ -53,7 +50,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
@@ -62,8 +59,9 @@
    "jp": "「準備は完了してます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:7",
@@ -71,35 +69,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:8",
    "ptr": 8,
-   "jp": "「それじゃ悪いんだけど、",
+   "jp": "「それじゃ悪いんだけど、\nどうすればいいか、細かいことを\n教えてもらえる？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/011~11/001:9",
-   "ptr": 9,
-   "jp": "どうすればいいか、細かいことを",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/011~11/001:10",
-   "ptr": 10,
-   "jp": "教えてもらえる？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:11",
@@ -107,7 +93,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
@@ -116,8 +102,9 @@
    "jp": "「わかった」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:13",
@@ -125,107 +112,79 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:14",
    "ptr": 14,
-   "jp": "「……もう一回",
+   "jp": "「……もう一回\nやったほうがいい……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/011~11/001:15",
-   "ptr": 15,
-   "jp": "やったほうがいい……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:16",
    "ptr": 16,
-   "jp": "１部隊に侵攻・ゲート破壊を割り",
+   "jp": "１部隊に侵攻・ゲート破壊を割り\n当ててださい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/011~11/001:17",
-   "ptr": 17,
-   "jp": "当ててださい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    16,
+    17
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:18",
    "ptr": 18,
-   "jp": "必要なのは侵攻作戦です。",
+   "jp": "必要なのは侵攻作戦です。\n防衛、休息ではありません。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/011~11/001:19",
-   "ptr": 19,
-   "jp": "防衛、休息ではありません。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:20",
    "ptr": 20,
-   "jp": "侵攻を選択したら、十字ボタン上",
+   "jp": "侵攻を選択したら、十字ボタン上\n下、もしくはタッチで、作戦を切\nり替えましょう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/011~11/001:21",
-   "ptr": 21,
-   "jp": "下、もしくはタッチで、作戦を切",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/011~11/001:22",
-   "ptr": 22,
-   "jp": "り替えましょう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    20,
+    21,
+    22
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:23",
    "ptr": 23,
-   "jp": "なお、最低１人（１部隊）は、",
+   "jp": "なお、最低１人（１部隊）は、\n防衛につかせる必要があります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/011~11/001:24",
-   "ptr": 24,
-   "jp": "防衛につかせる必要があります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    23,
+    24
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/011~11/001:25",

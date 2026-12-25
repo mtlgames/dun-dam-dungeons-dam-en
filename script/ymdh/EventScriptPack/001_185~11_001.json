@@ -5,29 +5,16 @@
   {
    "id": "EventScriptPack.fbe/001/185~11/001:0",
    "ptr": 0,
-   "jp": "{var:04}が外に出ると、街は",
+   "jp": "{var:04}が外に出ると、街は\nいつも通りの喧噪（けんそう）\nに包まれていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/185~11/001:1",
-   "ptr": 1,
-   "jp": "いつも通りの喧噪（けんそう）",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/185~11/001:2",
-   "ptr": 2,
-   "jp": "に包まれていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/185~11/001:3",
@@ -35,7 +22,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -44,26 +31,23 @@
    "jp": "「……うん、今日もがんばろう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/185~11/001:5",
    "ptr": 5,
-   "jp": "{var:04}は戦いへの決意を",
+   "jp": "{var:04}は戦いへの決意を\n新たにするのだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/185~11/001:6",
-   "ptr": 6,
-   "jp": "新たにするのだった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/185~11/001:7",

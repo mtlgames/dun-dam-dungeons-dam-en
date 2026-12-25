@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「エルア、何かな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:3",
    "ptr": 3,
-   "jp": "「{var:04}……ボク、役に立っ",
+   "jp": "「{var:04}……ボク、役に立っ\nてるのかな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:4",
-   "ptr": 4,
-   "jp": "てるのかな？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:5",
@@ -53,7 +50,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -62,8 +59,9 @@
    "jp": "「役に？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:7",
@@ -71,35 +69,23 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:8",
    "ptr": 8,
-   "jp": "「{var:04}はみんなを動かして",
+   "jp": "「{var:04}はみんなを動かして\nて、姉さんは水晶玉でそれを\nサポートしてる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:9",
-   "ptr": 9,
-   "jp": "て、姉さんは水晶玉でそれを",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:10",
-   "ptr": 10,
-   "jp": "サポートしてる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:11",
@@ -107,35 +93,23 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:12",
    "ptr": 12,
-   "jp": "マクサやカージィは戦ってるし、",
+   "jp": "マクサやカージィは戦ってるし、\n他のみんなも施設の管理とか、\nいろいろやってる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:13",
-   "ptr": 13,
-   "jp": "他のみんなも施設の管理とか、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:14",
-   "ptr": 14,
-   "jp": "いろいろやってる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    12,
+    13,
+    14
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:15",
@@ -143,35 +117,23 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:16",
    "ptr": 16,
-   "jp": "フィアは敵に狙われてるから",
+   "jp": "フィアは敵に狙われてるから\n仕方ないとしても、ボクってなん\nなのかなって……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:17",
-   "ptr": 17,
-   "jp": "仕方ないとしても、ボクってなん",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:18",
-   "ptr": 18,
-   "jp": "なのかなって……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    16,
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:19",
@@ -179,7 +141,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -188,8 +150,9 @@
    "jp": "「エルア……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:21",
@@ -197,26 +160,22 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:22",
    "ptr": 22,
-   "jp": "「ボクだって{var:04}の役に",
+   "jp": "「ボクだって{var:04}の役に\n立ちたいのに……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:23",
-   "ptr": 23,
-   "jp": "立ちたいのに……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    22,
+    23
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:24",
@@ -224,7 +183,7 @@
    "jp": "Ａ.既に役に立ってる",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -233,7 +192,7 @@
    "jp": "Ｂ.居てくれるだけで十分",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -242,7 +201,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -251,8 +210,9 @@
    "jp": "「エルアは役に立ってるよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:28",
@@ -260,7 +220,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -269,8 +229,9 @@
    "jp": "「え……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:30",
@@ -278,35 +239,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:31",
    "ptr": 31,
-   "jp": "「エルカはエルアがいるから、",
+   "jp": "「エルカはエルアがいるから、\n巫女の務めに集中できるんだし、\n僕だってエルアに助けられてるよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:32",
-   "ptr": 32,
-   "jp": "巫女の務めに集中できるんだし、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:33",
-   "ptr": 33,
-   "jp": "僕だってエルアに助けられてるよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    31,
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:34",
@@ -314,7 +263,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -323,8 +272,9 @@
    "jp": "「ボクが……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:36",
@@ -332,35 +282,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:37",
    "ptr": 37,
-   "jp": "「うん、僕はエルアといると楽し",
+   "jp": "「うん、僕はエルアといると楽し\nいし、精神的に支えてもらってる\nと思ってる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:38",
-   "ptr": 38,
-   "jp": "いし、精神的に支えてもらってる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:39",
-   "ptr": 39,
-   "jp": "と思ってる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    37,
+    38,
+    39
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:40",
@@ -368,35 +306,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:41",
    "ptr": 41,
-   "jp": "それに魔物と戦う時も一緒に水晶",
+   "jp": "それに魔物と戦う時も一緒に水晶\n玉を確認して、僕の気づかないこ\nとを知らせてくれたりもするしね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:42",
-   "ptr": 42,
-   "jp": "玉を確認して、僕の気づかないこ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:43",
-   "ptr": 43,
-   "jp": "とを知らせてくれたりもするしね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    41,
+    42,
+    43
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:44",
@@ -404,7 +330,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -413,8 +339,9 @@
    "jp": "「{var:04}……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:46",
@@ -422,7 +349,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -431,26 +358,22 @@
    "jp": "「自信を持って、エルア」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:48",
    "ptr": 48,
-   "jp": "そう言うと、エルアの頭を撫でる",
+   "jp": "そう言うと、エルアの頭を撫でる\n{var:04}。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:49",
-   "ptr": 49,
-   "jp": "{var:04}。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    48,
+    49
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:50",
@@ -458,7 +381,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -467,8 +390,9 @@
    "jp": "「……うん、ありがとう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:52",
@@ -476,7 +400,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -485,8 +409,9 @@
    "jp": "「居てくれるだけで十分だよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:54",
@@ -494,7 +419,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -503,8 +428,9 @@
    "jp": "「……ボク、役立たずだよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:56",
@@ -512,35 +438,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:57",
    "ptr": 57,
-   "jp": "「関係ないよ。",
+   "jp": "「関係ないよ。\nみんなエルアの笑顔に助けられて\nる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:58",
-   "ptr": 58,
-   "jp": "みんなエルアの笑顔に助けられて",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:59",
-   "ptr": 59,
-   "jp": "る」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    57,
+    58,
+    59
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:60",
@@ -548,7 +462,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -557,8 +471,9 @@
    "jp": "「笑顔……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:62",
@@ -566,26 +481,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:63",
    "ptr": 63,
-   "jp": "「そう、エルアの笑顔はみんなを",
+   "jp": "「そう、エルアの笑顔はみんなを\n明るくしてると思うんだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:64",
-   "ptr": 64,
-   "jp": "明るくしてると思うんだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    63,
+    64
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:65",
@@ -593,26 +504,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:66",
    "ptr": 66,
-   "jp": "……こんな状況だからこそ、",
+   "jp": "……こんな状況だからこそ、\n笑顔って大事なんじゃないかな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:67",
-   "ptr": 67,
-   "jp": "笑顔って大事なんじゃないかな？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    66,
+    67
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:68",
@@ -620,7 +527,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -629,8 +536,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:70",
@@ -638,26 +546,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:71",
    "ptr": 71,
-   "jp": "「だからエルアはただ近くに居て",
+   "jp": "「だからエルアはただ近くに居て\nくれれば十分なんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:72",
-   "ptr": 72,
-   "jp": "くれれば十分なんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    71,
+    72
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:73",
@@ -665,7 +569,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -674,8 +578,9 @@
    "jp": "「……うん」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:75",
@@ -683,35 +588,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:76",
    "ptr": 76,
-   "jp": "「わかってくれたかな？",
+   "jp": "「わかってくれたかな？\nそれじゃ僕はこれから見回りが\nあるから」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:77",
-   "ptr": 77,
-   "jp": "それじゃ僕はこれから見回りが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:78",
-   "ptr": 78,
-   "jp": "あるから」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    76,
+    77,
+    78
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:79",
@@ -719,53 +612,37 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:80",
    "ptr": 80,
-   "jp": "「……ボクもっと役に立ちたいよ。",
+   "jp": "「……ボクもっと役に立ちたいよ。\nあいまいな事とかじゃなくて……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:81",
-   "ptr": 81,
-   "jp": "あいまいな事とかじゃなくて……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    80,
+    81
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:82",
    "ptr": 82,
-   "jp": "{var:04}が居なくなった後、",
+   "jp": "{var:04}が居なくなった後、\nエルアは小さくそうつぶやくのだっ\nた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:83",
-   "ptr": 83,
-   "jp": "エルアは小さくそうつぶやくのだっ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/153~11/001:84",
-   "ptr": 84,
-   "jp": "た。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    82,
+    83,
+    84
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/153~11/001:85",

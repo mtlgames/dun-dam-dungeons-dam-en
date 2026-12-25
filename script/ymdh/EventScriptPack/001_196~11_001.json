@@ -5,20 +5,15 @@
   {
    "id": "EventScriptPack.fbe/001/196~11/001:0",
    "ptr": 0,
-   "jp": "{var:04}の見つめる先には、",
+   "jp": "{var:04}の見つめる先には、\n封印されたテレードの姿がある。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/196~11/001:1",
-   "ptr": 1,
-   "jp": "封印されたテレードの姿がある。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/196~11/001:2",
@@ -26,7 +21,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -35,26 +30,23 @@
    "jp": "「……必ず、倒してみせる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/196~11/001:4",
    "ptr": 4,
-   "jp": "決意を心に刻み、{var:04}は",
+   "jp": "決意を心に刻み、{var:04}は\nテレードを睨みつけるのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/196~11/001:5",
-   "ptr": 5,
-   "jp": "テレードを睨みつけるのだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/196~11/001:6",

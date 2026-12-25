@@ -8,26 +8,22 @@
    "jp": "ジンバ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/040~11/001:1",
    "ptr": 1,
-   "jp": "「ダムも万能では無いぞ、大気圏",
+   "jp": "「ダムも万能では無いぞ、大気圏\nを突破する性能も無い」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/040~11/001:2",
-   "ptr": 2,
-   "jp": "を突破する性能も無い」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ジンバ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/040~11/001:3",

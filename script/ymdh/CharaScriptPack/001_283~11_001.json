@@ -8,26 +8,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/283~11/001:1",
    "ptr": 1,
-   "jp": "「隊長……",
+   "jp": "「隊長……\n奴の体内の情報ですが",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/283~11/001:2",
-   "ptr": 2,
-   "jp": "奴の体内の情報ですが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/283~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/283~11/001:4",
    "ptr": 4,
-   "jp": "形状は変化ありませんが、ゲート",
+   "jp": "形状は変化ありませんが、ゲート\nが体内に散らばったコアと融合し\nて強化されました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/283~11/001:5",
-   "ptr": 5,
-   "jp": "が体内に散らばったコアと融合し",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/283~11/001:6",
-   "ptr": 6,
-   "jp": "て強化されました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/283~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/283~11/001:8",
    "ptr": 8,
-   "jp": "また、違うタイプの敵の発生を確",
+   "jp": "また、違うタイプの敵の発生を確\n認しました。\n簡単には倒せなそうです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/283~11/001:9",
-   "ptr": 9,
-   "jp": "認しました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/283~11/001:10",
-   "ptr": 10,
-   "jp": "簡単には倒せなそうです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/283~11/001:11",
@@ -107,26 +79,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/283~11/001:12",
    "ptr": 12,
-   "jp": "私も戦いたいのですが、光明宮で",
+   "jp": "私も戦いたいのですが、光明宮で\nの傷がまだ……すみません」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/283~11/001:13",
-   "ptr": 13,
-   "jp": "の傷がまだ……すみません」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    12,
+    13
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/283~11/001:14",

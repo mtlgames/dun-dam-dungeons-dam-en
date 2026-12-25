@@ -8,26 +8,22 @@
    "jp": "マコト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/206~11/001:1",
    "ptr": 1,
-   "jp": "「敵を知るには己から。じゃなく",
+   "jp": "「敵を知るには己から。じゃなく\nて学者から」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/206~11/001:2",
-   "ptr": 2,
-   "jp": "て学者から」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マコト",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/206~11/001:3",

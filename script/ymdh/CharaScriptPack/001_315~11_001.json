@@ -8,35 +8,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/315~11/001:1",
    "ptr": 1,
-   "jp": "「のー、自分。",
+   "jp": "「のー、自分。\nシーフの知り合いっておらん？\nそれも飛びっきり早い子。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/315~11/001:2",
-   "ptr": 2,
-   "jp": "シーフの知り合いっておらん？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/315~11/001:3",
-   "ptr": 3,
-   "jp": "それも飛びっきり早い子。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/315~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/315~11/001:5",
    "ptr": 5,
-   "jp": "クノイチって言うらしいんやけど、",
+   "jp": "クノイチって言うらしいんやけど、\nあのシーフよりも素早い職がある\nらしいんや。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/315~11/001:6",
-   "ptr": 6,
-   "jp": "あのシーフよりも素早い職がある",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/315~11/001:7",
-   "ptr": 7,
-   "jp": "らしいんや。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/315~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/315~11/001:9",
    "ptr": 9,
-   "jp": "まだ、人数が少ないみたいやから、",
+   "jp": "まだ、人数が少ないみたいやから、\nシーフの女の子たちにはオススメ\nやと思わん？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/315~11/001:10",
-   "ptr": 10,
-   "jp": "シーフの女の子たちにはオススメ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/315~11/001:11",
-   "ptr": 11,
-   "jp": "やと思わん？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/315~11/001:12",

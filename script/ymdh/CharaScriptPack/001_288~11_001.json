@@ -8,26 +8,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/288~11/001:1",
    "ptr": 1,
-   "jp": "「お疲れ様です隊長！",
+   "jp": "「お疲れ様です隊長！\n少し余裕出てきましたよね？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/288~11/001:2",
-   "ptr": 2,
-   "jp": "少し余裕出てきましたよね？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/288~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/288~11/001:4",
    "ptr": 4,
-   "jp": "人に余裕が出てきたら、",
+   "jp": "人に余裕が出てきたら、\n探索の方に隊を回しては？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/288~11/001:5",
-   "ptr": 5,
-   "jp": "探索の方に隊を回しては？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/288~11/001:6",
@@ -62,26 +54,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/288~11/001:7",
    "ptr": 7,
-   "jp": "結構訓練になりますし、宝物とか",
+   "jp": "結構訓練になりますし、宝物とか\n結構残ってるらしいですよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/288~11/001:8",
-   "ptr": 8,
-   "jp": "結構残ってるらしいですよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    7,
+    8
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/288~11/001:9",

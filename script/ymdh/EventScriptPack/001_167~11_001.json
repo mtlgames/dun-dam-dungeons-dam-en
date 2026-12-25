@@ -8,7 +8,7 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「ああ、来ましたね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:3",
    "ptr": 3,
-   "jp": "「マリアさん、それで頼みって",
+   "jp": "「マリアさん、それで頼みって\n何です？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:4",
-   "ptr": 4,
-   "jp": "何です？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:5",
@@ -53,7 +50,7 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -62,8 +59,9 @@
    "jp": "「助手が欲しいんですよ～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:7",
@@ -71,7 +69,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -80,8 +78,9 @@
    "jp": "「助手？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:9",
@@ -89,7 +88,7 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -98,26 +97,23 @@
    "jp": "「助手です～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:11",
    "ptr": 11,
-   "jp": "聞き返す{var:04}を指差しつつ、",
+   "jp": "聞き返す{var:04}を指差しつつ、\nマリアが答える。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:12",
-   "ptr": 12,
-   "jp": "マリアが答える。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:13",
@@ -125,26 +121,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:14",
    "ptr": 14,
-   "jp": "「えーと、その指は何で僕を",
+   "jp": "「えーと、その指は何で僕を\n差してるんでしょうか……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:15",
-   "ptr": 15,
-   "jp": "差してるんでしょうか……？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:16",
@@ -152,26 +144,22 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:17",
    "ptr": 17,
-   "jp": "「それじゃ助手一号、",
+   "jp": "「それじゃ助手一号、\nよろしくお願いしますね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:18",
-   "ptr": 18,
-   "jp": "よろしくお願いしますね～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:19",
@@ -179,7 +167,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -188,8 +176,9 @@
    "jp": "「助手一号って僕！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:21",
@@ -197,26 +186,22 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:22",
    "ptr": 22,
-   "jp": "「{var:04}君なら適任",
+   "jp": "「{var:04}君なら適任\nなんですよ～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:23",
-   "ptr": 23,
-   "jp": "なんですよ～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    22,
+    23
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:24",
@@ -224,7 +209,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -233,8 +218,9 @@
    "jp": "「え？　適任？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:26",
@@ -242,26 +228,22 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:27",
    "ptr": 27,
-   "jp": "「知識も結構あるし、物の扱いは",
+   "jp": "「知識も結構あるし、物の扱いは\n丁寧だし……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:28",
-   "ptr": 28,
-   "jp": "丁寧だし……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    27,
+    28
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:29",
@@ -269,7 +251,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -278,8 +260,9 @@
    "jp": "「そ、そうですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:31",
@@ -287,35 +270,23 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:32",
    "ptr": 32,
-   "jp": "「私と同じで引きこもり専門家だ",
+   "jp": "「私と同じで引きこもり専門家だ\nし、何でも言うこと聞いてくれそ\nうだし、昼は暇そうですしね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:33",
-   "ptr": 33,
-   "jp": "し、何でも言うこと聞いてくれそ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:34",
-   "ptr": 34,
-   "jp": "うだし、昼は暇そうですしね～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    32,
+    33,
+    34
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:35",
@@ -323,7 +294,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -332,8 +303,9 @@
    "jp": "「……帰っていいですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:37",
@@ -341,26 +313,22 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:38",
    "ptr": 38,
-   "jp": "「まあまあ。",
+   "jp": "「まあまあ。\nとにかく、お願いしますね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:39",
-   "ptr": 39,
-   "jp": "とにかく、お願いしますね～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    38,
+    39
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:40",
@@ -368,7 +336,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -377,8 +345,9 @@
    "jp": "「えっ？　決定なんですか！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:42",
@@ -386,35 +355,23 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:43",
    "ptr": 43,
-   "jp": "「{var:04}君が来てくれないと、",
+   "jp": "「{var:04}君が来てくれないと、\n私、また生き埋めになってるかも\nしれないです～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:44",
-   "ptr": 44,
-   "jp": "私、また生き埋めになってるかも",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:45",
-   "ptr": 45,
-   "jp": "しれないです～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    43,
+    44,
+    45
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:46",
@@ -422,7 +379,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -431,8 +388,9 @@
    "jp": "「……はぁ。わかりました」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:48",
@@ -440,44 +398,36 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:49",
    "ptr": 49,
-   "jp": "「それじゃ何かあるときは呼ぶの",
+   "jp": "「それじゃ何かあるときは呼ぶの\nで、楽しみにしててくださいね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:50",
-   "ptr": 50,
-   "jp": "で、楽しみにしててくださいね～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    49,
+    50
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:51",
    "ptr": 51,
-   "jp": "楽しみなのはマリアさんだけじゃ、",
+   "jp": "楽しみなのはマリアさんだけじゃ、\nと思う{var:04}だった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/167~11/001:52",
-   "ptr": 52,
-   "jp": "と思う{var:04}だった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    51,
+    52
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/167~11/001:53",

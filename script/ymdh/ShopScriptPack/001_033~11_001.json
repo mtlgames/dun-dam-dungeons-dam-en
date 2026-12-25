@@ -8,35 +8,23 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:1",
    "ptr": 1,
-   "jp": "「いらっしゃいませ～、聞いて～",
+   "jp": "「いらっしゃいませ～、聞いて～\nドラチャンを作り直したの～\n精錬効率はさらに上がるわ～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:2",
-   "ptr": 2,
-   "jp": "ドラチャンを作り直したの～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:3",
-   "ptr": 3,
-   "jp": "精錬効率はさらに上がるわ～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:4",
@@ -44,62 +32,37 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:5",
    "ptr": 5,
-   "jp": "（ドラちゃんって誰だろう……",
+   "jp": "（ドラちゃんって誰だろう……\n気になるけど、話が長くなりそう\nだし聞くのはやめとこう。）",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:6",
-   "ptr": 6,
-   "jp": "気になるけど、話が長くなりそう",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:7",
-   "ptr": 7,
-   "jp": "だし聞くのはやめとこう。）",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:8",
    "ptr": 8,
-   "jp": "合成の費用がやや下がった。",
+   "jp": "合成の費用がやや下がった。\n精錬の費用がやや下がった。\n精錬の確率がやや上がった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:9",
-   "ptr": 9,
-   "jp": "精錬の費用がやや下がった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:10",
-   "ptr": 10,
-   "jp": "精錬の確率がやや上がった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:11",
@@ -107,7 +70,7 @@
    "jp": "研究所の耐久度が上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
@@ -116,35 +79,23 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:13",
    "ptr": 13,
-   "jp": "「いらっしゃいませ～、聞いて～",
+   "jp": "「いらっしゃいませ～、聞いて～\nドラチャンを作り直したの～\n精錬効率はさらに上がるわ～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:14",
-   "ptr": 14,
-   "jp": "ドラチャンを作り直したの～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:15",
-   "ptr": 15,
-   "jp": "精錬効率はさらに上がるわ～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    13,
+    14,
+    15
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:16",
@@ -152,35 +103,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:17",
    "ptr": 17,
-   "jp": "（ドラちゃんって誰だろう……",
+   "jp": "（ドラちゃんって誰だろう……\n気になるけど、話が長くなりそう\nだし聞くのはやめとこう。）",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:18",
-   "ptr": 18,
-   "jp": "気になるけど、話が長くなりそう",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:19",
-   "ptr": 19,
-   "jp": "だし聞くのはやめとこう。）",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    17,
+    18,
+    19
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:20",
@@ -188,26 +127,22 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:21",
    "ptr": 21,
-   "jp": "「火薬もほんの少しだけど～",
+   "jp": "「火薬もほんの少しだけど～\n安定性が上がるのよ～",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:22",
-   "ptr": 22,
-   "jp": "安定性が上がるのよ～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    21,
+    22
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:23",
@@ -215,80 +150,50 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:24",
    "ptr": 24,
-   "jp": "今日の分は～",
+   "jp": "今日の分は～\n新しい設備で作ったから～\n後で受け取ってね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:25",
-   "ptr": 25,
-   "jp": "新しい設備で作ったから～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:26",
-   "ptr": 26,
-   "jp": "後で受け取ってね～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    24,
+    25,
+    26
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:27",
    "ptr": 27,
-   "jp": "合成の費用がやや下がった。",
+   "jp": "合成の費用がやや下がった。\n精錬の費用がやや下がった。\n精錬の確率がやや上がった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:28",
-   "ptr": 28,
-   "jp": "精錬の費用がやや下がった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:29",
-   "ptr": 29,
-   "jp": "精錬の確率がやや上がった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    27,
+    28,
+    29
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:30",
    "ptr": 30,
-   "jp": "研究所の耐久度が上昇した。",
+   "jp": "研究所の耐久度が上昇した。\n火薬の威力がやや上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/033~11/001:31",
-   "ptr": 31,
-   "jp": "火薬の威力がやや上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    30,
+    31
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/033~11/001:32",

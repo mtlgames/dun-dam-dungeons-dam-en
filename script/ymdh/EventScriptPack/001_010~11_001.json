@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「おかしい……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "「どうしたの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:4",
@@ -44,35 +46,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:5",
    "ptr": 5,
-   "jp": "「うん。",
+   "jp": "「うん。\nなんて言ったらわからないけど、\n違和感を感じるんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/010~11/001:6",
-   "ptr": 6,
-   "jp": "なんて言ったらわからないけど、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/010~11/001:7",
-   "ptr": 7,
-   "jp": "違和感を感じるんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:8",
@@ -80,7 +70,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -89,8 +79,9 @@
    "jp": "「ボクは感じないけど？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:10",
@@ -98,26 +89,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:11",
    "ptr": 11,
-   "jp": "「そうか。エルアがそう言うなら",
+   "jp": "「そうか。エルアがそう言うなら\n気のせいなのかも……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/010~11/001:12",
-   "ptr": 12,
-   "jp": "気のせいなのかも……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:13",
@@ -125,7 +112,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -134,8 +121,9 @@
    "jp": "「……気のせいじゃない」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:15",
@@ -143,7 +131,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -152,8 +140,9 @@
    "jp": "「姉さん？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:17",
@@ -161,35 +150,23 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:18",
    "ptr": 18,
-   "jp": "「……坑道の中に変な魔力を",
+   "jp": "「……坑道の中に変な魔力を\n感じる。どこにでもいるようで、\nどこにもいない」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/010~11/001:19",
-   "ptr": 19,
-   "jp": "感じる。どこにでもいるようで、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/010~11/001:20",
-   "ptr": 20,
-   "jp": "どこにもいない」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    18,
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:21",
@@ -197,35 +174,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:22",
    "ptr": 22,
-   "jp": "「……そうか。ありがとうエルカ。",
+   "jp": "「……そうか。ありがとうエルカ。\nみんなにも気をつけるように連絡\nしておくね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/010~11/001:23",
-   "ptr": 23,
-   "jp": "みんなにも気をつけるように連絡",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/010~11/001:24",
-   "ptr": 24,
-   "jp": "しておくね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:25",
@@ -233,7 +198,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -242,8 +207,9 @@
    "jp": "「……うん」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/010~11/001:27",

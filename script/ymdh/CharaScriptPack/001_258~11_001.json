@@ -8,35 +8,23 @@
    "jp": "アイネス",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/258~11/001:1",
    "ptr": 1,
-   "jp": "「ヒーラーは自分の研究成果を研",
+   "jp": "「ヒーラーは自分の研究成果を研\n究所にもたらすから、薬の元が貰\nえるのよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/258~11/001:2",
-   "ptr": 2,
-   "jp": "究所にもたらすから、薬の元が貰",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/258~11/001:3",
-   "ptr": 3,
-   "jp": "えるのよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "アイネス",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/258~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "アイネス",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/258~11/001:5",
    "ptr": 5,
-   "jp": "いってみればギルドみたいなもの",
+   "jp": "いってみればギルドみたいなもの\nよね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/258~11/001:6",
-   "ptr": 6,
-   "jp": "よね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "アイネス",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/258~11/001:7",

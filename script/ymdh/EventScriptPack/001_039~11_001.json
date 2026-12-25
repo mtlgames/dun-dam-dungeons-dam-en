@@ -8,26 +8,22 @@
    "jp": "チコの母",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:1",
    "ptr": 1,
-   "jp": "「先生！　娘は……",
+   "jp": "「先生！　娘は……\nチコはどうなるんですか！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:2",
-   "ptr": 2,
-   "jp": "チコはどうなるんですか！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコの母",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "チコの父",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "「先生！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコの父"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:5",
@@ -53,7 +50,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -62,8 +59,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:7",
@@ -71,26 +69,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:8",
    "ptr": 8,
-   "jp": "「できる限りのことはしたが、",
+   "jp": "「できる限りのことはしたが、\n正直、あの折れ方ではな……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:9",
-   "ptr": 9,
-   "jp": "正直、あの折れ方ではな……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:10",
@@ -98,26 +92,22 @@
    "jp": "チコの父",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:11",
    "ptr": 11,
-   "jp": "「まさか、",
+   "jp": "「まさか、\nそれじゃチコの右腕は……！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:12",
-   "ptr": 12,
-   "jp": "それじゃチコの右腕は……！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコの父",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:13",
@@ -125,26 +115,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:14",
    "ptr": 14,
-   "jp": "「……最悪、",
+   "jp": "「……最悪、\nもう動かせんかも知れん」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:15",
-   "ptr": 15,
-   "jp": "もう動かせんかも知れん」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:16",
@@ -152,26 +138,22 @@
    "jp": "チコの母",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:17",
    "ptr": 17,
-   "jp": "「そんな……チコが……",
+   "jp": "「そんな……チコが……\nチコの腕が……！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:18",
-   "ptr": 18,
-   "jp": "チコの腕が……！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコの母",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:19",
@@ -179,44 +161,36 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:20",
    "ptr": 20,
-   "jp": "「せ、先生！　なんとか……",
+   "jp": "「せ、先生！　なんとか……\n何とかならないんですか！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:21",
-   "ptr": 21,
-   "jp": "何とかならないんですか！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    20,
+    21
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:22",
    "ptr": 22,
-   "jp": "フィアもすがるような気持ちで",
+   "jp": "フィアもすがるような気持ちで\nダイドに尋ねた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:23",
-   "ptr": 23,
-   "jp": "ダイドに尋ねた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    22,
+    23
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:24",
@@ -224,7 +198,7 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -233,8 +207,9 @@
    "jp": "「治療は続けるがの……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:26",
@@ -242,8 +217,9 @@
    "jp": "ダイドは難しい顔で黙り込む。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:27",
@@ -251,35 +227,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:28",
    "ptr": 28,
-   "jp": "「それじゃあ、",
+   "jp": "「それじゃあ、\nチコに会わせてください……！\n話は、できるんでしょう？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:29",
-   "ptr": 29,
-   "jp": "チコに会わせてください……！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:30",
-   "ptr": 30,
-   "jp": "話は、できるんでしょう？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    28,
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:31",
@@ -287,44 +251,36 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:32",
    "ptr": 32,
-   "jp": "「それは、できるが……",
+   "jp": "「それは、できるが……\nどうじゃろう？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:33",
-   "ptr": 33,
-   "jp": "どうじゃろう？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:34",
    "ptr": 34,
-   "jp": "ダイドは、",
+   "jp": "ダイドは、\nチコの両親に視線を向ける。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:35",
-   "ptr": 35,
-   "jp": "チコの両親に視線を向ける。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    34,
+    35
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:36",
@@ -332,7 +288,7 @@
    "jp": "チコの父",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -341,8 +297,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコの父"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:38",
@@ -350,26 +307,22 @@
    "jp": "チコの母",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:39",
    "ptr": 39,
-   "jp": "「……悪いけど、あなたは",
+   "jp": "「……悪いけど、あなたは\n帰ってちょうだい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:40",
-   "ptr": 40,
-   "jp": "帰ってちょうだい」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコの母",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:41",
@@ -377,7 +330,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -386,8 +339,9 @@
    "jp": "「え！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:43",
@@ -395,7 +349,7 @@
    "jp": "チコの父",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -404,8 +358,9 @@
    "jp": "「そうだな。帰ってくれ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコの父"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:45",
@@ -413,7 +368,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -422,8 +377,9 @@
    "jp": "「ど、どうして……！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:47",
@@ -431,26 +387,22 @@
    "jp": "チコの父",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:48",
    "ptr": 48,
-   "jp": "「どうしてもだ。",
+   "jp": "「どうしてもだ。\n……先生、中に入りましょう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:49",
-   "ptr": 49,
-   "jp": "……先生、中に入りましょう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコの父",
+   "lines": [
+    48,
+    49
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:50",
@@ -458,26 +410,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:51",
    "ptr": 51,
-   "jp": "「あ、ああ……。",
+   "jp": "「あ、ああ……。\nすまんな、フィア君」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:52",
-   "ptr": 52,
-   "jp": "すまんな、フィア君」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    51,
+    52
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:53",
@@ -485,7 +433,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -494,26 +442,22 @@
    "jp": "「あ！　ま、待って！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:55",
    "ptr": 55,
-   "jp": "フィアはチコの容態が気になって、",
+   "jp": "フィアはチコの容態が気になって、\nそれでもドアの前に居続けていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:56",
-   "ptr": 56,
-   "jp": "それでもドアの前に居続けていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    55,
+    56
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:57",
@@ -521,7 +465,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -530,62 +474,37 @@
    "jp": "「…………」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:59",
    "ptr": 59,
-   "jp": "耳をすますと、病室では両親と",
+   "jp": "耳をすますと、病室では両親と\nチコがなにやら話しているらしい\nが内容までは聞き取れない。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:60",
-   "ptr": 60,
-   "jp": "チコがなにやら話しているらしい",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:61",
-   "ptr": 61,
-   "jp": "が内容までは聞き取れない。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    59,
+    60,
+    61
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:62",
    "ptr": 62,
-   "jp": "少なくともチコがしっかりと",
+   "jp": "少なくともチコがしっかりと\n話していることがわかり、\nそっとその場を去ろうすると――。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:63",
-   "ptr": 63,
-   "jp": "話していることがわかり、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:64",
-   "ptr": 64,
-   "jp": "そっとその場を去ろうすると――。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    62,
+    63,
+    64
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:65",
@@ -593,7 +512,7 @@
    "jp": "病室の中からチコの声が響いた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
@@ -602,44 +521,36 @@
    "jp": "チコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:67",
    "ptr": 67,
-   "jp": "「うごかないよ……なんで！？",
+   "jp": "「うごかないよ……なんで！？\nどうしてなの！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:68",
-   "ptr": 68,
-   "jp": "どうしてなの！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコ",
+   "lines": [
+    67,
+    68
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:69",
    "ptr": 69,
-   "jp": "魂の底から搾り出すような",
+   "jp": "魂の底から搾り出すような\n悲痛な叫び声だった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:70",
-   "ptr": 70,
-   "jp": "悲痛な叫び声だった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコ",
+   "lines": [
+    69,
+    70
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:71",
@@ -647,26 +558,22 @@
    "jp": "チコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:72",
    "ptr": 72,
-   "jp": "「おねえちゃん……？",
+   "jp": "「おねえちゃん……？\nおねえちゃんのせいなの？",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:73",
-   "ptr": 73,
-   "jp": "おねえちゃんのせいなの？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコ",
+   "lines": [
+    72,
+    73
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:74",
@@ -674,26 +581,22 @@
    "jp": "チコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:75",
    "ptr": 75,
-   "jp": "バカぁっ！",
+   "jp": "バカぁっ！\nおねえちゃんのバカ―――っ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:76",
-   "ptr": 76,
-   "jp": "おねえちゃんのバカ―――っ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "チコ",
+   "lines": [
+    75,
+    76
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:77",
@@ -701,7 +604,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -710,44 +613,35 @@
    "jp": "「……！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:79",
    "ptr": 79,
-   "jp": "フィアはそれ以上耐え切れず",
+   "jp": "フィアはそれ以上耐え切れず\nその場から駆け出した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:80",
-   "ptr": 80,
-   "jp": "その場から駆け出した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    79,
+    80
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:81",
    "ptr": 81,
-   "jp": "病室からは、チコの悲痛な叫びが",
+   "jp": "病室からは、チコの悲痛な叫びが\nいつまでも響いていた……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/039~11/001:82",
-   "ptr": 82,
-   "jp": "いつまでも響いていた……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    81,
+    82
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/039~11/001:83",

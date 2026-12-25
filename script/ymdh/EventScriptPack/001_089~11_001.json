@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -35,26 +36,23 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:4",
    "ptr": 4,
-   "jp": "エルカは難しい顔をしながら、",
+   "jp": "エルカは難しい顔をしながら、\n水晶玉を操っている。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/089~11/001:5",
-   "ptr": 5,
-   "jp": "水晶玉を操っている。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:6",
@@ -62,7 +60,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -71,8 +69,9 @@
    "jp": "「……どうかな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:8",
@@ -80,26 +79,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:9",
    "ptr": 9,
-   "jp": "「……大丈夫、だと思う。",
+   "jp": "「……大丈夫、だと思う。\nでも……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/089~11/001:10",
-   "ptr": 10,
-   "jp": "でも……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:11",
@@ -107,7 +102,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -116,8 +111,9 @@
    "jp": "「でも？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:13",
@@ -125,7 +121,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -134,8 +130,9 @@
    "jp": "「ドラゴンもいる……強力」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:15",
@@ -143,7 +140,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -152,8 +149,9 @@
    "jp": "「あの火竜の死霊か……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:17",
@@ -161,8 +159,9 @@
    "jp": "{var:04}は少し考えを巡らす。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:18",
@@ -170,71 +169,50 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:19",
    "ptr": 19,
-   "jp": "「……とにかく火竜の死霊には",
+   "jp": "「……とにかく火竜の死霊には\n注意するように指示してみるよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/089~11/001:20",
-   "ptr": 20,
-   "jp": "注意するように指示してみるよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:21",
    "ptr": 21,
-   "jp": "{var:04}のその言葉に、エルカ",
+   "jp": "{var:04}のその言葉に、エルカ\nはこくりとうなずくのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/089~11/001:22",
-   "ptr": 22,
-   "jp": "はこくりとうなずくのだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:23",
    "ptr": 23,
-   "jp": "深淵の門の",
+   "jp": "深淵の門の\n探索任務が追加された。\n編成からの選択が可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/089~11/001:24",
-   "ptr": 24,
-   "jp": "探索任務が追加された。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/089~11/001:25",
-   "ptr": 25,
-   "jp": "編成からの選択が可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    23,
+    24,
+    25
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/089~11/001:26",

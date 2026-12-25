@@ -8,26 +8,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/376~11/001:1",
    "ptr": 1,
-   "jp": "「新たな迷宮、光明宮。",
+   "jp": "「新たな迷宮、光明宮。\n敵に敬意を表した、名前だね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/376~11/001:2",
-   "ptr": 2,
-   "jp": "敵に敬意を表した、名前だね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/376~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/376~11/001:4",
    "ptr": 4,
-   "jp": "戦う事でしか、理解出来ない。",
+   "jp": "戦う事でしか、理解出来ない。\nそういう人も居る。\n理解の為に戦いに答える。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/376~11/001:5",
-   "ptr": 5,
-   "jp": "そういう人も居る。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/376~11/001:6",
-   "ptr": 6,
-   "jp": "理解の為に戦いに答える。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/376~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/376~11/001:8",
    "ptr": 8,
-   "jp": "その為に戦える人ならば",
+   "jp": "その為に戦える人ならば\nこちらにだって居るのだから\nやるしかないだろう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/376~11/001:9",
-   "ptr": 9,
-   "jp": "こちらにだって居るのだから",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/376~11/001:10",
-   "ptr": 10,
-   "jp": "やるしかないだろう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/376~11/001:11",

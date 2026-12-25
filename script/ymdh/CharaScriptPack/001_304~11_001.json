@@ -8,26 +8,22 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/304~11/001:1",
    "ptr": 1,
-   "jp": "「転職するタイミングで覚えられ",
+   "jp": "「転職するタイミングで覚えられ\nんスキルがあったりするんやて。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/304~11/001:2",
-   "ptr": 2,
-   "jp": "んスキルがあったりするんやて。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/304~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/304~11/001:4",
    "ptr": 4,
-   "jp": "やけどまぁ、自由にしーや。",
+   "jp": "やけどまぁ、自由にしーや。\nもち、１つの職を極めるのもええ\n事やし。自分の人生なんやでね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/304~11/001:5",
-   "ptr": 5,
-   "jp": "もち、１つの職を極めるのもええ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/304~11/001:6",
-   "ptr": 6,
-   "jp": "事やし。自分の人生なんやでね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/304~11/001:7",

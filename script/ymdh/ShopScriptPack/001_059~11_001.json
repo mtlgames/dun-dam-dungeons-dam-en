@@ -8,89 +8,52 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/059~11/001:1",
    "ptr": 1,
-   "jp": "「うむ、{var:04}坊は",
+   "jp": "「うむ、{var:04}坊は\n金の使いどころというのを\n実に良く分かっておる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/059~11/001:2",
-   "ptr": 2,
-   "jp": "金の使いどころというのを",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/059~11/001:3",
-   "ptr": 3,
-   "jp": "実に良く分かっておる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/059~11/001:4",
    "ptr": 4,
-   "jp": "築ダムが終わったのじゃ。",
+   "jp": "築ダムが終わったのじゃ。\nあとで良く見ると良い。\nなかなかの雄姿じゃよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/059~11/001:5",
-   "ptr": 5,
-   "jp": "あとで良く見ると良い。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/059~11/001:6",
-   "ptr": 6,
-   "jp": "なかなかの雄姿じゃよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/059~11/001:7",
    "ptr": 7,
-   "jp": "築ダムが完了した。",
+   "jp": "築ダムが完了した。\nダムの性能が上昇した。\nダムの耐久度が上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/059~11/001:8",
-   "ptr": 8,
-   "jp": "ダムの性能が上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/059~11/001:9",
-   "ptr": 9,
-   "jp": "ダムの耐久度が上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/059~11/001:10",

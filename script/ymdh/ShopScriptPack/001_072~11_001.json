@@ -8,35 +8,23 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/072~11/001:1",
    "ptr": 1,
-   "jp": "「あ～",
+   "jp": "「あ～\n私の研究所がピンチです～\n早く補修してください～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/072~11/001:2",
-   "ptr": 2,
-   "jp": "私の研究所がピンチです～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/072~11/001:3",
-   "ptr": 3,
-   "jp": "早く補修してください～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/072~11/001:4",

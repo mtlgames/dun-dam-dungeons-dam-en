@@ -8,26 +8,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/021~11/001:1",
    "ptr": 1,
-   "jp": "「……大丈夫",
+   "jp": "「……大丈夫\nちゃんとできてる……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/021~11/001:2",
-   "ptr": 2,
-   "jp": "ちゃんとできてる……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/021~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/021~11/001:4",
    "ptr": 4,
-   "jp": "「よし。",
+   "jp": "「よし。\nじゃあ一休みしよう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/021~11/001:5",
-   "ptr": 5,
-   "jp": "じゃあ一休みしよう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/021~11/001:6",
@@ -62,71 +54,49 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/021~11/001:7",
    "ptr": 7,
-   "jp": "「……もう一回",
+   "jp": "「……もう一回\nやったほうがいい……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/021~11/001:8",
-   "ptr": 8,
-   "jp": "やったほうがいい……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    7,
+    8
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/021~11/001:9",
    "ptr": 9,
-   "jp": "カージィの部隊に『市街防衛』を",
+   "jp": "カージィの部隊に『市街防衛』を\n指示してください。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/021~11/001:10",
-   "ptr": 10,
-   "jp": "指示してください。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/021~11/001:11",
    "ptr": 11,
-   "jp": "市街防衛の指示には、任務を選択",
+   "jp": "市街防衛の指示には、任務を選択\nし、上から２番目『防衛』を選択\n後、『市街防衛』を選択します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/021~11/001:12",
-   "ptr": 12,
-   "jp": "し、上から２番目『防衛』を選択",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/021~11/001:13",
-   "ptr": 13,
-   "jp": "後、『市街防衛』を選択します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    11,
+    12,
+    13
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/021~11/001:14",

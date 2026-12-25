@@ -8,26 +8,22 @@
    "jp": "オオッキ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/332~11/001:1",
    "ptr": 1,
-   "jp": "「私は魔法など信じない。",
+   "jp": "「私は魔法など信じない。\nあれはプラズマで説明できる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/332~11/001:2",
-   "ptr": 2,
-   "jp": "あれはプラズマで説明できる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オオッキ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/332~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "オオッキ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/332~11/001:4",
    "ptr": 4,
-   "jp": "素材合成を知っているかね？",
+   "jp": "素材合成を知っているかね？\n加工素材同士を組み合わせ、\nさらに高度な素材を生み出す。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/332~11/001:5",
-   "ptr": 5,
-   "jp": "加工素材同士を組み合わせ、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/332~11/001:6",
-   "ptr": 6,
-   "jp": "さらに高度な素材を生み出す。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オオッキ",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/332~11/001:7",
@@ -71,26 +55,22 @@
    "jp": "オオッキ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/332~11/001:8",
    "ptr": 8,
-   "jp": "そして作った素材は武器や防具の",
+   "jp": "そして作った素材は武器や防具の\n材料として使用することができる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/332~11/001:9",
-   "ptr": 9,
-   "jp": "材料として使用することができる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オオッキ",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/332~11/001:10",
@@ -98,26 +78,22 @@
    "jp": "オオッキ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/332~11/001:11",
    "ptr": 11,
-   "jp": "つまり全てはこの研究所から",
+   "jp": "つまり全てはこの研究所から\n始まるのだ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/332~11/001:12",
-   "ptr": 12,
-   "jp": "始まるのだ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オオッキ",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/332~11/001:13",

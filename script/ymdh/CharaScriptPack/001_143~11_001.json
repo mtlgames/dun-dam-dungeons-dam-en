@@ -8,26 +8,22 @@
    "jp": "トゥガシ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/143~11/001:1",
    "ptr": 1,
-   "jp": "「砂漠は特にビールに外れが多い",
+   "jp": "「砂漠は特にビールに外れが多い\nな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/143~11/001:2",
-   "ptr": 2,
-   "jp": "な」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トゥガシ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/143~11/001:3",

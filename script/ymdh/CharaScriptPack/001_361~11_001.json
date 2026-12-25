@@ -8,35 +8,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/361~11/001:1",
    "ptr": 1,
-   "jp": "「炎の迷宮、かぁ。",
+   "jp": "「炎の迷宮、かぁ。\nそうかい、そいつは暑そうだねぇ。\nとりあえず金属の防具は駄目だね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/361~11/001:2",
-   "ptr": 2,
-   "jp": "そうかい、そいつは暑そうだねぇ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/361~11/001:3",
-   "ptr": 3,
-   "jp": "とりあえず金属の防具は駄目だね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/361~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/361~11/001:5",
    "ptr": 5,
-   "jp": "探索は軽装な職業に絞りたい。",
+   "jp": "探索は軽装な職業に絞りたい。\nでも、戦いのスキルも必要。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/361~11/001:6",
-   "ptr": 6,
-   "jp": "でも、戦いのスキルも必要。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/361~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/361~11/001:8",
    "ptr": 8,
-   "jp": "だったら戦いに関するスキルで",
+   "jp": "だったら戦いに関するスキルで\n何に絞って考えるか？\nそういう方法論もあるよね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/361~11/001:9",
-   "ptr": 9,
-   "jp": "何に絞って考えるか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/361~11/001:10",
-   "ptr": 10,
-   "jp": "そういう方法論もあるよね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/361~11/001:11",

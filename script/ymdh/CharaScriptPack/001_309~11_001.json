@@ -8,35 +8,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/309~11/001:1",
    "ptr": 1,
-   "jp": "「のー、自分。",
+   "jp": "「のー、自分。\n男は鍛えた体見せ付けて戦うのが\n一ちゃんカッコええと思わん？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/309~11/001:2",
-   "ptr": 2,
-   "jp": "男は鍛えた体見せ付けて戦うのが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/309~11/001:3",
-   "ptr": 3,
-   "jp": "一ちゃんカッコええと思わん？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/309~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/309~11/001:5",
    "ptr": 5,
-   "jp": "鍛え上げられた太い腕で、",
+   "jp": "鍛え上げられた太い腕で、\nすらりとした刀をぶん回す。\nそれこそ男、ってか漢やろや？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/309~11/001:6",
-   "ptr": 6,
-   "jp": "すらりとした刀をぶん回す。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/309~11/001:7",
-   "ptr": 7,
-   "jp": "それこそ男、ってか漢やろや？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/309~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/309~11/001:9",
    "ptr": 9,
-   "jp": "戦闘の最前線で、斬って斬って",
+   "jp": "戦闘の最前線で、斬って斬って\n斬りまくる！　真の漢になりたい\n言うんやったら侍に決まりや！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/309~11/001:10",
-   "ptr": 10,
-   "jp": "斬りまくる！　真の漢になりたい",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/309~11/001:11",
-   "ptr": 11,
-   "jp": "言うんやったら侍に決まりや！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/309~11/001:12",

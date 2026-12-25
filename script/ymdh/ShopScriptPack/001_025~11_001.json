@@ -8,26 +8,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/025~11/001:1",
    "ptr": 1,
-   "jp": "「よし、問題なさそうだ。",
+   "jp": "「よし、問題なさそうだ。\n探索隊の収穫は期待できるかな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/025~11/001:2",
-   "ptr": 2,
-   "jp": "探索隊の収穫は期待できるかな？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/025~11/001:3",
@@ -35,71 +31,51 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/025~11/001:4",
    "ptr": 4,
-   "jp": "「うーん、",
+   "jp": "「うーん、\n確認するだけなんだけど……",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/025~11/001:5",
-   "ptr": 5,
-   "jp": "確認するだけなんだけど……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/025~11/001:6",
    "ptr": 6,
-   "jp": "もう一度、探索状況を確認してみ",
+   "jp": "もう一度、探索状況を確認してみ\nよう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/025~11/001:7",
-   "ptr": 7,
-   "jp": "よう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/025~11/001:8",
    "ptr": 8,
-   "jp": "探索中の部隊アイコンにタッチす",
+   "jp": "探索中の部隊アイコンにタッチす\nるか、Ｌ・Ｒボタンを押すことで、\n上画面が切り替わります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/025~11/001:9",
-   "ptr": 9,
-   "jp": "るか、Ｌ・Ｒボタンを押すことで、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/025~11/001:10",
-   "ptr": 10,
-   "jp": "上画面が切り替わります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/025~11/001:11",

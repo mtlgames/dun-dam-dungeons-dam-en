@@ -8,26 +8,22 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/337~11/001:1",
    "ptr": 1,
-   "jp": "「ドモッス。",
+   "jp": "「ドモッス。\n学者、とっても使えるヨ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/337~11/001:2",
-   "ptr": 2,
-   "jp": "学者、とっても使えるヨ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/337~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/337~11/001:4",
    "ptr": 4,
-   "jp": "学者はリーダーむきダヨ。",
+   "jp": "学者はリーダーむきダヨ。\n味方の攻撃と命中の両方を\n上昇させるスキルを持っテル。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/337~11/001:5",
-   "ptr": 5,
-   "jp": "味方の攻撃と命中の両方を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/337~11/001:6",
-   "ptr": 6,
-   "jp": "上昇させるスキルを持っテル。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/337~11/001:7",
@@ -71,7 +55,7 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -80,8 +64,9 @@
    "jp": "ぜひためしてみテネ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ"
   },
   {
    "id": "CharaScriptPack.fbe/001/337~11/001:9",

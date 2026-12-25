@@ -8,7 +8,7 @@
    "jp": "トリニティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,89 +17,51 @@
    "jp": "「……敵が多いな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "トリニティ"
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:2",
    "ptr": 2,
-   "jp": "トリニティは目にもとまらぬ速さ",
+   "jp": "トリニティは目にもとまらぬ速さ\nでリロードを行うと、魔物の群れ\nへと銃弾の雨を降らす。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:3",
-   "ptr": 3,
-   "jp": "でリロードを行うと、魔物の群れ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:4",
-   "ptr": 4,
-   "jp": "へと銃弾の雨を降らす。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:5",
    "ptr": 5,
-   "jp": "魔物たちは味方の前線とぶつかり、",
+   "jp": "魔物たちは味方の前線とぶつかり、\nトリニティはそれを援護するよう\nに銃弾を放っていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:6",
-   "ptr": 6,
-   "jp": "トリニティはそれを援護するよう",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:7",
-   "ptr": 7,
-   "jp": "に銃弾を放っていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:8",
    "ptr": 8,
-   "jp": "しかし、魔物たちと味方の戦力差",
+   "jp": "しかし、魔物たちと味方の戦力差\nは激しく、少しずつ前線は後退を\nさせられていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:9",
-   "ptr": 9,
-   "jp": "は激しく、少しずつ前線は後退を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:10",
-   "ptr": 10,
-   "jp": "させられていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:11",
@@ -107,53 +69,36 @@
    "jp": "トリニティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:12",
    "ptr": 12,
-   "jp": "「……近接はかなり久々だが、",
+   "jp": "「……近接はかなり久々だが、\nやるしかなさそうだな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:13",
-   "ptr": 13,
-   "jp": "やるしかなさそうだな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "トリニティ",
+   "lines": [
+    12,
+    13
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:14",
    "ptr": 14,
-   "jp": "そう言うと、トリニティは愛銃を",
+   "jp": "そう言うと、トリニティは愛銃を\n手に、魔物の群れの中へと身を\nおどらせる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:15",
-   "ptr": 15,
-   "jp": "手に、魔物の群れの中へと身を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:16",
-   "ptr": 16,
-   "jp": "おどらせる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    14,
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:17",
@@ -161,7 +106,7 @@
    "jp": "トリニティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -170,62 +115,37 @@
    "jp": "「はっ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "トリニティ"
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:19",
    "ptr": 19,
-   "jp": "魔物の攻撃を流れるような動きで",
+   "jp": "魔物の攻撃を流れるような動きで\n避け、捌き、一瞬のうちに魔物へ\n何発もの銃撃を叩き込む。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:20",
-   "ptr": 20,
-   "jp": "避け、捌き、一瞬のうちに魔物へ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:21",
-   "ptr": 21,
-   "jp": "何発もの銃撃を叩き込む。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    19,
+    20,
+    21
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:22",
    "ptr": 22,
-   "jp": "流れるような銀の髪が翻る度に",
+   "jp": "流れるような銀の髪が翻る度に\nその周りに魔物たちの骸が積み上\nがっていった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:23",
-   "ptr": 23,
-   "jp": "その周りに魔物たちの骸が積み上",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:24",
-   "ptr": 24,
-   "jp": "がっていった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:25",
@@ -233,35 +153,23 @@
    "jp": "トリニティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:26",
    "ptr": 26,
-   "jp": "「この地を守る者たちよ！",
+   "jp": "「この地を守る者たちよ！\n我らが後ろには守らねばならぬ\n場所があり、人がいる！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:27",
-   "ptr": 27,
-   "jp": "我らが後ろには守らねばならぬ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:28",
-   "ptr": 28,
-   "jp": "場所があり、人がいる！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "トリニティ",
+   "lines": [
+    26,
+    27,
+    28
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:29",
@@ -269,80 +177,50 @@
    "jp": "トリニティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:30",
    "ptr": 30,
-   "jp": "退けばそれらを失うぞ！",
+   "jp": "退けばそれらを失うぞ！\n進め！　ただ前へと進むことが、\n守るべきものを守る手段と知れ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:31",
-   "ptr": 31,
-   "jp": "進め！　ただ前へと進むことが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:32",
-   "ptr": 32,
-   "jp": "守るべきものを守る手段と知れ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "トリニティ",
+   "lines": [
+    30,
+    31,
+    32
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:33",
    "ptr": 33,
-   "jp": "その鼓舞に、味方は歓声を上げ、",
+   "jp": "その鼓舞に、味方は歓声を上げ、\n魔物へと斬り込んでいく。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:34",
-   "ptr": 34,
-   "jp": "魔物へと斬り込んでいく。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    33,
+    34
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:35",
    "ptr": 35,
-   "jp": "トリニティもまた、その神業的な",
+   "jp": "トリニティもまた、その神業的な\n体術と早撃ちで、数え切れないほ\nどの魔物を撃ち倒すのだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:36",
-   "ptr": 36,
-   "jp": "体術と早撃ちで、数え切れないほ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/137~11/001:37",
-   "ptr": 37,
-   "jp": "どの魔物を撃ち倒すのだった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    35,
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/137~11/001:38",

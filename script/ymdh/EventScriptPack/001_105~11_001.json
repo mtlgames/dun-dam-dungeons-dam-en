@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「……朝か。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:3",
    "ptr": 3,
-   "jp": "あれ？",
+   "jp": "あれ？\nこれは確かあの砂山の……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:4",
-   "ptr": 4,
-   "jp": "これは確かあの砂山の……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:5",
@@ -53,7 +50,7 @@
    "jp": "神獣の核石を４個手に入れた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
@@ -62,7 +59,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -71,8 +68,9 @@
    "jp": "……今日も頑張ろう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:8",
@@ -80,26 +78,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:9",
    "ptr": 9,
-   "jp": "「{var:04}、そろそろ起き……",
+   "jp": "「{var:04}、そろそろ起き……\nって、ああ、今日は早いのね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:10",
-   "ptr": 10,
-   "jp": "って、ああ、今日は早いのね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:11",
@@ -107,26 +101,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:12",
    "ptr": 12,
-   "jp": "「ね、姉さん！？",
+   "jp": "「ね、姉さん！？\n宝石になったんじゃ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:13",
-   "ptr": 13,
-   "jp": "宝石になったんじゃ！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    12,
+    13
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:14",
@@ -134,26 +124,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:15",
    "ptr": 15,
-   "jp": "「ほら、外はとてもいい天気よ。",
+   "jp": "「ほら、外はとてもいい天気よ。\n出かけてきたらどうかしら？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:16",
-   "ptr": 16,
-   "jp": "出かけてきたらどうかしら？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:17",
@@ -161,35 +147,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:18",
    "ptr": 18,
-   "jp": "「え？",
+   "jp": "「え？\nちょ、ちょっと待ってください！\nあの、姉さんですよね……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:19",
-   "ptr": 19,
-   "jp": "ちょ、ちょっと待ってください！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:20",
-   "ptr": 20,
-   "jp": "あの、姉さんですよね……？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    18,
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:21",
@@ -197,35 +171,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:22",
    "ptr": 22,
-   "jp": "「何を言っているのかしら？",
+   "jp": "「何を言っているのかしら？\nあなたの姉さんに決まってる\nじゃない。うふふふ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:23",
-   "ptr": 23,
-   "jp": "あなたの姉さんに決まってる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:24",
-   "ptr": 24,
-   "jp": "じゃない。うふふふ……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:25",
@@ -233,26 +195,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:26",
    "ptr": 26,
-   "jp": "「え？　え？",
+   "jp": "「え？　え？\nな、何かおかしくないですか！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:27",
-   "ptr": 27,
-   "jp": "な、何かおかしくないですか！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    26,
+    27
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:28",
@@ -260,26 +218,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:29",
    "ptr": 29,
-   "jp": "「ほーら。",
+   "jp": "「ほーら。\n家のことはわたしに任せて！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:30",
-   "ptr": 30,
-   "jp": "家のことはわたしに任せて！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:31",
@@ -287,26 +241,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:32",
    "ptr": 32,
-   "jp": "あなたは外に行ってらっしゃい。",
+   "jp": "あなたは外に行ってらっしゃい。\nふふふ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/105~11/001:33",
-   "ptr": 33,
-   "jp": "ふふふ……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:34",
@@ -314,7 +264,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -323,8 +273,9 @@
    "jp": "「……！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/105~11/001:36",

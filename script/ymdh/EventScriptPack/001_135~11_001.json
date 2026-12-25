@@ -8,53 +8,35 @@
    "jp": "魔物の襲撃は激しかった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/135~11/001:1",
    "ptr": 1,
-   "jp": "連日街を攻めたて、防衛部隊との",
+   "jp": "連日街を攻めたて、防衛部隊との\n間に激しい戦果を散らす。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/135~11/001:2",
-   "ptr": 2,
-   "jp": "間に激しい戦果を散らす。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/135~11/001:3",
    "ptr": 3,
-   "jp": "今は何とか街への被害は抑えられ",
+   "jp": "今は何とか街への被害は抑えられ\nているが、いつそれが崩壊しても\nおかしくないほどだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/135~11/001:4",
-   "ptr": 4,
-   "jp": "ているが、いつそれが崩壊しても",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/135~11/001:5",
-   "ptr": 5,
-   "jp": "おかしくないほどだった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/135~11/001:6",

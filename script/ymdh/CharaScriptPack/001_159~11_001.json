@@ -8,26 +8,22 @@
    "jp": "ラジカル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/159~11/001:1",
    "ptr": 1,
-   "jp": "「こんにちは、この世界は如何で",
+   "jp": "「こんにちは、この世界は如何で\nすか？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/159~11/001:2",
-   "ptr": 2,
-   "jp": "すか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ラジカル",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/159~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ラジカル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/159~11/001:4",
    "ptr": 4,
-   "jp": "お越し頂き、誠にありがとうござ",
+   "jp": "お越し頂き、誠にありがとうござ\nいます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/159~11/001:5",
-   "ptr": 5,
-   "jp": "います」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ラジカル",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/159~11/001:6",

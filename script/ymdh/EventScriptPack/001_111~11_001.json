@@ -8,7 +8,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,26 +17,22 @@
    "jp": "「どぉおおりゃぁああああ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:2",
    "ptr": 2,
-   "jp": "グレンが気合いと共に拳を繰り出",
+   "jp": "グレンが気合いと共に拳を繰り出\nすと、周囲の魔物が吹き飛ぶ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:3",
-   "ptr": 3,
-   "jp": "すと、周囲の魔物が吹き飛ぶ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    2,
+    3
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:4",
@@ -44,7 +40,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -53,35 +49,24 @@
    "jp": "「む……きりがないな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:6",
    "ptr": 6,
-   "jp": "グレンの眼前には端から端まで",
+   "jp": "グレンの眼前には端から端まで\n魔物が広がり、ジリジリとこちら\nへ寄ってきていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:7",
-   "ptr": 7,
-   "jp": "魔物が広がり、ジリジリとこちら",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:8",
-   "ptr": 8,
-   "jp": "へ寄ってきていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:9",
@@ -89,26 +74,22 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:10",
    "ptr": 10,
-   "jp": "「まあ、飯の礼だしな。",
+   "jp": "「まあ、飯の礼だしな。\nやるとするか！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:11",
-   "ptr": 11,
-   "jp": "やるとするか！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:12",
@@ -116,7 +97,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -125,53 +106,36 @@
    "jp": "「おおおーっ！！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:14",
    "ptr": 14,
-   "jp": "グレンの拳が一体、また一体と",
+   "jp": "グレンの拳が一体、また一体と\n魔物を吹き飛ばしていく。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:15",
-   "ptr": 15,
-   "jp": "魔物を吹き飛ばしていく。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:16",
    "ptr": 16,
-   "jp": "しかし、魔物の数は一向に減る",
+   "jp": "しかし、魔物の数は一向に減る\n様子はなく、次から次へと増援が\n現れる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:17",
-   "ptr": 17,
-   "jp": "様子はなく、次から次へと増援が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:18",
-   "ptr": 18,
-   "jp": "現れる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    16,
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:19",
@@ -179,7 +143,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -188,26 +152,23 @@
    "jp": "「くっ……これは大変だな！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:21",
    "ptr": 21,
-   "jp": "グレンが思わずそう口にした時",
+   "jp": "グレンが思わずそう口にした時\nだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:22",
-   "ptr": 22,
-   "jp": "だった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:23",
@@ -215,7 +176,7 @@
    "jp": "弟子Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -224,8 +185,9 @@
    "jp": "「先生！　遅れました！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "弟子Ａ"
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:25",
@@ -233,7 +195,7 @@
    "jp": "弟子Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -242,8 +204,9 @@
    "jp": "「申し訳ございません！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "弟子Ｂ"
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:27",
@@ -251,26 +214,22 @@
    "jp": "弟子Ｃ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:28",
    "ptr": 28,
-   "jp": "「あたいらが来たからにゃ",
+   "jp": "「あたいらが来たからにゃ\nもう安心だよ、センセ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:29",
-   "ptr": 29,
-   "jp": "もう安心だよ、センセ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "弟子Ｃ",
+   "lines": [
+    28,
+    29
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:30",
@@ -278,7 +237,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -287,53 +246,36 @@
    "jp": "「よしっ！　お前たち、行くぞ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:32",
    "ptr": 32,
-   "jp": "グレンは弟子たちに声をかけると、",
+   "jp": "グレンは弟子たちに声をかけると、\n一丸となって魔物へ向かっていく。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:33",
-   "ptr": 33,
-   "jp": "一丸となって魔物へ向かっていく。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:34",
    "ptr": 34,
-   "jp": "こうして日が昇るまでの時間、",
+   "jp": "こうして日が昇るまでの時間、\nグレンたちの活躍によって、\n戦線は守られたのだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:35",
-   "ptr": 35,
-   "jp": "グレンたちの活躍によって、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/111~11/001:36",
-   "ptr": 36,
-   "jp": "戦線は守られたのだった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    34,
+    35,
+    36
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/111~11/001:37",

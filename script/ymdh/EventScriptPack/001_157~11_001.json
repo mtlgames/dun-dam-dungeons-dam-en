@@ -8,7 +8,7 @@
    "jp": "広場の中央に樽があった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
@@ -17,7 +17,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -26,26 +26,22 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/157~11/001:3",
    "ptr": 3,
-   "jp": "{var:04}が近づいて樽の表面を",
+   "jp": "{var:04}が近づいて樽の表面を\n叩くと、中から声が聞こえてきた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/157~11/001:4",
-   "ptr": 4,
-   "jp": "叩くと、中から声が聞こえてきた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/157~11/001:5",
@@ -53,7 +49,7 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -62,8 +58,9 @@
    "jp": "「な、中に人なんかいませんよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット"
   },
   {
    "id": "EventScriptPack.fbe/001/157~11/001:7",
@@ -71,7 +68,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -80,35 +77,24 @@
    "jp": "「はあ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/157~11/001:9",
    "ptr": 9,
-   "jp": "{var:04}はため息をつくと、",
+   "jp": "{var:04}はため息をつくと、\n中のカーマットへと呼びかけるの\nだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/157~11/001:10",
-   "ptr": 10,
-   "jp": "中のカーマットへと呼びかけるの",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/157~11/001:11",
-   "ptr": 11,
-   "jp": "だった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/157~11/001:12",

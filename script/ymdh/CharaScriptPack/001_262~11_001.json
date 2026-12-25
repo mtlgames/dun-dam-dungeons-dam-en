@@ -8,35 +8,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:1",
    "ptr": 1,
-   "jp": "「ドモッス！　ココでは夜戦用の",
+   "jp": "「ドモッス！　ココでは夜戦用の\n照明油を作っテル。油がないと\n暗くて命中率が下がルヨ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:2",
-   "ptr": 2,
-   "jp": "照明油を作っテル。油がないと",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:3",
-   "ptr": 3,
-   "jp": "暗くて命中率が下がルヨ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:5",
    "ptr": 5,
-   "jp": "アト、装備とか素材とか薬とか",
+   "jp": "アト、装備とか素材とか薬とか\n保管をしてルヨ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:6",
-   "ptr": 6,
-   "jp": "保管をしてルヨ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:8",
    "ptr": 8,
-   "jp": "他にも『百科事典』と『魔物録』",
+   "jp": "他にも『百科事典』と『魔物録』\nを作っテル。いつでも見せてあげ\nられルヨ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:9",
-   "ptr": 9,
-   "jp": "を作っテル。いつでも見せてあげ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:10",
-   "ptr": 10,
-   "jp": "られルヨ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:11",
@@ -107,26 +79,22 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:12",
    "ptr": 12,
-   "jp": "『百科事典』は倉庫の目録、集め",
+   "jp": "『百科事典』は倉庫の目録、集め\nたアイテムの情報を書き込ンダ本。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:13",
-   "ptr": 13,
-   "jp": "たアイテムの情報を書き込ンダ本。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    12,
+    13
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:14",
@@ -134,35 +102,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:15",
    "ptr": 15,
-   "jp": "『魔物録』はボクら生物学者ノ、",
+   "jp": "『魔物録』はボクら生物学者ノ、\n集めた情報で作っテル。情報が集\nまれば、有利に戦えるかモネ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:16",
-   "ptr": 16,
-   "jp": "集めた情報で作っテル。情報が集",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:17",
-   "ptr": 17,
-   "jp": "まれば、有利に戦えるかモネ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    15,
+    16,
+    17
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:18",
@@ -170,35 +126,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:19",
    "ptr": 19,
-   "jp": "ソウコは容量の限界があるケド、",
+   "jp": "ソウコは容量の限界があるケド、\n予算があれば広げられるカラ、\n必要なら『投資』オネガイネ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:20",
-   "ptr": 20,
-   "jp": "予算があれば広げられるカラ、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/262~11/001:21",
-   "ptr": 21,
-   "jp": "必要なら『投資』オネガイネ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    19,
+    20,
+    21
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/262~11/001:22",

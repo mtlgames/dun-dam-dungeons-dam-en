@@ -35,6 +35,7 @@ end
 local reached = (SCENE or "") == ""
 local skip = false               -- replace the prologue and the night tutorial with an empty event
 local event, shop, tutorial, facility, phase_swap
+local number_at                  -- where the event number lies, seen by the load hook
 
 local kind, num = (SCENE or ""):match("^(%a+)_(%d+)$")
 local name = (SCENE or ""):match("^%a+_(%a+)$")
@@ -106,7 +107,8 @@ L.on_exec(LOAD_EVENT, function()
   if event and first_event then
     first_event = false
     memory.setregister("arm9.r0", event)
-    memory.writedword(r(10) + 0x3c, event)
+    number_at = r(10) + 0x3c
+    memory.writedword(number_at, event)
     reached = true
     L.log("EVENT " .. event .. " frame " .. L.frame)
   elseif skip and (n == PROLOGUE or n == TUTORIAL_EVENT) then
@@ -132,12 +134,36 @@ L.on_exec(LOAD_SHOP, function()
   end
 end)
 
+-- --var RICH=1: money, five of every usable item, material and gem, and a full monster record, so that no list is empty
+local PLAYER = 0x020acb78         -- arm9: player data (docs/re/flow.md, Player data)
+local function rich()
+  memory.writedword(PLAYER + 0x1938, 5000000)
+  for i = 0, 60 do memory.writeword(PLAYER + 0xe7c + 2 * i, 5) end
+  for i = 0, 8, 4 do memory.writedword(PLAYER + 0xe70 + i, 0xffffffff) end
+  for i = 0x185a, 0x18c4 do memory.writebyte(PLAYER + i, 0xff) end   -- encyclopedia: two "seen" bits per item
+  for i = 0x18c5, 0x18ed do memory.writebyte(PLAYER + i, 100) end    -- bestiary: percent known per monster
+  local progress = memory.readdword(PLAYER + 0x1920)                 -- bits 13-16: dungeons reached (10 = all)
+  memory.writedword(PLAYER + 0x1920, progress + (10 - math.floor(progress / 0x2000) % 16) * 0x2000)
+end
+
+-- The daily report (ov5) shows its pages from story steps 2 (level up, town funds), 4, 8 (items to take home) and 18 on.
+local STORY_STEP = 0x020ae9a8
+
+-- The bestiary and the encyclopedia are one screen with a mode word (0, 1); facility 9 of the scene list is mode 1.
+local BESTIARY, ENCYCLOPEDIA = 8, 9
+local OPEN_BOOK = 0x020bb788      -- ov6: r1 = {owner, mode, ...}
+if facility == ENCYCLOPEDIA then
+  L.on_exec(OPEN_BOOK, function() memory.writedword(r(1) + 4, 1) end)
+end
+
 local swapped = false
 L.on_exec(CHANGE_PHASE, function()
   local p = r(0)
+  if RICH and p ~= PHASE.title then rich() end
+  if RICH and phase_swap == PHASE.result then memory.writeword(STORY_STEP, 20) end
   if facility and p == PHASE.organize and not swapped then
     swapped = true
-    memory.writedword(PARAM, facility)
+    memory.writedword(PARAM, facility == ENCYCLOPEDIA and BESTIARY or facility)
     reached = true
   elseif phase_swap and p ~= PHASE.title and not swapped then
     swapped = true
@@ -149,6 +175,8 @@ L.on_exec(CHANGE_PHASE, function()
   end
   L.log("PHASE " .. r(0) .. " frame " .. L.frame)
 end)
+
+if DRAWLOG then dofile(ROOT .. "tools/debug/drawlog.lua") end
 
 -- String viewer: every slot of the host event's string table points at the requested strings, in turn.
 if SCENE == "view" then
@@ -180,14 +208,19 @@ if SCENE == "view" then
   end)
 end
 
+-- The event number lies in the heap, which moves with the size of the English text: 0x021cbbdc in scenes.tsv is its
+-- address in the original ROM, number_at the one the load hook saw.
+local EVENT_NUMBER = 0x021cbbdc
+local function heap(address) return address == EVENT_NUMBER and number_at or address end
+
 local last
 L.on_frame(function(n)
   if n % 100 == 0 then  -- for picking a new scene's flag in scenes.tsv
     L.log(string.format("STATE frame %d phase=%x param=%x event=%x", n, memory.readbyte(0x020ae4f0),
-                        memory.readbyte(PARAM), memory.readbyte(0x021cbbdc)))
+                        memory.readbyte(PARAM), memory.readbyte(heap(EVENT_NUMBER))))
   end
   if not SCENE_FLAG then return end
-  local ok = reached and memory.readbyte(SCENE_FLAG) == SCENE_VAL
+  local ok = reached and memory.readbyte(heap(SCENE_FLAG)) == SCENE_VAL
   if ok ~= last then
     L.log((ok and "SCENE_OK " or "SCENE_FAIL ") .. (SCENE or "-") .. " frame " .. n)
     last = ok

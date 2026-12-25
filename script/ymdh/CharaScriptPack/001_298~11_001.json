@@ -8,7 +8,7 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「のー、自分。本は好き？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト"
   },
   {
    "id": "CharaScriptPack.fbe/001/298~11/001:2",
@@ -26,35 +27,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/298~11/001:3",
    "ptr": 3,
-   "jp": "学者とかやってみん？　仕事は",
+   "jp": "学者とかやってみん？　仕事は\n魔物の情報収集、本１冊分の情報\nで大体１０００spやな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/298~11/001:4",
-   "ptr": 4,
-   "jp": "魔物の情報収集、本１冊分の情報",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/298~11/001:5",
-   "ptr": 5,
-   "jp": "で大体１０００spやな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/298~11/001:6",
@@ -62,35 +51,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/298~11/001:7",
    "ptr": 7,
-   "jp": "学者の希望者は年々減っとんねや。",
+   "jp": "学者の希望者は年々減っとんねや。\n後継者の募集がめっさくるねん。\n良かったらええ人紹介すっで？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/298~11/001:8",
-   "ptr": 8,
-   "jp": "後継者の募集がめっさくるねん。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/298~11/001:9",
-   "ptr": 9,
-   "jp": "良かったらええ人紹介すっで？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/298~11/001:10",

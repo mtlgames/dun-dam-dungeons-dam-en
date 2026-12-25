@@ -8,7 +8,7 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,35 +17,23 @@
    "jp": "「ほれ、さっきの新薬じゃよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド"
   },
   {
    "id": "CharaScriptPack.fbe/001/012~11/001:2",
    "ptr": 2,
-   "jp": "ライフポーションＬを５個、",
+   "jp": "ライフポーションＬを５個、\nマナポーションＬを５個、\nタスカールを１個手に入れた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/012~11/001:3",
-   "ptr": 3,
-   "jp": "マナポーションＬを５個、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/012~11/001:4",
-   "ptr": 4,
-   "jp": "タスカールを１個手に入れた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "lines": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/012~11/001:5",
@@ -53,7 +41,7 @@
    "jp": "しかし倉庫は一杯だ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -62,35 +50,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/012~11/001:7",
    "ptr": 7,
-   "jp": "「なんじゃ、まだ持てんのか。",
+   "jp": "「なんじゃ、まだ持てんのか。\nいらんのなら処分しておくから\n構わんよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/012~11/001:8",
-   "ptr": 8,
-   "jp": "いらんのなら処分しておくから",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/012~11/001:9",
-   "ptr": 9,
-   "jp": "構わんよ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/012~11/001:10",
@@ -98,7 +74,7 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -107,8 +83,9 @@
    "jp": "「薬は見ていくかね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド"
   },
   {
    "id": "CharaScriptPack.fbe/001/012~11/001:12",
@@ -116,7 +93,7 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -125,8 +102,9 @@
    "jp": "「もう充分じゃよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド"
   },
   {
    "id": "CharaScriptPack.fbe/001/012~11/001:14",

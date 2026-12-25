@@ -8,26 +8,22 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/027~11/001:1",
    "ptr": 1,
-   "jp": "「やったね、{var:04}！",
+   "jp": "「やったね、{var:04}！\n放水ってすごいんだねっ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/027~11/001:2",
-   "ptr": 2,
-   "jp": "放水ってすごいんだねっ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/027~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "「……僕も驚いたよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/027~11/001:5",
@@ -53,7 +50,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -62,8 +59,9 @@
    "jp": "「……大勝利？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/027~11/001:7",
@@ -71,26 +69,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/027~11/001:8",
    "ptr": 8,
-   "jp": "「うん。これで作戦を立てるのが、",
+   "jp": "「うん。これで作戦を立てるのが、\n少し楽になりそうだよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/027~11/001:9",
-   "ptr": 9,
-   "jp": "少し楽になりそうだよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/027~11/001:10",

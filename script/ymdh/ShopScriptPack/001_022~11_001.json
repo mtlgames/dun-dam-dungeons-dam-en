@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -17,26 +17,23 @@
    "jp": "「ひどい……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:2",
    "ptr": 2,
-   "jp": "街は炎の赤に染まり、その中に",
+   "jp": "街は炎の赤に染まり、その中に\n影を落とす魔物の姿が見えた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:3",
-   "ptr": 3,
-   "jp": "影を落とす魔物の姿が見えた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:4",
@@ -44,26 +41,22 @@
    "jp": "男Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:5",
    "ptr": 5,
-   "jp": "「{var:04}",
+   "jp": "「{var:04}\nそこから奴らが見渡せるか！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:6",
-   "ptr": 6,
-   "jp": "そこから奴らが見渡せるか！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "男Ａ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:7",
@@ -71,7 +64,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -80,8 +73,9 @@
    "jp": "「はい！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:9",
@@ -89,26 +83,22 @@
    "jp": "男Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:10",
    "ptr": 10,
-   "jp": "「敵の様子を見て、",
+   "jp": "「敵の様子を見て、\n指示を出してくれ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:11",
-   "ptr": 11,
-   "jp": "指示を出してくれ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "男Ａ",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:12",
@@ -116,7 +106,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -125,80 +115,65 @@
    "jp": "「やってみます！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:14",
    "ptr": 14,
-   "jp": "街の存亡を賭けた",
+   "jp": "街の存亡を賭けた\n戦闘が続いている……",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:15",
-   "ptr": 15,
-   "jp": "戦闘が続いている……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:16",
    "ptr": 16,
-   "jp": "街付近には魔物が出現しており、",
+   "jp": "街付近には魔物が出現しており、\nいつ襲ってくるか知れません。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:17",
-   "ptr": 17,
-   "jp": "いつ襲ってくるか知れません。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    16,
+    17
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:18",
    "ptr": 18,
-   "jp": "街に出現した敵は施設へと侵入し、",
+   "jp": "街に出現した敵は施設へと侵入し、\n破壊活動を行います。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:19",
-   "ptr": 19,
-   "jp": "破壊活動を行います。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:20",
    "ptr": 20,
-   "jp": "施設に出現した敵を放置すると施",
+   "jp": "施設に出現した敵を放置すると施\n設が破壊されてしまいます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:21",
-   "ptr": 21,
-   "jp": "設が破壊されてしまいます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    20,
+    21
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:22",
@@ -206,260 +181,181 @@
    "jp": "公園にいる部隊は",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:23",
    "ptr": 23,
-   "jp": "自動で敵の出現した施設へ移動し、",
+   "jp": "自動で敵の出現した施設へ移動し、\n戦闘して追い払いますが、",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:24",
-   "ptr": 24,
-   "jp": "戦闘して追い払いますが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    23,
+    24
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:25",
    "ptr": 25,
-   "jp": "施設内で戦闘をすると、施設の",
+   "jp": "施設内で戦闘をすると、施設の\n耐久度が少しずつ減っていきま\nすので、注意してください。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:26",
-   "ptr": 26,
-   "jp": "耐久度が少しずつ減っていきま",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:27",
-   "ptr": 27,
-   "jp": "すので、注意してください。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    25,
+    26,
+    27
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:28",
    "ptr": 28,
-   "jp": "また、戦闘中の部隊を選択してい",
+   "jp": "また、戦闘中の部隊を選択してい\nると、逃亡ボタンが表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:29",
-   "ptr": 29,
-   "jp": "ると、逃亡ボタンが表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    28,
+    29
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:30",
    "ptr": 30,
-   "jp": "Ｙボタンを押すか、逃亡ボタンを",
+   "jp": "Ｙボタンを押すか、逃亡ボタンを\nタッチすることで、戦闘から離脱\nすることができます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:31",
-   "ptr": 31,
-   "jp": "タッチすることで、戦闘から離脱",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:32",
-   "ptr": 32,
-   "jp": "することができます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    30,
+    31,
+    32
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:33",
    "ptr": 33,
-   "jp": "なお、戦闘から逃亡すると、しば",
+   "jp": "なお、戦闘から逃亡すると、しば\nらくの間、行動できなくなります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:34",
-   "ptr": 34,
-   "jp": "らくの間、行動できなくなります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    33,
+    34
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:35",
    "ptr": 35,
-   "jp": "全施設が破壊されてしまうと、",
+   "jp": "全施設が破壊されてしまうと、\nゲームオーバーです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:36",
-   "ptr": 36,
-   "jp": "ゲームオーバーです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    35,
+    36
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:37",
    "ptr": 37,
-   "jp": "公園の部隊は戦闘後、再び公園へ",
+   "jp": "公園の部隊は戦闘後、再び公園へ\nと戻り待機します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:38",
-   "ptr": 38,
-   "jp": "と戻り待機します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    37,
+    38
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:39",
    "ptr": 39,
-   "jp": "待機中はＨＰとＭＰが少しずつ",
+   "jp": "待機中はＨＰとＭＰが少しずつ\n回復します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:40",
-   "ptr": 40,
-   "jp": "回復します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:41",
    "ptr": 41,
-   "jp": "複数の部隊が公園に配置されてい",
+   "jp": "複数の部隊が公園に配置されてい\nる場合、左上から順に出撃し、\n最後尾へと帰ってきます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:42",
-   "ptr": 42,
-   "jp": "る場合、左上から順に出撃し、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:43",
-   "ptr": 43,
-   "jp": "最後尾へと帰ってきます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    41,
+    42,
+    43
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:44",
    "ptr": 44,
-   "jp": "優先して守りたい施設には、",
+   "jp": "優先して守りたい施設には、\n部隊を駐在させることもできます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:45",
-   "ptr": 45,
-   "jp": "部隊を駐在させることもできます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    44,
+    45
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:46",
    "ptr": 46,
-   "jp": "施設に駐在させたい部隊を",
+   "jp": "施設に駐在させたい部隊を\nスライドするか、カーソルで選択、\n移動することで施設に待機します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:47",
-   "ptr": 47,
-   "jp": "スライドするか、カーソルで選択、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:48",
-   "ptr": 48,
-   "jp": "移動することで施設に待機します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    46,
+    47,
+    48
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:49",
    "ptr": 49,
-   "jp": "なお、施設内での待機ではＨＰと",
+   "jp": "なお、施設内での待機ではＨＰと\nＭＰは回復しません。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:50",
-   "ptr": 50,
-   "jp": "ＭＰは回復しません。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    49,
+    50
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:51",
@@ -467,7 +363,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -476,8 +372,9 @@
    "jp": "……大体分かったかな",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:53",
@@ -485,7 +382,7 @@
    "jp": "いまいち",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
@@ -494,7 +391,7 @@
    "jp": "うん",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
@@ -503,62 +400,51 @@
    "jp": "現在、街にはマクサの隊がいます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:56",
    "ptr": 56,
-   "jp": "試しにマクサ隊を酒場に移動させ",
+   "jp": "試しにマクサ隊を酒場に移動させ\nた後、広場に戻してみましょう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:57",
-   "ptr": 57,
-   "jp": "た後、広場に戻してみましょう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    56,
+    57
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:58",
    "ptr": 58,
-   "jp": "街に出現した敵は施設へと侵入し、",
+   "jp": "街に出現した敵は施設へと侵入し、\n破壊活動を行います。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:59",
-   "ptr": 59,
-   "jp": "破壊活動を行います。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    58,
+    59
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:60",
    "ptr": 60,
-   "jp": "施設に出現した敵を放置すると施",
+   "jp": "施設に出現した敵を放置すると施\n設が破壊されてしまいます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:61",
-   "ptr": 61,
-   "jp": "設が破壊されてしまいます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    60,
+    61
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:62",
@@ -566,260 +452,181 @@
    "jp": "公園にいる部隊は",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:63",
    "ptr": 63,
-   "jp": "自動で敵の出現した施設へ移動し、",
+   "jp": "自動で敵の出現した施設へ移動し、\n戦闘して追い払いますが、",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:64",
-   "ptr": 64,
-   "jp": "戦闘して追い払いますが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    63,
+    64
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:65",
    "ptr": 65,
-   "jp": "施設内で戦闘をすると、施設の",
+   "jp": "施設内で戦闘をすると、施設の\n耐久度が少しずつ減っていきま\nすので、注意してください。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:66",
-   "ptr": 66,
-   "jp": "耐久度が少しずつ減っていきま",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:67",
-   "ptr": 67,
-   "jp": "すので、注意してください。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    65,
+    66,
+    67
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:68",
    "ptr": 68,
-   "jp": "また、戦闘中の部隊を選択してい",
+   "jp": "また、戦闘中の部隊を選択してい\nると、逃亡ボタンが表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:69",
-   "ptr": 69,
-   "jp": "ると、逃亡ボタンが表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    68,
+    69
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:70",
    "ptr": 70,
-   "jp": "Ｙボタンを押すか、逃亡ボタンを",
+   "jp": "Ｙボタンを押すか、逃亡ボタンを\nタッチすることで、戦闘から離脱\nすることができます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:71",
-   "ptr": 71,
-   "jp": "タッチすることで、戦闘から離脱",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:72",
-   "ptr": 72,
-   "jp": "することができます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    70,
+    71,
+    72
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:73",
    "ptr": 73,
-   "jp": "なお、戦闘から逃亡すると、しば",
+   "jp": "なお、戦闘から逃亡すると、しば\nらくの間、行動できなくなります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:74",
-   "ptr": 74,
-   "jp": "らくの間、行動できなくなります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    73,
+    74
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:75",
    "ptr": 75,
-   "jp": "全施設が破壊されてしまうと、",
+   "jp": "全施設が破壊されてしまうと、\nゲームオーバーです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:76",
-   "ptr": 76,
-   "jp": "ゲームオーバーです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    75,
+    76
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:77",
    "ptr": 77,
-   "jp": "公園の部隊は戦闘後、再び公園へ",
+   "jp": "公園の部隊は戦闘後、再び公園へ\nと戻り待機します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:78",
-   "ptr": 78,
-   "jp": "と戻り待機します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    77,
+    78
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:79",
    "ptr": 79,
-   "jp": "待機中はＨＰとＭＰが少しずつ",
+   "jp": "待機中はＨＰとＭＰが少しずつ\n回復します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:80",
-   "ptr": 80,
-   "jp": "回復します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    79,
+    80
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:81",
    "ptr": 81,
-   "jp": "複数の部隊が公園に配置されてい",
+   "jp": "複数の部隊が公園に配置されてい\nる場合、左上から順に出撃し、\n最後尾へと帰ってきます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:82",
-   "ptr": 82,
-   "jp": "る場合、左上から順に出撃し、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:83",
-   "ptr": 83,
-   "jp": "最後尾へと帰ってきます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    81,
+    82,
+    83
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:84",
    "ptr": 84,
-   "jp": "優先して守りたい施設には、",
+   "jp": "優先して守りたい施設には、\n部隊を駐在させることもできます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:85",
-   "ptr": 85,
-   "jp": "部隊を駐在させることもできます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    84,
+    85
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:86",
    "ptr": 86,
-   "jp": "施設に駐在させたい部隊を",
+   "jp": "施設に駐在させたい部隊を\nスライドするか、カーソルで選択、\n移動することで施設に待機します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:87",
-   "ptr": 87,
-   "jp": "スライドするか、カーソルで選択、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:88",
-   "ptr": 88,
-   "jp": "移動することで施設に待機します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    86,
+    87,
+    88
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:89",
    "ptr": 89,
-   "jp": "なお、施設内での待機ではＨＰと",
+   "jp": "なお、施設内での待機ではＨＰと\nＭＰは回復しません。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/022~11/001:90",
-   "ptr": 90,
-   "jp": "ＭＰは回復しません。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    89,
+    90
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/022~11/001:91",

@@ -8,26 +8,22 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/072~11/001:1",
    "ptr": 1,
-   "jp": "「私、こうみえてクノイチ見習い",
+   "jp": "「私、こうみえてクノイチ見習い\nなんですよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/072~11/001:2",
-   "ptr": 2,
-   "jp": "なんですよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/072~11/001:3",

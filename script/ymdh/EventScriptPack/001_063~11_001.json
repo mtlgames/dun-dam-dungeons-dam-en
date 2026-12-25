@@ -8,26 +8,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:1",
    "ptr": 1,
-   "jp": "「あなた、自分が何言ってるか",
+   "jp": "「あなた、自分が何言ってるか\nわかってるの……？",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:2",
-   "ptr": 2,
-   "jp": "わかってるの……？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:4",
    "ptr": 4,
-   "jp": "それって、魔物に降参するって",
+   "jp": "それって、魔物に降参するって\nことじゃないの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:5",
-   "ptr": 5,
-   "jp": "ことじゃないの？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:6",
@@ -62,35 +54,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:7",
    "ptr": 7,
-   "jp": "「違います！　全然違いますよ！",
+   "jp": "「違います！　全然違いますよ！\n僕はただ、魔物とは\n話が通じるんじゃないかって",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:8",
-   "ptr": 8,
-   "jp": "僕はただ、魔物とは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:9",
-   "ptr": 9,
-   "jp": "話が通じるんじゃないかって",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:10",
@@ -98,7 +78,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -107,8 +87,9 @@
    "jp": "そう言ってるだけです！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:12",
@@ -116,35 +97,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:13",
    "ptr": 13,
-   "jp": "「できるわけないじゃないの！",
+   "jp": "「できるわけないじゃないの！\n相手は魔物よ！\n何も考えてない、ただの怪物よ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:14",
-   "ptr": 14,
-   "jp": "相手は魔物よ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:15",
-   "ptr": 15,
-   "jp": "何も考えてない、ただの怪物よ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    13,
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:16",
@@ -152,26 +121,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:17",
    "ptr": 17,
-   "jp": "人間相手みたいに、",
+   "jp": "人間相手みたいに、\n話ができるわけないじゃない！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:18",
-   "ptr": 18,
-   "jp": "話ができるわけないじゃない！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:19",
@@ -179,35 +144,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:20",
    "ptr": 20,
-   "jp": "「それが、そうじゃないんです。",
+   "jp": "「それが、そうじゃないんです。\nここ最近の魔物たちの行動を\n見ていると……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:21",
-   "ptr": 21,
-   "jp": "ここ最近の魔物たちの行動を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:22",
-   "ptr": 22,
-   "jp": "見ていると……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    20,
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:23",
@@ -215,7 +168,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -224,8 +177,9 @@
    "jp": "「やめなさい！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:25",
@@ -233,7 +187,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -242,8 +196,9 @@
    "jp": "「！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:27",
@@ -251,35 +206,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:28",
    "ptr": 28,
-   "jp": "「くだらないことに",
+   "jp": "「くだらないことに\n時間を割くのは\nやめなさいって言ってるの！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:29",
-   "ptr": 29,
-   "jp": "時間を割くのは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:30",
-   "ptr": 30,
-   "jp": "やめなさいって言ってるの！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    28,
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:31",
@@ -287,26 +230,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:32",
    "ptr": 32,
-   "jp": "あなたは、魔物を一匹でも多く",
+   "jp": "あなたは、魔物を一匹でも多く\n殺す事だけを考えなさいよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:33",
-   "ptr": 33,
-   "jp": "殺す事だけを考えなさいよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:34",
@@ -314,35 +253,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:35",
    "ptr": 35,
-   "jp": "「でも、交渉ができれば",
+   "jp": "「でも、交渉ができれば\nこっちの被害も\n少なくなるんです！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:36",
-   "ptr": 36,
-   "jp": "こっちの被害も",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:37",
-   "ptr": 37,
-   "jp": "少なくなるんです！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    35,
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:38",
@@ -350,26 +277,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:39",
    "ptr": 39,
-   "jp": "もう、毎晩村を警戒する必要も",
+   "jp": "もう、毎晩村を警戒する必要も\nなくなりますし……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:40",
-   "ptr": 40,
-   "jp": "なくなりますし……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:41",
@@ -377,26 +300,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:42",
    "ptr": 42,
-   "jp": "「魔物と交渉する",
+   "jp": "「魔物と交渉する\n必要なんかないわ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:43",
-   "ptr": 43,
-   "jp": "必要なんかないわ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    42,
+    43
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:44",
@@ -404,26 +323,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:45",
    "ptr": 45,
-   "jp": "あいつらとは",
+   "jp": "あいつらとは\n話し合いなんかできない！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:46",
-   "ptr": 46,
-   "jp": "話し合いなんかできない！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    45,
+    46
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:47",
@@ -431,26 +346,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:48",
    "ptr": 48,
-   "jp": "お父様がいなくなったのは",
+   "jp": "お父様がいなくなったのは\nあいつらのせいなのよ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:49",
-   "ptr": 49,
-   "jp": "あいつらのせいなのよ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    48,
+    49
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:50",
@@ -458,35 +369,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:51",
    "ptr": 51,
-   "jp": "それだけじゃない！",
+   "jp": "それだけじゃない！\nあいつらのせいで、\nわたしは街のみんなから……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:52",
-   "ptr": 52,
-   "jp": "あいつらのせいで、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:53",
-   "ptr": 53,
-   "jp": "わたしは街のみんなから……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    51,
+    52,
+    53
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:54",
@@ -494,7 +393,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -503,8 +402,9 @@
    "jp": "「姉さん、でもそれは……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:56",
@@ -512,26 +412,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:57",
    "ptr": 57,
-   "jp": "「うるさいわね！",
+   "jp": "「うるさいわね！\nあんたの話はもういいわ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:58",
-   "ptr": 58,
-   "jp": "あんたの話はもういいわ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    57,
+    58
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:59",
@@ -539,35 +435,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:60",
    "ptr": 60,
-   "jp": "とにかく、魔物を倒して！",
+   "jp": "とにかく、魔物を倒して！\n皆殺しにして！\nいいわね！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:61",
-   "ptr": 61,
-   "jp": "皆殺しにして！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/063~11/001:62",
-   "ptr": 62,
-   "jp": "いいわね！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    60,
+    61,
+    62
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:63",
@@ -575,7 +459,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -584,8 +468,9 @@
    "jp": "「姉さん……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/063~11/001:65",

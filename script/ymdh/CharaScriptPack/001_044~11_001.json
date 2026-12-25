@@ -8,26 +8,22 @@
    "jp": "プランバ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/044~11/001:1",
    "ptr": 1,
-   "jp": "「ダムの強化は、冒険者の様々な",
+   "jp": "「ダムの強化は、冒険者の様々な\n行動に影響する」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/044~11/001:2",
-   "ptr": 2,
-   "jp": "行動に影響する」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "プランバ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/044~11/001:3",

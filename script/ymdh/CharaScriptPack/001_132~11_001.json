@@ -8,26 +8,22 @@
    "jp": "ナミ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/132~11/001:1",
    "ptr": 1,
-   "jp": "「人にモノを教えるのは好きだけ",
+   "jp": "「人にモノを教えるのは好きだけ\nど…",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/132~11/001:2",
-   "ptr": 2,
-   "jp": "ど…",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナミ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/132~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ナミ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/132~11/001:4",
    "ptr": 4,
-   "jp": "テーマ無しで一方的に語るのは、",
+   "jp": "テーマ無しで一方的に語るのは、\nあまり得意では無いのよねー」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/132~11/001:5",
-   "ptr": 5,
-   "jp": "あまり得意では無いのよねー」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナミ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/132~11/001:6",

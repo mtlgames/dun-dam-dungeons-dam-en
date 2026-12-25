@@ -8,26 +8,22 @@
    "jp": "お姉ストライカー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:1",
    "ptr": 1,
-   "jp": "「悩んで立ち止まってちゃ",
+   "jp": "「悩んで立ち止まってちゃ\n前には進めないんだよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/190~11/001:2",
-   "ptr": 2,
-   "jp": "前には進めないんだよ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "お姉ストライカー",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "「は、はぁ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:5",
@@ -53,26 +50,22 @@
    "jp": "お姉ストライカー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:6",
    "ptr": 6,
-   "jp": "「たまには思うがままに",
+   "jp": "「たまには思うがままに\n突撃する事も男には必要なのよね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/190~11/001:7",
-   "ptr": 7,
-   "jp": "突撃する事も男には必要なのよね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "お姉ストライカー",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:8",
@@ -80,7 +73,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -89,8 +82,9 @@
    "jp": "「そ、そういうものですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:10",
@@ -98,35 +92,23 @@
    "jp": "お姉ストライカー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:11",
    "ptr": 11,
-   "jp": "「そういうものよ。だからいじい",
+   "jp": "「そういうものよ。だからいじい\nじしてないで早く吸魔穴くらい\n攻略しちゃいなさい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/190~11/001:12",
-   "ptr": 12,
-   "jp": "じしてないで早く吸魔穴くらい",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/190~11/001:13",
-   "ptr": 13,
-   "jp": "攻略しちゃいなさい」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "お姉ストライカー",
+   "lines": [
+    11,
+    12,
+    13
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:14",
@@ -134,7 +116,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -143,8 +125,9 @@
    "jp": "「は、はい。わかりました」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:16",
@@ -152,26 +135,22 @@
    "jp": "お姉ストライカー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:17",
    "ptr": 17,
-   "jp": "「ふふ。わかればいいのよ。",
+   "jp": "「ふふ。わかればいいのよ。\nじゃあ、ごちそうさま……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/190~11/001:18",
-   "ptr": 18,
-   "jp": "じゃあ、ごちそうさま……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "お姉ストライカー",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:19",
@@ -179,7 +158,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -188,8 +167,9 @@
    "jp": "「……あ。お、お金……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/190~11/001:21",

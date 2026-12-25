@@ -8,26 +8,22 @@
    "jp": "ティセ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/095~11/001:1",
    "ptr": 1,
-   "jp": "「研究所の施設だけじゃなくて、",
+   "jp": "「研究所の施設だけじゃなくて、\nお花畑も出来るといいなぁ･･･。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/095~11/001:2",
-   "ptr": 2,
-   "jp": "お花畑も出来るといいなぁ･･･。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ティセ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/095~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "ティセ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "緑の指を持った人がいればなぁ…」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ティセ"
   },
   {
    "id": "CharaScriptPack.fbe/001/095~11/001:5",

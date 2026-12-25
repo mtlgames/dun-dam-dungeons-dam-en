@@ -8,26 +8,22 @@
    "jp": "フランク",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/113~11/001:1",
    "ptr": 1,
-   "jp": "「所長が昔使ってた魔法のステッ",
+   "jp": "「所長が昔使ってた魔法のステッ\nキってのがあるらしい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/113~11/001:2",
-   "ptr": 2,
-   "jp": "キってのがあるらしい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フランク",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/113~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "フランク",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/113~11/001:4",
    "ptr": 4,
-   "jp": "なんでもえらくメルヘンなデザイ",
+   "jp": "なんでもえらくメルヘンなデザイ\nンなんだと。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/113~11/001:5",
-   "ptr": 5,
-   "jp": "ンなんだと。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フランク",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/113~11/001:6",
@@ -62,26 +54,22 @@
    "jp": "フランク",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/113~11/001:7",
    "ptr": 7,
-   "jp": "どんな使い方をするのか、想像す",
+   "jp": "どんな使い方をするのか、想像す\nるだにメルヘンだね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/113~11/001:8",
-   "ptr": 8,
-   "jp": "るだにメルヘンだね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フランク",
+   "lines": [
+    7,
+    8
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/113~11/001:9",

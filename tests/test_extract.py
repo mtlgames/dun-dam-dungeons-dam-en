@@ -52,10 +52,10 @@ def test_script_exists_and_status_clean():
         doc = json.loads(p.read_text(encoding="utf-8"))
         assert "entries" in doc and "source" in doc and "format" in doc
         for e in doc["entries"]:
-            assert e["status"] in ("todo", "data", "keep"), e
-            if e["status"] in ("data", "keep"):
+            assert e["status"] in ("todo", "done", "data", "keep"), e
+            if e["status"] in ("data", "keep") and doc["source"] not in extract.UNUSED:
                 plain = textcodec.TOKEN.sub("", e["jp"])
-                if JP.search(plain):
+                if JP.search(plain) and e["id"] not in extract.NOT_TEXT:
                     bad.append((e["id"], e["status"], e["jp"]))
     assert not bad, f"data/keep entries contain JP: {bad[:10]}"
 
@@ -70,9 +70,12 @@ def test_ymdh_roundtrip_and_coverage(rom_data):
         src = doc["source"]
         seen.add(src)
         strs = fbe.strings(leaves[src])
-        assert len(doc["entries"]) == len(strs), src
-        for e, raw in zip(doc["entries"], strs):
-            enc = textcodec.encode_text(e["jp"])
+        # a box page is one entry holding several strings
+        parts = [(e, text) for e in doc["entries"] for text in (e["jp"].split("\n") if "lines" in e else [e["jp"]])]
+        assert [i for e in doc["entries"] for i in e.get("lines", [e["ptr"]])] == list(range(len(strs))), src
+        assert len(parts) == len(strs), src
+        for (e, text), raw in zip(parts, strs):
+            enc = textcodec.encode_text(text)
             assert raw[:len(enc)] == enc, (e["id"], e["jp"])
             assert not any(raw[len(enc):]), f"{e['id']}: non-zero trailing byte"
             total += 1
@@ -110,10 +113,14 @@ def test_myu0_pool_roundtrip_and_coverage(rom_data):
         assert pool[:len(prefix)] == prefix, f"{src}: prefix mismatch"
         covered[:len(prefix)] = b"\x01" * len(prefix)
         for e in doc["entries"]:
-            off = int(e["ptr"], 16) - base
-            enc = textcodec.encode_text(e["jp"]) + b"\x00"
-            assert pool[off:off + len(enc)] == enc, (e["id"], e["jp"])
-            covered[off:off + len(enc)] = b"\x01" * len(enc)
+            # a help page is one entry over `span` fields, a string each
+            lines = e["jp"].split("\n") if "span" in e else [e["jp"]]
+            for record, field in e["slots"]:
+                for i, line in enumerate(lines + [""] * (e.get("span", 1) - len(lines))):
+                    off = struct.unpack_from("<I", data, 16 + record * doc["record_size"] + 4 * (field + i))[0] - base
+                    enc = textcodec.encode_text(line) + b"\x00"
+                    assert pool[off:off + len(enc)] == enc, (e["id"], e["jp"])
+                    covered[off:off + len(enc)] = b"\x01" * len(enc)
         gaps = [i for i in range(len(pool)) if not covered[i] and pool[i] != 0]
         assert not gaps, f"{src}: uncovered non-zero pool bytes at {gaps[:10]}"
     assert seen == expected, (expected - seen, seen - expected)

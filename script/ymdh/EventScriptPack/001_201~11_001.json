@@ -8,7 +8,7 @@
    "jp": "ストライカーＡ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「なんか、寒くない？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ストライカーＡ"
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "ストライカーＢ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:3",
    "ptr": 3,
-   "jp": "「しょうがないじゃん。",
+   "jp": "「しょうがないじゃん。\nこの服薄いし」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/201~11/001:4",
-   "ptr": 4,
-   "jp": "この服薄いし」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ストライカーＢ",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:5",
@@ -53,26 +50,22 @@
    "jp": "ストライカーＡ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:6",
    "ptr": 6,
-   "jp": "「違う違う。",
+   "jp": "「違う違う。\n急に寒くなった気がしない？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/201~11/001:7",
-   "ptr": 7,
-   "jp": "急に寒くなった気がしない？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ストライカーＡ",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:8",
@@ -80,7 +73,7 @@
    "jp": "ストライカーＢ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -89,53 +82,38 @@
    "jp": "「寒く……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ストライカーＢ"
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:10",
    "ptr": 10,
-   "jp": "周囲の空気は先ほどまでよりも",
+   "jp": "周囲の空気は先ほどまでよりも\nひんやりしている。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/201~11/001:11",
-   "ptr": 11,
-   "jp": "ひんやりしている。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ストライカーＢ",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:12",
    "ptr": 12,
-   "jp": "いつの間にか自分たち以外の音が",
+   "jp": "いつの間にか自分たち以外の音が\n消え、不気味な静けさが迷宮内に\n満ちていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/201~11/001:13",
-   "ptr": 13,
-   "jp": "消え、不気味な静けさが迷宮内に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/201~11/001:14",
-   "ptr": 14,
-   "jp": "満ちていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ストライカーＢ",
+   "lines": [
+    12,
+    13,
+    14
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:15",
@@ -143,7 +121,7 @@
    "jp": "ストライカーＡ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -152,8 +130,9 @@
    "jp": "「何か出そうだよね……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ストライカーＡ"
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:17",
@@ -161,26 +140,22 @@
    "jp": "ストライカーＢ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:18",
    "ptr": 18,
-   "jp": "「……確かにそうね。",
+   "jp": "「……確かにそうね。\n早くここを出よう？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/201~11/001:19",
-   "ptr": 19,
-   "jp": "早くここを出よう？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ストライカーＢ",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:20",
@@ -188,7 +163,7 @@
    "jp": "ストライカーＡ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -197,8 +172,9 @@
    "jp": "「……うん、賛成」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ストライカーＡ"
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:22",
@@ -206,7 +182,7 @@
    "jp": "リッチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -215,53 +191,37 @@
    "jp": "「…………」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "リッチ"
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:24",
    "ptr": 24,
-   "jp": "その背後では、不死者たちの王と",
+   "jp": "その背後では、不死者たちの王と\n呼ばれる魔物、リッチが歩き去る\n隊員たちを見つめていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/201~11/001:25",
-   "ptr": 25,
-   "jp": "呼ばれる魔物、リッチが歩き去る",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/201~11/001:26",
-   "ptr": 26,
-   "jp": "隊員たちを見つめていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "リッチ",
+   "lines": [
+    24,
+    25,
+    26
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:27",
    "ptr": 27,
-   "jp": "侵攻任務に『魔力源討伐』が",
+   "jp": "侵攻任務に『魔力源討伐』が\n追加された。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/201~11/001:28",
-   "ptr": 28,
-   "jp": "追加された。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    27,
+    28
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/201~11/001:29",

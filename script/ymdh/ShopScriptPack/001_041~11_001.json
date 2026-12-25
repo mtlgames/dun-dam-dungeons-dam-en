@@ -8,35 +8,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/041~11/001:1",
    "ptr": 1,
-   "jp": "「おぉ、投資助かってるぞい。",
+   "jp": "「おぉ、投資助かってるぞい。\nおかげで品ぞろえが増えたところ\nじゃよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/041~11/001:2",
-   "ptr": 2,
-   "jp": "おかげで品ぞろえが増えたところ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/041~11/001:3",
-   "ptr": 3,
-   "jp": "じゃよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/041~11/001:4",
@@ -44,53 +32,36 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/041~11/001:5",
    "ptr": 5,
-   "jp": "ほれ、今日の分の救急箱じゃ。",
+   "jp": "ほれ、今日の分の救急箱じゃ。\n新しい薬を追加しといたからの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/041~11/001:6",
-   "ptr": 6,
-   "jp": "新しい薬を追加しといたからの」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/041~11/001:7",
    "ptr": 7,
-   "jp": "救急箱が改良された。",
+   "jp": "救急箱が改良された。\n購入できる薬品が増えた。\n養生所の耐久度が上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/041~11/001:8",
-   "ptr": 8,
-   "jp": "購入できる薬品が増えた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/041~11/001:9",
-   "ptr": 9,
-   "jp": "養生所の耐久度が上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/041~11/001:10",

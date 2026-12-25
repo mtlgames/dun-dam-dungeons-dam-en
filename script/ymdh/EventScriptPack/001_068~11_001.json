@@ -8,7 +8,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,35 +17,24 @@
    "jp": "「{var:04}！　フィアは！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:2",
    "ptr": 2,
-   "jp": "昼下がり、フィアが怪我をしたと",
+   "jp": "昼下がり、フィアが怪我をしたと\n聞いたカージィが大慌てで\n{var:04}を呼び止めた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:3",
-   "ptr": 3,
-   "jp": "聞いたカージィが大慌てで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:4",
-   "ptr": 4,
-   "jp": "{var:04}を呼び止めた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:5",
@@ -53,35 +42,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:6",
    "ptr": 6,
-   "jp": "「ああ、カージィ。",
+   "jp": "「ああ、カージィ。\n大丈夫、少しコブにはなってる\nみたいだけど」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:7",
-   "ptr": 7,
-   "jp": "大丈夫、少しコブにはなってる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:8",
-   "ptr": 8,
-   "jp": "みたいだけど」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:9",
@@ -89,26 +66,22 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:10",
    "ptr": 10,
-   "jp": "「それで、犯人は誰！？",
+   "jp": "「それで、犯人は誰！？\n僕がとっちめてやる！！！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:11",
-   "ptr": 11,
-   "jp": "僕がとっちめてやる！！！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:12",
@@ -116,7 +89,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -125,8 +98,9 @@
    "jp": "「落ち着いて、カージィ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:14",
@@ -134,26 +108,22 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:15",
    "ptr": 15,
-   "jp": "「落ち着いてなんかいられないよ！",
+   "jp": "「落ち着いてなんかいられないよ！\nフィアに石を投げるなんて……！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:16",
-   "ptr": 16,
-   "jp": "フィアに石を投げるなんて……！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:17",
@@ -161,26 +131,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:18",
    "ptr": 18,
-   "jp": "「何人かは見たような気もするけ",
+   "jp": "「何人かは見たような気もするけ\nど、数が多かったからね……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:19",
-   "ptr": 19,
-   "jp": "ど、数が多かったからね……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:20",
@@ -188,26 +154,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:21",
    "ptr": 21,
-   "jp": "犯人たちを全部捕まえるのは難し",
+   "jp": "犯人たちを全部捕まえるのは難し\nいと思う」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:22",
-   "ptr": 22,
-   "jp": "いと思う」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:23",
@@ -215,26 +177,22 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:24",
    "ptr": 24,
-   "jp": "「何いってるんだよ！",
+   "jp": "「何いってるんだよ！\nフィアが怪我したんだよ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:25",
-   "ptr": 25,
-   "jp": "フィアが怪我したんだよ！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    24,
+    25
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:26",
@@ -242,26 +200,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:27",
    "ptr": 27,
-   "jp": "「わかってる。",
+   "jp": "「わかってる。\n……でも捕まえるのは無理だよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:28",
-   "ptr": 28,
-   "jp": "……でも捕まえるのは無理だよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    27,
+    28
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:29",
@@ -269,26 +223,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:30",
    "ptr": 30,
-   "jp": "誰もが姉さんを魔物の仲間だとか",
+   "jp": "誰もが姉さんを魔物の仲間だとか\n言ってる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:31",
-   "ptr": 31,
-   "jp": "言ってる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    30,
+    31
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:32",
@@ -296,26 +246,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:33",
    "ptr": 33,
-   "jp": "僕もあまり好意的でない目で見ら",
+   "jp": "僕もあまり好意的でない目で見ら\nれることも多いしね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:34",
-   "ptr": 34,
-   "jp": "れることも多いしね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    33,
+    34
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:35",
@@ -323,35 +269,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:36",
    "ptr": 36,
-   "jp": "捕まえても余計な反発を招くし、",
+   "jp": "捕まえても余計な反発を招くし、\nこちらの立場が悪くなるだけなん\nだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:37",
-   "ptr": 37,
-   "jp": "こちらの立場が悪くなるだけなん",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:38",
-   "ptr": 38,
-   "jp": "だ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    36,
+    37,
+    38
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:39",
@@ -359,35 +293,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:40",
    "ptr": 40,
-   "jp": "……僕だって姉さんを傷つけられ",
+   "jp": "……僕だって姉さんを傷つけられ\nて平気なわけじゃないよ。でも、\n耐えないとさらに状況が悪くなる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:41",
-   "ptr": 41,
-   "jp": "て平気なわけじゃないよ。でも、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:42",
-   "ptr": 42,
-   "jp": "耐えないとさらに状況が悪くなる」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    40,
+    41,
+    42
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:43",
@@ -395,26 +317,22 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:44",
    "ptr": 44,
-   "jp": "「……ごめん、僕はそこまで",
+   "jp": "「……ごめん、僕はそこまで\n考えてなかったよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:45",
-   "ptr": 45,
-   "jp": "考えてなかったよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    44,
+    45
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:46",
@@ -422,26 +340,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:47",
    "ptr": 47,
-   "jp": "「いいんだ。カージィが味方で",
+   "jp": "「いいんだ。カージィが味方で\nいてくれて嬉しいよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:48",
-   "ptr": 48,
-   "jp": "いてくれて嬉しいよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    47,
+    48
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:49",
@@ -449,7 +363,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -458,8 +372,9 @@
    "jp": "「それじゃ、フィアは……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:51",
@@ -467,26 +382,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:52",
    "ptr": 52,
-   "jp": "「うん。家でふさぎ込んでる。",
+   "jp": "「うん。家でふさぎ込んでる。\n色々とショックだったみたい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:53",
-   "ptr": 53,
-   "jp": "色々とショックだったみたい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    52,
+    53
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:54",
@@ -494,7 +405,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -503,8 +414,9 @@
    "jp": "……今はその方が安心できるよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:56",
@@ -512,26 +424,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:57",
    "ptr": 57,
-   "jp": "また何かあったら、今度こそ僕も",
+   "jp": "また何かあったら、今度こそ僕も\n我慢できないと思うしね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:58",
-   "ptr": 58,
-   "jp": "我慢できないと思うしね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    57,
+    58
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:59",
@@ -539,7 +447,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -548,8 +456,9 @@
    "jp": "「そっか……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:61",
@@ -557,35 +466,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:62",
    "ptr": 62,
-   "jp": "「そうだ、カージィ。",
+   "jp": "「そうだ、カージィ。\nこれから姉さんの様子を見に\n帰るところなんだけど",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:63",
-   "ptr": 63,
-   "jp": "これから姉さんの様子を見に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:64",
-   "ptr": 64,
-   "jp": "帰るところなんだけど",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    62,
+    63,
+    64
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:65",
@@ -593,7 +490,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -602,8 +499,9 @@
    "jp": "一緒に来――」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:67",
@@ -611,7 +509,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -620,8 +518,9 @@
    "jp": "「行く！　絶対行くよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:69",
@@ -629,26 +528,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:70",
    "ptr": 70,
-   "jp": "「そ、そう？",
+   "jp": "「そ、そう？\nそれじゃあ、行こうか」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:71",
-   "ptr": 71,
-   "jp": "それじゃあ、行こうか」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    70,
+    71
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:72",
@@ -656,26 +551,22 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:73",
    "ptr": 73,
-   "jp": "「うん！　任せてくれたまえ！",
+   "jp": "「うん！　任せてくれたまえ！\nはっはっはっは！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:74",
-   "ptr": 74,
-   "jp": "はっはっはっは！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    73,
+    74
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:75",
@@ -683,7 +574,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -692,8 +583,9 @@
    "jp": "「ははは……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:77",
@@ -701,7 +593,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -710,8 +602,9 @@
    "jp": "「さあ、ついたよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:79",
@@ -719,7 +612,7 @@
    "jp": "Ａ.自分で呼びかける",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -728,7 +621,7 @@
    "jp": "Ｂ.カージィに頼む",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -737,26 +630,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:82",
    "ptr": 82,
-   "jp": "「それじゃ、姉さんを",
+   "jp": "「それじゃ、姉さんを\n呼ぶよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:83",
-   "ptr": 83,
-   "jp": "呼ぶよ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    82,
+    83
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:84",
@@ -764,7 +653,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -773,8 +662,9 @@
    "jp": "「うん……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:86",
@@ -782,26 +672,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:87",
    "ptr": 87,
-   "jp": "「姉さん、カージィが来たんです",
+   "jp": "「姉さん、カージィが来たんです\nけど、少し話でもしませんか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:88",
-   "ptr": 88,
-   "jp": "けど、少し話でもしませんか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    87,
+    88
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:89",
@@ -809,7 +695,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -818,8 +704,9 @@
    "jp": "「カージィ……頼むよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:91",
@@ -827,44 +714,36 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:92",
    "ptr": 92,
-   "jp": "「え？　ぼ、僕が？",
+   "jp": "「え？　ぼ、僕が？\n……わかった。やるよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:93",
-   "ptr": 93,
-   "jp": "……わかった。やるよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    92,
+    93
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:94",
    "ptr": 94,
-   "jp": "カージィは何度か深呼吸すると、",
+   "jp": "カージィは何度か深呼吸すると、\n緊張した声で呼びかけた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:95",
-   "ptr": 95,
-   "jp": "緊張した声で呼びかけた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    94,
+    95
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:96",
@@ -872,26 +751,22 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:97",
    "ptr": 97,
-   "jp": "「フィア？　カージィだけど……",
+   "jp": "「フィア？　カージィだけど……\nちょっと……話でもしない？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:98",
-   "ptr": 98,
-   "jp": "ちょっと……話でもしない？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    97,
+    98
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:99",
@@ -899,7 +774,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -908,8 +783,9 @@
    "jp": "「嫌……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:101",
@@ -917,35 +793,23 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:102",
    "ptr": 102,
-   "jp": "「フィア、様子を見に来たんだ。",
+   "jp": "「フィア、様子を見に来たんだ。\n少しだけでも、\n顔を見せてくれない？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:103",
-   "ptr": 103,
-   "jp": "少しだけでも、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:104",
-   "ptr": 104,
-   "jp": "顔を見せてくれない？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    102,
+    103,
+    104
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:105",
@@ -953,7 +817,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -962,8 +826,9 @@
    "jp": "「……嫌だってば。帰って」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:107",
@@ -971,7 +836,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -980,8 +845,9 @@
    "jp": "「はぁ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:109",
@@ -989,35 +855,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:110",
    "ptr": 110,
-   "jp": "「……わかりました",
+   "jp": "「……わかりました\nすいません、姉さん。\nゆっくりしてて下さい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:111",
-   "ptr": 111,
-   "jp": "すいません、姉さん。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:112",
-   "ptr": 112,
-   "jp": "ゆっくりしてて下さい」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    110,
+    111,
+    112
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:113",
@@ -1025,7 +879,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1034,8 +888,9 @@
    "jp": "「…………」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:115",
@@ -1043,35 +898,23 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:116",
    "ptr": 116,
-   "jp": "「……思ったよりだいぶ",
+   "jp": "「……思ったよりだいぶ\nこたえてるみたいだな。\n当然と言えば当然だけど……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:117",
-   "ptr": 117,
-   "jp": "こたえてるみたいだな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:118",
-   "ptr": 118,
-   "jp": "当然と言えば当然だけど……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    116,
+    117,
+    118
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:119",
@@ -1079,7 +922,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1088,8 +931,9 @@
    "jp": "「うん……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:121",
@@ -1097,26 +941,22 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:122",
    "ptr": 122,
-   "jp": "「フィア……。",
+   "jp": "「フィア……。\nかわいそうに……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/068~11/001:123",
-   "ptr": 123,
-   "jp": "かわいそうに……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    122,
+    123
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/068~11/001:124",

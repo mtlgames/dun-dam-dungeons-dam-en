@@ -8,26 +8,22 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/220~11/001:1",
    "ptr": 1,
-   "jp": "「突然破壊された時のダメージが",
+   "jp": "「突然破壊された時のダメージが\nデカイのが倉庫かもな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/220~11/001:2",
-   "ptr": 2,
-   "jp": "デカイのが倉庫かもな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/220~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/220~11/001:4",
    "ptr": 4,
-   "jp": "だから必死に守るだろうってん",
+   "jp": "だから必死に守るだろうってん\nで、ここの管理になった人もいる\nくらいだからな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/220~11/001:5",
-   "ptr": 5,
-   "jp": "で、ここの管理になった人もいる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/220~11/001:6",
-   "ptr": 6,
-   "jp": "くらいだからな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/220~11/001:7",
@@ -71,7 +55,7 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -80,8 +64,9 @@
    "jp": "しかも樽に入ってよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ"
   },
   {
    "id": "CharaScriptPack.fbe/001/220~11/001:9",

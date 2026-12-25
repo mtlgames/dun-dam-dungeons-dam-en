@@ -8,26 +8,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/352~11/001:1",
    "ptr": 1,
-   "jp": "「なるほど、お姉さんの様子がねぇ。",
+   "jp": "「なるほど、お姉さんの様子がねぇ。\nそうかい、そいつは心配だねぇ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/352~11/001:2",
-   "ptr": 2,
-   "jp": "そうかい、そいつは心配だねぇ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/352~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/352~11/001:4",
    "ptr": 4,
-   "jp": "とにかく全部聞いて",
+   "jp": "とにかく全部聞いて\nそして全部受け入れる。\n……それでいいんじゃないかな？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/352~11/001:5",
-   "ptr": 5,
-   "jp": "そして全部受け入れる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/352~11/001:6",
-   "ptr": 6,
-   "jp": "……それでいいんじゃないかな？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/352~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/352~11/001:8",
    "ptr": 8,
-   "jp": "それは必ずしも",
+   "jp": "それは必ずしも\n言う事を聞くって事では無い。\n……難しい事なんだけどね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/352~11/001:9",
-   "ptr": 9,
-   "jp": "言う事を聞くって事では無い。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/352~11/001:10",
-   "ptr": 10,
-   "jp": "……難しい事なんだけどね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/352~11/001:11",

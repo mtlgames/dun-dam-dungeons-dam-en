@@ -8,7 +8,7 @@
    "jp": "トリニティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「{var:04}、迷宮のことで……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "トリニティ"
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "トリニティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:3",
    "ptr": 3,
-   "jp": "「そうか……。",
+   "jp": "「そうか……。\n疲れているのだな……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/138~11/001:4",
-   "ptr": 4,
-   "jp": "疲れているのだな……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "トリニティ",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:5",
@@ -53,7 +50,7 @@
    "jp": "トリニティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -62,35 +59,24 @@
    "jp": "「……今日はゆっくり休むといい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "トリニティ"
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:7",
    "ptr": 7,
-   "jp": "トリニティはそう小さく声をかけ",
+   "jp": "トリニティはそう小さく声をかけ\nると、{var:04}の代わりに雑事\nをこなし始めるのだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/138~11/001:8",
-   "ptr": 8,
-   "jp": "ると、{var:04}の代わりに雑事",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/138~11/001:9",
-   "ptr": 9,
-   "jp": "をこなし始めるのだった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "トリニティ",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:10",
@@ -98,7 +84,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -107,8 +93,9 @@
    "jp": "「ん……。あれ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:12",
@@ -116,7 +103,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -125,8 +112,9 @@
    "jp": "「うわっ！　こんな時間！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:14",
@@ -134,7 +122,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -143,35 +131,24 @@
    "jp": "「あれ？　これは……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:16",
    "ptr": 16,
-   "jp": "目の前で寝息を立てているトリニ",
+   "jp": "目の前で寝息を立てているトリニ\nティの目の前には、既に処理され\nた書類が積み上げられていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/138~11/001:17",
-   "ptr": 17,
-   "jp": "ティの目の前には、既に処理され",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/138~11/001:18",
-   "ptr": 18,
-   "jp": "た書類が積み上げられていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    16,
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:19",
@@ -179,26 +156,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:20",
    "ptr": 20,
-   "jp": "「……そっか。",
+   "jp": "「……そっか。\nありがとう、姫様」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/138~11/001:21",
-   "ptr": 21,
-   "jp": "ありがとう、姫様」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    20,
+    21
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/138~11/001:22",

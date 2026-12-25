@@ -5,29 +5,16 @@
   {
    "id": "EventScriptPack.fbe/001/158~11/001:0",
    "ptr": 0,
-   "jp": "{var:04}が倉庫に入ると、切羽",
+   "jp": "{var:04}が倉庫に入ると、切羽\n詰まった様子でカーマットが話し\nかけてきた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:1",
-   "ptr": 1,
-   "jp": "詰まった様子でカーマットが話し",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:2",
-   "ptr": 2,
-   "jp": "かけてきた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:3",
@@ -35,26 +22,22 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:4",
    "ptr": 4,
-   "jp": "「チミチミ、何か食べ物ないか",
+   "jp": "「チミチミ、何か食べ物ないか\nなのよ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:5",
-   "ptr": 5,
-   "jp": "なのよ……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:6",
@@ -62,7 +45,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -71,8 +54,9 @@
    "jp": "「どうしたんですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:8",
@@ -80,26 +64,22 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:9",
    "ptr": 9,
-   "jp": "「最近、ロクに食べ物を食べてな",
+   "jp": "「最近、ロクに食べ物を食べてな\nいのよ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:10",
-   "ptr": 10,
-   "jp": "いのよ……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:11",
@@ -107,7 +87,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -116,35 +96,23 @@
    "jp": "「……ええと、パンなら」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:13",
    "ptr": 13,
-   "jp": "そう言ってパンを樽に近づける",
+   "jp": "そう言ってパンを樽に近づける\nが、どうしたらいいかわからずに\n固まってしまう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:14",
-   "ptr": 14,
-   "jp": "が、どうしたらいいかわからずに",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:15",
-   "ptr": 15,
-   "jp": "固まってしまう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    13,
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:16",
@@ -152,26 +120,22 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:17",
    "ptr": 17,
-   "jp": "「何してるのよ。",
+   "jp": "「何してるのよ。\n早くくれなのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:18",
-   "ptr": 18,
-   "jp": "早くくれなのよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:19",
@@ -179,26 +143,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:20",
    "ptr": 20,
-   "jp": "「そう言われても……。",
+   "jp": "「そう言われても……。\n樽から出て貰えません？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:21",
-   "ptr": 21,
-   "jp": "樽から出て貰えません？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    20,
+    21
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:22",
@@ -206,7 +166,7 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -215,8 +175,9 @@
    "jp": "「嫌なのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:24",
@@ -224,7 +185,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -233,8 +194,9 @@
    "jp": "「でも樽から出ないと食事が……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:26",
@@ -242,53 +204,36 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:27",
    "ptr": 27,
-   "jp": "「いいから蓋の上に置いて欲しい",
+   "jp": "「いいから蓋の上に置いて欲しい\nのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:28",
-   "ptr": 28,
-   "jp": "のよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    27,
+    28
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:29",
    "ptr": 29,
-   "jp": "{var:04}が樽の蓋の上にパン",
+   "jp": "{var:04}が樽の蓋の上にパン\nを置くと、一瞬樽の蓋が開き、\n瞬く間にパンが吸い込まれた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:30",
-   "ptr": 30,
-   "jp": "を置くと、一瞬樽の蓋が開き、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:31",
-   "ptr": 31,
-   "jp": "瞬く間にパンが吸い込まれた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    29,
+    30,
+    31
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:32",
@@ -296,44 +241,36 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:33",
    "ptr": 33,
-   "jp": "「うわっ！？",
+   "jp": "「うわっ！？\n……魔物みたいだな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:34",
-   "ptr": 34,
-   "jp": "……魔物みたいだな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    33,
+    34
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:35",
    "ptr": 35,
-   "jp": "{var:04}は思わずそう言うの",
+   "jp": "{var:04}は思わずそう言うの\nだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/158~11/001:36",
-   "ptr": 36,
-   "jp": "だった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    35,
+    36
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/158~11/001:37",

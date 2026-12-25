@@ -8,35 +8,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/282~11/001:1",
    "ptr": 1,
-   "jp": "「隊長！",
+   "jp": "「隊長！\nいよいよ決戦ですね！\n奴の体内の情報ですが",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/282~11/001:2",
-   "ptr": 2,
-   "jp": "いよいよ決戦ですね！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/282~11/001:3",
-   "ptr": 3,
-   "jp": "奴の体内の情報ですが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/282~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/282~11/001:5",
    "ptr": 5,
-   "jp": "敵の数が多すぎて情報が集めきれ",
+   "jp": "敵の数が多すぎて情報が集めきれ\nませんでした。何とか地図だけは\n取ったんですが、すみません……",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/282~11/001:6",
-   "ptr": 6,
-   "jp": "ませんでした。何とか地図だけは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/282~11/001:7",
-   "ptr": 7,
-   "jp": "取ったんですが、すみません……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/282~11/001:8",
@@ -80,26 +56,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/282~11/001:9",
    "ptr": 9,
-   "jp": "私は住民の皆さんの避難と誘導に",
+   "jp": "私は住民の皆さんの避難と誘導に\n回ります。どうかご無事で」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/282~11/001:10",
-   "ptr": 10,
-   "jp": "回ります。どうかご無事で」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/282~11/001:11",

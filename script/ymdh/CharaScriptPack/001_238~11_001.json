@@ -8,35 +8,23 @@
    "jp": "イオリ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/238~11/001:1",
    "ptr": 1,
-   "jp": "「友人が裁判所をやっているので、",
+   "jp": "「友人が裁判所をやっているので、\n法律の事はそちらにまかせている\nよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/238~11/001:2",
-   "ptr": 2,
-   "jp": "法律の事はそちらにまかせている",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/238~11/001:3",
-   "ptr": 3,
-   "jp": "よ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "イオリ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/238~11/001:4",

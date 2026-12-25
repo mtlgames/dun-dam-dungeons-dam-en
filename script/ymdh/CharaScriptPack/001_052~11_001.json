@@ -8,26 +8,22 @@
    "jp": "ランスロット",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/052~11/001:1",
    "ptr": 1,
-   "jp": "「この剣は譲れないなぁ。ねんが",
+   "jp": "「この剣は譲れないなぁ。ねんが\nんのモノだからね！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/052~11/001:2",
-   "ptr": 2,
-   "jp": "んのモノだからね！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ランスロット",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/052~11/001:3",

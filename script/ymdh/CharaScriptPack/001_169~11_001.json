@@ -8,35 +8,23 @@
    "jp": "ダイスケ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/169~11/001:1",
    "ptr": 1,
-   "jp": "「俺の名はフェニックス、",
+   "jp": "「俺の名はフェニックス、\n２６歳だ。\nところで質問だが、",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/169~11/001:2",
-   "ptr": 2,
-   "jp": "２６歳だ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/169~11/001:3",
-   "ptr": 3,
-   "jp": "ところで質問だが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイスケ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/169~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ダイスケ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/169~11/001:5",
    "ptr": 5,
-   "jp": "冒険者に「正義の味方」って",
+   "jp": "冒険者に「正義の味方」って\n職業は無い？\n絶賛就活中なんだけど」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/169~11/001:6",
-   "ptr": 6,
-   "jp": "職業は無い？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/169~11/001:7",
-   "ptr": 7,
-   "jp": "絶賛就活中なんだけど」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイスケ",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/169~11/001:8",

@@ -8,26 +8,22 @@
    "jp": "コク・レン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/250~11/001:1",
    "ptr": 1,
-   "jp": "「独立して病院を開業する事にし",
+   "jp": "「独立して病院を開業する事にし\nた。その名も「コクレン」病院だ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/250~11/001:2",
-   "ptr": 2,
-   "jp": "た。その名も「コクレン」病院だ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "コク・レン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/250~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "コク・レン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/250~11/001:4",
    "ptr": 4,
-   "jp": "東方の国にオオクボチョウという",
+   "jp": "東方の国にオオクボチョウという\n街があるそうだ、そこに建てるつ\nもりだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/250~11/001:5",
-   "ptr": 5,
-   "jp": "街があるそうだ、そこに建てるつ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/250~11/001:6",
-   "ptr": 6,
-   "jp": "もりだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "コク・レン",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/250~11/001:7",
@@ -71,26 +55,22 @@
    "jp": "コク・レン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/250~11/001:8",
    "ptr": 8,
-   "jp": "気が向いたら、入院しにくるとい",
+   "jp": "気が向いたら、入院しにくるとい\nい。手荒く歓迎してやろう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/250~11/001:9",
-   "ptr": 9,
-   "jp": "い。手荒く歓迎してやろう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "コク・レン",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/250~11/001:10",

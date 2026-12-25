@@ -8,26 +8,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/348~11/001:1",
    "ptr": 1,
-   "jp": "「この前言っていた古い迷宮……、",
+   "jp": "「この前言っていた古い迷宮……、\n探索してみる気になったかい？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/348~11/001:2",
-   "ptr": 2,
-   "jp": "探索してみる気になったかい？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/348~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/348~11/001:4",
    "ptr": 4,
-   "jp": "ゴーストと言っても",
+   "jp": "ゴーストと言っても\n強くなったわけじゃないからね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/348~11/001:5",
-   "ptr": 5,
-   "jp": "強くなったわけじゃないからね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/348~11/001:6",
@@ -62,7 +54,7 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -71,8 +63,9 @@
    "jp": "少しはラクかもしれないね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン"
   },
   {
    "id": "CharaScriptPack.fbe/001/348~11/001:8",

@@ -8,7 +8,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「うまい！　今日も最高だ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:3",
    "ptr": 3,
-   "jp": "「すいません、簡単なものしか",
+   "jp": "「すいません、簡単なものしか\n出来なくて……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/110~11/001:4",
-   "ptr": 4,
-   "jp": "出来なくて……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:5",
@@ -53,26 +50,22 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:6",
    "ptr": 6,
-   "jp": "「大丈夫だ！",
+   "jp": "「大丈夫だ！\nうまければ問題ない！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/110~11/001:7",
-   "ptr": 7,
-   "jp": "うまければ問題ない！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:8",
@@ -80,7 +73,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -89,8 +82,9 @@
    "jp": "「ふー……ごちそうになった」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:10",
@@ -98,35 +92,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:11",
    "ptr": 11,
-   "jp": "「いえ……マクサさんがいれば、",
+   "jp": "「いえ……マクサさんがいれば、\nもっと色々出せたんですけどね。\nすいません」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/110~11/001:12",
-   "ptr": 12,
-   "jp": "もっと色々出せたんですけどね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/110~11/001:13",
-   "ptr": 13,
-   "jp": "すいません」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    11,
+    12,
+    13
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:14",
@@ -134,53 +116,36 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:15",
    "ptr": 15,
-   "jp": "「気にするな！　……さて、",
+   "jp": "「気にするな！　……さて、\n俺も戦場へ出るとしよう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/110~11/001:16",
-   "ptr": 16,
-   "jp": "俺も戦場へ出るとしよう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:17",
    "ptr": 17,
-   "jp": "グレンはそう言うと立ち上がり、",
+   "jp": "グレンはそう言うと立ち上がり、\nいつもの様子で酒場から出て\nいった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/110~11/001:18",
-   "ptr": 18,
-   "jp": "いつもの様子で酒場から出て",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/110~11/001:19",
-   "ptr": 19,
-   "jp": "いった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    17,
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/110~11/001:20",

@@ -8,35 +8,23 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:1",
    "ptr": 1,
-   "jp": "「ね！　ね！　{var:04}！",
+   "jp": "「ね！　ね！　{var:04}！\nいまヒマでしょ？\n神殿に来ない？　一緒に遊ぼ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:2",
-   "ptr": 2,
-   "jp": "いまヒマでしょ？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:3",
-   "ptr": 3,
-   "jp": "神殿に来ない？　一緒に遊ぼ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:5",
    "ptr": 5,
-   "jp": "「ちょっと待ってね、エルア。",
+   "jp": "「ちょっと待ってね、エルア。\nこれが終わったら行くから」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:6",
-   "ptr": 6,
-   "jp": "これが終わったら行くから」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:8",
    "ptr": 8,
-   "jp": "「ええええ～！？",
+   "jp": "「ええええ～！？\nつまんないよぉ～。\n今行こうよぉ～！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:9",
-   "ptr": 9,
-   "jp": "つまんないよぉ～。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:10",
-   "ptr": 10,
-   "jp": "今行こうよぉ～！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:11",
@@ -107,7 +79,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -116,8 +88,9 @@
    "jp": "{var:04}～♪」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:13",
@@ -125,26 +98,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:14",
    "ptr": 14,
-   "jp": "「ちょ、ちょっと！　エルア！",
+   "jp": "「ちょ、ちょっと！　エルア！\nくっつかないでってば！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:15",
-   "ptr": 15,
-   "jp": "くっつかないでってば！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:16",
@@ -152,26 +121,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:17",
    "ptr": 17,
-   "jp": "「あんたたち！",
+   "jp": "「あんたたち！\nお店の中で何をやってるのよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:18",
-   "ptr": 18,
-   "jp": "お店の中で何をやってるのよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:19",
@@ -179,26 +144,22 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:20",
    "ptr": 20,
-   "jp": "「なんだよっ！　フィア！",
+   "jp": "「なんだよっ！　フィア！\n邪魔しないでよねっ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:21",
-   "ptr": 21,
-   "jp": "邪魔しないでよねっ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    20,
+    21
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:22",
@@ -206,35 +167,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:23",
    "ptr": 23,
-   "jp": "「あのねえ！",
+   "jp": "「あのねえ！\nいいかげんにしなさいよ！？\nあんた、男の子でしょう！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:24",
-   "ptr": 24,
-   "jp": "いいかげんにしなさいよ！？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:25",
-   "ptr": 25,
-   "jp": "あんた、男の子でしょう！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    23,
+    24,
+    25
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:26",
@@ -242,35 +191,23 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:27",
    "ptr": 27,
-   "jp": "「だから何？",
+   "jp": "「だから何？\nボク、{var:04}が\n大好きなんだも～ん！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:28",
-   "ptr": 28,
-   "jp": "ボク、{var:04}が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:29",
-   "ptr": 29,
-   "jp": "大好きなんだも～ん！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    27,
+    28,
+    29
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:30",
@@ -278,7 +215,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -287,8 +224,9 @@
    "jp": "「ははは……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:32",
@@ -296,35 +234,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:33",
    "ptr": 33,
-   "jp": "「『ははは』じゃないわよ！",
+   "jp": "「『ははは』じゃないわよ！\nあんたも笑ってないで、\nもっと嫌がんなさいよ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:34",
-   "ptr": 34,
-   "jp": "あんたも笑ってないで、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:35",
-   "ptr": 35,
-   "jp": "もっと嫌がんなさいよ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    33,
+    34,
+    35
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:36",
@@ -332,26 +258,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:37",
    "ptr": 37,
-   "jp": "相手は男なのよ！",
+   "jp": "相手は男なのよ！\n男同士なんて、そんな……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:38",
-   "ptr": 38,
-   "jp": "男同士なんて、そんな……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    37,
+    38
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:39",
@@ -359,7 +281,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -368,8 +290,9 @@
    "jp": "「………………」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:41",
@@ -377,7 +300,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -386,8 +309,9 @@
    "jp": "「何で赤くなってんの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:43",
@@ -395,7 +319,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -404,8 +328,9 @@
    "jp": "「う、う、う、うるさい！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:45",
@@ -413,35 +338,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:46",
    "ptr": 46,
-   "jp": "あああああ～っ！",
+   "jp": "あああああ～っ！\nもう！　離れなさいって\n言ってんのよぉ～っ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:47",
-   "ptr": 47,
-   "jp": "もう！　離れなさいって",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:48",
-   "ptr": 48,
-   "jp": "言ってんのよぉ～っ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    46,
+    47,
+    48
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:49",
@@ -449,7 +362,7 @@
    "jp": "Ａ.フィアをなだめる",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -458,7 +371,7 @@
    "jp": "Ｂ.エルアから離れる",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -467,26 +380,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:52",
    "ptr": 52,
-   "jp": "「姉さん、",
+   "jp": "「姉さん、\nとにかく落ち着いて！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:53",
-   "ptr": 53,
-   "jp": "とにかく落ち着いて！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    52,
+    53
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:54",
@@ -494,7 +403,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -503,8 +412,9 @@
    "jp": "「落ち着けるわけないでしょ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:56",
@@ -512,35 +422,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:57",
    "ptr": 57,
-   "jp": "「え、エルア？",
+   "jp": "「え、エルア？\n姉さんも怒ってるし、そろそろ\n離れて欲しいんだけど……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:58",
-   "ptr": 58,
-   "jp": "姉さんも怒ってるし、そろそろ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:59",
-   "ptr": 59,
-   "jp": "離れて欲しいんだけど……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    57,
+    58,
+    59
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:60",
@@ -548,35 +446,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:61",
    "ptr": 61,
-   "jp": "「え、エルア？　",
+   "jp": "「え、エルア？　\n姉さん、かなり本気で\n怒ってるみたいだから……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:62",
-   "ptr": 62,
-   "jp": "姉さん、かなり本気で",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:63",
-   "ptr": 63,
-   "jp": "怒ってるみたいだから……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    61,
+    62,
+    63
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:64",
@@ -584,7 +470,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -593,8 +479,9 @@
    "jp": "離れたほうがいいと思うよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:66",
@@ -602,7 +489,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -611,8 +498,9 @@
    "jp": "「やだよ～！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:68",
@@ -620,35 +508,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:69",
    "ptr": 69,
-   "jp": "「ちょ、ちょっと、エルア。",
+   "jp": "「ちょ、ちょっと、エルア。\nそんなにしがみついたら\n痛いって」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:70",
-   "ptr": 70,
-   "jp": "そんなにしがみついたら",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:71",
-   "ptr": 71,
-   "jp": "痛いって」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    69,
+    70,
+    71
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:72",
@@ -656,7 +532,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -665,35 +541,24 @@
    "jp": "「離れなさぃいいぃい～～っ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:74",
    "ptr": 74,
-   "jp": "そんな三人の騒ぎを、少し離れた",
+   "jp": "そんな三人の騒ぎを、少し離れた\nところでエルカとマクサが見守っ\nていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:75",
-   "ptr": 75,
-   "jp": "ところでエルカとマクサが見守っ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/042~11/001:76",
-   "ptr": 76,
-   "jp": "ていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    74,
+    75,
+    76
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:77",
@@ -701,7 +566,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -710,8 +575,9 @@
    "jp": "「……みんな仲良し？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:79",
@@ -719,7 +585,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -728,8 +594,9 @@
    "jp": "「そんなところですね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/042~11/001:81",

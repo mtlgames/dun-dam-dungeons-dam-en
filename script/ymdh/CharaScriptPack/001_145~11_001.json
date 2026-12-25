@@ -8,7 +8,7 @@
    "jp": "トゥガシ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「敵を引き寄せる力があれば･･･",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トゥガシ"
   },
   {
    "id": "CharaScriptPack.fbe/001/145~11/001:2",
@@ -26,35 +27,23 @@
    "jp": "トゥガシ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/145~11/001:3",
    "ptr": 3,
-   "jp": "ダンジョンをどんどん攻めるだけ",
+   "jp": "ダンジョンをどんどん攻めるだけ\nで、街が襲われにくくなるんじゃ\nないか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/145~11/001:4",
-   "ptr": 4,
-   "jp": "で、街が襲われにくくなるんじゃ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/145~11/001:5",
-   "ptr": 5,
-   "jp": "ないか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トゥガシ",
+   "lines": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/145~11/001:6",

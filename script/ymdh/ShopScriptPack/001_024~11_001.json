@@ -5,164 +5,108 @@
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:0",
    "ptr": 0,
-   "jp": "今日は探索に部隊を派遣した。",
+   "jp": "今日は探索に部隊を派遣した。\n一度確認しておこう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:1",
-   "ptr": 1,
-   "jp": "一度確認しておこう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:2",
    "ptr": 2,
-   "jp": "探索に派遣した部隊は",
+   "jp": "探索に派遣した部隊は\nこのような表記になります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:3",
-   "ptr": 3,
-   "jp": "このような表記になります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:4",
    "ptr": 4,
-   "jp": "部隊を選択すると探索状況が上画",
+   "jp": "部隊を選択すると探索状況が上画\n面に表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:5",
-   "ptr": 5,
-   "jp": "面に表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:6",
    "ptr": 6,
-   "jp": "上画面は探索中の部隊アイコンに",
+   "jp": "上画面は探索中の部隊アイコンに\nタッチするか、Ｌ・Ｒボタンを押\nすことで順に切り替わります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:7",
-   "ptr": 7,
-   "jp": "タッチするか、Ｌ・Ｒボタンを押",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:8",
-   "ptr": 8,
-   "jp": "すことで順に切り替わります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:9",
    "ptr": 9,
-   "jp": "探索中も何かあれば『！』アイコン",
+   "jp": "探索中も何かあれば『！』アイコン\nが表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:10",
-   "ptr": 10,
-   "jp": "が表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:11",
    "ptr": 11,
-   "jp": "気になれば、チェックするのも良",
+   "jp": "気になれば、チェックするのも良\nいでしょう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:12",
-   "ptr": 12,
-   "jp": "いでしょう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:13",
    "ptr": 13,
-   "jp": "なお、行動指示は通常と同様に",
+   "jp": "なお、行動指示は通常と同様に\n行うことができます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:14",
-   "ptr": 14,
-   "jp": "行うことができます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    13,
+    14
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:15",
    "ptr": 15,
-   "jp": "待機を指示すればその場で回復し、",
+   "jp": "待機を指示すればその場で回復し、\n撤退を指示すればすぐ撤退します。\n危険そうなら指示してみましょう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:16",
-   "ptr": 16,
-   "jp": "撤退を指示すればすぐ撤退します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:17",
-   "ptr": 17,
-   "jp": "危険そうなら指示してみましょう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    15,
+    16,
+    17
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:18",
@@ -170,7 +114,7 @@
    "jp": "……もう一度確認しておく？",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
@@ -179,7 +123,7 @@
    "jp": "しておいた方がいいかも……",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
@@ -188,170 +132,114 @@
    "jp": "もう大丈夫",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:21",
    "ptr": 21,
-   "jp": "では試しに探索状況を確認してみ",
+   "jp": "では試しに探索状況を確認してみ\nてください。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:22",
-   "ptr": 22,
-   "jp": "てください。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    21,
+    22
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:23",
    "ptr": 23,
-   "jp": "探索に派遣した部隊は",
+   "jp": "探索に派遣した部隊は\nこのような表記になります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:24",
-   "ptr": 24,
-   "jp": "このような表記になります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    23,
+    24
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:25",
    "ptr": 25,
-   "jp": "部隊を選択すると探索状況が上画",
+   "jp": "部隊を選択すると探索状況が上画\n面に表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:26",
-   "ptr": 26,
-   "jp": "面に表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    25,
+    26
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:27",
    "ptr": 27,
-   "jp": "上画面は探索中の部隊アイコンに",
+   "jp": "上画面は探索中の部隊アイコンに\nタッチするか、Ｌ・Ｒボタンを押\nすことで順に切り替わります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:28",
-   "ptr": 28,
-   "jp": "タッチするか、Ｌ・Ｒボタンを押",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:29",
-   "ptr": 29,
-   "jp": "すことで順に切り替わります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    27,
+    28,
+    29
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:30",
    "ptr": 30,
-   "jp": "探索中も何かあれば『！』アイコン",
+   "jp": "探索中も何かあれば『！』アイコン\nが表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:31",
-   "ptr": 31,
-   "jp": "が表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    30,
+    31
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:32",
    "ptr": 32,
-   "jp": "気になれば、チェックするのも良",
+   "jp": "気になれば、チェックするのも良\nいでしょう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:33",
-   "ptr": 33,
-   "jp": "いでしょう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:34",
    "ptr": 34,
-   "jp": "なお、行動指示は通常と同様に",
+   "jp": "なお、行動指示は通常と同様に\n行うことができます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:35",
-   "ptr": 35,
-   "jp": "行うことができます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    34,
+    35
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:36",
    "ptr": 36,
-   "jp": "待機を指示すればその場で回復し、",
+   "jp": "待機を指示すればその場で回復し、\n撤退を指示すればすぐ撤退します。\n危険そうなら指示してみましょう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:37",
-   "ptr": 37,
-   "jp": "撤退を指示すればすぐ撤退します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/024~11/001:38",
-   "ptr": 38,
-   "jp": "危険そうなら指示してみましょう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    36,
+    37,
+    38
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:39",

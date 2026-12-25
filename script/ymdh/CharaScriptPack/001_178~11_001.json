@@ -8,26 +8,22 @@
    "jp": "トシゾー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/178~11/001:1",
    "ptr": 1,
-   "jp": "「こうなっては放水せざるを",
+   "jp": "「こうなっては放水せざるを\n得ないよな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/178~11/001:2",
-   "ptr": 2,
-   "jp": "得ないよな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トシゾー",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/178~11/001:3",

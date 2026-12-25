@@ -8,26 +8,22 @@
    "jp": "フランク",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/110~11/001:1",
    "ptr": 1,
-   "jp": "「所長って時々、怪我してもない",
+   "jp": "「所長って時々、怪我してもない\nのに薬飲むんだよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/110~11/001:2",
-   "ptr": 2,
-   "jp": "のに薬飲むんだよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フランク",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/110~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "フランク",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "なんか「味が好き」なんだって。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フランク"
   },
   {
    "id": "CharaScriptPack.fbe/001/110~11/001:5",
@@ -53,26 +50,22 @@
    "jp": "フランク",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/110~11/001:6",
    "ptr": 6,
-   "jp": "味次第で、色んなモノを飲ませて",
+   "jp": "味次第で、色んなモノを飲ませて\n遊べそうだよね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/110~11/001:7",
-   "ptr": 7,
-   "jp": "遊べそうだよね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フランク",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/110~11/001:8",

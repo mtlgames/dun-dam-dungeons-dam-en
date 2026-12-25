@@ -8,7 +8,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「おはよう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "CharaScriptPack.fbe/001/261~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "「おっはよう！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "CharaScriptPack.fbe/001/261~11/001:4",
@@ -44,7 +46,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -53,8 +55,9 @@
    "jp": "「おはよう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "CharaScriptPack.fbe/001/261~11/001:6",
@@ -62,7 +65,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -71,8 +74,9 @@
    "jp": "「やぁ、おかえり」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "CharaScriptPack.fbe/001/261~11/001:8",
@@ -80,7 +84,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -89,8 +93,9 @@
    "jp": "「おはよう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "CharaScriptPack.fbe/001/261~11/001:10",
@@ -98,7 +103,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -107,8 +112,9 @@
    "jp": "「おかえり」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "CharaScriptPack.fbe/001/261~11/001:12",

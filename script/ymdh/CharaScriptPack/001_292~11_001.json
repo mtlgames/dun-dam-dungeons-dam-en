@@ -8,35 +8,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/292~11/001:1",
    "ptr": 1,
-   "jp": "「コフーコフー（おはようッス、",
+   "jp": "「コフーコフー（おはようッス、\n新しい鉱脈が見つかったって早速\n行ってきたッス。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/292~11/001:2",
-   "ptr": 2,
-   "jp": "新しい鉱脈が見つかったって早速",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/292~11/001:3",
-   "ptr": 3,
-   "jp": "行ってきたッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/292~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/292~11/001:5",
    "ptr": 5,
-   "jp": "第２１坑道は割とイイメの鉄鉱脈",
+   "jp": "第２１坑道は割とイイメの鉄鉱脈\nだったッス。\n鋼鉄とか銅とかも取れるッス。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/292~11/001:6",
-   "ptr": 6,
-   "jp": "だったッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/292~11/001:7",
-   "ptr": 7,
-   "jp": "鋼鉄とか銅とかも取れるッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/292~11/001:8",
@@ -80,26 +56,22 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/292~11/001:9",
    "ptr": 9,
-   "jp": "はぁ一攫千金は遠いッス。",
+   "jp": "はぁ一攫千金は遠いッス。\n早く金を掘り当てたいッス）」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/292~11/001:10",
-   "ptr": 10,
-   "jp": "早く金を掘り当てたいッス）」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/292~11/001:11",

@@ -8,26 +8,22 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/300~11/001:1",
    "ptr": 1,
-   "jp": "「のー、自分。",
+   "jp": "「のー、自分。\n体とかムッキムキにしたない？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/300~11/001:2",
-   "ptr": 2,
-   "jp": "体とかムッキムキにしたない？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/300~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/300~11/001:4",
    "ptr": 4,
-   "jp": "ウォリアーの協会が募集の時期や",
+   "jp": "ウォリアーの協会が募集の時期や\nねん。あっこに入れば１年で相当\n仕込まれっで？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/300~11/001:5",
-   "ptr": 5,
-   "jp": "ねん。あっこに入れば１年で相当",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/300~11/001:6",
-   "ptr": 6,
-   "jp": "仕込まれっで？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/300~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/300~11/001:8",
    "ptr": 8,
-   "jp": "金払いもええし、仕事も多いで？",
+   "jp": "金払いもええし、仕事も多いで？\nまぁ、邪魔くさい筋肉バカも\n多いんやけどな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/300~11/001:9",
-   "ptr": 9,
-   "jp": "まぁ、邪魔くさい筋肉バカも",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/300~11/001:10",
-   "ptr": 10,
-   "jp": "多いんやけどな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/300~11/001:11",

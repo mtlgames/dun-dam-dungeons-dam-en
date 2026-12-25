@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「先生、こんにちは」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "「おお、{var:04}君」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:4",
@@ -44,7 +46,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -53,8 +55,9 @@
    "jp": "「相変わらず忙しそうですね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:6",
@@ -62,35 +65,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:7",
    "ptr": 7,
-   "jp": "「うむ……。",
+   "jp": "「うむ……。\n本当は養生所なんてものは\n暇な方がいいんじゃが……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:8",
-   "ptr": 8,
-   "jp": "本当は養生所なんてものは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:9",
-   "ptr": 9,
-   "jp": "暇な方がいいんじゃが……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:10",
@@ -98,26 +89,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:11",
    "ptr": 11,
-   "jp": "「すいません……僕がもう少し",
+   "jp": "「すいません……僕がもう少し\nきちんと指揮できれば……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:12",
-   "ptr": 12,
-   "jp": "きちんと指揮できれば……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:13",
@@ -125,35 +112,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:14",
    "ptr": 14,
-   "jp": "「いや、{var:04}君のせいでは",
+   "jp": "「いや、{var:04}君のせいでは\nない。元々暇な時などほとんどな\nかったからの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:15",
-   "ptr": 15,
-   "jp": "ない。元々暇な時などほとんどな",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:16",
-   "ptr": 16,
-   "jp": "かったからの」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    14,
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:17",
@@ -161,26 +136,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:18",
    "ptr": 18,
-   "jp": "「……でも、忙しさが増したのは",
+   "jp": "「……でも、忙しさが増したのは\n事実ですよね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:19",
-   "ptr": 19,
-   "jp": "事実ですよね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:20",
@@ -188,35 +159,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:21",
    "ptr": 21,
-   "jp": "「うむ……まあそれもそうじゃが。",
+   "jp": "「うむ……まあそれもそうじゃが。\n街を守る以上、怪我人がでるのは\n仕方ないことじゃろう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:22",
-   "ptr": 22,
-   "jp": "街を守る以上、怪我人がでるのは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:23",
-   "ptr": 23,
-   "jp": "仕方ないことじゃろう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    21,
+    22,
+    23
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:24",
@@ -224,35 +183,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:25",
    "ptr": 25,
-   "jp": "「……ええ。",
+   "jp": "「……ええ。\nところで先生、何かやることは\nありますか？",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:26",
-   "ptr": 26,
-   "jp": "ところで先生、何かやることは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:27",
-   "ptr": 27,
-   "jp": "ありますか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    25,
+    26,
+    27
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:28",
@@ -260,26 +207,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:29",
    "ptr": 29,
-   "jp": "忙しそうですし、僕に出来ること",
+   "jp": "忙しそうですし、僕に出来ること\nなら手伝いますよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:30",
-   "ptr": 30,
-   "jp": "なら手伝いますよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:31",
@@ -287,26 +230,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:32",
    "ptr": 32,
-   "jp": "「それは助かるのう。",
+   "jp": "「それは助かるのう。\nではお願いするとしよう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:33",
-   "ptr": 33,
-   "jp": "ではお願いするとしよう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:34",
@@ -314,7 +253,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -323,26 +262,23 @@
    "jp": "「はい！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:36",
    "ptr": 36,
-   "jp": "{var:04}はダイドの養生所の",
+   "jp": "{var:04}はダイドの養生所の\n手伝いをして過ごした……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/170~11/001:37",
-   "ptr": 37,
-   "jp": "手伝いをして過ごした……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/170~11/001:38",

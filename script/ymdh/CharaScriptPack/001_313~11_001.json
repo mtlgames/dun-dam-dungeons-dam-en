@@ -8,35 +8,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/313~11/001:1",
    "ptr": 1,
-   "jp": "「のー、自分。",
+   "jp": "「のー、自分。\n自分の身を削るような献身的な子\n知らへん？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/313~11/001:2",
-   "ptr": 2,
-   "jp": "自分の身を削るような献身的な子",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/313~11/001:3",
-   "ptr": 3,
-   "jp": "知らへん？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/313~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/313~11/001:5",
    "ptr": 5,
-   "jp": "ヒーラーの学校が新たな取り組み",
+   "jp": "ヒーラーの学校が新たな取り組み\nを始めたんよ。その名もガード\nナイト！　女の子やってナイト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/313~11/001:6",
-   "ptr": 6,
-   "jp": "を始めたんよ。その名もガード",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/313~11/001:7",
-   "ptr": 7,
-   "jp": "ナイト！　女の子やってナイト",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/313~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/313~11/001:9",
    "ptr": 9,
-   "jp": "になりたいもんって事なんやろか？",
+   "jp": "になりたいもんって事なんやろか？\nやけど、結構このガードナイト\nちゃんはバカにでけんみたいやで」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/313~11/001:10",
-   "ptr": 10,
-   "jp": "やけど、結構このガードナイト",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/313~11/001:11",
-   "ptr": 11,
-   "jp": "ちゃんはバカにでけんみたいやで」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/313~11/001:12",

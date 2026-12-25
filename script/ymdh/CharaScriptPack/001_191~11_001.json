@@ -8,7 +8,7 @@
    "jp": "オマツ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「なんで樽が喋るかなぁ？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オマツ"
   },
   {
    "id": "CharaScriptPack.fbe/001/191~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "オマツ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/191~11/001:3",
    "ptr": 3,
-   "jp": "樽が声を出すのって不思議だ",
+   "jp": "樽が声を出すのって不思議だ\nなぁ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/191~11/001:4",
-   "ptr": 4,
-   "jp": "なぁ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オマツ",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/191~11/001:5",

@@ -8,7 +8,7 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「だ、誰も居ないのよ～？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "カーマット"
   },
   {
    "id": "CharaScriptPack.fbe/001/010~11/001:2",

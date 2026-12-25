@@ -8,35 +8,23 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/216~11/001:1",
    "ptr": 1,
-   "jp": "「学者が戦いに必要だって事が、",
+   "jp": "「学者が戦いに必要だって事が、\nココに来て始めてわかるってヤツ\nは多いぜ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/216~11/001:2",
-   "ptr": 2,
-   "jp": "ココに来て始めてわかるってヤツ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/216~11/001:3",
-   "ptr": 3,
-   "jp": "は多いぜ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/216~11/001:4",

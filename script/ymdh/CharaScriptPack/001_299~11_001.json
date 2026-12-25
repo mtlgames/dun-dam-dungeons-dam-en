@@ -8,26 +8,22 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/299~11/001:1",
    "ptr": 1,
-   "jp": "「のー、自分。",
+   "jp": "「のー、自分。\n魔法とか興味あらへん？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/299~11/001:2",
-   "ptr": 2,
-   "jp": "魔法とか興味あらへん？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/299~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/299~11/001:4",
    "ptr": 4,
-   "jp": "ウィザードとかやってみん？",
+   "jp": "ウィザードとかやってみん？\n属性魔法で敵を撃つ魔法の使い手\nなんよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/299~11/001:5",
-   "ptr": 5,
-   "jp": "属性魔法で敵を撃つ魔法の使い手",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/299~11/001:6",
-   "ptr": 6,
-   "jp": "なんよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/299~11/001:7",
@@ -71,26 +55,22 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/299~11/001:8",
    "ptr": 8,
-   "jp": "今ならええ師匠紹介したるさかい。",
+   "jp": "今ならええ師匠紹介したるさかい。\nどや？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/299~11/001:9",
-   "ptr": 9,
-   "jp": "どや？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/299~11/001:10",
@@ -98,35 +78,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/299~11/001:11",
    "ptr": 11,
-   "jp": "ウィザード社会は閉鎖的やもんで、",
+   "jp": "ウィザード社会は閉鎖的やもんで、\n人数が減りすぎたんやとよ。今は\n外部の血が欲しいらしいわ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/299~11/001:12",
-   "ptr": 12,
-   "jp": "人数が減りすぎたんやとよ。今は",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/299~11/001:13",
-   "ptr": 13,
-   "jp": "外部の血が欲しいらしいわ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    11,
+    12,
+    13
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/299~11/001:14",

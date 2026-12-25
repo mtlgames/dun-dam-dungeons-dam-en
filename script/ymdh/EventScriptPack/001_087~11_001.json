@@ -8,7 +8,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「{var:04}」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "「どうしたの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:4",
@@ -44,7 +46,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -53,8 +55,9 @@
    "jp": "「これ、部隊の人から」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:6",
@@ -62,7 +65,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -71,26 +74,23 @@
    "jp": "「どれどれ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:8",
    "ptr": 8,
-   "jp": "{var:04}は受け取った報告書を",
+   "jp": "{var:04}は受け取った報告書を\n開く……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:9",
-   "ptr": 9,
-   "jp": "開く……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:10",
@@ -98,98 +98,67 @@
    "jp": "『新迷宮について』",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:11",
    "ptr": 11,
-   "jp": "地底側の情報提供により、",
+   "jp": "地底側の情報提供により、\n強硬派の本拠地を発見しました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:12",
-   "ptr": 12,
-   "jp": "強硬派の本拠地を発見しました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:13",
    "ptr": 13,
-   "jp": "情報によると『光明宮』と",
+   "jp": "情報によると『光明宮』と\n言うそうです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:14",
-   "ptr": 14,
-   "jp": "言うそうです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    13,
+    14
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:15",
    "ptr": 15,
-   "jp": "強硬派の本拠地だけあって、",
+   "jp": "強硬派の本拠地だけあって、\n強力な地底部隊が通路を固めてお\nり、トラップも豊富に用意されて",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:16",
-   "ptr": 16,
-   "jp": "強力な地底部隊が通路を固めてお",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:17",
-   "ptr": 17,
-   "jp": "り、トラップも豊富に用意されて",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    15,
+    16,
+    17
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:18",
    "ptr": 18,
-   "jp": "いるようです。",
+   "jp": "いるようです。\nまた、侵攻に当たり、提供された\n情報から内部地図を作成しました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:19",
-   "ptr": 19,
-   "jp": "また、侵攻に当たり、提供された",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:20",
-   "ptr": 20,
-   "jp": "情報から内部地図を作成しました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    18,
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:21",
@@ -197,7 +166,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -206,62 +175,38 @@
    "jp": "「……ふむふむ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:23",
    "ptr": 23,
-   "jp": "{var:04}は届けられた報告書と",
+   "jp": "{var:04}は届けられた報告書と\n地図を真剣な顔で何度も見返すの\nだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:24",
-   "ptr": 24,
-   "jp": "地図を真剣な顔で何度も見返すの",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:25",
-   "ptr": 25,
-   "jp": "だった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    23,
+    24,
+    25
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:26",
    "ptr": 26,
-   "jp": "『光明宮』の",
+   "jp": "『光明宮』の\n侵攻任務が開放された。\n編成からの選択が可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:27",
-   "ptr": 27,
-   "jp": "侵攻任務が開放された。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/087~11/001:28",
-   "ptr": 28,
-   "jp": "編成からの選択が可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    26,
+    27,
+    28
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/087~11/001:29",

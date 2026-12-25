@@ -8,53 +8,36 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:1",
    "ptr": 1,
-   "jp": "「よく来たな！",
+   "jp": "「よく来たな！\n設備はもう完璧に直ったぜ！\n寄付の礼に修理は値引いてやるよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/037~11/001:2",
-   "ptr": 2,
-   "jp": "設備はもう完璧に直ったぜ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/037~11/001:3",
-   "ptr": 3,
-   "jp": "寄付の礼に修理は値引いてやるよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:4",
    "ptr": 4,
-   "jp": "修理価格が減少した。",
+   "jp": "修理価格が減少した。\n鍛冶屋の耐久度が上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/037~11/001:5",
-   "ptr": 5,
-   "jp": "鍛冶屋の耐久度が上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:6",
@@ -62,35 +45,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:7",
    "ptr": 7,
-   "jp": "「ついでに、こいつも持ってけよ。",
+   "jp": "「ついでに、こいつも持ってけよ。\n客が代金代わりに置いてった鉱石\nなんだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/037~11/001:8",
-   "ptr": 8,
-   "jp": "客が代金代わりに置いてった鉱石",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/037~11/001:9",
-   "ptr": 9,
-   "jp": "なんだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:10",
@@ -98,26 +69,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:11",
    "ptr": 11,
-   "jp": "こいつで武器でも注文したらどう",
+   "jp": "こいつで武器でも注文したらどう\nだい？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/037~11/001:12",
-   "ptr": 12,
-   "jp": "だい？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:13",
@@ -125,7 +92,7 @@
    "jp": "白銅鉱石を３個手に入れた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
@@ -134,7 +101,7 @@
    "jp": "しかし倉庫は一杯だ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
@@ -143,35 +110,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:16",
    "ptr": 16,
-   "jp": "「随分持ってるんだな。他にも",
+   "jp": "「随分持ってるんだな。他にも\n欲しそうな奴がいたんだ。\n今日中は取っとくから、",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/037~11/001:17",
-   "ptr": 17,
-   "jp": "欲しそうな奴がいたんだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/037~11/001:18",
-   "ptr": 18,
-   "jp": "今日中は取っとくから、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    16,
+    17,
+    18
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:19",
@@ -179,7 +134,7 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
@@ -188,8 +143,9 @@
    "jp": "倉庫を空けてまた来いよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "アリサ"
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:21",

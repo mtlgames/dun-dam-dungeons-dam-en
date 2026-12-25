@@ -8,7 +8,7 @@
    "jp": "ヘルメシール",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「行方不明者も除籍出来るよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヘルメシール"
   },
   {
    "id": "CharaScriptPack.fbe/001/148~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "ヘルメシール",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/148~11/001:3",
    "ptr": 3,
-   "jp": "どういう事か良く考えてやらない",
+   "jp": "どういう事か良く考えてやらない\nと、大変な事になるけどね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/148~11/001:4",
-   "ptr": 4,
-   "jp": "と、大変な事になるけどね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヘルメシール",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/148~11/001:5",

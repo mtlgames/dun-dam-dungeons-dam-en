@@ -8,26 +8,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/357~11/001:1",
    "ptr": 1,
-   "jp": "「市長が樽から出てこない？",
+   "jp": "「市長が樽から出てこない？\nそうかい、そいつは面倒だねぇ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/357~11/001:2",
-   "ptr": 2,
-   "jp": "そうかい、そいつは面倒だねぇ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/357~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/357~11/001:4",
    "ptr": 4,
-   "jp": "面倒だから",
+   "jp": "面倒だから\nそれは放っておけば？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/357~11/001:5",
-   "ptr": 5,
-   "jp": "それは放っておけば？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/357~11/001:6",

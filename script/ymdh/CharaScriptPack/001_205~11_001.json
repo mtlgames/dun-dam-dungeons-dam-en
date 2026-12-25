@@ -8,26 +8,22 @@
    "jp": "マコト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/205~11/001:1",
    "ptr": 1,
-   "jp": "「戦いの経験で最も重要なのは、",
+   "jp": "「戦いの経験で最も重要なのは、\n敵の知識。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/205~11/001:2",
-   "ptr": 2,
-   "jp": "敵の知識。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マコト",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/205~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "マコト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/205~11/001:4",
    "ptr": 4,
-   "jp": "だから冒険者達はその経験を分け",
+   "jp": "だから冒険者達はその経験を分け\n合えるんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/205~11/001:5",
-   "ptr": 5,
-   "jp": "合えるんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マコト",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/205~11/001:6",

@@ -8,35 +8,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:1",
    "ptr": 1,
-   "jp": "「設備も大分直ったようじゃ、助",
+   "jp": "「設備も大分直ったようじゃ、助\nかるぞい。おかげで良い薬草が買\nえてのう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:2",
-   "ptr": 2,
-   "jp": "かるぞい。おかげで良い薬草が買",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:3",
-   "ptr": 3,
-   "jp": "えてのう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:5",
    "ptr": 5,
-   "jp": "品揃えも増やしてみたのじゃ。",
+   "jp": "品揃えも増やしてみたのじゃ。\n今後ともよろしく頼むぞい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:6",
-   "ptr": 6,
-   "jp": "今後ともよろしく頼むぞい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:7",
@@ -71,53 +55,36 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:8",
    "ptr": 8,
-   "jp": "ほれ、今日の分の救急箱じゃ。",
+   "jp": "ほれ、今日の分の救急箱じゃ。\n新しい薬を追加しといたからの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:9",
-   "ptr": 9,
-   "jp": "新しい薬を追加しといたからの」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:10",
    "ptr": 10,
-   "jp": "救急箱が改良された。",
+   "jp": "救急箱が改良された。\n購入できる薬品が増えた。\n養生所の耐久度が上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:11",
-   "ptr": 11,
-   "jp": "購入できる薬品が増えた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:12",
-   "ptr": 12,
-   "jp": "養生所の耐久度が上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    10,
+    11,
+    12
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:13",
@@ -125,53 +92,36 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:14",
    "ptr": 14,
-   "jp": "「そうじゃ、新薬の試作品がある",
+   "jp": "「そうじゃ、新薬の試作品がある\nのじゃが、使ってみんかね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:15",
-   "ptr": 15,
-   "jp": "のじゃが、使ってみんかね？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:16",
    "ptr": 16,
-   "jp": "ライフポーションＬを５個、",
+   "jp": "ライフポーションＬを５個、\nマナポーションＬを５個、\nタスカールを１個手に入れた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:17",
-   "ptr": 17,
-   "jp": "マナポーションＬを５個、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:18",
-   "ptr": 18,
-   "jp": "タスカールを１個手に入れた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    16,
+    17,
+    18
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:19",
@@ -179,7 +129,7 @@
    "jp": "しかし倉庫は一杯だ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
@@ -188,35 +138,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:21",
    "ptr": 21,
-   "jp": "「なんじゃ持てんのか。仕方ない",
+   "jp": "「なんじゃ持てんのか。仕方ない\nのう。そこに置いておくからの、\n早めに取りに来るんじゃよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:22",
-   "ptr": 22,
-   "jp": "のう。そこに置いておくからの、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/042~11/001:23",
-   "ptr": 23,
-   "jp": "早めに取りに来るんじゃよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    21,
+    22,
+    23
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/042~11/001:24",

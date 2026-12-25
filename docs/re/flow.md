@@ -27,8 +27,23 @@ phase (r0 = number); the current one is at `0x020ae4f0`, the next one's paramete
 - The town tutorial number is at `[[0x020f1c6c]+0x14]+0x1c` (0-19), read at `0x020b4dc4`. 7 ends on the temple menu.
 - The staff roll is event script command 127 (`0x020ea118`); script 210 calls it. Its names are already romaji:
   take name spellings from it for the glossary.
-- AI33 instructions: u16 opcode, u16 argument count, u32 arguments; engine commands in a table at overlay6
-  `0x020f0848` (read from the code, only the staff roll is verified).
+- AI33 instructions: u16 opcode, u16 argument count, per argument u16 kind (1 = number) and u16 value; engine commands
+  in a table at overlay6 `0x020f0848`. `python -X utf8 tools/ai33.py LEAF` disassembles a script with its strings.
+- Message commands (verified on screen): 15 open window, 16 close, 19 line, 21 name plate, 60 choice, 91 wait for a key,
+  1 conditional jump, 3 jump. A box draws 3 lines; window kind 4 has no frame (narration).
+- Shop tutorials ask "seen this already?" with a choice once their flag is set.
+
+## Player data (verified by reading and poking RAM) at `0x020acb78`
+Hero's name at `+0` (12 bytes, flags after it); 64 members of `0x34` bytes at `+0x10` (name 16 bytes, u16 character id at
+`+0x10`, equipment after it); 12 parties of `0x10` at `+0xd10`; items owned (u16 each) at `+0xe7c`; encyclopedia bits
+`+0x185a`; percent known per monster `+0x18c5`; money u32 `+0x1938`. `warp.lua --var RICH=1` fills items, money and both books, so
+that no list is empty.
+
+## Daily report (overlay 5, verified on screen)
+Its pages are a queue chosen by the story step (u16 `0x020ae9a8`) against the 9 records at `0x020bddb8`: 0 funds and
+investment (from step 2), 1 (4), 2-4 (always), 5 loot (8), 6 level up (2), 7 (18), 8 last. RICH sets step 20, so all of them
+play. The night's record behind them is at the report object `+0x1c0`: party count u16 `+0x6fc`, parties of `0x94` bytes
+(members, bit 10 of a member = hurt; member count `+0x91`; loot `+0x10`, 4 bytes each: type in the low 4 bits, id above).
 
 ## Hooks need the interpreter (verified)
 DeSmuME's JIT misses exec hooks: every warp runs with `--debugger` (about 1.5x the run time). `regen.py` adds it to

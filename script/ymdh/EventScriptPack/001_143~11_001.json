@@ -5,20 +5,15 @@
   {
    "id": "EventScriptPack.fbe/001/143~11/001:0",
    "ptr": 0,
-   "jp": "{var:04}が",
+   "jp": "{var:04}が\n街中を歩いていると―― ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:1",
-   "ptr": 1,
-   "jp": "街中を歩いていると―― ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:2",
@@ -26,7 +21,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -35,26 +30,22 @@
    "jp": "「！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:4",
    "ptr": 4,
-   "jp": "不意に襟首を掴まれ、そのまま広",
+   "jp": "不意に襟首を掴まれ、そのまま広\n場の隅に連れてこられた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:5",
-   "ptr": 5,
-   "jp": "場の隅に連れてこられた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:6",
@@ -62,7 +53,7 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -71,8 +62,9 @@
    "jp": "「……おい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:8",
@@ -80,7 +72,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -89,26 +81,23 @@
    "jp": "「さ、サヤノ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:10",
    "ptr": 10,
-   "jp": "サヤノは{var:04}を厳しい顔で",
+   "jp": "サヤノは{var:04}を厳しい顔で\nにらみつけている。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:11",
-   "ptr": 11,
-   "jp": "にらみつけている。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:12",
@@ -116,7 +105,7 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -125,8 +114,9 @@
    "jp": "「銀の秘薬が見つかったらしいな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:14",
@@ -134,7 +124,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -143,8 +133,9 @@
    "jp": "「ええ、そうですけど……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:16",
@@ -152,7 +143,7 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -161,8 +152,9 @@
    "jp": "「渡せ。今すぐ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:18",
@@ -170,26 +162,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:19",
    "ptr": 19,
-   "jp": "「ええっ！？",
+   "jp": "「ええっ！？\nそんなこと言われても……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:20",
-   "ptr": 20,
-   "jp": "そんなこと言われても……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:21",
@@ -197,26 +185,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:22",
    "ptr": 22,
-   "jp": "「いいから渡せってんだよ！",
+   "jp": "「いいから渡せってんだよ！\n俺には時間がねえんだ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:23",
-   "ptr": 23,
-   "jp": "俺には時間がねえんだ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    22,
+    23
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:24",
@@ -224,7 +208,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -233,26 +217,22 @@
    "jp": "「ちょ、ちょっと待って下さい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:26",
    "ptr": 26,
-   "jp": "{var:04}はサヤノをなだめると、",
+   "jp": "{var:04}はサヤノをなだめると、\n息を一つついた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:27",
-   "ptr": 27,
-   "jp": "息を一つついた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    26,
+    27
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:28",
@@ -260,26 +240,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:29",
    "ptr": 29,
-   "jp": "「銀の秘薬は今確かに僕が",
+   "jp": "「銀の秘薬は今確かに僕が\n持っています。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:30",
-   "ptr": 30,
-   "jp": "持っています。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:31",
@@ -287,26 +263,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:32",
    "ptr": 32,
-   "jp": "でも、まだそれが必要な理由を",
+   "jp": "でも、まだそれが必要な理由を\nサヤノから聞いてない。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:33",
-   "ptr": 33,
-   "jp": "サヤノから聞いてない。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:34",
@@ -314,35 +286,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:35",
    "ptr": 35,
-   "jp": "売れば大きなお金になるとも",
+   "jp": "売れば大きなお金になるとも\n聞いてるし、財政難のこの街に\nとっても大事な物なんです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:36",
-   "ptr": 36,
-   "jp": "聞いてるし、財政難のこの街に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:37",
-   "ptr": 37,
-   "jp": "とっても大事な物なんです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    35,
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:38",
@@ -350,26 +310,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:39",
    "ptr": 39,
-   "jp": "……先に理由を聞かせて",
+   "jp": "……先に理由を聞かせて\nもらえますか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:40",
-   "ptr": 40,
-   "jp": "もらえますか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:41",
@@ -377,35 +333,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:42",
    "ptr": 42,
-   "jp": "「……わかった。",
+   "jp": "「……わかった。\n俺が銀の秘薬が欲しいのは、\n師匠の為だ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:43",
-   "ptr": 43,
-   "jp": "俺が銀の秘薬が欲しいのは、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:44",
-   "ptr": 44,
-   "jp": "師匠の為だ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    42,
+    43,
+    44
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:45",
@@ -413,7 +357,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -422,8 +366,9 @@
    "jp": "「師匠さんの……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:47",
@@ -431,35 +376,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:48",
    "ptr": 48,
-   "jp": "「ああ。",
+   "jp": "「ああ。\n……人狼族がなぜそう呼ばれる\nようになったか知っているか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:49",
-   "ptr": 49,
-   "jp": "……人狼族がなぜそう呼ばれる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:50",
-   "ptr": 50,
-   "jp": "ようになったか知っているか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    48,
+    49,
+    50
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:51",
@@ -467,7 +400,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -476,8 +409,9 @@
    "jp": "「狼に変身できるから……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:53",
@@ -485,35 +419,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:54",
    "ptr": 54,
-   "jp": "「違う。そう勘違いしている奴は",
+   "jp": "「違う。そう勘違いしている奴は\n多いが、人狼族は自分の意志で変\n身なんて出来ない。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:55",
-   "ptr": 55,
-   "jp": "多いが、人狼族は自分の意志で変",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:56",
-   "ptr": 56,
-   "jp": "身なんて出来ない。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    54,
+    55,
+    56
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:57",
@@ -521,26 +443,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:58",
    "ptr": 58,
-   "jp": "人狼の中には二つの意識がある。",
+   "jp": "人狼の中には二つの意識がある。\n人と狼の意識だ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:59",
-   "ptr": 59,
-   "jp": "人と狼の意識だ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    58,
+    59
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:60",
@@ -548,26 +466,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:61",
    "ptr": 61,
-   "jp": "人の意識が弱まると、狼としての",
+   "jp": "人の意識が弱まると、狼としての\n意識が目覚め、体が狼に変化する。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:62",
-   "ptr": 62,
-   "jp": "意識が目覚め、体が狼に変化する。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    61,
+    62
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:63",
@@ -575,26 +489,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:64",
    "ptr": 64,
-   "jp": "しかし、人の意識が弱まる時とい",
+   "jp": "しかし、人の意識が弱まる時とい\nうのは死期が近づいた時だ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:65",
-   "ptr": 65,
-   "jp": "うのは死期が近づいた時だ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    64,
+    65
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:66",
@@ -602,26 +512,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:67",
    "ptr": 67,
-   "jp": "つまり狼になったらもう終わりだ。",
+   "jp": "つまり狼になったらもう終わりだ。\nほとんど死んじまう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:68",
-   "ptr": 68,
-   "jp": "ほとんど死んじまう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    67,
+    68
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:69",
@@ -629,7 +535,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -638,8 +544,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:71",
@@ -647,35 +554,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:72",
    "ptr": 72,
-   "jp": "「師匠は狼になった。",
+   "jp": "「師匠は狼になった。\n人なら治療できるかも知れねえ。\nしかし狼じゃ病気の治療も難しい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:73",
-   "ptr": 73,
-   "jp": "人なら治療できるかも知れねえ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:74",
-   "ptr": 74,
-   "jp": "しかし狼じゃ病気の治療も難しい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    72,
+    73,
+    74
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:75",
@@ -683,26 +578,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:76",
    "ptr": 76,
-   "jp": "そして人に戻る方法はただ一つ。",
+   "jp": "そして人に戻る方法はただ一つ。\n銀の秘薬を使うことだけだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:77",
-   "ptr": 77,
-   "jp": "銀の秘薬を使うことだけだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    76,
+    77
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:78",
@@ -710,7 +601,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -719,8 +610,9 @@
    "jp": "「……そうだったんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:80",
@@ -728,26 +620,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:81",
    "ptr": 81,
-   "jp": "「俺は俺を拾ってくれた師匠に",
+   "jp": "「俺は俺を拾ってくれた師匠に\n恩を返したい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:82",
-   "ptr": 82,
-   "jp": "恩を返したい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    81,
+    82
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:83",
@@ -755,26 +643,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:84",
    "ptr": 84,
-   "jp": "そしてそれ以上に師匠に生きてい",
+   "jp": "そしてそれ以上に師匠に生きてい\nてもらいたい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:85",
-   "ptr": 85,
-   "jp": "てもらいたい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    84,
+    85
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:86",
@@ -782,26 +666,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:87",
    "ptr": 87,
-   "jp": "そのために銀の秘薬を探しに出た",
+   "jp": "そのために銀の秘薬を探しに出た\nんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:88",
-   "ptr": 88,
-   "jp": "んだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    87,
+    88
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:89",
@@ -809,7 +689,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -818,8 +698,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:91",
@@ -827,26 +708,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:92",
    "ptr": 92,
-   "jp": "「最後だ。",
+   "jp": "「最後だ。\n銀の秘薬、渡してくれるか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:93",
-   "ptr": 93,
-   "jp": "銀の秘薬、渡してくれるか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    92,
+    93
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:94",
@@ -854,7 +731,7 @@
    "jp": "Ａ.渡す",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -863,7 +740,7 @@
    "jp": "Ｂ.渡せない",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -872,7 +749,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -881,35 +758,23 @@
    "jp": "「ええ、わかりました」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:98",
    "ptr": 98,
-   "jp": "{var:04}は自分の懐を探ると、",
+   "jp": "{var:04}は自分の懐を探ると、\n純銀色の液体の入った小瓶を\n渡した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:99",
-   "ptr": 99,
-   "jp": "純銀色の液体の入った小瓶を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:100",
-   "ptr": 100,
-   "jp": "渡した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    98,
+    99,
+    100
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:101",
@@ -917,7 +782,7 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -926,8 +791,9 @@
    "jp": "「これが……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:103",
@@ -935,35 +801,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:104",
    "ptr": 104,
-   "jp": "「そうです。",
+   "jp": "「そうです。\n塗り薬らしいので、間違えないで\nください」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:105",
-   "ptr": 105,
-   "jp": "塗り薬らしいので、間違えないで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:106",
-   "ptr": 106,
-   "jp": "ください」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    104,
+    105,
+    106
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:107",
@@ -971,26 +825,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:108",
    "ptr": 108,
-   "jp": "「……本当にいいのか？",
+   "jp": "「……本当にいいのか？\nもう返さねえぞ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:109",
-   "ptr": 109,
-   "jp": "もう返さねえぞ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    108,
+    109
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:110",
@@ -998,26 +848,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:111",
    "ptr": 111,
-   "jp": "「もちろん。",
+   "jp": "「もちろん。\n師匠さんを助けてあげてください」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:112",
-   "ptr": 112,
-   "jp": "師匠さんを助けてあげてください」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    111,
+    112
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:113",
@@ -1025,7 +871,7 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1034,8 +880,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:115",
@@ -1043,7 +890,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1052,8 +899,9 @@
    "jp": "「サヤノ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:117",
@@ -1061,26 +909,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:118",
    "ptr": 118,
-   "jp": "「{var:04}、俺は人狼族だ。",
+   "jp": "「{var:04}、俺は人狼族だ。\n人狼族は恩を忘れねえ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:119",
-   "ptr": 119,
-   "jp": "人狼族は恩を忘れねえ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    118,
+    119
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:120",
@@ -1088,35 +932,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:121",
    "ptr": 121,
-   "jp": "この薬はありがたくもらう。",
+   "jp": "この薬はありがたくもらう。\nだからその代わりにこのまま\nこの街で働かせてくれ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:122",
-   "ptr": 122,
-   "jp": "だからその代わりにこのまま",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:123",
-   "ptr": 123,
-   "jp": "この街で働かせてくれ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    121,
+    122,
+    123
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:124",
@@ -1124,26 +956,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:125",
    "ptr": 125,
-   "jp": "「えっ……そんな！？",
+   "jp": "「えっ……そんな！？\nだって師匠さんの病気は！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:126",
-   "ptr": 126,
-   "jp": "だって師匠さんの病気は！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    125,
+    126
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:127",
@@ -1151,35 +979,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:128",
    "ptr": 128,
-   "jp": "「それは仲間に任せる。",
+   "jp": "「それは仲間に任せる。\n師匠は周りの奴から慕われてる\nからな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:129",
-   "ptr": 129,
-   "jp": "師匠は周りの奴から慕われてる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:130",
-   "ptr": 130,
-   "jp": "からな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    128,
+    129,
+    130
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:131",
@@ -1187,26 +1003,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:132",
    "ptr": 132,
-   "jp": "この薬さえ送れば、後は仲間が",
+   "jp": "この薬さえ送れば、後は仲間が\n何とかしてくれるはずだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:133",
-   "ptr": 133,
-   "jp": "何とかしてくれるはずだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    132,
+    133
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:134",
@@ -1214,35 +1026,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:135",
    "ptr": 135,
-   "jp": "それに受けた恩をほったらかして",
+   "jp": "それに受けた恩をほったらかして\n戻ったりしたら、師匠に怒られち\nまう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:136",
-   "ptr": 136,
-   "jp": "戻ったりしたら、師匠に怒られち",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:137",
-   "ptr": 137,
-   "jp": "まう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    135,
+    136,
+    137
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:138",
@@ -1250,7 +1050,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1259,8 +1059,9 @@
    "jp": "「……ありがとう、サヤノ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:140",
@@ -1268,35 +1069,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:141",
    "ptr": 141,
-   "jp": "「礼を言うのは俺の方だ。",
+   "jp": "「礼を言うのは俺の方だ。\nおめえのおかげで師匠は助かる。\nありがとうな、{var:04}」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:142",
-   "ptr": 142,
-   "jp": "おめえのおかげで師匠は助かる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:143",
-   "ptr": 143,
-   "jp": "ありがとうな、{var:04}」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    141,
+    142,
+    143
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:144",
@@ -1304,35 +1093,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:145",
    "ptr": 145,
-   "jp": "「すいません、サヤノに大事な人",
+   "jp": "「すいません、サヤノに大事な人\nがいるように、僕にも大事なもの\nがあるんです……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:146",
-   "ptr": 146,
-   "jp": "がいるように、僕にも大事なもの",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:147",
-   "ptr": 147,
-   "jp": "があるんです……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    145,
+    146,
+    147
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:148",
@@ -1340,7 +1117,7 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1349,8 +1126,9 @@
    "jp": "「……わかった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:150",
@@ -1358,35 +1136,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:151",
    "ptr": 151,
-   "jp": "力づくでも、とも思ったが、",
+   "jp": "力づくでも、とも思ったが、\nそんな恥知らずな真似をしたら\n師匠に怒られるしな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:152",
-   "ptr": 152,
-   "jp": "そんな恥知らずな真似をしたら",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:153",
-   "ptr": 153,
-   "jp": "師匠に怒られるしな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    151,
+    152,
+    153
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:154",
@@ -1394,7 +1160,7 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1403,8 +1169,9 @@
    "jp": "今まで世話になったな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:156",
@@ -1412,7 +1179,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1421,8 +1188,9 @@
    "jp": "「サヤノ……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:158",
@@ -1430,7 +1198,7 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1439,8 +1207,9 @@
    "jp": "「俺はこの街を出る」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:160",
@@ -1448,7 +1217,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1457,8 +1226,9 @@
    "jp": "「え！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:162",
@@ -1466,35 +1236,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:163",
    "ptr": 163,
-   "jp": "「師匠には時間が無い。",
+   "jp": "「師匠には時間が無い。\nここでの可能性が潰えたなら、\n次を探すしかねえ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:164",
-   "ptr": 164,
-   "jp": "ここでの可能性が潰えたなら、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:165",
-   "ptr": 165,
-   "jp": "次を探すしかねえ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    163,
+    164,
+    165
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:166",
@@ -1502,7 +1260,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1511,8 +1269,9 @@
    "jp": "「すいません……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:168",
@@ -1520,26 +1279,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:169",
    "ptr": 169,
-   "jp": "「謝るな。",
+   "jp": "「謝るな。\n謝るくらいなら銀の秘薬渡せ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:170",
-   "ptr": 170,
-   "jp": "謝るくらいなら銀の秘薬渡せ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    169,
+    170
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:171",
@@ -1547,26 +1302,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:172",
    "ptr": 172,
-   "jp": "おめえはおめえの大事なものの為",
+   "jp": "おめえはおめえの大事なものの為\nにそれを使うんだろうが」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:173",
-   "ptr": 173,
-   "jp": "にそれを使うんだろうが」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    172,
+    173
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:174",
@@ -1574,7 +1325,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1583,8 +1334,9 @@
    "jp": "「……ええ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:176",
@@ -1592,7 +1344,7 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1601,8 +1353,9 @@
    "jp": "「なら堂々としてろ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:178",
@@ -1610,7 +1363,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1619,8 +1372,9 @@
    "jp": "「ありがとう……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:180",
@@ -1628,44 +1382,35 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:181",
    "ptr": 181,
-   "jp": "「結構楽しかったぜ。",
+   "jp": "「結構楽しかったぜ。\nじゃあな！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:182",
-   "ptr": 182,
-   "jp": "じゃあな！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    181,
+    182
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:183",
    "ptr": 183,
-   "jp": "サヤノはそう言うと、街の出口へ",
+   "jp": "サヤノはそう言うと、街の出口へ\nと向かって歩き始めたのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:184",
-   "ptr": 184,
-   "jp": "と向かって歩き始めたのだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    183,
+    184
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:185",
@@ -1673,26 +1418,21 @@
    "jp": "サヤノが離脱した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:186",
    "ptr": 186,
-   "jp": "ガードナイト、ブースターが",
+   "jp": "ガードナイト、ブースターが\n使用出来なくなった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:187",
-   "ptr": 187,
-   "jp": "使用出来なくなった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    186,
+    187
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:188",
@@ -1700,7 +1440,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1709,8 +1449,9 @@
    "jp": "「……無理です」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:190",
@@ -1718,26 +1459,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:191",
    "ptr": 191,
-   "jp": "「ふざけんなっ！",
+   "jp": "「ふざけんなっ！\nさっさと出せ！！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:192",
-   "ptr": 192,
-   "jp": "さっさと出せ！！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    191,
+    192
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:193",
@@ -1745,7 +1482,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1754,8 +1491,9 @@
    "jp": "「もう、それは他の人に……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:195",
@@ -1763,35 +1501,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:196",
    "ptr": 196,
-   "jp": "「……てめぇ。",
+   "jp": "「……てめぇ。\n俺より他の奴を優先しやがった\nのか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:197",
-   "ptr": 197,
-   "jp": "俺より他の奴を優先しやがった",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:198",
-   "ptr": 198,
-   "jp": "のか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    196,
+    197,
+    198
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:199",
@@ -1799,26 +1525,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:200",
    "ptr": 200,
-   "jp": "「すいません……。",
+   "jp": "「すいません……。\nでも、その人にも事情が――」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:201",
-   "ptr": 201,
-   "jp": "でも、その人にも事情が――」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    200,
+    201
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:202",
@@ -1826,26 +1548,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:203",
    "ptr": 203,
-   "jp": "「黙りやがれ！！",
+   "jp": "「黙りやがれ！！\n事情なんざ知ったことじゃねぇ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:204",
-   "ptr": 204,
-   "jp": "事情なんざ知ったことじゃねぇ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    203,
+    204
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:205",
@@ -1853,26 +1571,22 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:206",
    "ptr": 206,
-   "jp": "……これまでだ。",
+   "jp": "……これまでだ。\n俺はこの街を出る」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:207",
-   "ptr": 207,
-   "jp": "俺はこの街を出る」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    206,
+    207
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:208",
@@ -1880,7 +1594,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1889,8 +1603,9 @@
    "jp": "「え……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:210",
@@ -1898,35 +1613,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:211",
    "ptr": 211,
-   "jp": "「秘薬を人にやったってのは",
+   "jp": "「秘薬を人にやったってのは\n許せねぇけど、これまで世話に\nなった恩もある。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:212",
-   "ptr": 212,
-   "jp": "許せねぇけど、これまで世話に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:213",
-   "ptr": 213,
-   "jp": "なった恩もある。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    211,
+    212,
+    213
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:214",
@@ -1934,35 +1637,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:215",
    "ptr": 215,
-   "jp": "……お前や渡された奴を殴って",
+   "jp": "……お前や渡された奴を殴って\nでも奪い取りたいところだが、\nそれだけはしないでやるよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:216",
-   "ptr": 216,
-   "jp": "でも奪い取りたいところだが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:217",
-   "ptr": 217,
-   "jp": "それだけはしないでやるよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    215,
+    216,
+    217
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:218",
@@ -1970,7 +1661,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1979,8 +1670,9 @@
    "jp": "「サヤノ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:220",
@@ -1988,35 +1680,23 @@
    "jp": "サヤノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:221",
    "ptr": 221,
-   "jp": "「気安く呼ぶな。",
+   "jp": "「気安く呼ぶな。\nもうお前たちとは関係ない。\n……じゃあな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:222",
-   "ptr": 222,
-   "jp": "もうお前たちとは関係ない。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:223",
-   "ptr": 223,
-   "jp": "……じゃあな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "サヤノ",
+   "lines": [
+    221,
+    222,
+    223
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:224",
@@ -2024,26 +1704,21 @@
    "jp": "サヤノが離脱した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:225",
    "ptr": 225,
-   "jp": "ガードナイト、ブースターの",
+   "jp": "ガードナイト、ブースターの\n転職、雇用出来なくなった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/143~11/001:226",
-   "ptr": 226,
-   "jp": "転職、雇用出来なくなった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    225,
+    226
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/143~11/001:227",

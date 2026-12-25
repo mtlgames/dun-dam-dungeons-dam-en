@@ -8,26 +8,22 @@
    "jp": "ティセ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/096~11/001:1",
    "ptr": 1,
-   "jp": "「マイナスイオンがいっぱい吸え",
+   "jp": "「マイナスイオンがいっぱい吸え\nる街だけど…。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/096~11/001:2",
-   "ptr": 2,
-   "jp": "る街だけど…。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ティセ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/096~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ティセ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/096~11/001:4",
    "ptr": 4,
-   "jp": "人が増えた分、ため息もいっぱい",
+   "jp": "人が増えた分、ため息もいっぱい\n吸う事になるのよねー…」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/096~11/001:5",
-   "ptr": 5,
-   "jp": "吸う事になるのよねー…」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ティセ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/096~11/001:6",

@@ -8,35 +8,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/364~11/001:1",
    "ptr": 1,
-   "jp": "「囮か。",
+   "jp": "「囮か。\n……。\n感心しないな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/364~11/001:2",
-   "ptr": 2,
-   "jp": "……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/364~11/001:3",
-   "ptr": 3,
-   "jp": "感心しないな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/364~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/364~11/001:5",
    "ptr": 5,
-   "jp": "僕だって、",
+   "jp": "僕だって、\n腹を立てる事くらいあるよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/364~11/001:6",
-   "ptr": 6,
-   "jp": "腹を立てる事くらいあるよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/364~11/001:7",
@@ -71,26 +55,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/364~11/001:8",
    "ptr": 8,
-   "jp": "だから君は、今の君の感情を",
+   "jp": "だから君は、今の君の感情を\n恥じる必要は無いんじゃないかな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/364~11/001:9",
-   "ptr": 9,
-   "jp": "恥じる必要は無いんじゃないかな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/364~11/001:10",

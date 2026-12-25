@@ -5,74 +5,54 @@
   {
    "id": "EventScriptPack.fbe/001/144~11/001:0",
    "ptr": 0,
-   "jp": "防衛部隊の怪我人は増える一方",
+   "jp": "防衛部隊の怪我人は増える一方\nだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/144~11/001:1",
-   "ptr": 1,
-   "jp": "だった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/144~11/001:2",
    "ptr": 2,
-   "jp": "魔物の襲撃が激化し、防衛部隊は",
+   "jp": "魔物の襲撃が激化し、防衛部隊は\n連日厳しい戦いを強いられた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/144~11/001:3",
-   "ptr": 3,
-   "jp": "連日厳しい戦いを強いられた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    2,
+    3
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/144~11/001:4",
    "ptr": 4,
-   "jp": "街は怪我人で溢れ、戦える人の数",
+   "jp": "街は怪我人で溢れ、戦える人の数\nはどんどん減っている。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/144~11/001:5",
-   "ptr": 5,
-   "jp": "はどんどん減っている。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/144~11/001:6",
    "ptr": 6,
-   "jp": "ソワサントの街は、大きな危機を",
+   "jp": "ソワサントの街は、大きな危機を\n迎えていた……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/144~11/001:7",
-   "ptr": 7,
-   "jp": "迎えていた……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/144~11/001:8",

@@ -8,35 +8,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/327~11/001:1",
    "ptr": 1,
-   "jp": "「……あぁこの波刃が痛々しくて",
+   "jp": "「……あぁこの波刃が痛々しくて\nす・て・き……。滑らかなものに\n刃を通しやすいのよ……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/327~11/001:2",
-   "ptr": 2,
-   "jp": "す・て・き……。滑らかなものに",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/327~11/001:3",
-   "ptr": 3,
-   "jp": "刃を通しやすいのよ……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/327~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/327~11/001:5",
    "ptr": 5,
-   "jp": "……あ、お兄さん。知ってる？",
+   "jp": "……あ、お兄さん。知ってる？\nアリサさんの合成は同じ装備同士\nだと強化できるんだよ……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/327~11/001:6",
-   "ptr": 6,
-   "jp": "アリサさんの合成は同じ装備同士",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/327~11/001:7",
-   "ptr": 7,
-   "jp": "だと強化できるんだよ……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/327~11/001:8",
@@ -80,26 +56,22 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/327~11/001:9",
    "ptr": 9,
-   "jp": "代々武器を合成し続けて強化して",
+   "jp": "代々武器を合成し続けて強化して\nる家もあるんだって……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/327~11/001:10",
-   "ptr": 10,
-   "jp": "る家もあるんだって……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/327~11/001:11",

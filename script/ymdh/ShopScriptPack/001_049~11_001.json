@@ -8,26 +8,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/049~11/001:1",
    "ptr": 1,
-   "jp": "「ここまで大きくなるとは……。",
+   "jp": "「ここまで大きくなるとは……。\nさすがですね坊ちゃん」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/049~11/001:2",
-   "ptr": 2,
-   "jp": "さすがですね坊ちゃん」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/049~11/001:3",
@@ -35,80 +31,50 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/049~11/001:4",
    "ptr": 4,
-   "jp": "「これならどんな人数が来ても対",
+   "jp": "「これならどんな人数が来ても対\n応出来ますよ。みなさんも大いに\n満足していただけているようです」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/049~11/001:5",
-   "ptr": 5,
-   "jp": "応出来ますよ。みなさんも大いに",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/049~11/001:6",
-   "ptr": 6,
-   "jp": "満足していただけているようです」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/049~11/001:7",
    "ptr": 7,
-   "jp": "酒場が快適になった。",
+   "jp": "酒場が快適になった。\n日ごとの回復量が増加した。\n酒場の耐久度が上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/049~11/001:8",
-   "ptr": 8,
-   "jp": "日ごとの回復量が増加した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/049~11/001:9",
-   "ptr": 9,
-   "jp": "酒場の耐久度が上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/049~11/001:10",
    "ptr": 10,
-   "jp": "雇用費用が減少した。",
+   "jp": "雇用費用が減少した。\n最大雇用人数が増えた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/049~11/001:11",
-   "ptr": 11,
-   "jp": "最大雇用人数が増えた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/049~11/001:12",

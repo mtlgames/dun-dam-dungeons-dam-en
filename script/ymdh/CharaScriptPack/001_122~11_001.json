@@ -8,26 +8,22 @@
    "jp": "ヴィオレッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/122~11/001:1",
    "ptr": 1,
-   "jp": "「親戚にコッペリアってコが居る",
+   "jp": "「親戚にコッペリアってコが居る\nんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/122~11/001:2",
-   "ptr": 2,
-   "jp": "んだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヴィオレッタ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/122~11/001:3",

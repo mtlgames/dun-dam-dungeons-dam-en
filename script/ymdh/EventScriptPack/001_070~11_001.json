@@ -8,44 +8,35 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/070~11/001:1",
    "ptr": 1,
-   "jp": "「あ……、もうこんな時間……。",
+   "jp": "「あ……、もうこんな時間……。\nそろそろ帰らなきゃ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/070~11/001:2",
-   "ptr": 2,
-   "jp": "そろそろ帰らなきゃ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/070~11/001:3",
    "ptr": 3,
-   "jp": "フィアはのろのろとした足取りで",
+   "jp": "フィアはのろのろとした足取りで\n家へと向かうのだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/070~11/001:4",
-   "ptr": 4,
-   "jp": "家へと向かうのだった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/070~11/001:5",

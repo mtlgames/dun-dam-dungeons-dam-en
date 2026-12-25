@@ -8,7 +8,7 @@
    "jp": "いらっしゃいませ、坊ちゃん。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -17,7 +17,7 @@
    "jp": "今日はどうしますか？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -26,7 +26,7 @@
    "jp": "この前はありがとうございます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -35,7 +35,7 @@
    "jp": "これからもお願いします。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -44,7 +44,7 @@
    "jp": "今日はどうしますか～？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -53,7 +53,7 @@
    "jp": "「この前はありがとうございます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -62,7 +62,7 @@
    "jp": "おかげで酒場にもっと人が入れる",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -71,7 +71,7 @@
    "jp": "ようになりましたよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -80,7 +80,7 @@
    "jp": "それじゃ坊ちゃん、",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -89,7 +89,7 @@
    "jp": "今日はどうしますか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -98,7 +98,7 @@
    "jp": "「この前はありがとうございます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -107,7 +107,7 @@
    "jp": "おかげで酒場にさらに人が入れる",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -116,7 +116,7 @@
    "jp": "ようになりましたよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -125,7 +125,7 @@
    "jp": "それじゃ坊ちゃん、",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -134,7 +134,7 @@
    "jp": "今日はどうしますか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -143,7 +143,7 @@
    "jp": "「この前はありがとうございます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -152,7 +152,7 @@
    "jp": "坊ちゃんのおかげで、酒場もかなり",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
@@ -161,53 +161,35 @@
    "jp": "大きくなりました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_line",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/200~11/001:18",
    "ptr": 18,
-   "jp": "ここまでになれば、もうどれだけの",
+   "jp": "ここまでになれば、もうどれだけの\n人がきても困らないでしょう。\n本当にありがとうございます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/200~11/001:19",
-   "ptr": 19,
-   "jp": "人がきても困らないでしょう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/200~11/001:20",
-   "ptr": 20,
-   "jp": "本当にありがとうございます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "lines": [
+    18,
+    19,
+    20
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/200~11/001:21",
    "ptr": 21,
-   "jp": "それじゃ改めて、坊ちゃん、",
+   "jp": "それじゃ改めて、坊ちゃん、\n今日はどうしますか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/200~11/001:22",
-   "ptr": 22,
-   "jp": "今日はどうしますか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "lines": [
+    21,
+    22
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/200~11/001:23",

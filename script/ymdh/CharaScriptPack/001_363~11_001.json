@@ -8,35 +8,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/363~11/001:1",
    "ptr": 1,
-   "jp": "「吸魔穴も落ち着いたみたいだね。",
+   "jp": "「吸魔穴も落ち着いたみたいだね。\n色んな人に行かせてみても\n良いかもしれないね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/363~11/001:2",
-   "ptr": 2,
-   "jp": "色んな人に行かせてみても",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/363~11/001:3",
-   "ptr": 3,
-   "jp": "良いかもしれないね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/363~11/001:4",

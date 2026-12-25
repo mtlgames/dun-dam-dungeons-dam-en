@@ -8,26 +8,22 @@
    "jp": "オマツ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/196~11/001:1",
    "ptr": 1,
-   "jp": "「私もこうみえて、魔法少女を目",
+   "jp": "「私もこうみえて、魔法少女を目\n指していた事があるのよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/196~11/001:2",
-   "ptr": 2,
-   "jp": "指していた事があるのよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オマツ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/196~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "オマツ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/196~11/001:4",
    "ptr": 4,
-   "jp": "っていうか、プリンセスなんだけ",
+   "jp": "っていうか、プリンセスなんだけ\nどね、実際」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/196~11/001:5",
-   "ptr": 5,
-   "jp": "どね、実際」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オマツ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/196~11/001:6",

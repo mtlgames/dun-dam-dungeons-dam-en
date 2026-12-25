@@ -14,1652 +14,576 @@
  "pool_prefix_hex": "",
  "entries": [
   {
-   "id": "ExplanationData.fbe/009@0x6f0",
-   "ptr": "0x6f0",
+   "id": "ExplanationData.fbe/009:0.0",
+   "ptr": 0,
    "slots": [
     [
      0,
      0
-    ],
-    [
-     0,
-     1
-    ],
-    [
-     0,
-     2
-    ],
-    [
-     0,
-     3
-    ],
-    [
-     0,
-     4
-    ],
-    [
-     0,
-     5
     ]
    ],
-   "jp": "なし",
+   "span": 2,
+   "jp": "なし\nなし",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x6f5",
-   "ptr": "0x6f5",
+   "id": "ExplanationData.fbe/009:0.2",
+   "ptr": 0,
+   "slots": [
+    [
+     0,
+     2
+    ]
+   ],
+   "span": 4,
+   "jp": "なし\nなし\nなし\nなし",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_009_detail",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/009:1.0",
+   "ptr": 1,
    "slots": [
     [
      1,
      0
     ]
    ],
-   "jp": "鋭さを増す魔法",
+   "span": 2,
+   "jp": "鋭さを増す魔法\n＋１につき、攻撃力が１上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x704",
-   "ptr": "0x704",
-   "slots": [
-    [
-     1,
-     1
-    ]
-   ],
-   "jp": "＋１につき、攻撃力が１上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x71f",
-   "ptr": "0x71f",
+   "id": "ExplanationData.fbe/009:1.2",
+   "ptr": 1,
    "slots": [
     [
      1,
      2
     ],
     [
-     1,
-     3
-    ],
-    [
-     1,
-     4
-    ],
-    [
-     1,
-     5
-    ],
-    [
      2,
      2
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     2,
-     4
-    ],
-    [
-     2,
-     5
     ],
     [
      3,
      2
     ],
     [
-     3,
-     3
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     3,
-     5
-    ],
-    [
      4,
      2
-    ],
-    [
-     4,
-     3
-    ],
-    [
-     4,
-     4
-    ],
-    [
-     4,
-     5
     ],
     [
      5,
      2
     ],
     [
-     5,
-     3
-    ],
-    [
-     5,
-     4
-    ],
-    [
-     5,
-     5
-    ],
-    [
      6,
      2
-    ],
-    [
-     6,
-     3
-    ],
-    [
-     6,
-     4
-    ],
-    [
-     6,
-     5
     ],
     [
      7,
      2
     ],
     [
-     7,
-     3
-    ],
-    [
-     7,
-     4
-    ],
-    [
-     7,
-     5
-    ],
-    [
      8,
      2
-    ],
-    [
-     8,
-     3
-    ],
-    [
-     8,
-     4
-    ],
-    [
-     8,
-     5
-    ],
-    [
-     9,
-     3
-    ],
-    [
-     9,
-     4
-    ],
-    [
-     9,
-     5
-    ],
-    [
-     10,
-     3
-    ],
-    [
-     10,
-     4
-    ],
-    [
-     10,
-     5
-    ],
-    [
-     11,
-     3
-    ],
-    [
-     11,
-     4
-    ],
-    [
-     11,
-     5
-    ],
-    [
-     12,
-     3
-    ],
-    [
-     12,
-     4
-    ],
-    [
-     12,
-     5
-    ],
-    [
-     13,
-     3
-    ],
-    [
-     13,
-     4
-    ],
-    [
-     13,
-     5
-    ],
-    [
-     14,
-     3
-    ],
-    [
-     14,
-     4
-    ],
-    [
-     14,
-     5
-    ],
-    [
-     15,
-     3
-    ],
-    [
-     15,
-     4
-    ],
-    [
-     15,
-     5
-    ],
-    [
-     16,
-     3
-    ],
-    [
-     16,
-     4
-    ],
-    [
-     16,
-     5
-    ],
-    [
-     17,
-     3
-    ],
-    [
-     17,
-     4
-    ],
-    [
-     17,
-     5
-    ],
-    [
-     18,
-     3
-    ],
-    [
-     18,
-     4
-    ],
-    [
-     18,
-     5
-    ],
-    [
-     19,
-     3
-    ],
-    [
-     19,
-     4
-    ],
-    [
-     19,
-     5
-    ],
-    [
-     20,
-     3
-    ],
-    [
-     20,
-     4
-    ],
-    [
-     20,
-     5
-    ],
-    [
-     21,
-     3
-    ],
-    [
-     21,
-     4
-    ],
-    [
-     21,
-     5
-    ],
-    [
-     22,
-     3
-    ],
-    [
-     22,
-     4
-    ],
-    [
-     22,
-     5
-    ],
-    [
-     23,
-     3
-    ],
-    [
-     23,
-     4
-    ],
-    [
-     23,
-     5
-    ],
-    [
-     24,
-     3
-    ],
-    [
-     24,
-     4
-    ],
-    [
-     24,
-     5
-    ],
-    [
-     25,
-     4
-    ],
-    [
-     25,
-     5
-    ],
-    [
-     26,
-     4
-    ],
-    [
-     26,
-     5
-    ],
-    [
-     27,
-     3
-    ],
-    [
-     27,
-     4
-    ],
-    [
-     27,
-     5
-    ],
-    [
-     28,
-     3
-    ],
-    [
-     28,
-     4
-    ],
-    [
-     28,
-     5
-    ],
-    [
-     29,
-     5
-    ],
-    [
-     30,
-     3
-    ],
-    [
-     30,
-     4
-    ],
-    [
-     30,
-     5
-    ],
-    [
-     31,
-     5
-    ],
-    [
-     32,
-     5
     ],
     [
      33,
      2
     ],
     [
-     33,
-     3
-    ],
-    [
-     33,
-     4
-    ],
-    [
-     33,
-     5
-    ],
-    [
      34,
      2
-    ],
-    [
-     34,
-     3
-    ],
-    [
-     34,
-     4
-    ],
-    [
-     34,
-     5
     ],
     [
      35,
      2
     ],
     [
-     35,
-     3
-    ],
-    [
-     35,
-     4
-    ],
-    [
-     35,
-     5
-    ],
-    [
      36,
      2
-    ],
-    [
-     36,
-     3
-    ],
-    [
-     36,
-     4
-    ],
-    [
-     36,
-     5
-    ],
-    [
-     37,
-     3
-    ],
-    [
-     37,
-     4
-    ],
-    [
-     37,
-     5
-    ],
-    [
-     38,
-     3
-    ],
-    [
-     38,
-     4
-    ],
-    [
-     38,
-     5
-    ],
-    [
-     39,
-     3
-    ],
-    [
-     39,
-     4
-    ],
-    [
-     39,
-     5
-    ],
-    [
-     40,
-     3
-    ],
-    [
-     40,
-     4
-    ],
-    [
-     40,
-     5
-    ],
-    [
-     41,
-     3
-    ],
-    [
-     41,
-     4
-    ],
-    [
-     41,
-     5
     ],
     [
      42,
      2
     ],
     [
-     42,
-     3
-    ],
-    [
-     42,
-     4
-    ],
-    [
-     42,
-     5
-    ],
-    [
      43,
      2
-    ],
-    [
-     43,
-     3
-    ],
-    [
-     43,
-     4
-    ],
-    [
-     43,
-     5
     ],
     [
      44,
      2
     ],
     [
-     44,
-     3
-    ],
-    [
-     44,
-     4
-    ],
-    [
-     44,
-     5
-    ],
-    [
      45,
      2
-    ],
-    [
-     45,
-     3
-    ],
-    [
-     45,
-     4
-    ],
-    [
-     45,
-     5
     ],
     [
      46,
      2
     ],
     [
-     46,
-     3
-    ],
-    [
-     46,
-     4
-    ],
-    [
-     46,
-     5
-    ],
-    [
      47,
      2
-    ],
-    [
-     47,
-     3
-    ],
-    [
-     47,
-     4
-    ],
-    [
-     47,
-     5
     ],
     [
      48,
      2
     ],
     [
-     48,
-     3
-    ],
-    [
-     48,
-     4
-    ],
-    [
-     48,
-     5
-    ],
-    [
      49,
      2
-    ],
-    [
-     49,
-     3
-    ],
-    [
-     49,
-     4
-    ],
-    [
-     49,
-     5
     ],
     [
      50,
      2
     ],
     [
-     50,
-     3
-    ],
-    [
-     50,
-     4
-    ],
-    [
-     50,
-     5
-    ],
-    [
      51,
      2
-    ],
-    [
-     51,
-     3
-    ],
-    [
-     51,
-     4
-    ],
-    [
-     51,
-     5
     ],
     [
      52,
      2
     ],
     [
-     52,
-     3
-    ],
-    [
-     52,
-     4
-    ],
-    [
-     52,
-     5
-    ],
-    [
      53,
      2
-    ],
-    [
-     53,
-     3
-    ],
-    [
-     53,
-     4
-    ],
-    [
-     53,
-     5
     ],
     [
      54,
      2
     ],
     [
-     54,
-     3
-    ],
-    [
-     54,
-     4
-    ],
-    [
-     54,
-     5
-    ],
-    [
      55,
      2
-    ],
-    [
-     55,
-     3
-    ],
-    [
-     55,
-     4
-    ],
-    [
-     55,
-     5
     ],
     [
      56,
      2
     ],
     [
-     56,
-     3
-    ],
-    [
-     56,
-     4
-    ],
-    [
-     56,
-     5
-    ],
-    [
      57,
      2
-    ],
-    [
-     57,
-     3
-    ],
-    [
-     57,
-     4
-    ],
-    [
-     57,
-     5
     ],
     [
      58,
      2
     ],
     [
-     58,
-     3
-    ],
-    [
-     58,
-     4
-    ],
-    [
-     58,
-     5
-    ],
-    [
      59,
      2
     ],
     [
-     59,
-     3
-    ],
-    [
-     59,
-     4
-    ],
-    [
-     59,
-     5
-    ],
-    [
-     60,
-     3
-    ],
-    [
-     60,
-     4
-    ],
-    [
-     60,
-     5
-    ],
-    [
-     61,
-     3
-    ],
-    [
-     61,
-     4
-    ],
-    [
-     61,
-     5
-    ],
-    [
-     62,
-     3
-    ],
-    [
-     62,
-     4
-    ],
-    [
-     62,
-     5
-    ],
-    [
-     63,
-     3
-    ],
-    [
-     63,
-     4
-    ],
-    [
-     63,
-     5
-    ],
-    [
-     64,
-     3
-    ],
-    [
-     64,
-     4
-    ],
-    [
-     64,
-     5
-    ],
-    [
-     65,
-     3
-    ],
-    [
-     65,
-     4
-    ],
-    [
-     65,
-     5
-    ],
-    [
-     66,
-     3
-    ],
-    [
-     66,
-     4
-    ],
-    [
-     66,
-     5
-    ],
-    [
-     67,
-     3
-    ],
-    [
-     67,
-     4
-    ],
-    [
-     67,
-     5
-    ],
-    [
      68,
      2
-    ],
-    [
-     68,
-     3
-    ],
-    [
-     68,
-     4
-    ],
-    [
-     68,
-     5
-    ],
-    [
-     69,
-     3
-    ],
-    [
-     69,
-     4
-    ],
-    [
-     69,
-     5
-    ],
-    [
-     70,
-     3
-    ],
-    [
-     70,
-     4
-    ],
-    [
-     70,
-     5
-    ],
-    [
-     71,
-     3
-    ],
-    [
-     71,
-     4
-    ],
-    [
-     71,
-     5
-    ],
-    [
-     72,
-     3
-    ],
-    [
-     72,
-     4
-    ],
-    [
-     72,
-     5
-    ],
-    [
-     73,
-     4
-    ],
-    [
-     73,
-     5
     ]
    ],
+   "span": 4,
    "jp": "",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "data"
   },
   {
-   "id": "ExplanationData.fbe/009@0x720",
-   "ptr": "0x720",
+   "id": "ExplanationData.fbe/009:2.0",
+   "ptr": 2,
    "slots": [
     [
      2,
      0
     ]
    ],
-   "jp": "切断の古代魔法",
+   "span": 2,
+   "jp": "切断の古代魔法\n＋１につき、攻撃力が２上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x72f",
-   "ptr": "0x72f",
-   "slots": [
-    [
-     2,
-     1
-    ]
-   ],
-   "jp": "＋１につき、攻撃力が２上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x74a",
-   "ptr": "0x74a",
+   "id": "ExplanationData.fbe/009:3.0",
+   "ptr": 3,
    "slots": [
     [
      3,
      0
     ]
    ],
-   "jp": "軽量化の魔法",
+   "span": 2,
+   "jp": "軽量化の魔法\n＋１につき、重さが１軽減",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x757",
-   "ptr": "0x757",
-   "slots": [
-    [
-     3,
-     1
-    ]
-   ],
-   "jp": "＋１につき、重さが１軽減",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x770",
-   "ptr": "0x770",
+   "id": "ExplanationData.fbe/009:4.0",
+   "ptr": 4,
    "slots": [
     [
      4,
      0
     ]
    ],
-   "jp": "浮遊の古代魔法",
+   "span": 2,
+   "jp": "浮遊の古代魔法\n＋１につき、重さが２軽減",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x77f",
-   "ptr": "0x77f",
-   "slots": [
-    [
-     4,
-     1
-    ]
-   ],
-   "jp": "＋１につき、重さが２軽減",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x798",
-   "ptr": "0x798",
+   "id": "ExplanationData.fbe/009:5.0",
+   "ptr": 5,
    "slots": [
     [
      5,
      0
     ]
    ],
-   "jp": "外れずの魔法",
+   "span": 2,
+   "jp": "外れずの魔法\n＋１につき、命中が３％上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x7a5",
-   "ptr": "0x7a5",
-   "slots": [
-    [
-     5,
-     1
-    ]
-   ],
-   "jp": "＋１につき、命中が３％上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x7c0",
-   "ptr": "0x7c0",
+   "id": "ExplanationData.fbe/009:6.0",
+   "ptr": 6,
    "slots": [
     [
      6,
      0
     ]
    ],
-   "jp": "的中の古代魔法",
+   "span": 2,
+   "jp": "的中の古代魔法\n＋１につき、命中が５％上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x7cf",
-   "ptr": "0x7cf",
-   "slots": [
-    [
-     6,
-     1
-    ]
-   ],
-   "jp": "＋１につき、命中が５％上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x7ea",
-   "ptr": "0x7ea",
+   "id": "ExplanationData.fbe/009:7.0",
+   "ptr": 7,
    "slots": [
     [
      7,
      0
     ]
    ],
-   "jp": "修繕の魔法",
+   "span": 2,
+   "jp": "修繕の魔法\n＋１につき、最大品質が３増加",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x7f5",
-   "ptr": "0x7f5",
-   "slots": [
-    [
-     7,
-     1
-    ]
-   ],
-   "jp": "＋１につき、最大品質が３増加",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x812",
-   "ptr": "0x812",
+   "id": "ExplanationData.fbe/009:8.0",
+   "ptr": 8,
    "slots": [
     [
      8,
      0
     ]
    ],
-   "jp": "硬質化の古代魔法",
+   "span": 2,
+   "jp": "硬質化の古代魔法\n＋１につき、最大品質が５増加",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x823",
-   "ptr": "0x823",
-   "slots": [
-    [
-     8,
-     1
-    ]
-   ],
-   "jp": "＋１につき、最大品質が５増加",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x840",
-   "ptr": "0x840",
+   "id": "ExplanationData.fbe/009:9.0",
+   "ptr": 9,
    "slots": [
     [
      9,
      0
     ]
    ],
-   "jp": "高揚化の魔法",
+   "span": 2,
+   "jp": "高揚化の魔法\n＋１につき、攻撃力が１上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x84d",
-   "ptr": "0x84d",
-   "slots": [
-    [
-     9,
-     1
-    ]
-   ],
-   "jp": "＋１につき、攻撃力が１上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x86c",
-   "ptr": "0x86c",
+   "id": "ExplanationData.fbe/009:9.2",
+   "ptr": 9,
    "slots": [
     [
      9,
      2
     ]
    ],
+   "span": 4,
    "jp": "命中が２％ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x87d",
-   "ptr": "0x87d",
+   "id": "ExplanationData.fbe/009:10.0",
+   "ptr": 10,
    "slots": [
     [
      10,
      0
     ]
    ],
-   "jp": "憤怒の古代魔法",
+   "span": 2,
+   "jp": "憤怒の古代魔法\n＋１につき、攻撃力が２上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x88c",
-   "ptr": "0x88c",
-   "slots": [
-    [
-     10,
-     1
-    ]
-   ],
-   "jp": "＋１につき、攻撃力が２上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x8ab",
-   "ptr": "0x8ab",
+   "id": "ExplanationData.fbe/009:10.2",
+   "ptr": 10,
    "slots": [
     [
      10,
      2
     ]
    ],
+   "span": 4,
    "jp": "命中が３％ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x8bc",
-   "ptr": "0x8bc",
+   "id": "ExplanationData.fbe/009:11.0",
+   "ptr": 11,
    "slots": [
     [
      11,
      0
     ]
    ],
-   "jp": "軽量化の呪い",
+   "span": 2,
+   "jp": "軽量化の呪い\n＋１につき、重量が１軽減され、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x8c9",
-   "ptr": "0x8c9",
-   "slots": [
-    [
-     11,
-     1
-    ]
-   ],
-   "jp": "＋１につき、重量が１軽減され、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x8e8",
-   "ptr": "0x8e8",
+   "id": "ExplanationData.fbe/009:11.2",
+   "ptr": 11,
    "slots": [
     [
      11,
      2
     ]
    ],
+   "span": 4,
    "jp": "品質値が３ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x8f9",
-   "ptr": "0x8f9",
+   "id": "ExplanationData.fbe/009:12.0",
+   "ptr": 12,
    "slots": [
     [
      12,
      0
     ]
    ],
-   "jp": "軽量化の古代呪詛",
+   "span": 2,
+   "jp": "軽量化の古代呪詛\n＋１につき、重量が２軽減され、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x90a",
-   "ptr": "0x90a",
-   "slots": [
-    [
-     12,
-     1
-    ],
-    [
-     26,
-     1
-    ]
-   ],
-   "jp": "＋１につき、重量が２軽減され、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x929",
-   "ptr": "0x929",
+   "id": "ExplanationData.fbe/009:12.2",
+   "ptr": 12,
    "slots": [
     [
      12,
      2
     ]
    ],
+   "span": 4,
    "jp": "品質値が５ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x93a",
-   "ptr": "0x93a",
+   "id": "ExplanationData.fbe/009:13.0",
+   "ptr": 13,
    "slots": [
     [
      13,
      0
     ]
    ],
-   "jp": "必中の呪い",
+   "span": 2,
+   "jp": "必中の呪い\n＋１につき、命中が３％上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x945",
-   "ptr": "0x945",
-   "slots": [
-    [
-     13,
-     1
-    ]
-   ],
-   "jp": "＋１につき、命中が３％上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x964",
-   "ptr": "0x964",
+   "id": "ExplanationData.fbe/009:13.2",
+   "ptr": 13,
    "slots": [
     [
      13,
      2
     ]
    ],
+   "span": 4,
    "jp": "重量が１増加",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x971",
-   "ptr": "0x971",
+   "id": "ExplanationData.fbe/009:14.0",
+   "ptr": 14,
    "slots": [
     [
      14,
      0
     ]
    ],
-   "jp": "必中の古代呪詛",
+   "span": 2,
+   "jp": "必中の古代呪詛\n＋１につき、命中が５％上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x980",
-   "ptr": "0x980",
-   "slots": [
-    [
-     14,
-     1
-    ]
-   ],
-   "jp": "＋１につき、命中が５％上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x99f",
-   "ptr": "0x99f",
+   "id": "ExplanationData.fbe/009:14.2",
+   "ptr": 14,
    "slots": [
     [
      14,
      2
     ]
    ],
+   "span": 4,
    "jp": "重量が２増加",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x9ac",
-   "ptr": "0x9ac",
+   "id": "ExplanationData.fbe/009:15.0",
+   "ptr": 15,
    "slots": [
     [
      15,
      0
     ]
    ],
-   "jp": "不動の呪い",
+   "span": 2,
+   "jp": "不動の呪い\n＋１につき、品質値が＋３され、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x9b7",
-   "ptr": "0x9b7",
-   "slots": [
-    [
-     15,
-     1
-    ]
-   ],
-   "jp": "＋１につき、品質値が＋３され、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x9d6",
-   "ptr": "0x9d6",
+   "id": "ExplanationData.fbe/009:15.2",
+   "ptr": 15,
    "slots": [
     [
      15,
      2
     ]
    ],
+   "span": 4,
    "jp": "攻撃力が１ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x9e7",
-   "ptr": "0x9e7",
+   "id": "ExplanationData.fbe/009:16.0",
+   "ptr": 16,
    "slots": [
     [
      16,
      0
     ]
    ],
-   "jp": "不動の古代呪詛",
+   "span": 2,
+   "jp": "不動の古代呪詛\n＋１につき、品質値が＋５され、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x9f6",
-   "ptr": "0x9f6",
-   "slots": [
-    [
-     16,
-     1
-    ]
-   ],
-   "jp": "＋１につき、品質値が＋５され、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xa15",
-   "ptr": "0xa15",
+   "id": "ExplanationData.fbe/009:16.2",
+   "ptr": 16,
    "slots": [
     [
      16,
      2
     ]
    ],
+   "span": 4,
    "jp": "攻撃力が２ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xa26",
-   "ptr": "0xa26",
+   "id": "ExplanationData.fbe/009:17.0",
+   "ptr": 17,
    "slots": [
     [
      17,
      0
     ]
    ],
-   "jp": "地属性の魔法",
+   "span": 2,
+   "jp": "地属性の魔法\n＋１につき、地属性の加護が２％",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xa33",
-   "ptr": "0xa33",
-   "slots": [
-    [
-     17,
-     1
-    ]
-   ],
-   "jp": "＋１につき、地属性の加護が２％",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xa52",
-   "ptr": "0xa52",
+   "id": "ExplanationData.fbe/009:17.2",
+   "ptr": 17,
    "slots": [
     [
      17,
@@ -1698,1554 +622,912 @@
      2
     ]
    ],
+   "span": 4,
    "jp": "上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xa57",
-   "ptr": "0xa57",
+   "id": "ExplanationData.fbe/009:18.0",
+   "ptr": 18,
    "slots": [
     [
      18,
      0
     ]
    ],
-   "jp": "地属性の古代魔法",
+   "span": 2,
+   "jp": "地属性の古代魔法\n＋１につき、地属性の加護が３％",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xa68",
-   "ptr": "0xa68",
-   "slots": [
-    [
-     18,
-     1
-    ]
-   ],
-   "jp": "＋１につき、地属性の加護が３％",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xa87",
-   "ptr": "0xa87",
+   "id": "ExplanationData.fbe/009:19.0",
+   "ptr": 19,
    "slots": [
     [
      19,
      0
     ]
    ],
-   "jp": "水属性の魔法",
+   "span": 2,
+   "jp": "水属性の魔法\n＋１につき、水属性の加護が２％",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xa94",
-   "ptr": "0xa94",
-   "slots": [
-    [
-     19,
-     1
-    ]
-   ],
-   "jp": "＋１につき、水属性の加護が２％",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xab3",
-   "ptr": "0xab3",
+   "id": "ExplanationData.fbe/009:20.0",
+   "ptr": 20,
    "slots": [
     [
      20,
      0
     ]
    ],
-   "jp": "水属性の古代魔法",
+   "span": 2,
+   "jp": "水属性の古代魔法\n＋１につき、水属性の加護が３％",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xac4",
-   "ptr": "0xac4",
-   "slots": [
-    [
-     20,
-     1
-    ]
-   ],
-   "jp": "＋１につき、水属性の加護が３％",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xae3",
-   "ptr": "0xae3",
+   "id": "ExplanationData.fbe/009:21.0",
+   "ptr": 21,
    "slots": [
     [
      21,
      0
     ]
    ],
-   "jp": "火属性の魔法",
+   "span": 2,
+   "jp": "火属性の魔法\n＋１につき、火属性の加護が２％",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xaf0",
-   "ptr": "0xaf0",
-   "slots": [
-    [
-     21,
-     1
-    ]
-   ],
-   "jp": "＋１につき、火属性の加護が２％",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xb0f",
-   "ptr": "0xb0f",
+   "id": "ExplanationData.fbe/009:22.0",
+   "ptr": 22,
    "slots": [
     [
      22,
      0
     ]
    ],
-   "jp": "火属性の古代魔法",
+   "span": 2,
+   "jp": "火属性の古代魔法\n＋１につき、火属性の加護が３％",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xb20",
-   "ptr": "0xb20",
-   "slots": [
-    [
-     22,
-     1
-    ]
-   ],
-   "jp": "＋１につき、火属性の加護が３％",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xb3f",
-   "ptr": "0xb3f",
+   "id": "ExplanationData.fbe/009:23.0",
+   "ptr": 23,
    "slots": [
     [
      23,
      0
     ]
    ],
-   "jp": "風属性の魔法",
+   "span": 2,
+   "jp": "風属性の魔法\n＋１につき、風属性の加護が２％",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xb4c",
-   "ptr": "0xb4c",
-   "slots": [
-    [
-     23,
-     1
-    ]
-   ],
-   "jp": "＋１につき、風属性の加護が２％",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xb6b",
-   "ptr": "0xb6b",
+   "id": "ExplanationData.fbe/009:24.0",
+   "ptr": 24,
    "slots": [
     [
      24,
      0
     ]
    ],
-   "jp": "風属性の古代魔法",
+   "span": 2,
+   "jp": "風属性の古代魔法\n＋１につき、風属性の加護が３％",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xb7c",
-   "ptr": "0xb7c",
-   "slots": [
-    [
-     24,
-     1
-    ]
-   ],
-   "jp": "＋１につき、風属性の加護が３％",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xb9b",
-   "ptr": "0xb9b",
+   "id": "ExplanationData.fbe/009:25.0",
+   "ptr": 25,
    "slots": [
     [
      25,
      0
     ]
    ],
-   "jp": "学院開発の複合付加魔法　壊れず",
+   "span": 2,
+   "jp": "学院開発の複合付加魔法　壊れず\n＋１につき、品質値が２上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xbba",
-   "ptr": "0xbba",
-   "slots": [
-    [
-     25,
-     1
-    ]
-   ],
-   "jp": "＋１につき、品質値が２上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xbd9",
-   "ptr": "0xbd9",
+   "id": "ExplanationData.fbe/009:25.2",
+   "ptr": 25,
    "slots": [
     [
      25,
      2
-    ],
-    [
-     31,
-     3
     ]
    ],
-   "jp": "武器なら命中が２％上昇",
+   "span": 4,
+   "jp": "武器なら命中が２％上昇\n防具なら防御力が１上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xbf0",
-   "ptr": "0xbf0",
-   "slots": [
-    [
-     25,
-     3
-    ],
-    [
-     29,
-     4
-    ]
-   ],
-   "jp": "防具なら防御力が１上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xc07",
-   "ptr": "0xc07",
+   "id": "ExplanationData.fbe/009:26.0",
+   "ptr": 26,
    "slots": [
     [
      26,
      0
     ]
    ],
-   "jp": "学院開発の複合付加魔法　強化",
+   "span": 2,
+   "jp": "学院開発の複合付加魔法　強化\n＋１につき、重量が２軽減され、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xc24",
-   "ptr": "0xc24",
+   "id": "ExplanationData.fbe/009:26.2",
+   "ptr": 26,
    "slots": [
     [
      26,
      2
-    ],
-    [
-     29,
-     3
     ]
    ],
-   "jp": "武器なら攻撃力が１上昇",
+   "span": 4,
+   "jp": "武器なら攻撃力が１上昇\n防具なら回避が２％上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xc3b",
-   "ptr": "0xc3b",
-   "slots": [
-    [
-     26,
-     3
-    ],
-    [
-     31,
-     4
-    ]
-   ],
-   "jp": "防具なら回避が２％上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xc52",
-   "ptr": "0xc52",
+   "id": "ExplanationData.fbe/009:27.0",
+   "ptr": 27,
    "slots": [
     [
      27,
      0
     ]
    ],
-   "jp": "魔族に伝わる付与魔法　吸収",
+   "span": 2,
+   "jp": "魔族に伝わる付与魔法　吸収\n＋１につき、与えたダメージの",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xc6d",
-   "ptr": "0xc6d",
-   "slots": [
-    [
-     27,
-     1
-    ]
-   ],
-   "jp": "＋１につき、与えたダメージの",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xc8a",
-   "ptr": "0xc8a",
+   "id": "ExplanationData.fbe/009:27.2",
+   "ptr": 27,
    "slots": [
     [
      27,
      2
     ]
    ],
+   "span": 4,
    "jp": "２％吸収",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xc93",
-   "ptr": "0xc93",
+   "id": "ExplanationData.fbe/009:28.0",
+   "ptr": 28,
    "slots": [
     [
      28,
      0
     ]
    ],
-   "jp": "風精霊の王による祝福",
+   "span": 2,
+   "jp": "風精霊の王による祝福\n＋１につき、風の属性の加護が",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xca8",
-   "ptr": "0xca8",
-   "slots": [
-    [
-     28,
-     1
-    ]
-   ],
-   "jp": "＋１につき、風の属性の加護が",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xcc5",
-   "ptr": "0xcc5",
+   "id": "ExplanationData.fbe/009:28.2",
+   "ptr": 28,
    "slots": [
     [
      28,
      2
     ]
    ],
+   "span": 4,
    "jp": "２％上昇し、重さが２軽減",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xcde",
-   "ptr": "0xcde",
+   "id": "ExplanationData.fbe/009:29.0",
+   "ptr": 29,
    "slots": [
     [
      29,
      0
     ]
    ],
-   "jp": "火精霊の王による祝福",
+   "span": 2,
+   "jp": "火精霊の王による祝福\n＋１につき、火の属性の加護が",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xcf3",
-   "ptr": "0xcf3",
-   "slots": [
-    [
-     29,
-     1
-    ]
-   ],
-   "jp": "＋１につき、火の属性の加護が",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xd10",
-   "ptr": "0xd10",
+   "id": "ExplanationData.fbe/009:29.2",
+   "ptr": 29,
    "slots": [
     [
      29,
      2
-    ],
-    [
-     31,
-     2
     ]
    ],
-   "jp": "２％上昇し、",
+   "span": 4,
+   "jp": "２％上昇し、\n武器なら攻撃力が１上昇\n防具なら防御力が１上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xd1d",
-   "ptr": "0xd1d",
+   "id": "ExplanationData.fbe/009:30.0",
+   "ptr": 30,
    "slots": [
     [
      30,
      0
     ]
    ],
-   "jp": "地精霊の王による祝福",
+   "span": 2,
+   "jp": "地精霊の王による祝福\n＋１につき、地の属性の加護が",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xd32",
-   "ptr": "0xd32",
-   "slots": [
-    [
-     30,
-     1
-    ]
-   ],
-   "jp": "＋１につき、地の属性の加護が",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xd4f",
-   "ptr": "0xd4f",
+   "id": "ExplanationData.fbe/009:30.2",
+   "ptr": 30,
    "slots": [
     [
      30,
      2
     ]
    ],
+   "span": 4,
    "jp": "２％上昇し、品質値が２上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xd6a",
-   "ptr": "0xd6a",
+   "id": "ExplanationData.fbe/009:31.0",
+   "ptr": 31,
    "slots": [
     [
      31,
      0
     ]
    ],
-   "jp": "水精霊の王による祝福",
+   "span": 2,
+   "jp": "水精霊の王による祝福\n＋１につき、水の属性の加護が",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xd7f",
-   "ptr": "0xd7f",
+   "id": "ExplanationData.fbe/009:31.2",
+   "ptr": 31,
    "slots": [
     [
      31,
-     1
+     2
     ]
    ],
-   "jp": "＋１につき、水の属性の加護が",
+   "span": 4,
+   "jp": "２％上昇し、\n武器なら命中が２％上昇\n防具なら回避が２％上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xd9c",
-   "ptr": "0xd9c",
+   "id": "ExplanationData.fbe/009:32.0",
+   "ptr": 32,
    "slots": [
     [
      32,
      0
     ]
    ],
-   "jp": "伝承に名を残す古代王の遺産",
+   "span": 2,
+   "jp": "伝承に名を残す古代王の遺産\n＋１につき、武器ならクリティカ",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xdb7",
-   "ptr": "0xdb7",
-   "slots": [
-    [
-     32,
-     1
-    ]
-   ],
-   "jp": "＋１につき、武器ならクリティカ",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xdd6",
-   "ptr": "0xdd6",
+   "id": "ExplanationData.fbe/009:32.2",
+   "ptr": 32,
    "slots": [
     [
      32,
      2
     ]
    ],
-   "jp": "ル率を１％アップさせ、",
+   "span": 4,
+   "jp": "ル率を１％アップさせ、\n防具なら被クリティカル率を\n１％ダウンする。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xded",
-   "ptr": "0xded",
-   "slots": [
-    [
-     32,
-     3
-    ]
-   ],
-   "jp": "防具なら被クリティカル率を",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xe08",
-   "ptr": "0xe08",
-   "slots": [
-    [
-     32,
-     4
-    ]
-   ],
-   "jp": "１％ダウンする。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xe19",
-   "ptr": "0xe19",
+   "id": "ExplanationData.fbe/009:33.0",
+   "ptr": 33,
    "slots": [
     [
      33,
      0
     ]
    ],
-   "jp": "守りの魔法",
+   "span": 2,
+   "jp": "守りの魔法\n＋１につき、防御力が１上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xe24",
-   "ptr": "0xe24",
-   "slots": [
-    [
-     33,
-     1
-    ]
-   ],
-   "jp": "＋１につき、防御力が１上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xe3f",
-   "ptr": "0xe3f",
+   "id": "ExplanationData.fbe/009:34.0",
+   "ptr": 34,
    "slots": [
     [
      34,
      0
     ]
    ],
-   "jp": "守護の古代魔法",
+   "span": 2,
+   "jp": "守護の古代魔法\n＋１につき、防御力が２上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xe4e",
-   "ptr": "0xe4e",
-   "slots": [
-    [
-     34,
-     1
-    ]
-   ],
-   "jp": "＋１につき、防御力が２上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xe69",
-   "ptr": "0xe69",
+   "id": "ExplanationData.fbe/009:35.0",
+   "ptr": 35,
    "slots": [
     [
      35,
      0
     ]
    ],
-   "jp": "加速の魔法",
+   "span": 2,
+   "jp": "加速の魔法\n＋１につき、回避が３％上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xe74",
-   "ptr": "0xe74",
-   "slots": [
-    [
-     35,
-     1
-    ]
-   ],
-   "jp": "＋１につき、回避が３％上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xe8f",
-   "ptr": "0xe8f",
+   "id": "ExplanationData.fbe/009:36.0",
+   "ptr": 36,
    "slots": [
     [
      36,
      0
     ]
    ],
-   "jp": "神速の古代魔法",
+   "span": 2,
+   "jp": "神速の古代魔法\n＋１につき、回避が５％上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xe9e",
-   "ptr": "0xe9e",
-   "slots": [
-    [
-     36,
-     1
-    ]
-   ],
-   "jp": "＋１につき、回避が５％上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xeb9",
-   "ptr": "0xeb9",
+   "id": "ExplanationData.fbe/009:37.0",
+   "ptr": 37,
    "slots": [
     [
      37,
      0
     ]
    ],
-   "jp": "守護の呪い",
+   "span": 2,
+   "jp": "守護の呪い\n＋１につき、防御力が１上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xec4",
-   "ptr": "0xec4",
-   "slots": [
-    [
-     37,
-     1
-    ]
-   ],
-   "jp": "＋１につき、防御力が１上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xee3",
-   "ptr": "0xee3",
+   "id": "ExplanationData.fbe/009:37.2",
+   "ptr": 37,
    "slots": [
     [
      37,
      2
     ]
    ],
+   "span": 4,
    "jp": "回避が１％ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xef4",
-   "ptr": "0xef4",
+   "id": "ExplanationData.fbe/009:38.0",
+   "ptr": 38,
    "slots": [
     [
      38,
      0
     ]
    ],
-   "jp": "守護の古代呪詛",
+   "span": 2,
+   "jp": "守護の古代呪詛\n＋１につき、防御力が２上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xf03",
-   "ptr": "0xf03",
-   "slots": [
-    [
-     38,
-     1
-    ]
-   ],
-   "jp": "＋１につき、防御力が２上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xf22",
-   "ptr": "0xf22",
+   "id": "ExplanationData.fbe/009:38.2",
+   "ptr": 38,
    "slots": [
     [
      38,
      2
     ]
    ],
+   "span": 4,
    "jp": "回避が２％ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xf33",
-   "ptr": "0xf33",
+   "id": "ExplanationData.fbe/009:39.0",
+   "ptr": 39,
    "slots": [
     [
      39,
      0
     ]
    ],
-   "jp": "回避の呪い",
+   "span": 2,
+   "jp": "回避の呪い\n＋１につき、回避が２％上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xf3e",
-   "ptr": "0xf3e",
-   "slots": [
-    [
-     39,
-     1
-    ]
-   ],
-   "jp": "＋１につき、回避が２％上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xf5d",
-   "ptr": "0xf5d",
+   "id": "ExplanationData.fbe/009:39.2",
+   "ptr": 39,
    "slots": [
     [
      39,
      2
     ]
    ],
+   "span": 4,
    "jp": "防御力が１ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xf6e",
-   "ptr": "0xf6e",
+   "id": "ExplanationData.fbe/009:40.0",
+   "ptr": 40,
    "slots": [
     [
      40,
      0
     ]
    ],
-   "jp": "回避の古代呪詛",
+   "span": 2,
+   "jp": "回避の古代呪詛\n＋１につき、回避が３％上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xf7d",
-   "ptr": "0xf7d",
-   "slots": [
-    [
-     40,
-     1
-    ]
-   ],
-   "jp": "＋１につき、回避が３％上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xf9c",
-   "ptr": "0xf9c",
+   "id": "ExplanationData.fbe/009:40.2",
+   "ptr": 40,
    "slots": [
     [
      40,
      2
     ]
    ],
+   "span": 4,
    "jp": "防御力が２ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xfad",
-   "ptr": "0xfad",
+   "id": "ExplanationData.fbe/009:41.0",
+   "ptr": 41,
    "slots": [
     [
      41,
      0
     ]
    ],
-   "jp": "魔族に伝わる付与魔法　反射",
+   "span": 2,
+   "jp": "魔族に伝わる付与魔法　反射\n＋１につき、受けたダメージの",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xfc8",
-   "ptr": "0xfc8",
-   "slots": [
-    [
-     41,
-     1
-    ]
-   ],
-   "jp": "＋１につき、受けたダメージの",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0xfe5",
-   "ptr": "0xfe5",
+   "id": "ExplanationData.fbe/009:41.2",
+   "ptr": 41,
    "slots": [
     [
      41,
      2
     ]
    ],
+   "span": 4,
    "jp": "５％を反射",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xff0",
-   "ptr": "0xff0",
+   "id": "ExplanationData.fbe/009:42.0",
+   "ptr": 42,
    "slots": [
     [
      42,
      0
     ]
    ],
-   "jp": "体力増強の魔法",
+   "span": 2,
+   "jp": "体力増強の魔法\n＋１につき、ＨＰが２％上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0xfff",
-   "ptr": "0xfff",
-   "slots": [
-    [
-     42,
-     1
-    ]
-   ],
-   "jp": "＋１につき、ＨＰが２％上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x101a",
-   "ptr": "0x101a",
+   "id": "ExplanationData.fbe/009:43.0",
+   "ptr": 43,
    "slots": [
     [
      43,
      0
     ]
    ],
-   "jp": "体力増強の強化魔法",
+   "span": 2,
+   "jp": "体力増強の強化魔法\n＋１につき、ＨＰが３％上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x102d",
-   "ptr": "0x102d",
-   "slots": [
-    [
-     43,
-     1
-    ]
-   ],
-   "jp": "＋１につき、ＨＰが３％上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1048",
-   "ptr": "0x1048",
+   "id": "ExplanationData.fbe/009:44.0",
+   "ptr": 44,
    "slots": [
     [
      44,
      0
     ]
    ],
-   "jp": "魔力増強の魔法",
+   "span": 2,
+   "jp": "魔力増強の魔法\n＋１につき、ＭＰが２％上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1057",
-   "ptr": "0x1057",
-   "slots": [
-    [
-     44,
-     1
-    ]
-   ],
-   "jp": "＋１につき、ＭＰが２％上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1072",
-   "ptr": "0x1072",
+   "id": "ExplanationData.fbe/009:45.0",
+   "ptr": 45,
    "slots": [
     [
      45,
      0
     ]
    ],
-   "jp": "魔力増強の強化魔法",
+   "span": 2,
+   "jp": "魔力増強の強化魔法\n＋１につき、ＭＰが３％上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1085",
-   "ptr": "0x1085",
-   "slots": [
-    [
-     45,
-     1
-    ]
-   ],
-   "jp": "＋１につき、ＭＰが３％上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x10a0",
-   "ptr": "0x10a0",
+   "id": "ExplanationData.fbe/009:46.0",
+   "ptr": 46,
    "slots": [
     [
      46,
      0
     ]
    ],
-   "jp": "腕力増強の魔法",
+   "span": 2,
+   "jp": "腕力増強の魔法\n＋１につき、腕力が２上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x10af",
-   "ptr": "0x10af",
-   "slots": [
-    [
-     46,
-     1
-    ]
-   ],
-   "jp": "＋１につき、腕力が２上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x10c8",
-   "ptr": "0x10c8",
+   "id": "ExplanationData.fbe/009:47.0",
+   "ptr": 47,
    "slots": [
     [
      47,
      0
     ]
    ],
-   "jp": "腕力増強の強化魔法",
+   "span": 2,
+   "jp": "腕力増強の強化魔法\n＋１につき、腕力が３上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x10db",
-   "ptr": "0x10db",
-   "slots": [
-    [
-     47,
-     1
-    ]
-   ],
-   "jp": "＋１につき、腕力が３上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x10f4",
-   "ptr": "0x10f4",
+   "id": "ExplanationData.fbe/009:48.0",
+   "ptr": 48,
    "slots": [
     [
      48,
      0
     ]
    ],
-   "jp": "丈夫さ増強の魔法",
+   "span": 2,
+   "jp": "丈夫さ増強の魔法\n＋１につき、丈夫さが２上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1105",
-   "ptr": "0x1105",
-   "slots": [
-    [
-     48,
-     1
-    ]
-   ],
-   "jp": "＋１につき、丈夫さが２上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1120",
-   "ptr": "0x1120",
+   "id": "ExplanationData.fbe/009:49.0",
+   "ptr": 49,
    "slots": [
     [
      49,
      0
     ]
    ],
-   "jp": "丈夫さ増強の強化魔法",
+   "span": 2,
+   "jp": "丈夫さ増強の強化魔法\n＋１につき、丈夫さが３上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1135",
-   "ptr": "0x1135",
-   "slots": [
-    [
-     49,
-     1
-    ]
-   ],
-   "jp": "＋１につき、丈夫さが３上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1150",
-   "ptr": "0x1150",
+   "id": "ExplanationData.fbe/009:50.0",
+   "ptr": 50,
    "slots": [
     [
      50,
      0
     ]
    ],
-   "jp": "知識増強の魔法",
+   "span": 2,
+   "jp": "知識増強の魔法\n＋１につき、知識が２上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x115f",
-   "ptr": "0x115f",
-   "slots": [
-    [
-     50,
-     1
-    ]
-   ],
-   "jp": "＋１につき、知識が２上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1178",
-   "ptr": "0x1178",
+   "id": "ExplanationData.fbe/009:51.0",
+   "ptr": 51,
    "slots": [
     [
      51,
      0
     ]
    ],
-   "jp": "知識増強の強化魔法",
+   "span": 2,
+   "jp": "知識増強の強化魔法\n＋１につき、知識が３上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x118b",
-   "ptr": "0x118b",
-   "slots": [
-    [
-     51,
-     1
-    ]
-   ],
-   "jp": "＋１につき、知識が３上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x11a4",
-   "ptr": "0x11a4",
+   "id": "ExplanationData.fbe/009:52.0",
+   "ptr": 52,
    "slots": [
     [
      52,
      0
     ]
    ],
-   "jp": "敏捷さ増強の魔法",
+   "span": 2,
+   "jp": "敏捷さ増強の魔法\n＋１につき、敏捷さが２上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x11b5",
-   "ptr": "0x11b5",
-   "slots": [
-    [
-     52,
-     1
-    ]
-   ],
-   "jp": "＋１につき、敏捷さが２上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x11d0",
-   "ptr": "0x11d0",
+   "id": "ExplanationData.fbe/009:53.0",
+   "ptr": 53,
    "slots": [
     [
      53,
      0
     ]
    ],
-   "jp": "敏捷さ増強の強化魔法",
+   "span": 2,
+   "jp": "敏捷さ増強の強化魔法\n＋１につき、敏捷さが３上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x11e5",
-   "ptr": "0x11e5",
-   "slots": [
-    [
-     53,
-     1
-    ]
-   ],
-   "jp": "＋１につき、敏捷さが３上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1200",
-   "ptr": "0x1200",
+   "id": "ExplanationData.fbe/009:54.0",
+   "ptr": 54,
    "slots": [
     [
      54,
      0
     ]
    ],
-   "jp": "器用さ増強の魔法",
+   "span": 2,
+   "jp": "器用さ増強の魔法\n＋１につき、器用さが２上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1211",
-   "ptr": "0x1211",
-   "slots": [
-    [
-     54,
-     1
-    ]
-   ],
-   "jp": "＋１につき、器用さが２上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x122c",
-   "ptr": "0x122c",
+   "id": "ExplanationData.fbe/009:55.0",
+   "ptr": 55,
    "slots": [
     [
      55,
      0
     ]
    ],
-   "jp": "器用さ増強の強化魔法",
+   "span": 2,
+   "jp": "器用さ増強の強化魔法\n＋１につき、器用さが３上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1241",
-   "ptr": "0x1241",
-   "slots": [
-    [
-     55,
-     1
-    ]
-   ],
-   "jp": "＋１につき、器用さが３上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x125c",
-   "ptr": "0x125c",
+   "id": "ExplanationData.fbe/009:56.0",
+   "ptr": 56,
    "slots": [
     [
      56,
      0
     ]
    ],
-   "jp": "精神力増強の魔法",
+   "span": 2,
+   "jp": "精神力増強の魔法\n＋１につき、精神力が２上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x126d",
-   "ptr": "0x126d",
-   "slots": [
-    [
-     56,
-     1
-    ]
-   ],
-   "jp": "＋１につき、精神力が２上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1288",
-   "ptr": "0x1288",
+   "id": "ExplanationData.fbe/009:57.0",
+   "ptr": 57,
    "slots": [
     [
      57,
      0
     ]
    ],
-   "jp": "精神力増強の強化魔法",
+   "span": 2,
+   "jp": "精神力増強の強化魔法\n＋１につき、精神力が３上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x129d",
-   "ptr": "0x129d",
-   "slots": [
-    [
-     57,
-     1
-    ]
-   ],
-   "jp": "＋１につき、精神力が３上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x12b8",
-   "ptr": "0x12b8",
+   "id": "ExplanationData.fbe/009:58.0",
+   "ptr": 58,
    "slots": [
     [
      58,
      0
     ]
    ],
-   "jp": "幸運増強の魔法",
+   "span": 2,
+   "jp": "幸運増強の魔法\n＋１につき、幸運が２上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x12c7",
-   "ptr": "0x12c7",
-   "slots": [
-    [
-     58,
-     1
-    ]
-   ],
-   "jp": "＋１につき、幸運が２上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x12e0",
-   "ptr": "0x12e0",
+   "id": "ExplanationData.fbe/009:59.0",
+   "ptr": 59,
    "slots": [
     [
      59,
      0
     ]
    ],
-   "jp": "幸運増強の強化魔法",
+   "span": 2,
+   "jp": "幸運増強の強化魔法\n＋１につき、幸運が３上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x12f3",
-   "ptr": "0x12f3",
-   "slots": [
-    [
-     59,
-     1
-    ]
-   ],
-   "jp": "＋１につき、幸運が３上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x130c",
-   "ptr": "0x130c",
+   "id": "ExplanationData.fbe/009:60.0",
+   "ptr": 60,
    "slots": [
     [
      60,
      0
     ]
    ],
-   "jp": "疲労回復の祈り",
+   "span": 2,
+   "jp": "疲労回復の祈り\n＋１につき、戦闘終了時にＨＰが",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x131b",
-   "ptr": "0x131b",
-   "slots": [
-    [
-     60,
-     1
-    ],
-    [
-     61,
-     1
-    ]
-   ],
-   "jp": "＋１につき、戦闘終了時にＨＰが",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x133a",
-   "ptr": "0x133a",
+   "id": "ExplanationData.fbe/009:60.2",
+   "ptr": 60,
    "slots": [
     [
      60,
@@ -3256,30 +1538,32 @@
      2
     ]
    ],
+   "span": 4,
    "jp": "２％回復する",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1347",
-   "ptr": "0x1347",
+   "id": "ExplanationData.fbe/009:61.0",
+   "ptr": 61,
    "slots": [
     [
      61,
      0
     ]
    ],
-   "jp": "強化された疲労回復の祈り",
+   "span": 2,
+   "jp": "強化された疲労回復の祈り\n＋１につき、戦闘終了時にＨＰが",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1360",
-   "ptr": "0x1360",
+   "id": "ExplanationData.fbe/009:61.2",
+   "ptr": 61,
    "slots": [
     [
      61,
@@ -3290,139 +1574,96 @@
      2
     ]
    ],
+   "span": 4,
    "jp": "３％回復する",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x136d",
-   "ptr": "0x136d",
+   "id": "ExplanationData.fbe/009:62.0",
+   "ptr": 62,
    "slots": [
     [
      62,
      0
     ]
    ],
-   "jp": "心労緩和の祈り",
+   "span": 2,
+   "jp": "心労緩和の祈り\n＋１につき、戦闘終了時にＭＰが",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x137c",
-   "ptr": "0x137c",
-   "slots": [
-    [
-     62,
-     1
-    ],
-    [
-     63,
-     1
-    ]
-   ],
-   "jp": "＋１につき、戦闘終了時にＭＰが",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x139b",
-   "ptr": "0x139b",
+   "id": "ExplanationData.fbe/009:63.0",
+   "ptr": 63,
    "slots": [
     [
      63,
      0
     ]
    ],
-   "jp": "強化された心労緩和の祈り",
+   "span": 2,
+   "jp": "強化された心労緩和の祈り\n＋１につき、戦闘終了時にＭＰが",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x13b4",
-   "ptr": "0x13b4",
+   "id": "ExplanationData.fbe/009:64.0",
+   "ptr": 64,
    "slots": [
     [
      64,
      0
     ]
    ],
-   "jp": "癒しの祈り",
+   "span": 2,
+   "jp": "癒しの祈り\n＋１につき、戦闘終了時にＨＰと",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x13bf",
-   "ptr": "0x13bf",
-   "slots": [
-    [
-     64,
-     1
-    ]
-   ],
-   "jp": "＋１につき、戦闘終了時にＨＰと",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x13de",
-   "ptr": "0x13de",
+   "id": "ExplanationData.fbe/009:64.2",
+   "ptr": 64,
    "slots": [
     [
      64,
      2
     ]
    ],
+   "span": 4,
    "jp": "ＭＰが２％回復する",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x13f1",
-   "ptr": "0x13f1",
+   "id": "ExplanationData.fbe/009:65.0",
+   "ptr": 65,
    "slots": [
     [
      65,
      0
     ]
    ],
-   "jp": "学院開発の複合付加魔法　魔王",
+   "span": 2,
+   "jp": "学院開発の複合付加魔法　魔王\n＋１につき、知識と精神力が",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x140e",
-   "ptr": "0x140e",
-   "slots": [
-    [
-     65,
-     1
-    ]
-   ],
-   "jp": "＋１につき、知識と精神力が",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1429",
-   "ptr": "0x1429",
+   "id": "ExplanationData.fbe/009:65.2",
+   "ptr": 65,
    "slots": [
     [
      65,
@@ -3437,325 +1678,203 @@
      2
     ]
    ],
+   "span": 4,
    "jp": "１上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1430",
-   "ptr": "0x1430",
+   "id": "ExplanationData.fbe/009:66.0",
+   "ptr": 66,
    "slots": [
     [
      66,
      0
     ]
    ],
-   "jp": "体力と魔力を増強する水神の祈り",
+   "span": 2,
+   "jp": "体力と魔力を増強する水神の祈り\n＋１につき、ＨＰとＭＰが４％",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x144f",
-   "ptr": "0x144f",
-   "slots": [
-    [
-     66,
-     1
-    ]
-   ],
-   "jp": "＋１につき、ＨＰとＭＰが４％",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x146c",
-   "ptr": "0x146c",
+   "id": "ExplanationData.fbe/009:67.0",
+   "ptr": 67,
    "slots": [
     [
      67,
      0
     ]
    ],
-   "jp": "学院開発の複合付加魔法　耐える",
+   "span": 2,
+   "jp": "学院開発の複合付加魔法　耐える\n＋１につき、丈夫さと精神力が",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x148b",
-   "ptr": "0x148b",
-   "slots": [
-    [
-     67,
-     1
-    ]
-   ],
-   "jp": "＋１につき、丈夫さと精神力が",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x14a8",
-   "ptr": "0x14a8",
+   "id": "ExplanationData.fbe/009:68.0",
+   "ptr": 68,
    "slots": [
     [
      68,
      0
     ]
    ],
-   "jp": "学院開発の複合付加魔法　攻める",
+   "span": 2,
+   "jp": "学院開発の複合付加魔法　攻める\n＋１につき、腕力と知力が１上昇",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x14c7",
-   "ptr": "0x14c7",
-   "slots": [
-    [
-     68,
-     1
-    ]
-   ],
-   "jp": "＋１につき、腕力と知力が１上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x14e6",
-   "ptr": "0x14e6",
+   "id": "ExplanationData.fbe/009:69.0",
+   "ptr": 69,
    "slots": [
     [
      69,
      0
     ]
    ],
-   "jp": "英雄の武具から抽出した魔法",
+   "span": 2,
+   "jp": "英雄の武具から抽出した魔法\n＋１につき、器用さと敏捷さが",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1501",
-   "ptr": "0x1501",
-   "slots": [
-    [
-     69,
-     1
-    ]
-   ],
-   "jp": "＋１につき、器用さと敏捷さが",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x151e",
-   "ptr": "0x151e",
+   "id": "ExplanationData.fbe/009:70.0",
+   "ptr": 70,
    "slots": [
     [
      70,
      0
     ]
    ],
-   "jp": "魔族に伝わる付与魔法　一か八か",
+   "span": 2,
+   "jp": "魔族に伝わる付与魔法　一か八か\n＋１につき、幸運が４上昇し、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x153d",
-   "ptr": "0x153d",
-   "slots": [
-    [
-     70,
-     1
-    ]
-   ],
-   "jp": "＋１につき、幸運が４上昇し、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x155a",
-   "ptr": "0x155a",
+   "id": "ExplanationData.fbe/009:70.2",
+   "ptr": 70,
    "slots": [
     [
      70,
      2
     ]
    ],
+   "span": 4,
    "jp": "丈夫さが２ダウン",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x156b",
-   "ptr": "0x156b",
+   "id": "ExplanationData.fbe/009:71.0",
+   "ptr": 71,
    "slots": [
     [
      71,
      0
     ]
    ],
-   "jp": "竜族の加護　戦闘関連強化",
+   "span": 2,
+   "jp": "竜族の加護　戦闘関連強化\n＋１につき、ＨＰが２％、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1584",
-   "ptr": "0x1584",
-   "slots": [
-    [
-     71,
-     1
-    ]
-   ],
-   "jp": "＋１につき、ＨＰが２％、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x159d",
-   "ptr": "0x159d",
+   "id": "ExplanationData.fbe/009:71.2",
+   "ptr": 71,
    "slots": [
     [
      71,
      2
     ]
    ],
+   "span": 4,
    "jp": "腕力、丈夫さが１上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x15b2",
-   "ptr": "0x15b2",
+   "id": "ExplanationData.fbe/009:72.0",
+   "ptr": 72,
    "slots": [
     [
      72,
      0
     ]
    ],
-   "jp": "妖精の加護　魔法関連強化",
+   "span": 2,
+   "jp": "妖精の加護　魔法関連強化\n＋１につき、ＭＰが２％、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x15cb",
-   "ptr": "0x15cb",
-   "slots": [
-    [
-     72,
-     1
-    ]
-   ],
-   "jp": "＋１につき、ＭＰが２％、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x15e4",
-   "ptr": "0x15e4",
+   "id": "ExplanationData.fbe/009:72.2",
+   "ptr": 72,
    "slots": [
     [
      72,
      2
     ]
    ],
+   "span": 4,
    "jp": "知識、精神力が１上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x15f9",
-   "ptr": "0x15f9",
+   "id": "ExplanationData.fbe/009:73.0",
+   "ptr": 73,
    "slots": [
     [
      73,
      0
     ]
    ],
-   "jp": "神族の加護　多くの能力を強化",
+   "span": 2,
+   "jp": "神族の加護　多くの能力を強化\n＋１につき、ＨＰ、ＭＰが２％、",
    "en": "",
    "max": 0,
    "box": "myu0_expl_009",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/009@0x1616",
-   "ptr": "0x1616",
-   "slots": [
-    [
-     73,
-     1
-    ]
-   ],
-   "jp": "＋１につき、ＨＰ、ＭＰが２％、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1635",
-   "ptr": "0x1635",
+   "id": "ExplanationData.fbe/009:73.2",
+   "ptr": 73,
    "slots": [
     [
      73,
      2
     ]
    ],
-   "jp": "腕力、丈夫さ、知識、敏捷、",
+   "span": 4,
+   "jp": "腕力、丈夫さ、知識、敏捷、\n器用さ、精神力、幸運が１上昇",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_009",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/009@0x1650",
-   "ptr": "0x1650",
-   "slots": [
-    [
-     73,
-     3
-    ]
-   ],
-   "jp": "器用さ、精神力、幸運が１上昇",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_009",
+   "box": "myu0_expl_009_detail",
    "status": "todo"
   }
  ]

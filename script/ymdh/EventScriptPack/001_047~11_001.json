@@ -5,119 +5,70 @@
   {
    "id": "EventScriptPack.fbe/001/047~11/001:0",
    "ptr": 0,
-   "jp": "日の出を待ち、戻ってきた",
+   "jp": "日の出を待ち、戻ってきた\nマクサを伴って、{var:04}は\n魔物がいた場所を調べに行った。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/047~11/001:1",
-   "ptr": 1,
-   "jp": "マクサを伴って、{var:04}は",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/047~11/001:2",
-   "ptr": 2,
-   "jp": "魔物がいた場所を調べに行った。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/047~11/001:3",
    "ptr": 3,
-   "jp": "しかし、どこを調べても何の",
+   "jp": "しかし、どこを調べても何の\n痕跡も発見する事ができなかった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/047~11/001:4",
-   "ptr": 4,
-   "jp": "痕跡も発見する事ができなかった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/047~11/001:5",
    "ptr": 5,
-   "jp": "本当に偵察が目的だとしたら、",
+   "jp": "本当に偵察が目的だとしたら、\n魔物には間違いなく知性があるこ\nとになる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/047~11/001:6",
-   "ptr": 6,
-   "jp": "魔物には間違いなく知性があるこ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/047~11/001:7",
-   "ptr": 7,
-   "jp": "とになる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/047~11/001:8",
    "ptr": 8,
-   "jp": "しかもこちらの対応を見極めてい",
+   "jp": "しかもこちらの対応を見極めてい\nたと仮定すると、総攻撃の準備か\nも知れない。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/047~11/001:9",
-   "ptr": 9,
-   "jp": "たと仮定すると、総攻撃の準備か",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/047~11/001:10",
-   "ptr": 10,
-   "jp": "も知れない。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/047~11/001:11",
    "ptr": 11,
-   "jp": "{var:04}の心の中では、",
+   "jp": "{var:04}の心の中では、\n不安が大きく膨らんでいた……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/047~11/001:12",
-   "ptr": 12,
-   "jp": "不安が大きく膨らんでいた……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/047~11/001:13",

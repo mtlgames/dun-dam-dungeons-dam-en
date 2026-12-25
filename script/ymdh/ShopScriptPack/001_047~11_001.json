@@ -8,71 +8,49 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/047~11/001:1",
    "ptr": 1,
-   "jp": "「やっと酒場らしくなってきまし",
+   "jp": "「やっと酒場らしくなってきまし\nたね。新規のお客様も来てくださ\nるようになりましたよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/047~11/001:2",
-   "ptr": 2,
-   "jp": "たね。新規のお客様も来てくださ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/047~11/001:3",
-   "ptr": 3,
-   "jp": "るようになりましたよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/047~11/001:4",
    "ptr": 4,
-   "jp": "酒場が快適になった。",
+   "jp": "酒場が快適になった。\n日ごとの回復量が増加した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/047~11/001:5",
-   "ptr": 5,
-   "jp": "日ごとの回復量が増加した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/047~11/001:6",
    "ptr": 6,
-   "jp": "酒場の耐久度が上昇した。",
+   "jp": "酒場の耐久度が上昇した。\n雇用費用が減少した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/047~11/001:7",
-   "ptr": 7,
-   "jp": "雇用費用が減少した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/047~11/001:8",

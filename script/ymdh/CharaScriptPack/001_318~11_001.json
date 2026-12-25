@@ -8,26 +8,22 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/318~11/001:1",
    "ptr": 1,
-   "jp": "「のー、自分。",
+   "jp": "「のー、自分。\n好奇心旺盛な子知らん？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/318~11/001:2",
-   "ptr": 2,
-   "jp": "好奇心旺盛な子知らん？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/318~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/318~11/001:4",
    "ptr": 4,
-   "jp": "探検家っていう人気職なんやけど、",
+   "jp": "探検家っていう人気職なんやけど、\nやっぱり好奇心ちゅうか探究心が\n強いだけあって、経験をしっかり",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/318~11/001:5",
-   "ptr": 5,
-   "jp": "やっぱり好奇心ちゅうか探究心が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/318~11/001:6",
-   "ptr": 6,
-   "jp": "強いだけあって、経験をしっかり",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/318~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/318~11/001:8",
    "ptr": 8,
-   "jp": "モノにしてくるさかい、レベルアッ",
+   "jp": "モノにしてくるさかい、レベルアッ\nプも早いでー。罠もしっかり見つ\nけるし、１人は欲しい人材やな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/318~11/001:9",
-   "ptr": 9,
-   "jp": "プも早いでー。罠もしっかり見つ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/318~11/001:10",
-   "ptr": 10,
-   "jp": "けるし、１人は欲しい人材やな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/318~11/001:11",

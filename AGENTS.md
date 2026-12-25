@@ -6,6 +6,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Fresh clone: `pip install -r requirements.txt`; `git config core.hooksPath tools/hooks`; `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" desmume` (same for `xdelta3`)
 - Build:    `python -X utf8 tools/build.py`        -> build/dun-dam_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Marker:   `python -X utf8 tools/build.py --marker` (every string shows its number; `tools/marker.py find NUMBER`); box gate: `tools/box_check.py`; one string: `tools/build.py --set ID=TEXT --out build/x.nds`
+- Explore:  `python -X utf8 tools/debug/explore.py --out DIR STATE.dst "a/60,down,t70:58/40"` (keys and touches from a state, one shot per step)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dun-dam_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

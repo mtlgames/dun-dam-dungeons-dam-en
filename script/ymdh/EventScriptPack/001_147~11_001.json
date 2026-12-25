@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -17,26 +17,23 @@
    "jp": "「……街の防衛か」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:2",
    "ptr": 2,
-   "jp": "その足取りは重く、",
+   "jp": "その足取りは重く、\nのしかかる重責に表情も暗かった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:3",
-   "ptr": 3,
-   "jp": "のしかかる重責に表情も暗かった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    2,
+    3
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:4",
@@ -44,7 +41,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -53,8 +50,9 @@
    "jp": "「……僕に出来るのかな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:6",
@@ -62,7 +60,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -71,8 +69,9 @@
    "jp": "「できる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:8",
@@ -80,7 +79,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -89,8 +88,9 @@
    "jp": "「！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:10",
@@ -98,7 +98,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -107,8 +107,9 @@
    "jp": "「……エルカか。驚いたよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:12",
@@ -116,7 +117,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -125,8 +126,9 @@
    "jp": "「……ごめんなさい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:14",
@@ -134,26 +136,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:15",
    "ptr": 15,
-   "jp": "「違う違う。",
+   "jp": "「違う違う。\n怒ってるわけじゃないから。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:16",
-   "ptr": 16,
-   "jp": "怒ってるわけじゃないから。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:17",
@@ -161,44 +159,36 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:18",
    "ptr": 18,
-   "jp": "それよりエルカはどうしたの？",
+   "jp": "それよりエルカはどうしたの？\n何か用かな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:19",
-   "ptr": 19,
-   "jp": "何か用かな？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:20",
    "ptr": 20,
-   "jp": "エルカはその問いには答えず、",
+   "jp": "エルカはその問いには答えず、\n逆に{var:04}に問いかける。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:21",
-   "ptr": 21,
-   "jp": "逆に{var:04}に問いかける。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    20,
+    21
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:22",
@@ -206,7 +196,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -215,8 +205,9 @@
    "jp": "「……覚えてる？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:24",
@@ -224,7 +215,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -233,8 +224,9 @@
    "jp": "「……何を？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:26",
@@ -242,26 +234,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:27",
    "ptr": 27,
-   "jp": "「ここと、{var:04}と、私。",
+   "jp": "「ここと、{var:04}と、私。\n久しぶり」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:28",
-   "ptr": 28,
-   "jp": "久しぶり」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    27,
+    28
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:29",
@@ -269,7 +257,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -278,8 +266,9 @@
    "jp": "「……えーと」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:31",
@@ -287,7 +276,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -296,8 +285,9 @@
    "jp": "「私、ピョンピョンしてた」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:33",
@@ -305,7 +295,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -314,8 +304,9 @@
    "jp": "「……ピョンピョン？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:35",
@@ -323,26 +314,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:36",
    "ptr": 36,
-   "jp": "「行ったり来たり、",
+   "jp": "「行ったり来たり、\n行ったり来たり……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:37",
-   "ptr": 37,
-   "jp": "行ったり来たり……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:38",
@@ -350,35 +337,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:39",
    "ptr": 39,
-   "jp": "「わかった！　ウサギ跳び！",
+   "jp": "「わかった！　ウサギ跳び！\nそう言えば昔、ここでよくウサギ\n跳びしてたよね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:40",
-   "ptr": 40,
-   "jp": "そう言えば昔、ここでよくウサギ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:41",
-   "ptr": 41,
-   "jp": "跳びしてたよね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    39,
+    40,
+    41
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:42",
@@ -386,26 +361,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:43",
    "ptr": 43,
-   "jp": "……でもさ、なんで巫女の修行が",
+   "jp": "……でもさ、なんで巫女の修行が\nウサギ跳びだったの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:44",
-   "ptr": 44,
-   "jp": "ウサギ跳びだったの？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    43,
+    44
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:45",
@@ -413,7 +384,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -422,26 +393,23 @@
    "jp": "「…………体力、大事？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:47",
    "ptr": 47,
-   "jp": "エルカは首を傾けて{var:04}",
+   "jp": "エルカは首を傾けて{var:04}\nを見る。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:48",
-   "ptr": 48,
-   "jp": "を見る。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    47,
+    48
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:49",
@@ -449,35 +417,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:50",
    "ptr": 50,
-   "jp": "「いや、僕に聞かれても……。",
+   "jp": "「いや、僕に聞かれても……。\nって、たまにそれに付き合ってた\n僕って一体……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:51",
-   "ptr": 51,
-   "jp": "って、たまにそれに付き合ってた",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:52",
-   "ptr": 52,
-   "jp": "僕って一体……？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    50,
+    51,
+    52
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:53",
@@ -485,26 +441,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:54",
    "ptr": 54,
-   "jp": "「修行がんばれたのは、",
+   "jp": "「修行がんばれたのは、\n{var:04}のおかげ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:55",
-   "ptr": 55,
-   "jp": "{var:04}のおかげ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    54,
+    55
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:56",
@@ -512,7 +464,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -521,8 +473,9 @@
    "jp": "「い、いや、僕はそんな……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:58",
@@ -530,26 +483,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:59",
    "ptr": 59,
-   "jp": "「だから、今度は私が{var:04}",
+   "jp": "「だから、今度は私が{var:04}\nを手伝う」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:60",
-   "ptr": 60,
-   "jp": "を手伝う」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    59,
+    60
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:61",
@@ -557,7 +506,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -566,8 +515,9 @@
    "jp": "「エルカ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:63",
@@ -575,7 +525,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -584,53 +534,38 @@
    "jp": "「一緒にがんばる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:65",
    "ptr": 65,
-   "jp": "そう言うと、エルカはにっこりと",
+   "jp": "そう言うと、エルカはにっこりと\n笑った。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:66",
-   "ptr": 66,
-   "jp": "笑った。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    65,
+    66
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:67",
    "ptr": 67,
-   "jp": "一緒にがんばってくれるという",
+   "jp": "一緒にがんばってくれるという\nエルカの言葉に、心が軽くなる\n気がした{var:04}だった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:68",
-   "ptr": 68,
-   "jp": "エルカの言葉に、心が軽くなる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/147~11/001:69",
-   "ptr": 69,
-   "jp": "気がした{var:04}だった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    67,
+    68,
+    69
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/147~11/001:70",

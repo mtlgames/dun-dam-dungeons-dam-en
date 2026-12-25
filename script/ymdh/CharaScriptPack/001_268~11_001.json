@@ -8,7 +8,7 @@
    "jp": "ナディ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "……本当に？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナディ"
   },
   {
    "id": "CharaScriptPack.fbe/001/268~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "日誌をつける（記録）",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_choice",
    "status": "todo"
   },
   {
@@ -35,7 +36,7 @@
    "jp": "やめておく",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_choice",
    "status": "todo"
   },
   {
@@ -44,7 +45,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "data"
   },
   {
@@ -53,8 +54,9 @@
    "jp": "…………",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "CharaScriptPack.fbe/001/268~11/001:6",
@@ -62,7 +64,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "data"
   },
   {
@@ -71,8 +73,9 @@
    "jp": "…………日誌つけようか",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "CharaScriptPack.fbe/001/268~11/001:8",
@@ -80,7 +83,7 @@
    "jp": "日誌をつける（記録）",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_choice",
    "status": "todo"
   },
   {
@@ -89,7 +92,7 @@
    "jp": "やめておく",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_choice",
    "status": "todo"
   },
   {

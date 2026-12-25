@@ -8,35 +8,23 @@
    "jp": "ランスロット",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/054~11/001:1",
    "ptr": 1,
-   "jp": "「このニセモノの剣は、同じ轍を",
+   "jp": "「このニセモノの剣は、同じ轍を\n踏まぬよう、戒めとして持ってお\nく事にしたよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/054~11/001:2",
-   "ptr": 2,
-   "jp": "踏まぬよう、戒めとして持ってお",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/054~11/001:3",
-   "ptr": 3,
-   "jp": "く事にしたよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ランスロット",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/054~11/001:4",

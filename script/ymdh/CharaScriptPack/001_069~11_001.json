@@ -8,26 +8,22 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/069~11/001:1",
    "ptr": 1,
-   "jp": "「「橋のたもとで拾った」って言",
+   "jp": "「「橋のたもとで拾った」って言\n葉があるじゃないですか、",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/069~11/001:2",
-   "ptr": 2,
-   "jp": "葉があるじゃないですか、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/069~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/069~11/001:4",
    "ptr": 4,
-   "jp": "あの言葉がうまれた国の時代背",
+   "jp": "あの言葉がうまれた国の時代背\n景って、橋のたもとは迷子セン\nターとして機能してたんですよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/069~11/001:5",
-   "ptr": 5,
-   "jp": "景って、橋のたもとは迷子セン",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/069~11/001:6",
-   "ptr": 6,
-   "jp": "ターとして機能してたんですよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/069~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/069~11/001:8",
    "ptr": 8,
-   "jp": "それをいいことに、子供を放置す",
+   "jp": "それをいいことに、子供を放置す\nる親も後を絶たなかったそうです\nよ…」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/069~11/001:9",
-   "ptr": 9,
-   "jp": "る親も後を絶たなかったそうです",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/069~11/001:10",
-   "ptr": 10,
-   "jp": "よ…」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/069~11/001:11",

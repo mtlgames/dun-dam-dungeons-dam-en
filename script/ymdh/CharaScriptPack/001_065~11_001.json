@@ -8,35 +8,23 @@
    "jp": "ムラサキ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/065~11/001:1",
    "ptr": 1,
-   "jp": "「次の鎧は凄いわよ、魔法を弾く",
+   "jp": "「次の鎧は凄いわよ、魔法を弾く\nフィールド発生装置と、大砲を連\n装したコンテナが付いているの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/065~11/001:2",
-   "ptr": 2,
-   "jp": "フィールド発生装置と、大砲を連",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/065~11/001:3",
-   "ptr": 3,
-   "jp": "装したコンテナが付いているの」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ムラサキ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/065~11/001:4",

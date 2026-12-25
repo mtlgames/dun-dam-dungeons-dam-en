@@ -40,6 +40,6 @@ archive and compressed stream from scratch and asserts the rebuilt NDS image is 
 ## Free space
 - Data files: no limit to speak of. FBE offsets and NitroFS are rebuilt, so a file may grow (verified for NitroFS
   by `ndsrom`'s identity test; an FBE writer with growth is phase 3/4).
-- ARM9 and overlay strings: they are used in place, so longer English needs new space. Guess: an extra ARM9
-  autoload block at the main arena start with a raised arena-lo (skill, platform-nds.md), strings repointed there.
-  Prove it in phase 5.
+- ARM9 and overlay strings: they are used in place, so longer English needs new space: an extra ARM9
+  autoload block at the main arena start with a raised arena-lo (insert.md; verified, the marker ROM runs every scene
+  with it).

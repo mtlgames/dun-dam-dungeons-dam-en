@@ -8,35 +8,23 @@
    "jp": "ランスロット",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/057~11/001:1",
    "ptr": 1,
-   "jp": "「俺は伝説の剣を求めて旅に出る",
+   "jp": "「俺は伝説の剣を求めて旅に出る\n事にしたよ。真っ直ぐ北に向かお\nうと思うんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/057~11/001:2",
-   "ptr": 2,
-   "jp": "事にしたよ。真っ直ぐ北に向かお",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/057~11/001:3",
-   "ptr": 3,
-   "jp": "うと思うんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ランスロット",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/057~11/001:4",

@@ -8,35 +8,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/330~11/001:1",
    "ptr": 1,
-   "jp": "「……あ、ストーンブレード……。",
+   "jp": "「……あ、ストーンブレード……。\n黒曜石ね……。もろいけど切れ味\nは良いのよね……。無骨だわ……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/330~11/001:2",
-   "ptr": 2,
-   "jp": "黒曜石ね……。もろいけど切れ味",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/330~11/001:3",
-   "ptr": 3,
-   "jp": "は良いのよね……。無骨だわ……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/330~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/330~11/001:5",
    "ptr": 5,
-   "jp": "……あ、お兄さん。知ってる？",
+   "jp": "……あ、お兄さん。知ってる？\n東の聖剣『妙法村正』は『頑丈』\nさで『孫六兼元』を超えるそうよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/330~11/001:6",
-   "ptr": 6,
-   "jp": "東の聖剣『妙法村正』は『頑丈』",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/330~11/001:7",
-   "ptr": 7,
-   "jp": "さで『孫六兼元』を超えるそうよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/330~11/001:8",
@@ -80,7 +56,7 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -89,8 +65,9 @@
    "jp": "刃紋も見てみたいわぁ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー"
   },
   {
    "id": "CharaScriptPack.fbe/001/330~11/001:10",

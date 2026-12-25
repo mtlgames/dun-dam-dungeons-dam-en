@@ -8,35 +8,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/279~11/001:1",
    "ptr": 1,
-   "jp": "「隊長！",
+   "jp": "「隊長！\nおつかれさまです！\n炎の迷宮行ってきました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/279~11/001:2",
-   "ptr": 2,
-   "jp": "おつかれさまです！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/279~11/001:3",
-   "ptr": 3,
-   "jp": "炎の迷宮行ってきました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/279~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/279~11/001:5",
    "ptr": 5,
-   "jp": "あそこはキツイです。",
+   "jp": "あそこはキツイです。\n昼の砂漠よりキツイとは思いませ\nんでした。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/279~11/001:6",
-   "ptr": 6,
-   "jp": "昼の砂漠よりキツイとは思いませ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/279~11/001:7",
-   "ptr": 7,
-   "jp": "んでした。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/279~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/279~11/001:9",
    "ptr": 9,
-   "jp": "厚手の防具装備してたら死にます。",
+   "jp": "厚手の防具装備してたら死にます。\nそうですね、ボロか布装備なら…。\n敵も多かったです。気をつけて！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/279~11/001:10",
-   "ptr": 10,
-   "jp": "そうですね、ボロか布装備なら…。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/279~11/001:11",
-   "ptr": 11,
-   "jp": "敵も多かったです。気をつけて！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/279~11/001:12",

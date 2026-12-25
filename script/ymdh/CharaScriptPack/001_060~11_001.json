@@ -8,26 +8,22 @@
    "jp": "ムラサキ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/060~11/001:1",
    "ptr": 1,
-   "jp": "「この白い新金属で鎧が作れない",
+   "jp": "「この白い新金属で鎧が作れない\nかなぁ、と思っているの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/060~11/001:2",
-   "ptr": 2,
-   "jp": "かなぁ、と思っているの」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ムラサキ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/060~11/001:3",

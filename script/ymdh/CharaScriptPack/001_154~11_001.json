@@ -8,26 +8,22 @@
    "jp": "ソルダー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/154~11/001:1",
    "ptr": 1,
-   "jp": "「操作に慣れたらいっぺんキーだ",
+   "jp": "「操作に慣れたらいっぺんキーだ\nけでやってみる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/154~11/001:2",
-   "ptr": 2,
-   "jp": "けでやってみる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ソルダー",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/154~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ソルダー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/154~11/001:4",
    "ptr": 4,
-   "jp": "そして、自分がどのようにタッチ",
+   "jp": "そして、自分がどのようにタッチ\nペンと併用するのか探る。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/154~11/001:5",
-   "ptr": 5,
-   "jp": "ペンと併用するのか探る。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ソルダー",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/154~11/001:6",
@@ -62,7 +54,7 @@
    "jp": "ソルダー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -71,8 +63,9 @@
    "jp": "これが進行を早めるコツだな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ソルダー"
   },
   {
    "id": "CharaScriptPack.fbe/001/154~11/001:8",

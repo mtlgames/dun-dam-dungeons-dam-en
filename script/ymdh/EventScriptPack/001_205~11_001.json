@@ -8,7 +8,7 @@
    "jp": "アーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「……嘘だよね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アーチャー"
   },
   {
    "id": "EventScriptPack.fbe/001/205~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "ウォリアー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -35,62 +36,37 @@
    "jp": "「……そうだったらいいよな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアー"
   },
   {
    "id": "EventScriptPack.fbe/001/205~11/001:4",
    "ptr": 4,
-   "jp": "火竜ファフニル。",
+   "jp": "火竜ファフニル。\n魔獣の王とも言える竜種は\n周囲に怒りを振りまいていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/205~11/001:5",
-   "ptr": 5,
-   "jp": "魔獣の王とも言える竜種は",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/205~11/001:6",
-   "ptr": 6,
-   "jp": "周囲に怒りを振りまいていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/205~11/001:7",
    "ptr": 7,
-   "jp": "溢れる魔力で周囲のゲートは",
+   "jp": "溢れる魔力で周囲のゲートは\n息を吹き返し、新たな魔物を\n召還しようとしていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/205~11/001:8",
-   "ptr": 8,
-   "jp": "息を吹き返し、新たな魔物を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/205~11/001:9",
-   "ptr": 9,
-   "jp": "召還しようとしていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/205~11/001:10",
@@ -98,26 +74,22 @@
    "jp": "アーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/205~11/001:11",
    "ptr": 11,
-   "jp": "「……ちょっと、この僕でも",
+   "jp": "「……ちょっと、この僕でも\nあれは無理かなぁ～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/205~11/001:12",
-   "ptr": 12,
-   "jp": "あれは無理かなぁ～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アーチャー",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/205~11/001:13",
@@ -125,7 +97,7 @@
    "jp": "ウォリアー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -134,53 +106,36 @@
    "jp": "「……ここは撤退だな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアー"
   },
   {
    "id": "EventScriptPack.fbe/001/205~11/001:15",
    "ptr": 15,
-   "jp": "冒険者たちはファフニルに見つか",
+   "jp": "冒険者たちはファフニルに見つか\nらないように、そーっと逃げ出す\nのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/205~11/001:16",
-   "ptr": 16,
-   "jp": "らないように、そーっと逃げ出す",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/205~11/001:17",
-   "ptr": 17,
-   "jp": "のだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    15,
+    16,
+    17
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/205~11/001:18",
    "ptr": 18,
-   "jp": "侵攻任務に『魔力源討伐』が",
+   "jp": "侵攻任務に『魔力源討伐』が\n追加された。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/205~11/001:19",
-   "ptr": 19,
-   "jp": "追加された。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/205~11/001:20",

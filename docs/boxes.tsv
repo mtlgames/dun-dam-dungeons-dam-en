@@ -1,0 +1,85 @@
+# Text groups and the box each is drawn in, measured in game on the marker ROM (tools/debug/measure.py).
+# group	wrap	px per line	shot	note	lines
+# "own limits": the strings of the group go to different boxes, docs/box_limits.tsv has px and lines per string; the px here is only the group's usual box.
+code_arm9	px	72	work/qa/shots/boxes/code_arm9.png	own limits; stat and item labels, save messages	1
+code_overlay05	px	72	work/qa/shots/boxes/code_overlay05.png	own limits; key tags of the daily report	1
+code_overlay05_struct	px	224	work/qa/shots/boxes/code_overlay05_struct.png	own limits; topic the reporter reads out in the message box	1
+code_overlay06	px	72	work/qa/shots/boxes/code_overlay06.png	own limits; every menu of town and base	1
+code_overlay10	px	92	work/qa/shots/boxes/code_overlay10.png	own limits; tag at the top left of the night map (96x16), drawn at the start of a night, a party's name replaces it	1
+code_overlay12	px	72	work/qa/shots/boxes/code_overlay12.png	own limits; wireless exchange, black without a second console: NOT seen in its own box. Shot = string viewer; limits = box of the same label in other menus, else the Japanese width	1
+myu0_DataBase_007	px	100	work/qa/shots/boxes/myu0_DataBase_007.png	own limits; dam works panel	1
+myu0_DataBase_015	px	80	work/qa/shots/boxes/myu0_DataBase_015.png	own limits by field: skill name 80, effect 142	1
+myu0_DataBase_028	px	172	work/qa/shots/boxes/myu0_DataBase_028.png	own limits by field: prefix before an item name 44, effect 172	1
+myu0_ScriptResource_007	px	120	work/qa/shots/boxes/myu0_chara_000.png	never loaded by the game (only leaves 0-6 and 13 are): not drawn anywhere. Shot = the buttons of its sister table	1
+myu0_chara_000	px	120	work/qa/shots/boxes/myu0_chara_000.png	people buttons 120; town map buttons have own limits (44)	1
+myu0_db_009_desc	px	240	work/qa/shots/boxes/myu0_db_009_desc.png	bestiary page text	5
+myu0_event_000	px	140	work/qa/shots/boxes/myu0_event_000.png	signposts, centred	1
+myu0_expl_000	px	212	work/qa/shots/boxes/myu0_expl_000.png	item window, short text above the detail	1
+myu0_expl_000_detail	px	212	work/qa/shots/boxes/myu0_expl_000_detail.png	item window	4
+myu0_expl_001	px	212	work/qa/shots/boxes/myu0_expl_001.png	item window, short text above the detail	1
+myu0_expl_001_detail	px	212	work/qa/shots/boxes/myu0_expl_001_detail.png	item window	4
+myu0_expl_002	px	212	work/qa/shots/boxes/myu0_expl_002.png	item window, short text above the detail	1
+myu0_expl_002_detail	px	212	work/qa/shots/boxes/myu0_expl_002_detail.png	item window	4
+myu0_expl_003	px	212	work/qa/shots/boxes/myu0_expl_003.png	item window, short text above the detail	1
+myu0_expl_003_detail	px	212	work/qa/shots/boxes/myu0_expl_003_detail.png	item window	4
+myu0_expl_004	px	212	work/qa/shots/boxes/myu0_expl_004.png	item window, short text above the detail	1
+myu0_expl_004_detail	px	212	work/qa/shots/boxes/myu0_expl_004_detail.png	item window	4
+myu0_expl_005	px	212	work/qa/shots/boxes/myu0_expl_005.png	item window, short text above the detail	1
+myu0_expl_005_detail	px	212	work/qa/shots/boxes/myu0_expl_005_detail.png	item window	4
+myu0_expl_006	px	212	work/qa/shots/boxes/myu0_expl_006.png	item window	2
+myu0_expl_006_detail	px	212	work/qa/shots/boxes/myu0_expl_006.png	one placeholder record, never drawn. Shot = the window of its item class	4
+myu0_expl_007	px	212	work/qa/shots/boxes/myu0_expl_007.png	item window	2
+myu0_expl_007_detail	px	212	work/qa/shots/boxes/myu0_expl_007.png	one placeholder record, never drawn. Shot = the window of its item class	4
+myu0_expl_008	px	212	work/qa/shots/boxes/myu0_expl_008.png	item window	2
+myu0_expl_008_detail	px	212	work/qa/shots/boxes/myu0_expl_008.png	NOT seen drawn (encyclopedia, shop and store show the short text only). Shot = the window of its item class	4
+myu0_expl_009	px	212	work/qa/shots/boxes/myu0_expl_009.png	item window	2
+myu0_expl_009_detail	px	212	work/qa/shots/boxes/myu0_expl_009_detail.png	item window, below the short text	4
+myu0_fixed_db_000	px	120	work/qa/shots/boxes/myu0_fixed_db_000.png	item name in lists; may have a prefix and +N around it	1
+myu0_fixed_db_002	px	120	work/qa/shots/boxes/myu0_fixed_db_002.png	item name in lists	1
+myu0_fixed_db_003	px	120	work/qa/shots/boxes/myu0_fixed_db_003.png	item name in lists; may have a prefix and +N around it	1
+myu0_fixed_db_008	px	90	work/qa/shots/boxes/myu0_fixed_db_008.png	bestiary dungeon buttons, centred	1
+myu0_fixed_db_010	px	120	work/qa/shots/boxes/myu0_fixed_db_010.png	item name in lists; may have a prefix and +N around it	1
+myu0_fixed_db_011	px	120	work/qa/shots/boxes/myu0_fixed_db_011.png	item name in lists; may have a prefix and +N around it	1
+myu0_fixed_db_012	px	120	work/qa/shots/boxes/myu0_fixed_db_012.png	item name in lists	1
+myu0_fixed_db_013	px	120	work/qa/shots/boxes/myu0_fixed_db_013.png	monster name in the bestiary list	1
+myu0_fixed_db_017	px	60	work/qa/shots/boxes/myu0_fixed_db_017.png	place name at the top left in battle (64x16)	1
+myu0_fixed_db_029	px	120	work/qa/shots/boxes/myu0_fixed_db_029.png	item name in lists; may have a prefix and +N around it	1
+myu0_fixed_db_030	px	56	work/qa/shots/boxes/myu0_fixed_db_030.png	names of the story members, same places as the hero's name	1
+myu0_fixed_db_031	px	78	work/qa/shots/boxes/code_overlay10.png	default party names: written into the save, never drawn (screens show the leader's name). Shot = the tag a party's name goes to	1
+myu0_fixed_db_032	px	120	work/qa/shots/boxes/myu0_fixed_db_032.png	item name in lists; may have a prefix and +N around it	1
+myu0_fixed_db_033	px	120	work/qa/shots/boxes/myu0_fixed_db_033.png	item name in lists	1
+myu0_name_entry_004	px	12	work/qa/shots/boxes/myu0_name_entry_004.png	name keyboard, page 1: one letter per key	1
+myu0_name_entry_005	px	12	work/qa/shots/boxes/myu0_name_entry_005.png	name keyboard, page 2: one letter per key	1
+myu0_name_entry_007	px	64	work/qa/shots/boxes/myu0_name_entry_007.png	names suggested for recruits, 8 letters	1
+myu0_name_entry_008	px	64	work/qa/shots/boxes/myu0_name_entry_004.png	names the name screen refuses: compared, never drawn. Shot = that screen	1
+myu0_result_021	px	100	work/qa/shots/boxes/myu0_result_021.png	own limits; town damage page	1
+myu0_result_025	px	224	work/qa/shots/boxes/myu0_result_025.png	own limits; injured members page	1
+myu0_result_026	px	100	work/qa/shots/boxes/myu0_result_026.png	own limits; dam page	1
+myu0_result_027	px	72	work/qa/shots/boxes/myu0_result_027.png	own limits; town funds	1
+myu0_result_028	px	80	work/qa/shots/boxes/myu0_result_028.png	own limits; investment page	1
+myu0_result_029	px	224	work/qa/shots/boxes/myu0_result_029.png	own limits; loot page	1
+myu0_result_030	px	224	work/qa/shots/boxes/myu0_result_030.png	own limits; loot list	1
+myu0_result_031	px	224	work/qa/shots/boxes/myu0_result_031.png	own limits; page the code never opens (forced for the shot)	1
+myu0_result_032	px	224	work/qa/shots/boxes/myu0_result_032.png	own limits; experience page	1
+myu0_result_033	px	224	work/qa/shots/boxes/myu0_result_033.png	own limits; level up page	1
+ymdh_chara_choice	px	224	work/qa/shots/boxes/ymdh_chara_choice.png	choice bars	1
+ymdh_chara_line	px	224	work/qa/shots/boxes/ymdh_chara_line.png	message box	3
+ymdh_chara_name	px	118	work/qa/shots/boxes/ymdh_chara_name.png	name plate	1
+ymdh_db_035	px	144	work/qa/shots/boxes/ymdh_db_035.png	skill name on the member's skill page and in the battle banner	1
+ymdh_db_036	px	250	work/qa/shots/boxes/ymdh_db_036.png	skill page, whole screen width	1
+ymdh_db_037	px	250	work/qa/shots/boxes/ymdh_db_037.png	skill page, whole screen width	1
+ymdh_db_038	px	250	work/qa/shots/boxes/ymdh_db_038.png	skill page, whole screen width	1
+ymdh_db_044	px	118	work/qa/shots/boxes/ymdh_db_044.png	shop keeper's name plate	1
+ymdh_db_045	px	224	work/qa/shots/boxes/ymdh_db_045.png	message box, quote after a job change	2
+ymdh_db_046	px	224	work/qa/shots/boxes/ymdh_db_046.png	message box, quote after hiring	2
+ymdh_db_047	px	224	work/qa/shots/boxes/ymdh_db_047.png	message box, quote on dismissal	2
+ymdh_event_choice	px	224	work/qa/shots/boxes/ymdh_event_choice.png	choice bars	1
+ymdh_event_line	px	224	work/qa/shots/boxes/ymdh_event_line.png	message box	3
+ymdh_event_name	px	118	work/qa/shots/boxes/ymdh_event_name.png	name plate	1
+ymdh_event_narration	px	224	work/qa/shots/boxes/ymdh_event_narration.png	text without a window	3
+ymdh_night_dgn	px	250	work/qa/shots/boxes/ymdh_night_dgn.png	hint bar at the bottom; dam panel and enemy tag have own limits	1
+ymdh_result_035	px	224	work/qa/shots/boxes/ymdh_result_035.png	message box of the daily report	3
+ymdh_result_036	px	72	work/qa/shots/boxes/ymdh_result_036.png	own limits; words set into the daily report	1
+ymdh_shop_choice	px	224	work/qa/shots/boxes/ymdh_shop_choice.png	choice bars	1
+ymdh_shop_line	px	224	work/qa/shots/boxes/ymdh_shop_line.png	message box	3
+ymdh_shop_name	px	118	work/qa/shots/boxes/ymdh_shop_name.png	name plate	1

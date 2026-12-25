@@ -8,7 +8,7 @@
    "jp": "トシゾー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「ポーターっていいよな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トシゾー"
   },
   {
    "id": "CharaScriptPack.fbe/001/183~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "トシゾー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/183~11/001:3",
    "ptr": 3,
-   "jp": "もう、アレだよ。ババァ結婚して",
+   "jp": "もう、アレだよ。ババァ結婚して\nくれ！　って感じだよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/183~11/001:4",
-   "ptr": 4,
-   "jp": "くれ！　って感じだよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トシゾー",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/183~11/001:5",

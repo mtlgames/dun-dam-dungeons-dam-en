@@ -8,7 +8,7 @@
    "jp": "ウサコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「私は倉庫の番をしているの。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ウサコ"
   },
   {
    "id": "CharaScriptPack.fbe/001/199~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "ウサコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "荷物整理が仕事なのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ウサコ"
   },
   {
    "id": "CharaScriptPack.fbe/001/199~11/001:4",

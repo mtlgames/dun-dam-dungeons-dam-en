@@ -8,26 +8,22 @@
    "jp": "イオリ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/235~11/001:1",
    "ptr": 1,
-   "jp": "「私も養生所を作りたくて、この",
+   "jp": "「私も養生所を作りたくて、この\n国に勉強に来たんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/235~11/001:2",
-   "ptr": 2,
-   "jp": "国に勉強に来たんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "イオリ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/235~11/001:3",

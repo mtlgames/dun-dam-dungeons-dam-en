@@ -49,6 +49,9 @@ def make_saves(rom):
 
 
 def main(argv):
+    if "-h" in argv or "--help" in argv:
+        print(__doc__)
+        return 0
     if argv and argv[0] == "regen":
         sys.argv = [sys.argv[0], *argv]
         return scene_states.main()

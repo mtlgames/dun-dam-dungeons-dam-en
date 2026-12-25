@@ -8,7 +8,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「では、そろそろ私も向かいます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "「ええ。頼りにしてます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:4",
@@ -44,26 +46,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:5",
    "ptr": 5,
-   "jp": "「任せてください。",
+   "jp": "「任せてください。\n良い報告を持ってきますよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:6",
-   "ptr": 6,
-   "jp": "良い報告を持ってきますよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:7",
@@ -71,7 +69,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -80,8 +78,9 @@
    "jp": "「{var:04}、フィアは？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:9",
@@ -89,26 +88,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:10",
    "ptr": 10,
-   "jp": "「うん……、家で休んでる。",
+   "jp": "「うん……、家で休んでる。\n……人の前に出るのが辛いみたい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:11",
-   "ptr": 11,
-   "jp": "……人の前に出るのが辛いみたい」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:12",
@@ -116,35 +111,23 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:13",
    "ptr": 13,
-   "jp": "「……そっか。",
+   "jp": "「……そっか。\nそれじゃフィアに伝言！\n僕はフィアの為に戦ってくるよ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:14",
-   "ptr": 14,
-   "jp": "それじゃフィアに伝言！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:15",
-   "ptr": 15,
-   "jp": "僕はフィアの為に戦ってくるよ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    13,
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:16",
@@ -152,35 +135,23 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:17",
    "ptr": 17,
-   "jp": "魔物がいなくなれば、",
+   "jp": "魔物がいなくなれば、\nフィアを白い目で見る人も\nいなくなるだろうしね！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:18",
-   "ptr": 18,
-   "jp": "フィアを白い目で見る人も",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:19",
-   "ptr": 19,
-   "jp": "いなくなるだろうしね！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    17,
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:20",
@@ -188,7 +159,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -197,8 +168,9 @@
    "jp": "「カージィ……ありがとう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:22",
@@ -206,44 +178,35 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:23",
    "ptr": 23,
-   "jp": "「いいって！",
+   "jp": "「いいって！\nそれじゃ、行ってくるよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:24",
-   "ptr": 24,
-   "jp": "それじゃ、行ってくるよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:25",
    "ptr": 25,
-   "jp": "迷宮の近くまで進軍し、突入の",
+   "jp": "迷宮の近くまで進軍し、突入の\nタイミングを計っている時だった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:26",
-   "ptr": 26,
-   "jp": "タイミングを計っている時だった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    25,
+    26
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:27",
@@ -251,7 +214,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -260,8 +223,9 @@
    "jp": "「敵が出てきたな……ん！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:29",
@@ -269,53 +233,37 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:30",
    "ptr": 30,
-   "jp": "「ちょ、ちょっと、",
+   "jp": "「ちょ、ちょっと、\nこれ何！？　どういうこと！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:31",
-   "ptr": 31,
-   "jp": "これ何！？　どういうこと！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    30,
+    31
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:32",
    "ptr": 32,
-   "jp": "迷宮からはぞろぞろとここ数日の",
+   "jp": "迷宮からはぞろぞろとここ数日の\n魔物の数とは比べられない程、\n多くの数が現れていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:33",
-   "ptr": 33,
-   "jp": "魔物の数とは比べられない程、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:34",
-   "ptr": 34,
-   "jp": "多くの数が現れていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    32,
+    33,
+    34
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:35",
@@ -323,26 +271,22 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:36",
    "ptr": 36,
-   "jp": "「わわっ！？",
+   "jp": "「わわっ！？\nどんどん出てくるよっ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:37",
-   "ptr": 37,
-   "jp": "どんどん出てくるよっ！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:38",
@@ -350,26 +294,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:39",
    "ptr": 39,
-   "jp": "「……くっ！　",
+   "jp": "「……くっ！　\nこんなに数がいたなんて……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:40",
-   "ptr": 40,
-   "jp": "こんなに数がいたなんて……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:41",
@@ -377,7 +317,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -386,8 +326,9 @@
    "jp": "「……どうする？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:43",
@@ -395,26 +336,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:44",
    "ptr": 44,
-   "jp": "「……作戦を中止して、何とか",
+   "jp": "「……作戦を中止して、何とか\n逃げるように指示を――」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:45",
-   "ptr": 45,
-   "jp": "逃げるように指示を――」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    44,
+    45
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:46",
@@ -422,26 +359,22 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:47",
    "ptr": 47,
-   "jp": "「ダメだよ！",
+   "jp": "「ダメだよ！\nもう囲まれちゃってる！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:48",
-   "ptr": 48,
-   "jp": "もう囲まれちゃってる！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    47,
+    48
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:49",
@@ -449,7 +382,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -458,8 +391,9 @@
    "jp": "「そんな……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:51",
@@ -467,7 +401,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -476,8 +410,9 @@
    "jp": "「これは……マズいですね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:53",
@@ -485,53 +420,37 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:54",
    "ptr": 54,
-   "jp": "「どどどどどうしよう！？",
+   "jp": "「どどどどどうしよう！？\n周り全部魔物しかいないよ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:55",
-   "ptr": 55,
-   "jp": "周り全部魔物しかいないよ！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    54,
+    55
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:56",
    "ptr": 56,
-   "jp": "マクサとカージィは何とか味方を",
+   "jp": "マクサとカージィは何とか味方を\n逃がしたが、その代わりに完全に\n魔物に周囲を囲まれていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:57",
-   "ptr": 57,
-   "jp": "逃がしたが、その代わりに完全に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:58",
-   "ptr": 58,
-   "jp": "魔物に周囲を囲まれていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    56,
+    57,
+    58
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:59",
@@ -539,44 +458,36 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:60",
    "ptr": 60,
-   "jp": "「……突撃して囲みを破るしか",
+   "jp": "「……突撃して囲みを破るしか\nなさそうですね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:61",
-   "ptr": 61,
-   "jp": "なさそうですね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    60,
+    61
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:62",
    "ptr": 62,
-   "jp": "覚悟を決めたマクサが、愛用の剣",
+   "jp": "覚悟を決めたマクサが、愛用の剣\nを握る手に力を込める。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:63",
-   "ptr": 63,
-   "jp": "を握る手に力を込める。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    62,
+    63
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:64",
@@ -584,26 +495,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:65",
    "ptr": 65,
-   "jp": "「私が先に斬り込みますから、",
+   "jp": "「私が先に斬り込みますから、\n援護をお願いできますか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:66",
-   "ptr": 66,
-   "jp": "援護をお願いできますか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    65,
+    66
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:67",
@@ -611,26 +518,22 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:68",
    "ptr": 68,
-   "jp": "「ええっ！　無茶だよ！？",
+   "jp": "「ええっ！　無茶だよ！？\n死んじゃうって！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:69",
-   "ptr": 69,
-   "jp": "死んじゃうって！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    68,
+    69
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:70",
@@ -638,35 +541,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:71",
    "ptr": 71,
-   "jp": "「このままだと同じ事です。",
+   "jp": "「このままだと同じ事です。\nそれに、どうせ死ぬならカッコ\nいい方がいいでしょう？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:72",
-   "ptr": 72,
-   "jp": "それに、どうせ死ぬならカッコ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:73",
-   "ptr": 73,
-   "jp": "いい方がいいでしょう？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    71,
+    72,
+    73
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:74",
@@ -674,80 +565,52 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:75",
    "ptr": 75,
-   "jp": "「……そっか。そうだね！",
+   "jp": "「……そっか。そうだね！\nそれじゃ僕も一緒にカッコつけ\nさせてよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:76",
-   "ptr": 76,
-   "jp": "それじゃ僕も一緒にカッコつけ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:77",
-   "ptr": 77,
-   "jp": "させてよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    75,
+    76,
+    77
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:78",
    "ptr": 78,
-   "jp": "カージィも吹っ切れた様子で、",
+   "jp": "カージィも吹っ切れた様子で、\n杖に魔力を集中させていく。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:79",
-   "ptr": 79,
-   "jp": "杖に魔力を集中させていく。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    78,
+    79
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:80",
    "ptr": 80,
-   "jp": "全身に気迫をみなぎらせ、今まさ",
+   "jp": "全身に気迫をみなぎらせ、今まさ\nに二人が突撃をかけようとした時、\n魔物たちが動いた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:81",
-   "ptr": 81,
-   "jp": "に二人が突撃をかけようとした時、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:82",
-   "ptr": 82,
-   "jp": "魔物たちが動いた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    80,
+    81,
+    82
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:83",
@@ -755,7 +618,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -764,8 +627,9 @@
    "jp": "「……え！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:85",
@@ -773,7 +637,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -782,35 +646,24 @@
    "jp": "「一体……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:87",
    "ptr": 87,
-   "jp": "肩すかしをくらった気分で去って",
+   "jp": "肩すかしをくらった気分で去って\nいく魔物を見ていると、やがて\n迷宮へと姿を消した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:88",
-   "ptr": 88,
-   "jp": "いく魔物を見ていると、やがて",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:89",
-   "ptr": 89,
-   "jp": "迷宮へと姿を消した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    87,
+    88,
+    89
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:90",
@@ -818,7 +671,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -827,8 +680,9 @@
    "jp": "「……どういうことだ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:92",
@@ -836,7 +690,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -845,8 +699,9 @@
    "jp": "「……わからない」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:94",
@@ -854,26 +709,22 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:95",
    "ptr": 95,
-   "jp": "「とにかく助かったんだから",
+   "jp": "「とにかく助かったんだから\nいいじゃん！　みんな無事だよっ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:96",
-   "ptr": 96,
-   "jp": "いいじゃん！　みんな無事だよっ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    95,
+    96
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:97",
@@ -881,35 +732,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:98",
    "ptr": 98,
-   "jp": "「……とりあえずマクサさんたち",
+   "jp": "「……とりあえずマクサさんたち\nにはいつもの防衛配置で待機する\nように伝えて。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:99",
-   "ptr": 99,
-   "jp": "にはいつもの防衛配置で待機する",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:100",
-   "ptr": 100,
-   "jp": "ように伝えて。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    98,
+    99,
+    100
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:101",
@@ -917,26 +756,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:102",
    "ptr": 102,
-   "jp": "それと迷宮に入る部隊はとにかく",
+   "jp": "それと迷宮に入る部隊はとにかく\n慎重に行動するように」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:103",
-   "ptr": 103,
-   "jp": "慎重に行動するように」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    102,
+    103
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:104",
@@ -944,7 +779,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -953,35 +788,24 @@
    "jp": "「わかった」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:106",
    "ptr": 106,
-   "jp": "{var:04}は、未だに困惑してい",
+   "jp": "{var:04}は、未だに困惑してい\nるマクサたちと、さっきまでいた\n魔物の姿を思い出していた……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:107",
-   "ptr": 107,
-   "jp": "るマクサたちと、さっきまでいた",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/061~11/001:108",
-   "ptr": 108,
-   "jp": "魔物の姿を思い出していた……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    106,
+    107,
+    108
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/061~11/001:109",

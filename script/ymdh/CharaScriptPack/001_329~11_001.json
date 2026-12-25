@@ -8,35 +8,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/329~11/001:1",
    "ptr": 1,
-   "jp": "「……あぁ金を入れた多層鋼……",
+   "jp": "「……あぁ金を入れた多層鋼……\nキレイ……。刃物は切れ味だけじゃ\nないのよね……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/329~11/001:2",
-   "ptr": 2,
-   "jp": "キレイ……。刃物は切れ味だけじゃ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/329~11/001:3",
-   "ptr": 3,
-   "jp": "ないのよね……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/329~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/329~11/001:5",
    "ptr": 5,
-   "jp": "……あ、お兄さん。知ってる？",
+   "jp": "……あ、お兄さん。知ってる？\nアリサさんの合成、決まった組み\n合わせで上位武器になるんだよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/329~11/001:6",
-   "ptr": 6,
-   "jp": "アリサさんの合成、決まった組み",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/329~11/001:7",
-   "ptr": 7,
-   "jp": "合わせで上位武器になるんだよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/329~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/329~11/001:9",
    "ptr": 9,
-   "jp": "もし、マン・ゴーシュを手に入れ",
+   "jp": "もし、マン・ゴーシュを手に入れ\nられたら『身軽な』を最上級まで\n高めてみると良いよ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/329~11/001:10",
-   "ptr": 10,
-   "jp": "られたら『身軽な』を最上級まで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/329~11/001:11",
-   "ptr": 11,
-   "jp": "高めてみると良いよ……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/329~11/001:12",

@@ -5,20 +5,15 @@
   {
    "id": "CharaScriptPack.fbe/001/008~11/001:0",
    "ptr": 0,
-   "jp": "「けど、あいつらゴーレムだろ？",
+   "jp": "「けど、あいつらゴーレムだろ？\n衝撃に弱いんじゃねえか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/008~11/001:1",
-   "ptr": 1,
-   "jp": "衝撃に弱いんじゃねえか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/008~11/001:2",

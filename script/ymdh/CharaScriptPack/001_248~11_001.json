@@ -8,26 +8,22 @@
    "jp": "コク・レン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/248~11/001:1",
    "ptr": 1,
-   "jp": "「疲れているようだな？　そんな",
+   "jp": "「疲れているようだな？　そんな\n時は足ツボマッサージだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/248~11/001:2",
-   "ptr": 2,
-   "jp": "時は足ツボマッサージだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "コク・レン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/248~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "コク・レン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/248~11/001:4",
    "ptr": 4,
-   "jp": "親指の関節を両方使って、体重を",
+   "jp": "親指の関節を両方使って、体重を\nかけて押し込むのがコツだ。そ\nれ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/248~11/001:5",
-   "ptr": 5,
-   "jp": "かけて押し込むのがコツだ。そ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/248~11/001:6",
-   "ptr": 6,
-   "jp": "れ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "コク・レン",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/248~11/001:7",

@@ -8,7 +8,7 @@
    "jp": "不思議なアーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「やあ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "不思議なアーチャー"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "「えーと、こんにちは」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:4",
@@ -44,7 +46,7 @@
    "jp": "不思議なアーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -53,8 +55,9 @@
    "jp": "「調子はどうだい？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "不思議なアーチャー"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:6",
@@ -62,26 +65,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:7",
    "ptr": 7,
-   "jp": "「ええ、まあそれなりですが……。",
+   "jp": "「ええ、まあそれなりですが……。\nところであなたは？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/192~11/001:8",
-   "ptr": 8,
-   "jp": "ところであなたは？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    7,
+    8
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:9",
@@ -89,35 +88,23 @@
    "jp": "不思議なアーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:10",
    "ptr": 10,
-   "jp": "「本当にそれなりかい？",
+   "jp": "「本当にそれなりかい？\n僕にはわかる、君は深淵の門の\n攻略に手間取っている。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/192~11/001:11",
-   "ptr": 11,
-   "jp": "僕にはわかる、君は深淵の門の",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/192~11/001:12",
-   "ptr": 12,
-   "jp": "攻略に手間取っている。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "不思議なアーチャー",
+   "lines": [
+    10,
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:13",
@@ -125,26 +112,22 @@
    "jp": "不思議なアーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:14",
    "ptr": 14,
-   "jp": "そんな君には水属性の武器を",
+   "jp": "そんな君には水属性の武器を\n作ることをオススメするよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/192~11/001:15",
-   "ptr": 15,
-   "jp": "作ることをオススメするよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "不思議なアーチャー",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:16",
@@ -152,35 +135,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:17",
    "ptr": 17,
-   "jp": "「はあ……。",
+   "jp": "「はあ……。\nアドバイスはありがたいのですが\nあなたは一体……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/192~11/001:18",
-   "ptr": 18,
-   "jp": "アドバイスはありがたいのですが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/192~11/001:19",
-   "ptr": 19,
-   "jp": "あなたは一体……？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    17,
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:20",
@@ -188,26 +159,22 @@
    "jp": "不思議なアーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:21",
    "ptr": 21,
-   "jp": "「野暮な事を聞くものじゃないよ。",
+   "jp": "「野暮な事を聞くものじゃないよ。\nまた会おう、{var:04}君」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/192~11/001:22",
-   "ptr": 22,
-   "jp": "また会おう、{var:04}君」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "不思議なアーチャー",
+   "lines": [
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:23",
@@ -215,7 +182,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -224,8 +191,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:25",
@@ -233,7 +201,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -242,8 +210,9 @@
    "jp": "「……なんだったんだろう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/192~11/001:27",

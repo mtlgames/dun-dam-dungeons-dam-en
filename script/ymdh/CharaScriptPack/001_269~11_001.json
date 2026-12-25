@@ -8,35 +8,23 @@
    "jp": "エアリー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/269~11/001:1",
    "ptr": 1,
-   "jp": "「私、昨日もここに……今日もこ",
+   "jp": "「私、昨日もここに……今日もこ\nこに……何か義務感でも感じてい\nるんでしょうか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/269~11/001:2",
-   "ptr": 2,
-   "jp": "こに……何か義務感でも感じてい",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/269~11/001:3",
-   "ptr": 3,
-   "jp": "るんでしょうか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "エアリー",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/269~11/001:4",

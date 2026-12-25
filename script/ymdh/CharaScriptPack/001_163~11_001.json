@@ -8,35 +8,23 @@
    "jp": "ベルヌイ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/163~11/001:1",
    "ptr": 1,
-   "jp": "「酷い目に遭うとかだけでなく、",
+   "jp": "「酷い目に遭うとかだけでなく、\n仕事が無いのも冒険者にはストレ\nスになるわよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/163~11/001:2",
-   "ptr": 2,
-   "jp": "仕事が無いのも冒険者にはストレ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/163~11/001:3",
-   "ptr": 3,
-   "jp": "スになるわよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ベルヌイ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/163~11/001:4",

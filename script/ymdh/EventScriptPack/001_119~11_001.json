@@ -8,7 +8,7 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「{var:04}君？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:4",
@@ -44,26 +46,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:5",
    "ptr": 5,
-   "jp": "「{var:04}君！",
+   "jp": "「{var:04}君！\n聞こえているかね！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:6",
-   "ptr": 6,
-   "jp": "聞こえているかね！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:7",
@@ -71,35 +69,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:8",
    "ptr": 8,
-   "jp": "「っ！",
+   "jp": "「っ！\nすいませんエーデルさん。\n何でしょう？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:9",
-   "ptr": 9,
-   "jp": "すいませんエーデルさん。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:10",
-   "ptr": 10,
-   "jp": "何でしょう？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:11",
@@ -107,7 +93,7 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -116,8 +102,9 @@
    "jp": "「だいぶ疲れているようだね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:13",
@@ -125,35 +112,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:14",
    "ptr": 14,
-   "jp": "「……すいません。",
+   "jp": "「……すいません。\n実際に戦っているエーデルさんの\n方が大変なのに……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:15",
-   "ptr": 15,
-   "jp": "実際に戦っているエーデルさんの",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:16",
-   "ptr": 16,
-   "jp": "方が大変なのに……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    14,
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:17",
@@ -161,35 +136,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:18",
    "ptr": 18,
-   "jp": "「そんなことは無いよ。",
+   "jp": "「そんなことは無いよ。\n君の果たしている役割は重要だ。\n疲れるのもよくわかる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:19",
-   "ptr": 19,
-   "jp": "君の果たしている役割は重要だ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:20",
-   "ptr": 20,
-   "jp": "疲れるのもよくわかる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    18,
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:21",
@@ -197,35 +160,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:22",
    "ptr": 22,
-   "jp": "ただ自分の力を振るえばいい者と",
+   "jp": "ただ自分の力を振るえばいい者と\n大局を見て判断を下す者では、\n後者の方が責任が重い。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:23",
-   "ptr": 23,
-   "jp": "大局を見て判断を下す者では、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:24",
-   "ptr": 24,
-   "jp": "後者の方が責任が重い。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:25",
@@ -233,26 +184,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:26",
    "ptr": 26,
-   "jp": "つまりは精神的に疲労するという",
+   "jp": "つまりは精神的に疲労するという\nことだからね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:27",
-   "ptr": 27,
-   "jp": "ことだからね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    26,
+    27
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:28",
@@ -260,7 +207,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -269,8 +216,9 @@
    "jp": "「……ありがとうございます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:30",
@@ -278,7 +226,7 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -287,8 +235,9 @@
    "jp": "「状況は厳しいのかね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:32",
@@ -296,26 +245,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:33",
    "ptr": 33,
-   "jp": "「ええ、今夜の戦いは難しいもの",
+   "jp": "「ええ、今夜の戦いは難しいもの\nになりそうです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:34",
-   "ptr": 34,
-   "jp": "になりそうです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    33,
+    34
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:35",
@@ -323,26 +268,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:36",
    "ptr": 36,
-   "jp": "もっとも、最近楽な戦いなんて",
+   "jp": "もっとも、最近楽な戦いなんて\nなかったですけど」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:37",
-   "ptr": 37,
-   "jp": "なかったですけど」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:38",
@@ -350,26 +291,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:39",
    "ptr": 39,
-   "jp": "「……そうか。",
+   "jp": "「……そうか。\nそれでは私も力を尽くそう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:40",
-   "ptr": 40,
-   "jp": "それでは私も力を尽くそう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:41",
@@ -377,7 +314,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -386,8 +323,9 @@
    "jp": "「エーデルさん？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:43",
@@ -395,26 +333,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:44",
    "ptr": 44,
-   "jp": "「アークメイジの称号を持つ者の",
+   "jp": "「アークメイジの称号を持つ者の\n本気というものを見せてあげよう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/119~11/001:45",
-   "ptr": 45,
-   "jp": "本気というものを見せてあげよう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    44,
+    45
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/119~11/001:46",

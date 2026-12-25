@@ -20,7 +20,7 @@ PARAM = 0x020AE504       # parameter of the phase being entered
 EVENT = 0x021CBBDC       # the event script object's script number (low byte)
 
 SHOPS = 78               # ShopScriptPack[1]
-FACILITIES = (1, 2, 3, 4, 5, 6, 7, 8, 10)
+FACILITIES = {n: n for n in (1, 2, 3, 4, 5, 6, 7, 8, 10)} | {9: 8}  # 9: the encyclopedia, screen 8 in its other mode
 TUTORIALS = range(20)
 # Events whose first box needs longer than the default to appear, or that end early.
 EVENT_FRAMES = {211: 1200}  # the developers' test event: one line, then on
@@ -47,8 +47,8 @@ def rows():
         yield f"event_{n}", EVENT, n & 0xFF, EVENT_FRAMES.get(n, 1500)
     for n in range(SHOPS):
         yield f"shop_{n}", PHASE_NOW, 3, 1600
-    for n in FACILITIES:
-        yield f"facility_{n}", PARAM, n, 2700
+    for n, param in FACILITIES.items():
+        yield f"facility_{n}", PARAM, param, 2700
     for n in TUTORIALS:
         yield f"tutorial_{n}", PHASE_NOW, TUTORIAL_PHASE.get(n, 3), 2400
     for name, (flag, value, frames) in MENUS.items():

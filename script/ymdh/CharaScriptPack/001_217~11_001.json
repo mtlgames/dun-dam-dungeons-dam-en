@@ -8,35 +8,23 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/217~11/001:1",
    "ptr": 1,
-   "jp": "「ダンジョンに持ち込む照明器具",
+   "jp": "「ダンジョンに持ち込む照明器具\nは、倉庫に投資する事でグレード\nアップすんぜ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/217~11/001:2",
-   "ptr": 2,
-   "jp": "は、倉庫に投資する事でグレード",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/217~11/001:3",
-   "ptr": 3,
-   "jp": "アップすんぜ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/217~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/217~11/001:5",
    "ptr": 5,
-   "jp": "こいつは攻撃の命中率にかかわる",
+   "jp": "こいつは攻撃の命中率にかかわる\n大切な要素だ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/217~11/001:6",
-   "ptr": 6,
-   "jp": "大切な要素だ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/217~11/001:7",

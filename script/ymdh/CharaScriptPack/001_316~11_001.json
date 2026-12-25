@@ -8,35 +8,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/316~11/001:1",
    "ptr": 1,
-   "jp": "「のー、自分。",
+   "jp": "「のー、自分。\nアーチャーより華のある凄い援護\n職見つけたんやけど興味あらへん？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/316~11/001:2",
-   "ptr": 2,
-   "jp": "アーチャーより華のある凄い援護",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/316~11/001:3",
-   "ptr": 3,
-   "jp": "職見つけたんやけど興味あらへん？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/316~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/316~11/001:5",
    "ptr": 5,
-   "jp": "ガンナーって言うてやな。火薬を",
+   "jp": "ガンナーって言うてやな。火薬を\n使った銃っちゅう武器で敵を凄い\nスピードで倒せるらしいで。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/316~11/001:6",
-   "ptr": 6,
-   "jp": "使った銃っちゅう武器で敵を凄い",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/316~11/001:7",
-   "ptr": 7,
-   "jp": "スピードで倒せるらしいで。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/316~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/316~11/001:9",
    "ptr": 9,
-   "jp": "ただ、アーチャーよりもっと精密",
+   "jp": "ただ、アーチャーよりもっと精密\nな技術は必要かも知れんよって\nカナリ鍛えやなあかんかもやな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/316~11/001:10",
-   "ptr": 10,
-   "jp": "な技術は必要かも知れんよって",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/316~11/001:11",
-   "ptr": 11,
-   "jp": "カナリ鍛えやなあかんかもやな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/316~11/001:12",

@@ -8,35 +8,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/002~11/001:1",
    "ptr": 1,
-   "jp": "「こんな所までどうしたね？",
+   "jp": "「こんな所までどうしたね？\n何も無いところじゃが、\n茶でも飲むかね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/002~11/001:2",
-   "ptr": 2,
-   "jp": "何も無いところじゃが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/002~11/001:3",
-   "ptr": 3,
-   "jp": "茶でも飲むかね？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/002~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/002~11/001:5",
    "ptr": 5,
-   "jp": "「これ以上の増築は",
+   "jp": "「これ以上の増築は\n無理じゃなぁ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/002~11/001:6",
-   "ptr": 6,
-   "jp": "無理じゃなぁ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/002~11/001:7",

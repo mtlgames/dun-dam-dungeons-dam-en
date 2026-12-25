@@ -8,7 +8,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「ダムの放水……ですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:2",
@@ -26,35 +27,24 @@
    "jp": "酒場の閉店後。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:3",
    "ptr": 3,
-   "jp": "人気のなくなった",
+   "jp": "人気のなくなった\n店内を片付けながら\n{var:04}はマクサに尋ねた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:4",
-   "ptr": 4,
-   "jp": "店内を片付けながら",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:5",
-   "ptr": 5,
-   "jp": "{var:04}はマクサに尋ねた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:6",
@@ -62,26 +52,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:7",
    "ptr": 7,
-   "jp": "「ええ。ダムに様子を見に行った",
+   "jp": "「ええ。ダムに様子を見に行った\nとき長老に聞いたんですけど",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:8",
-   "ptr": 8,
-   "jp": "とき長老に聞いたんですけど",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    7,
+    8
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:9",
@@ -89,26 +75,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:10",
    "ptr": 10,
-   "jp": "用事とかですぐに居なくなっちゃっ",
+   "jp": "用事とかですぐに居なくなっちゃっ\nて……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:11",
-   "ptr": 11,
-   "jp": "て……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:12",
@@ -116,7 +98,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -125,8 +107,9 @@
    "jp": "「……そうですか。長老がね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:14",
@@ -134,7 +117,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -143,8 +126,9 @@
    "jp": "「ええ。なぜなんでしょう？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:16",
@@ -152,26 +136,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:17",
    "ptr": 17,
-   "jp": "「それは、きっと話したく",
+   "jp": "「それは、きっと話したく\nなかったんでしょうね……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:18",
-   "ptr": 18,
-   "jp": "なかったんでしょうね……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:19",
@@ -179,7 +159,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -188,8 +168,9 @@
    "jp": "「どういうことですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:21",
@@ -197,35 +178,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:22",
    "ptr": 22,
-   "jp": "「実はね。昔、坊ちゃんと",
+   "jp": "「実はね。昔、坊ちゃんと\n同じ事を考えて、\n実際にやった人がいるんです」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:23",
-   "ptr": 23,
-   "jp": "同じ事を考えて、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:24",
-   "ptr": 24,
-   "jp": "実際にやった人がいるんです」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:25",
@@ -233,7 +202,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -242,8 +211,9 @@
    "jp": "「誰なんです？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:27",
@@ -251,7 +221,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -260,8 +230,9 @@
    "jp": "「ゴーチさんですよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:29",
@@ -269,7 +240,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -278,8 +249,9 @@
    "jp": "「父さんが！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:31",
@@ -287,7 +259,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -296,8 +268,9 @@
    "jp": "「…………",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:33",
@@ -305,26 +278,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:34",
    "ptr": 34,
-   "jp": "この話は、お嬢には",
+   "jp": "この話は、お嬢には\n黙っていてもらえますか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:35",
-   "ptr": 35,
-   "jp": "黙っていてもらえますか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    34,
+    35
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:36",
@@ -332,7 +301,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -341,8 +310,9 @@
    "jp": "「え！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:38",
@@ -350,26 +320,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:39",
    "ptr": 39,
-   "jp": "「これは、お嬢に",
+   "jp": "「これは、お嬢に\n関わりのある話なんですよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:40",
-   "ptr": 40,
-   "jp": "関わりのある話なんですよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:41",
@@ -377,26 +343,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:42",
    "ptr": 42,
-   "jp": "……と、いうか、",
+   "jp": "……と、いうか、\nお嬢のお母さんにね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:43",
-   "ptr": 43,
-   "jp": "お嬢のお母さんにね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    42,
+    43
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:44",
@@ -404,7 +366,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -413,8 +375,9 @@
    "jp": "「！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:46",
@@ -422,7 +385,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -431,8 +394,9 @@
    "jp": "「黙ってて、もらえますか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:48",
@@ -440,7 +404,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -449,8 +413,9 @@
    "jp": "「……わかりました」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:50",
@@ -458,71 +423,49 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:51",
    "ptr": 51,
-   "jp": "「はい。",
+   "jp": "「はい。\nそれじゃ、お話します……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:52",
-   "ptr": 52,
-   "jp": "それじゃ、お話します……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    51,
+    52
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:53",
    "ptr": 53,
-   "jp": "ご存知の通り、ゴーチさんは",
+   "jp": "ご存知の通り、ゴーチさんは\n昔は冒険者でしてね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:54",
-   "ptr": 54,
-   "jp": "昔は冒険者でしてね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    53,
+    54
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:55",
    "ptr": 55,
-   "jp": "同じく冒険者で、仕事の",
+   "jp": "同じく冒険者で、仕事の\nパートナーでもあった奥さんと\nこの街にやってきたんです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:56",
-   "ptr": 56,
-   "jp": "パートナーでもあった奥さんと",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:57",
-   "ptr": 57,
-   "jp": "この街にやってきたんです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    55,
+    56,
+    57
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:58",
@@ -530,395 +473,227 @@
    "jp": "赤ん坊だったお嬢を連れてね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:59",
    "ptr": 59,
-   "jp": "ゴーチさんと奥さんは、",
+   "jp": "ゴーチさんと奥さんは、\nこの街が気に入ったらしく\nそれ以来ここを拠点にして、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:60",
-   "ptr": 60,
-   "jp": "この街が気に入ったらしく",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:61",
-   "ptr": 61,
-   "jp": "それ以来ここを拠点にして、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    59,
+    60,
+    61
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:62",
    "ptr": 62,
-   "jp": "あちこちの迷宮を探索して宝物を",
+   "jp": "あちこちの迷宮を探索して宝物を\n見つけたり、依頼を受けて魔物を\n倒したりして、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:63",
-   "ptr": 63,
-   "jp": "見つけたり、依頼を受けて魔物を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:64",
-   "ptr": 64,
-   "jp": "倒したりして、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    62,
+    63,
+    64
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:65",
    "ptr": 65,
-   "jp": "生活をしていました。",
+   "jp": "生活をしていました。\nその内に気の合う奴らが集まって\nここを拠点にする冒険者が増え、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:66",
-   "ptr": 66,
-   "jp": "その内に気の合う奴らが集まって",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:67",
-   "ptr": 67,
-   "jp": "ここを拠点にする冒険者が増え、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    65,
+    66,
+    67
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:68",
    "ptr": 68,
-   "jp": "彼らの落とすお金と労働で",
+   "jp": "彼らの落とすお金と労働で\nこの街も潤い、今のように\n発展してきたわけです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:69",
-   "ptr": 69,
-   "jp": "この街も潤い、今のように",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:70",
-   "ptr": 70,
-   "jp": "発展してきたわけです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    68,
+    69,
+    70
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:71",
    "ptr": 71,
-   "jp": "ある意味じゃ、この街は",
+   "jp": "ある意味じゃ、この街は\nゴーチさんが\n大きくしたようなものです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:72",
-   "ptr": 72,
-   "jp": "ゴーチさんが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:73",
-   "ptr": 73,
-   "jp": "大きくしたようなものです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    71,
+    72,
+    73
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:74",
    "ptr": 74,
-   "jp": "私も、そのころ街にやってきた",
+   "jp": "私も、そのころ街にやってきた\n冒険者の一人なんですがね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:75",
-   "ptr": 75,
-   "jp": "冒険者の一人なんですがね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    74,
+    75
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:76",
    "ptr": 76,
-   "jp": "まだまだ駆け出しでしたが",
+   "jp": "まだまだ駆け出しでしたが\nゴーチさんには\nよくしてもらいました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:77",
-   "ptr": 77,
-   "jp": "ゴーチさんには",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:78",
-   "ptr": 78,
-   "jp": "よくしてもらいました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    76,
+    77,
+    78
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:79",
    "ptr": 79,
-   "jp": "しかし、そんなある日―― ",
+   "jp": "しかし、そんなある日―― \n新米の冒険者がヘマをしました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:80",
-   "ptr": 80,
-   "jp": "新米の冒険者がヘマをしました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    79,
+    80
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:81",
    "ptr": 81,
-   "jp": "魔物の群れに見つかり、それを",
+   "jp": "魔物の群れに見つかり、それを\n引き連れたまま、街へと逃げ戻っ\nてきてしまいました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:82",
-   "ptr": 82,
-   "jp": "引き連れたまま、街へと逃げ戻っ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:83",
-   "ptr": 83,
-   "jp": "てきてしまいました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    81,
+    82,
+    83
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:84",
    "ptr": 84,
-   "jp": "ゴーチさんは、",
+   "jp": "ゴーチさんは、\n幼いお嬢を私に預け、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:85",
-   "ptr": 85,
-   "jp": "幼いお嬢を私に預け、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    84,
+    85
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:86",
    "ptr": 86,
-   "jp": "腕の立つ仲間たちを集め、",
+   "jp": "腕の立つ仲間たちを集め、\nダムの辺りに防衛線を敷き、\n街を守るために戦いました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:87",
-   "ptr": 87,
-   "jp": "ダムの辺りに防衛線を敷き、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:88",
-   "ptr": 88,
-   "jp": "街を守るために戦いました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    86,
+    87,
+    88
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:89",
    "ptr": 89,
-   "jp": "しかし魔物の数が多く、一人、",
+   "jp": "しかし魔物の数が多く、一人、\nまた一人と味方は倒れ、魔物が\n街へと迫るのは時間の問題でした。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:90",
-   "ptr": 90,
-   "jp": "また一人と味方は倒れ、魔物が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:91",
-   "ptr": 91,
-   "jp": "街へと迫るのは時間の問題でした。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    89,
+    90,
+    91
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:92",
    "ptr": 92,
-   "jp": "そんな中、お二人は坊ちゃんと",
+   "jp": "そんな中、お二人は坊ちゃんと\n同じ事を考えたんですよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:93",
-   "ptr": 93,
-   "jp": "同じ事を考えたんですよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    92,
+    93
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:94",
    "ptr": 94,
-   "jp": "魔物たちに向けてダムの水を",
+   "jp": "魔物たちに向けてダムの水を\n放水出来ないか、ってね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:95",
-   "ptr": 95,
-   "jp": "放水出来ないか、ってね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    94,
+    95
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:96",
    "ptr": 96,
-   "jp": "その作戦のため、お二人はおとりに",
+   "jp": "その作戦のため、お二人はおとりに\nなり、それぞれ魔物を引きつけつつ、\n退避場所の小屋へと向かいました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:97",
-   "ptr": 97,
-   "jp": "なり、それぞれ魔物を引きつけつつ、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:98",
-   "ptr": 98,
-   "jp": "退避場所の小屋へと向かいました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    96,
+    97,
+    98
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:99",
    "ptr": 99,
-   "jp": "ゴーチさんはなんとか",
+   "jp": "ゴーチさんはなんとか\n長老の小屋まで\nたどり着きました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:100",
-   "ptr": 100,
-   "jp": "長老の小屋まで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:101",
-   "ptr": 101,
-   "jp": "たどり着きました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    99,
+    100,
+    101
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:102",
@@ -926,35 +701,22 @@
    "jp": "しかし―― ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:103",
    "ptr": 103,
-   "jp": "奥さんは魔物の攻撃を受け、",
+   "jp": "奥さんは魔物の攻撃を受け、\n途中で身動きが取れなくなって\nいました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:104",
-   "ptr": 104,
-   "jp": "途中で身動きが取れなくなって",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:105",
-   "ptr": 105,
-   "jp": "いました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    103,
+    104,
+    105
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:106",
@@ -962,116 +724,64 @@
    "jp": "魔物は街へと侵攻して行きます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:107",
    "ptr": 107,
-   "jp": "水を流せば魔物は退治できるが、",
+   "jp": "水を流せば魔物は退治できるが、\n倒れている奥さんまで流されて\nしまう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:108",
-   "ptr": 108,
-   "jp": "倒れている奥さんまで流されて",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:109",
-   "ptr": 109,
-   "jp": "しまう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    107,
+    108,
+    109
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:110",
    "ptr": 110,
-   "jp": "水を流さないでいれば、",
+   "jp": "水を流さないでいれば、\n街に魔物が入ってしまう。\nそして街にはお嬢もいる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:111",
-   "ptr": 111,
-   "jp": "街に魔物が入ってしまう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:112",
-   "ptr": 112,
-   "jp": "そして街にはお嬢もいる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    110,
+    111,
+    112
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:113",
    "ptr": 113,
-   "jp": "ゴーチさんに突きつけられたのは",
+   "jp": "ゴーチさんに突きつけられたのは\nどちらを選んでも一方を失う\n究極の選択です。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:114",
-   "ptr": 114,
-   "jp": "どちらを選んでも一方を失う",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:115",
-   "ptr": 115,
-   "jp": "究極の選択です。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    113,
+    114,
+    115
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:116",
    "ptr": 116,
-   "jp": "そんな時、奥さんが",
+   "jp": "そんな時、奥さんが\n苦しい息の下から\n言ったそうです。 ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:117",
-   "ptr": 117,
-   "jp": "苦しい息の下から",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:118",
-   "ptr": 118,
-   "jp": "言ったそうです。 ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    116,
+    117,
+    118
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:119",
@@ -1079,26 +789,21 @@
    "jp": "『フィアをお願い』と。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:120",
    "ptr": 120,
-   "jp": "……そして、ゴーチさんは決断し、",
+   "jp": "……そして、ゴーチさんは決断し、\n街は救われました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:121",
-   "ptr": 121,
-   "jp": "街は救われました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    120,
+    121
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:122",
@@ -1106,35 +811,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:123",
    "ptr": 123,
-   "jp": "「そうだったんですか……。",
+   "jp": "「そうだったんですか……。\nそれで、長老は放水のことを\n話せなかったんだ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:124",
-   "ptr": 124,
-   "jp": "それで、長老は放水のことを",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:125",
-   "ptr": 125,
-   "jp": "話せなかったんだ……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    123,
+    124,
+    125
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:126",
@@ -1142,35 +835,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:127",
    "ptr": 127,
-   "jp": "「はい。",
+   "jp": "「はい。\n私は、ゴーチさんの選択は今でも\n間違っていなかったと思ってます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:128",
-   "ptr": 128,
-   "jp": "私は、ゴーチさんの選択は今でも",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:129",
-   "ptr": 129,
-   "jp": "間違っていなかったと思ってます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    127,
+    128,
+    129
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:130",
@@ -1178,35 +859,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:131",
    "ptr": 131,
-   "jp": "ですが、奥さん……、",
+   "jp": "ですが、奥さん……、\nつまりお嬢の母親を見殺しに\nしたのも確かです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:132",
-   "ptr": 132,
-   "jp": "つまりお嬢の母親を見殺しに",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:133",
-   "ptr": 133,
-   "jp": "したのも確かです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    131,
+    132,
+    133
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:134",
@@ -1214,26 +883,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:135",
    "ptr": 135,
-   "jp": "……お嬢に聞かせたくなかったん",
+   "jp": "……お嬢に聞かせたくなかったん\nでしょうね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:136",
-   "ptr": 136,
-   "jp": "でしょうね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    135,
+    136
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:137",
@@ -1241,7 +906,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1250,8 +915,9 @@
    "jp": "「……ええ、そうでしょうね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:139",
@@ -1259,35 +925,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:140",
    "ptr": 140,
-   "jp": "「そんな……",
+   "jp": "「そんな……\nお父様と、お母様に\nそんなことが……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:141",
-   "ptr": 141,
-   "jp": "お父様と、お母様に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/017~11/001:142",
-   "ptr": 142,
-   "jp": "そんなことが……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    140,
+    141,
+    142
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/017~11/001:143",

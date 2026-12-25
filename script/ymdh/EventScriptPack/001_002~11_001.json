@@ -8,62 +8,36 @@
    "jp": "ダムの街ソワサント。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_narration",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:1",
    "ptr": 1,
-   "jp": "周囲を砂漠と岩山に囲まれて",
+   "jp": "周囲を砂漠と岩山に囲まれて\nいながら、隣接するダムによって\n栄えていた街。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:2",
-   "ptr": 2,
-   "jp": "いながら、隣接するダムによって",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:3",
-   "ptr": 3,
-   "jp": "栄えていた街。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_narration",
+   "status": "todo",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:4",
    "ptr": 4,
-   "jp": "しかし今、そんなソワサントの街",
+   "jp": "しかし今、そんなソワサントの街\nは襲い来る魔物たちによって、\n脅かされていた――。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:5",
-   "ptr": 5,
-   "jp": "は襲い来る魔物たちによって、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:6",
-   "ptr": 6,
-   "jp": "脅かされていた――。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_narration",
+   "status": "todo",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:7",
@@ -71,7 +45,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -80,26 +54,23 @@
    "jp": "「何だ！？　どうしたんだ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:9",
    "ptr": 9,
-   "jp": "街のいたるところから炎が",
+   "jp": "街のいたるところから炎が\n上がっていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:10",
-   "ptr": 10,
-   "jp": "上がっていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:11",
@@ -107,7 +78,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -116,8 +87,9 @@
    "jp": "「街が燃えてる！？　そんな！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:13",
@@ -125,7 +97,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -134,8 +106,9 @@
    "jp": "「何よ……外！　火事なの！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:15",
@@ -143,26 +116,22 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:16",
    "ptr": 16,
-   "jp": "「わかりません。",
+   "jp": "「わかりません。\n姉さん、とにかく父さんの所へ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:17",
-   "ptr": 17,
-   "jp": "姉さん、とにかく父さんの所へ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年",
+   "lines": [
+    16,
+    17
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:18",
@@ -170,35 +139,23 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:19",
    "ptr": 19,
-   "jp": "「マクサ！",
+   "jp": "「マクサ！\n外の連中の様子を見て来い！\n怪我人は中に入れろ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:20",
-   "ptr": 20,
-   "jp": "外の連中の様子を見て来い！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:21",
-   "ptr": 21,
-   "jp": "怪我人は中に入れろ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    19,
+    20,
+    21
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:22",
@@ -206,7 +163,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -215,8 +172,9 @@
    "jp": "「わかりました！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:24",
@@ -224,26 +182,22 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:25",
    "ptr": 25,
-   "jp": "「先生！　ダイド先生よ！",
+   "jp": "「先生！　ダイド先生よ！\nそっちはどうだ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:26",
-   "ptr": 26,
-   "jp": "そっちはどうだ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    25,
+    26
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:27",
@@ -251,7 +205,7 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -260,8 +214,9 @@
    "jp": "「心配ない。出血はとまっとる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:29",
@@ -269,7 +224,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -278,8 +233,9 @@
    "jp": "「お父様っ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:31",
@@ -287,7 +243,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -296,8 +252,9 @@
    "jp": "「父さん、一体何が……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:33",
@@ -305,26 +262,22 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:34",
    "ptr": 34,
-   "jp": "「……魔物だ。連中、",
+   "jp": "「……魔物だ。連中、\n街中で好き勝手に暴れてやがる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:35",
-   "ptr": 35,
-   "jp": "街中で好き勝手に暴れてやがる」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    34,
+    35
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:36",
@@ -332,35 +285,23 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:37",
    "ptr": 37,
-   "jp": "「おい！",
+   "jp": "「おい！\nそこのお前ら！\n武器は使えるな？　オレと来い！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:38",
-   "ptr": 38,
-   "jp": "そこのお前ら！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:39",
-   "ptr": 39,
-   "jp": "武器は使えるな？　オレと来い！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    37,
+    38,
+    39
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:40",
@@ -368,26 +309,22 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:41",
    "ptr": 41,
-   "jp": "「お前はマクサを手伝え！",
+   "jp": "「お前はマクサを手伝え！\nフィアのことも頼んだぞ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:42",
-   "ptr": 42,
-   "jp": "フィアのことも頼んだぞ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ",
+   "lines": [
+    41,
+    42
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:43",
@@ -395,7 +332,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -404,8 +341,9 @@
    "jp": "「は、はい！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:45",
@@ -413,7 +351,7 @@
    "jp": "ゴーチ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -422,8 +360,9 @@
    "jp": "「よし！　出るぞ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ゴーチ"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:47",
@@ -431,7 +370,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -440,8 +379,9 @@
    "jp": "「お父様……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:49",
@@ -449,26 +389,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:50",
    "ptr": 50,
-   "jp": "「坊ちゃんたちは中へ！",
+   "jp": "「坊ちゃんたちは中へ！\nここは私が！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:51",
-   "ptr": 51,
-   "jp": "ここは私が！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    50,
+    51
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:52",
@@ -476,7 +412,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -485,8 +421,9 @@
    "jp": "「マクサさん！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:54",
@@ -494,7 +431,7 @@
    "jp": "男Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -503,8 +440,9 @@
    "jp": "「俺たちも手伝うぜ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "男Ａ"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:56",
@@ -512,7 +450,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -521,8 +459,9 @@
    "jp": "「え、あなたたちは？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:58",
@@ -530,7 +469,7 @@
    "jp": "男Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -539,8 +478,9 @@
    "jp": "「ああ、流れの傭兵でな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "男Ｂ"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:60",
@@ -548,35 +488,23 @@
    "jp": "男Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:61",
    "ptr": 61,
-   "jp": "「おい！",
+   "jp": "「おい！\nそこの……マクサだったか？\n指示を頼む！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:62",
-   "ptr": 62,
-   "jp": "そこの……マクサだったか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:63",
-   "ptr": 63,
-   "jp": "指示を頼む！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "男Ａ",
+   "lines": [
+    61,
+    62,
+    63
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:64",
@@ -584,26 +512,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:65",
    "ptr": 65,
-   "jp": "「悪いが自分の判断で動いてくれ！",
+   "jp": "「悪いが自分の判断で動いてくれ！\nそんな余裕はない！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:66",
-   "ptr": 66,
-   "jp": "そんな余裕はない！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    65,
+    66
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:67",
@@ -611,7 +535,7 @@
    "jp": "男Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -620,8 +544,9 @@
    "jp": "「おい、待てって！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "男Ａ"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:69",
@@ -629,35 +554,23 @@
    "jp": "男Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:70",
    "ptr": 70,
-   "jp": "「正直そう言われてもな……。",
+   "jp": "「正直そう言われてもな……。\nこっちは土地勘すら無いんだ\nが……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:71",
-   "ptr": 71,
-   "jp": "こっちは土地勘すら無いんだ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:72",
-   "ptr": 72,
-   "jp": "が……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "男Ｂ",
+   "lines": [
+    70,
+    71,
+    72
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:73",
@@ -665,7 +578,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -674,8 +587,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:75",
@@ -683,7 +597,7 @@
    "jp": "Ａ.僕に任せて！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -692,7 +606,7 @@
    "jp": "Ｂ.何か良い方法は……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -701,26 +615,22 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:78",
    "ptr": 78,
-   "jp": "「僕が屋根から様子を見ます。",
+   "jp": "「僕が屋根から様子を見ます。\n敵の動きを伝えますから！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:79",
-   "ptr": 79,
-   "jp": "敵の動きを伝えますから！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年",
+   "lines": [
+    78,
+    79
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:80",
@@ -728,26 +638,22 @@
    "jp": "男Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:81",
    "ptr": 81,
-   "jp": "「何！？",
+   "jp": "「何！？\nおい、危険だぞ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:82",
-   "ptr": 82,
-   "jp": "おい、危険だぞ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "男Ｂ",
+   "lines": [
+    81,
+    82
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:83",
@@ -755,26 +661,22 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:84",
    "ptr": 84,
-   "jp": "「大丈夫です！",
+   "jp": "「大丈夫です！\nちょっと待っててください！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:85",
-   "ptr": 85,
-   "jp": "ちょっと待っててください！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年",
+   "lines": [
+    84,
+    85
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:86",
@@ -782,26 +684,22 @@
    "jp": "男Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:87",
    "ptr": 87,
-   "jp": "「ちょっと待て！",
+   "jp": "「ちょっと待て！\nお前、名前は？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:88",
-   "ptr": 88,
-   "jp": "お前、名前は？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "男Ａ",
+   "lines": [
+    87,
+    88
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:89",
@@ -809,7 +707,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -818,8 +716,9 @@
    "jp": "「僕は……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:91",
@@ -827,7 +726,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -836,8 +735,9 @@
    "jp": "「私が屋根から様子を伝えるわ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:93",
@@ -845,26 +745,22 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:94",
    "ptr": 94,
-   "jp": "「な、姉さん待ってください！",
+   "jp": "「な、姉さん待ってください！\n僕に任せて」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:95",
-   "ptr": 95,
-   "jp": "僕に任せて」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年",
+   "lines": [
+    94,
+    95
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:96",
@@ -872,7 +768,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -881,8 +777,9 @@
    "jp": "「……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:98",
@@ -890,7 +787,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -899,8 +796,9 @@
    "jp": "分かったわ。頼むわね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:100",
@@ -908,7 +806,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -917,8 +815,9 @@
    "jp": "「はい！ 」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:102",
@@ -926,26 +825,22 @@
    "jp": "男Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:103",
    "ptr": 103,
-   "jp": "「ちょっと待て！",
+   "jp": "「ちょっと待て！\nお前、名前は？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/002~11/001:104",
-   "ptr": 104,
-   "jp": "お前、名前は？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "男Ａ",
+   "lines": [
+    103,
+    104
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:105",
@@ -953,7 +848,7 @@
    "jp": "少年",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -962,8 +857,9 @@
    "jp": "「僕は……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "少年"
   },
   {
    "id": "EventScriptPack.fbe/001/002~11/001:107",

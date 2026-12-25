@@ -8,71 +8,50 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:1",
    "ptr": 1,
-   "jp": "「はぁ……",
+   "jp": "「はぁ……\n樽がたまらん～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:2",
-   "ptr": 2,
-   "jp": "樽がたまらん～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:3",
    "ptr": 3,
-   "jp": "{var:04}が倉庫に入ると、",
+   "jp": "{var:04}が倉庫に入ると、\nカーマットの樽からそんな声が\n聞こえてきた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:4",
-   "ptr": 4,
-   "jp": "カーマットの樽からそんな声が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:5",
-   "ptr": 5,
-   "jp": "聞こえてきた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:6",
    "ptr": 6,
-   "jp": "なんとなく、足音を立てないよう",
+   "jp": "なんとなく、足音を立てないよう\nに近づいて耳をすます{var:04}。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:7",
-   "ptr": 7,
-   "jp": "に近づいて耳をすます{var:04}。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:8",
@@ -80,26 +59,22 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:9",
    "ptr": 9,
-   "jp": "「暗くて、狭くて、暖かくて……",
+   "jp": "「暗くて、狭くて、暖かくて……\n実に落ち着くのぉ～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:10",
-   "ptr": 10,
-   "jp": "実に落ち着くのぉ～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:11",
@@ -107,7 +82,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -116,44 +91,37 @@
    "jp": "「う……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:13",
    "ptr": 13,
-   "jp": "カーマットは永遠と樽を賛美し続",
+   "jp": "カーマットは永遠と樽を賛美し続\nけている。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:14",
-   "ptr": 14,
-   "jp": "けている。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    13,
+    14
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:15",
    "ptr": 15,
-   "jp": "かなり異様な光景に、{var:04}",
+   "jp": "かなり異様な光景に、{var:04}\nは思わず一歩退いた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:16",
-   "ptr": 16,
-   "jp": "は思わず一歩退いた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:17",
@@ -161,62 +129,37 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:18",
    "ptr": 18,
-   "jp": "「ああ……この密着感。",
+   "jp": "「ああ……この密着感。\nこのゆるやかな曲線。\nいつまでも樽の中にいたいのぉ～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:19",
-   "ptr": 19,
-   "jp": "このゆるやかな曲線。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:20",
-   "ptr": 20,
-   "jp": "いつまでも樽の中にいたいのぉ～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    18,
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:21",
    "ptr": 21,
-   "jp": "{var:04}はとりあえず見なかっ",
+   "jp": "{var:04}はとりあえず見なかっ\nたことにして倉庫を出るの\nだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:22",
-   "ptr": 22,
-   "jp": "たことにして倉庫を出るの",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/159~11/001:23",
-   "ptr": 23,
-   "jp": "だった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    21,
+    22,
+    23
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/159~11/001:24",

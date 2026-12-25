@@ -8,26 +8,22 @@
    "jp": "孤独なシーフ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:1",
    "ptr": 1,
-   "jp": "「攻略に慎重になるのはいいけど、",
+   "jp": "「攻略に慎重になるのはいいけど、\nあんまり長居するのもよくないよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/193~11/001:2",
-   "ptr": 2,
-   "jp": "あんまり長居するのもよくないよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "孤独なシーフ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "「なんの事ですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:5",
@@ -53,7 +50,7 @@
    "jp": "孤独なシーフ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -62,8 +59,9 @@
    "jp": "「光明宮の事よ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "孤独なシーフ"
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:7",
@@ -71,35 +69,23 @@
    "jp": "孤独なシーフ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:8",
    "ptr": 8,
-   "jp": "「私の両親も冒険者だったけど、",
+   "jp": "「私の両親も冒険者だったけど、\nそれが原因で行方不明に\nなっちゃったから……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/193~11/001:9",
-   "ptr": 9,
-   "jp": "それが原因で行方不明に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/193~11/001:10",
-   "ptr": 10,
-   "jp": "なっちゃったから……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "孤独なシーフ",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:11",
@@ -107,7 +93,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -116,8 +102,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:13",
@@ -125,35 +112,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:14",
    "ptr": 14,
-   "jp": "（そうだ。父さんが生きてる事が",
+   "jp": "（そうだ。父さんが生きてる事が\nわかって浮かれていたけど、\nそれだけじゃないんだ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/193~11/001:15",
-   "ptr": 15,
-   "jp": "わかって浮かれていたけど、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/193~11/001:16",
-   "ptr": 16,
-   "jp": "それだけじゃないんだ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    14,
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:17",
@@ -161,26 +136,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:18",
    "ptr": 18,
-   "jp": "あまり時間はかけられないな。",
+   "jp": "あまり時間はかけられないな。\n早く攻略しないと……）",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/193~11/001:19",
-   "ptr": 19,
-   "jp": "早く攻略しないと……）",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/193~11/001:20",

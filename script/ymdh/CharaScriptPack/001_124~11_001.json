@@ -8,7 +8,7 @@
    "jp": "モルコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「ひゃぁ！　…随分壊れたわねぇ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "モルコ"
   },
   {
    "id": "CharaScriptPack.fbe/001/124~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "モルコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/124~11/001:3",
    "ptr": 3,
-   "jp": "ここまで壊れるのはゴーチさんが",
+   "jp": "ここまで壊れるのはゴーチさんが\n本気で喧嘩した時くらいかなぁ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/124~11/001:4",
-   "ptr": 4,
-   "jp": "本気で喧嘩した時くらいかなぁ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "モルコ",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/124~11/001:5",

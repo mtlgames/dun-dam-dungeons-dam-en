@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「こんにちは」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:2",
@@ -26,35 +27,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:3",
    "ptr": 3,
-   "jp": "「おお、{var:04}君か。",
+   "jp": "「おお、{var:04}君か。\nどうかな？　だいたい元通りじゃ。\nなかなかのものじゃろ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:4",
-   "ptr": 4,
-   "jp": "どうかな？　だいたい元通りじゃ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:5",
-   "ptr": 5,
-   "jp": "なかなかのものじゃろ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:6",
@@ -62,26 +51,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:7",
    "ptr": 7,
-   "jp": "「すごいですね。",
+   "jp": "「すごいですね。\nこれで怪我をしても安心です」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:8",
-   "ptr": 8,
-   "jp": "これで怪我をしても安心です」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    7,
+    8
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:9",
@@ -89,26 +74,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:10",
    "ptr": 10,
-   "jp": "「ははは、そんなに",
+   "jp": "「ははは、そんなに\n安心されても困るがな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:11",
-   "ptr": 11,
-   "jp": "安心されても困るがな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:12",
@@ -116,35 +97,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:13",
    "ptr": 13,
-   "jp": "今は戦いが続いとることじゃし、",
+   "jp": "今は戦いが続いとることじゃし、\nここを使うことも多いじゃろう\n簡単に説明しておこうかの。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:14",
-   "ptr": 14,
-   "jp": "ここを使うことも多いじゃろう",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:15",
-   "ptr": 15,
-   "jp": "簡単に説明しておこうかの。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    13,
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:16",
@@ -152,35 +121,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:17",
    "ptr": 17,
-   "jp": "ここでは毎日、薬草から薬を",
+   "jp": "ここでは毎日、薬草から薬を\n作っておる。ポーションのたぐい\nはできるだけ用意しておるから、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:18",
-   "ptr": 18,
-   "jp": "作っておる。ポーションのたぐい",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:19",
-   "ptr": 19,
-   "jp": "はできるだけ用意しておるから、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    17,
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:20",
@@ -188,26 +145,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:21",
    "ptr": 21,
-   "jp": "部隊に持たすなら買いに来ると",
+   "jp": "部隊に持たすなら買いに来ると\n良いぞ。安くしとくからの",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:22",
-   "ptr": 22,
-   "jp": "良いぞ。安くしとくからの",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:23",
@@ -215,35 +168,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:24",
    "ptr": 24,
-   "jp": "他に、薬の効果を上げる秘薬があ",
+   "jp": "他に、薬の効果を上げる秘薬があ\nるんじゃが、これは劣化が激しく\nての日ごとに調合せんといかん。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:25",
-   "ptr": 25,
-   "jp": "るんじゃが、これは劣化が激しく",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:26",
-   "ptr": 26,
-   "jp": "ての日ごとに調合せんといかん。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    24,
+    25,
+    26
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:27",
@@ -251,35 +192,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:28",
    "ptr": 28,
-   "jp": "それに、扱いが難しいからの。",
+   "jp": "それに、扱いが難しいからの。\nこれはヒーラーしか扱えない\nじゃろう",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:29",
-   "ptr": 29,
-   "jp": "これはヒーラーしか扱えない",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:30",
-   "ptr": 30,
-   "jp": "じゃろう",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    28,
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:31",
@@ -287,7 +216,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -296,8 +225,9 @@
    "jp": "「なるほど」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:33",
@@ -305,26 +235,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:34",
    "ptr": 34,
-   "jp": "「じゃが、君のところには",
+   "jp": "「じゃが、君のところには\nヒーラーもおるじゃろう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:35",
-   "ptr": 35,
-   "jp": "ヒーラーもおるじゃろう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    34,
+    35
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:36",
@@ -332,35 +258,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:37",
    "ptr": 37,
-   "jp": "秘薬をつめた『救急箱』を",
+   "jp": "秘薬をつめた『救急箱』を\n一日一回届くようにしておくか\nらの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:38",
-   "ptr": 38,
-   "jp": "一日一回届くようにしておくか",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:39",
-   "ptr": 39,
-   "jp": "らの」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    37,
+    38,
+    39
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:40",
@@ -368,26 +282,22 @@
    "jp": "ヒーラー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:41",
    "ptr": 41,
-   "jp": "「せんせー",
+   "jp": "「せんせー\n薬草がとどきましたよー」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:42",
-   "ptr": 42,
-   "jp": "薬草がとどきましたよー」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ヒーラー",
+   "lines": [
+    41,
+    42
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:43",
@@ -395,35 +305,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:44",
    "ptr": 44,
-   "jp": "「奥へ運ぶんじゃ！",
+   "jp": "「奥へ運ぶんじゃ！\nすまんのう。\n薬はまた後でな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:45",
-   "ptr": 45,
-   "jp": "すまんのう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/012~11/001:46",
-   "ptr": 46,
-   "jp": "薬はまた後でな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    44,
+    45,
+    46
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/012~11/001:47",

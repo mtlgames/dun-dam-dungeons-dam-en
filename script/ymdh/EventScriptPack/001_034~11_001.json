@@ -5,29 +5,16 @@
   {
    "id": "EventScriptPack.fbe/001/034~11/001:0",
    "ptr": 0,
-   "jp": "陽動が失敗したことを悟ったのか、",
+   "jp": "陽動が失敗したことを悟ったのか、\nあの魔物が以前のように声を上げ\nると、魔物たちは退却していった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:1",
-   "ptr": 1,
-   "jp": "あの魔物が以前のように声を上げ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:2",
-   "ptr": 2,
-   "jp": "ると、魔物たちは退却していった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:3",
@@ -35,7 +22,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -44,8 +31,9 @@
    "jp": "「ふぅ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:5",
@@ -53,7 +41,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -62,8 +50,9 @@
    "jp": "「……お疲れ様」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:7",
@@ -71,7 +60,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -80,8 +69,9 @@
    "jp": "「{var:04}！　大丈夫っ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:9",
@@ -89,35 +79,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:10",
    "ptr": 10,
-   "jp": "「あ、ああ……。大丈夫。",
+   "jp": "「あ、ああ……。大丈夫。\nでも、さすがに今回は……。\n一時はどうなるかと思ったよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:11",
-   "ptr": 11,
-   "jp": "でも、さすがに今回は……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:12",
-   "ptr": 12,
-   "jp": "一時はどうなるかと思ったよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    10,
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:13",
@@ -125,7 +103,7 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -134,8 +112,9 @@
    "jp": "「あの魔物……何なんだろ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:15",
@@ -143,7 +122,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -152,8 +131,9 @@
    "jp": "「うん……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:17",
@@ -161,26 +141,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:18",
    "ptr": 18,
-   "jp": "（最初の東側への襲撃……、",
+   "jp": "（最初の東側への襲撃……、\nその後の西側からの攻勢……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:19",
-   "ptr": 19,
-   "jp": "その後の西側からの攻勢……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:20",
@@ -188,35 +164,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:21",
    "ptr": 21,
-   "jp": "見方によっては最初の襲撃は陽動",
+   "jp": "見方によっては最初の襲撃は陽動\nにも見えるけど……魔物が兵法を\n取るなんてことはあるのか？",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:22",
-   "ptr": 22,
-   "jp": "にも見えるけど……魔物が兵法を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:23",
-   "ptr": 23,
-   "jp": "取るなんてことはあるのか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    21,
+    22,
+    23
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:24",
@@ -224,35 +188,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:25",
    "ptr": 25,
-   "jp": "それにあの魔物……。",
+   "jp": "それにあの魔物……。\nもしあの魔物が全ての指示を\n出していたんだとしたら―― ）",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:26",
-   "ptr": 26,
-   "jp": "もしあの魔物が全ての指示を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:27",
-   "ptr": 27,
-   "jp": "出していたんだとしたら―― ）",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    25,
+    26,
+    27
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:28",
@@ -260,35 +212,24 @@
    "jp": "魔物にも知性がある。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:29",
    "ptr": 29,
-   "jp": "そんな常識ではありえないはずの",
+   "jp": "そんな常識ではありえないはずの\n考えが、{var:04}の胸の中に\n渦巻いているのだった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:30",
-   "ptr": 30,
-   "jp": "考えが、{var:04}の胸の中に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/034~11/001:31",
-   "ptr": 31,
-   "jp": "渦巻いているのだった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    29,
+    30,
+    31
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/034~11/001:32",

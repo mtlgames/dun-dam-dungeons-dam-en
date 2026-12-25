@@ -8,35 +8,23 @@
    "jp": "イオリ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/241~11/001:1",
    "ptr": 1,
-   "jp": "「私の養生所はコーノスケさんと",
+   "jp": "「私の養生所はコーノスケさんと\nいう人が、出資してくれる事になっ\nている」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/241~11/001:2",
-   "ptr": 2,
-   "jp": "いう人が、出資してくれる事になっ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/241~11/001:3",
-   "ptr": 3,
-   "jp": "ている」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "イオリ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/241~11/001:4",

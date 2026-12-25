@@ -8,35 +8,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/297~11/001:1",
    "ptr": 1,
-   "jp": "「コフーコフー（あれ？",
+   "jp": "「コフーコフー（あれ？\n掘り当てたのは夢だったッスか？\nあれは夢だったッスか！？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/297~11/001:2",
-   "ptr": 2,
-   "jp": "掘り当てたのは夢だったッスか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/297~11/001:3",
-   "ptr": 3,
-   "jp": "あれは夢だったッスか！？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/297~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/297~11/001:5",
    "ptr": 5,
-   "jp": "……はぁ、この前の迷宮ッスけど",
+   "jp": "……はぁ、この前の迷宮ッスけど\n銀と漆黒の粉末が取れるって話で\n行ってみたッスが、",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/297~11/001:6",
-   "ptr": 6,
-   "jp": "銀と漆黒の粉末が取れるって話で",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/297~11/001:7",
-   "ptr": 7,
-   "jp": "行ってみたッスが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/297~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/297~11/001:9",
    "ptr": 9,
-   "jp": "壁がネトネトして気味悪いッスね。",
+   "jp": "壁がネトネトして気味悪いッスね。\n早く一攫千金して寝て暮らしたい\nものッス）」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/297~11/001:10",
-   "ptr": 10,
-   "jp": "早く一攫千金して寝て暮らしたい",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/297~11/001:11",
-   "ptr": 11,
-   "jp": "ものッス）」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/297~11/001:12",

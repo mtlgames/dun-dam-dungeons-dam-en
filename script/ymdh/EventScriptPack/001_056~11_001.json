@@ -5,29 +5,16 @@
   {
    "id": "EventScriptPack.fbe/001/056~11/001:0",
    "ptr": 0,
-   "jp": "街に戻った{var:04}たちを",
+   "jp": "街に戻った{var:04}たちを\n待ち受けていたのは\n街の人たちの大歓迎だった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:1",
-   "ptr": 1,
-   "jp": "待ち受けていたのは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:2",
-   "ptr": 2,
-   "jp": "街の人たちの大歓迎だった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:3",
@@ -35,26 +22,22 @@
    "jp": "街の人Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:4",
    "ptr": 4,
-   "jp": "「やったな！　魔物たちを",
+   "jp": "「やったな！　魔物たちを\nやっつけたんだろ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:5",
-   "ptr": 5,
-   "jp": "やっつけたんだろ！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の人Ａ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:6",
@@ -62,35 +45,23 @@
    "jp": "街の人Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:7",
    "ptr": 7,
-   "jp": "「ここにいても聞こえたぜ！",
+   "jp": "「ここにいても聞こえたぜ！\n水音がさ！　いやぁ～！\nすごかったんだろうなぁ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:8",
-   "ptr": 8,
-   "jp": "水音がさ！　いやぁ～！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:9",
-   "ptr": 9,
-   "jp": "すごかったんだろうなぁ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の人Ｂ",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:10",
@@ -98,35 +69,23 @@
    "jp": "エルア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:11",
    "ptr": 11,
-   "jp": "「{var:04}！　見てた見てた！",
+   "jp": "「{var:04}！　見てた見てた！\n大戦果ってヤツ！\nさすがだねっ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:12",
-   "ptr": 12,
-   "jp": "大戦果ってヤツ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:13",
-   "ptr": 13,
-   "jp": "さすがだねっ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルア",
+   "lines": [
+    11,
+    12,
+    13
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:14",
@@ -134,62 +93,49 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:15",
    "ptr": 15,
-   "jp": "「ほら！　祝い酒だよ！",
+   "jp": "「ほら！　祝い酒だよ！\nあんたら飲みな！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:16",
-   "ptr": 16,
-   "jp": "あんたら飲みな！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:17",
    "ptr": 17,
-   "jp": "勝利を喜ぶみんなに",
+   "jp": "勝利を喜ぶみんなに\nもみくちゃにされながら、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:18",
-   "ptr": 18,
-   "jp": "もみくちゃにされながら、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:19",
    "ptr": 19,
-   "jp": "{var:04}はちらりと",
+   "jp": "{var:04}はちらりと\nフィアの方を見る。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:20",
-   "ptr": 20,
-   "jp": "フィアの方を見る。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:21",
@@ -197,7 +143,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -206,26 +152,23 @@
    "jp": "「…………」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:23",
    "ptr": 23,
-   "jp": "フィアはただ一人、酒場の前で",
+   "jp": "フィアはただ一人、酒場の前で\nうつむいている。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:24",
-   "ptr": 24,
-   "jp": "うつむいている。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:25",
@@ -233,7 +176,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -242,8 +185,9 @@
    "jp": "「姉さん……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:27",
@@ -251,62 +195,39 @@
    "jp": "いまや街中はお祝いムード一色。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:28",
    "ptr": 28,
-   "jp": "{var:04}の周りでも",
+   "jp": "{var:04}の周りでも\n人々の楽しそうな声が\n渦巻いていたが",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:29",
-   "ptr": 29,
-   "jp": "人々の楽しそうな声が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:30",
-   "ptr": 30,
-   "jp": "渦巻いていたが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    28,
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:31",
    "ptr": 31,
-   "jp": "{var:04}はこの先の事を",
+   "jp": "{var:04}はこの先の事を\n考えると、どうしても\n喜ぶ気にはなれなかった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:32",
-   "ptr": 32,
-   "jp": "考えると、どうしても",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/056~11/001:33",
-   "ptr": 33,
-   "jp": "喜ぶ気にはなれなかった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    31,
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/056~11/001:34",

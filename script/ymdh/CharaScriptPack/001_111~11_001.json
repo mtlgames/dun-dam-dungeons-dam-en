@@ -8,26 +8,22 @@
    "jp": "フランク",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/111~11/001:1",
    "ptr": 1,
-   "jp": "「所長はマナポーションが特に好",
+   "jp": "「所長はマナポーションが特に好\nきらしいぜ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/111~11/001:2",
-   "ptr": 2,
-   "jp": "きらしいぜ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フランク",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/111~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "フランク",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "「炭酸割が最高」だってさ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フランク"
   },
   {
    "id": "CharaScriptPack.fbe/001/111~11/001:5",
@@ -53,26 +50,22 @@
    "jp": "フランク",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/111~11/001:6",
    "ptr": 6,
-   "jp": "余った魔力は何に使われるのか、",
+   "jp": "余った魔力は何に使われるのか、\n想像たくましくなっちゃよね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/111~11/001:7",
-   "ptr": 7,
-   "jp": "想像たくましくなっちゃよね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フランク",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/111~11/001:8",

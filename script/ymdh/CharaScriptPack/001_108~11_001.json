@@ -8,35 +8,23 @@
    "jp": "マツィダ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/108~11/001:1",
    "ptr": 1,
-   "jp": "「冒険者になったの自体は、戦争",
+   "jp": "「冒険者になったの自体は、戦争\nがあったから、けっこう大人になっ\nてからなんだよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/108~11/001:2",
-   "ptr": 2,
-   "jp": "があったから、けっこう大人になっ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/108~11/001:3",
-   "ptr": 3,
-   "jp": "てからなんだよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マツィダ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/108~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "マツィダ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/108~11/001:5",
    "ptr": 5,
-   "jp": "25年続けたけど、現役は、あと数",
+   "jp": "25年続けたけど、現役は、あと数\n年かなぁ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/108~11/001:6",
-   "ptr": 6,
-   "jp": "年かなぁ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マツィダ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/108~11/001:7",

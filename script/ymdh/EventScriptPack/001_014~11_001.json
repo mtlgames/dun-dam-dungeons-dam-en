@@ -8,7 +8,7 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「おい、{var:04}！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -35,35 +36,24 @@
    "jp": "「え？　ああ、アリサさん」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:4",
    "ptr": 4,
-   "jp": "{var:04}が広場を散歩している",
+   "jp": "{var:04}が広場を散歩している\nと、後ろからアリサが声を\nかけてきた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:5",
-   "ptr": 5,
-   "jp": "と、後ろからアリサが声を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:6",
-   "ptr": 6,
-   "jp": "かけてきた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:7",
@@ -71,26 +61,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:8",
    "ptr": 8,
-   "jp": "「鉱石が欲しいんだけど、",
+   "jp": "「鉱石が欲しいんだけど、\n持ってないかい？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:9",
-   "ptr": 9,
-   "jp": "持ってないかい？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:10",
@@ -98,7 +84,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -107,8 +93,9 @@
    "jp": "「鉱石ですか……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:12",
@@ -116,35 +103,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:13",
    "ptr": 13,
-   "jp": "「ああ。せっかくあたいの店も",
+   "jp": "「ああ。せっかくあたいの店も\n直ったことだし、新しい武器でも\n作ろうかと思ってね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:14",
-   "ptr": 14,
-   "jp": "直ったことだし、新しい武器でも",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:15",
-   "ptr": 15,
-   "jp": "作ろうかと思ってね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    13,
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:16",
@@ -152,26 +127,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:17",
    "ptr": 17,
-   "jp": "「……すいません、",
+   "jp": "「……すいません、\n見た覚えはないです」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:18",
-   "ptr": 18,
-   "jp": "見た覚えはないです」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:19",
@@ -179,53 +150,36 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:20",
    "ptr": 20,
-   "jp": "「そうかい……。",
+   "jp": "「そうかい……。\nま、手に入ったらいつでも\n持ってきておくれよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:21",
-   "ptr": 21,
-   "jp": "ま、手に入ったらいつでも",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:22",
-   "ptr": 22,
-   "jp": "持ってきておくれよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    20,
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:23",
    "ptr": 23,
-   "jp": "アリサはそれだけ言うと、",
+   "jp": "アリサはそれだけ言うと、\n歩いて行ってしまった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:24",
-   "ptr": 24,
-   "jp": "歩いて行ってしまった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:25",
@@ -233,53 +187,36 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:26",
    "ptr": 26,
-   "jp": "「鉱石か……。",
+   "jp": "「鉱石か……。\nどうすればいいかな……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:27",
-   "ptr": 27,
-   "jp": "どうすればいいかな……？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    26,
+    27
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:28",
    "ptr": 28,
-   "jp": "{var:04}が腕を組んで悩んでい",
+   "jp": "{var:04}が腕を組んで悩んでい\nると、ちょうど通りかかった\nダイドがやってきた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:29",
-   "ptr": 29,
-   "jp": "ると、ちょうど通りかかった",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:30",
-   "ptr": 30,
-   "jp": "ダイドがやってきた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    28,
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:31",
@@ -287,35 +224,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:32",
    "ptr": 32,
-   "jp": "「おお、{var:04}君。",
+   "jp": "「おお、{var:04}君。\n何か悩んでいるようじゃが、\nどうしたか聞いてもいいかな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:33",
-   "ptr": 33,
-   "jp": "何か悩んでいるようじゃが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:34",
-   "ptr": 34,
-   "jp": "どうしたか聞いてもいいかな？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    32,
+    33,
+    34
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:35",
@@ -323,7 +248,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -332,26 +257,23 @@
    "jp": "「あ、先生。それが……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:37",
    "ptr": 37,
-   "jp": "{var:04}はアリサに鉱石を",
+   "jp": "{var:04}はアリサに鉱石を\n欲しいと言われたことを話した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:38",
-   "ptr": 38,
-   "jp": "欲しいと言われたことを話した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    37,
+    38
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:39",
@@ -359,26 +281,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:40",
    "ptr": 40,
-   "jp": "「鉱石か……。",
+   "jp": "「鉱石か……。\n鉱石なら、やはり鉱山じゃろう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:41",
-   "ptr": 41,
-   "jp": "鉱石なら、やはり鉱山じゃろう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    40,
+    41
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:42",
@@ -386,26 +304,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:43",
    "ptr": 43,
-   "jp": "「鉱山？　",
+   "jp": "「鉱山？　\nでもこの辺りに鉱山なんて……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:44",
-   "ptr": 44,
-   "jp": "でもこの辺りに鉱山なんて……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    43,
+    44
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:45",
@@ -413,44 +327,36 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:46",
    "ptr": 46,
-   "jp": "「あるじゃろう。",
+   "jp": "「あるじゃろう。\nこの前の迷宮がそうじゃよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:47",
-   "ptr": 47,
-   "jp": "この前の迷宮がそうじゃよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    46,
+    47
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:48",
    "ptr": 48,
-   "jp": "というより、あの山全体が鉱山",
+   "jp": "というより、あの山全体が鉱山\nじゃな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:49",
-   "ptr": 49,
-   "jp": "じゃな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    48,
+    49
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:50",
@@ -458,53 +364,36 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:51",
    "ptr": 51,
-   "jp": "「そうか！　そうでしたね！",
+   "jp": "「そうか！　そうでしたね！\nありがとうございます、先生！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:52",
-   "ptr": 52,
-   "jp": "ありがとうございます、先生！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    51,
+    52
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:53",
    "ptr": 53,
-   "jp": "{var:04}はダイドにぺこりと頭",
+   "jp": "{var:04}はダイドにぺこりと頭\nを下げると、神殿へと入って\nいった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:54",
-   "ptr": 54,
-   "jp": "を下げると、神殿へと入って",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:55",
-   "ptr": 55,
-   "jp": "いった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    53,
+    54,
+    55
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:56",
@@ -512,7 +401,7 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -521,8 +410,9 @@
    "jp": "「若いのぉ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:58",
@@ -530,7 +420,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -539,8 +429,9 @@
    "jp": "「エルカ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:60",
@@ -548,7 +439,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -557,8 +448,9 @@
    "jp": "「……{var:04}？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:62",
@@ -566,35 +458,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:63",
    "ptr": 63,
-   "jp": "「うん、頼みがあるんだ。",
+   "jp": "「うん、頼みがあるんだ。\nこの前の第１３坑道を映して\nくれる？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:64",
-   "ptr": 64,
-   "jp": "この前の第１３坑道を映して",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:65",
-   "ptr": 65,
-   "jp": "くれる？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    63,
+    64,
+    65
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:66",
@@ -602,7 +482,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -611,35 +491,24 @@
    "jp": "「？　……わかった」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:68",
    "ptr": 68,
-   "jp": "エルカは小首を傾げつつも、",
+   "jp": "エルカは小首を傾げつつも、\n{var:04}の言う通り第１３坑道\nを映し出した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:69",
-   "ptr": 69,
-   "jp": "{var:04}の言う通り第１３坑道",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:70",
-   "ptr": 70,
-   "jp": "を映し出した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    68,
+    69,
+    70
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:71",
@@ -647,26 +516,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:72",
    "ptr": 72,
-   "jp": "「……やっぱり！",
+   "jp": "「……やっぱり！\n鉱脈がある！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:73",
-   "ptr": 73,
-   "jp": "鉱脈がある！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    72,
+    73
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:74",
@@ -674,7 +539,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -683,8 +548,9 @@
    "jp": "「……鉱脈？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:76",
@@ -692,7 +558,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -701,8 +567,9 @@
    "jp": "「うん。鉱石が必要なんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:78",
@@ -710,26 +577,23 @@
    "jp": "{var:04}は事情を説明する。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:79",
    "ptr": 79,
-   "jp": "すると、エルカはちょっと困った",
+   "jp": "すると、エルカはちょっと困った\n顔をした。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:80",
-   "ptr": 80,
-   "jp": "顔をした。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    79,
+    80
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:81",
@@ -737,7 +601,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -746,8 +610,9 @@
    "jp": "「……危ない」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:83",
@@ -755,53 +620,37 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:84",
    "ptr": 84,
-   "jp": "「……え？",
+   "jp": "「……え？\nでも魔物はこの前倒したよね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:85",
-   "ptr": 85,
-   "jp": "でも魔物はこの前倒したよね？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    84,
+    85
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:86",
    "ptr": 86,
-   "jp": "疑問を浮かべる{var:04}に、",
+   "jp": "疑問を浮かべる{var:04}に、\nエルカは次々に迷宮の中を映し\nながら説明する。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:87",
-   "ptr": 87,
-   "jp": "エルカは次々に迷宮の中を映し",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:88",
-   "ptr": 88,
-   "jp": "ながら説明する。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    86,
+    87,
+    88
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:89",
@@ -809,62 +658,50 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:90",
    "ptr": 90,
-   "jp": "「強い思念が残ってる。魔物が",
+   "jp": "「強い思念が残ってる。魔物が\n死霊（ゴースト）になってる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:91",
-   "ptr": 91,
-   "jp": "死霊（ゴースト）になってる」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    90,
+    91
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:92",
    "ptr": 92,
-   "jp": "そう言いながら、水晶玉の一点を",
+   "jp": "そう言いながら、水晶玉の一点を\n指差す。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:93",
-   "ptr": 93,
-   "jp": "指差す。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    92,
+    93
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:94",
    "ptr": 94,
-   "jp": "そこにはゆらゆらと動く、魔物の",
+   "jp": "そこにはゆらゆらと動く、魔物の\n死霊が映っていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:95",
-   "ptr": 95,
-   "jp": "死霊が映っていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    94,
+    95
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:96",
@@ -872,26 +709,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:97",
    "ptr": 97,
-   "jp": "「うわ……これじゃ普通の人には",
+   "jp": "「うわ……これじゃ普通の人には\n無理だね……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:98",
-   "ptr": 98,
-   "jp": "無理だね……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    97,
+    98
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:99",
@@ -899,7 +732,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -908,8 +741,9 @@
    "jp": "「そう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:101",
@@ -917,26 +751,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:102",
    "ptr": 102,
-   "jp": "「……仕方ないか。",
+   "jp": "「……仕方ないか。\n部隊を派遣するようにしよう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:103",
-   "ptr": 103,
-   "jp": "部隊を派遣するようにしよう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    102,
+    103
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:104",
@@ -944,7 +774,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -953,35 +783,23 @@
    "jp": "「それがいいと思う」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:106",
    "ptr": 106,
-   "jp": "『第１３坑道』の",
+   "jp": "『第１３坑道』の\n探索任務が追加された。\n編成からの選択が可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:107",
-   "ptr": 107,
-   "jp": "探索任務が追加された。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/014~11/001:108",
-   "ptr": 108,
-   "jp": "編成からの選択が可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    106,
+    107,
+    108
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/014~11/001:109",

@@ -8,35 +8,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/362~11/001:1",
    "ptr": 1,
-   "jp": "「誰かが嘘をついていないなら、",
+   "jp": "「誰かが嘘をついていないなら、\n誰かが嘘をついている。\nそんな時、",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/362~11/001:2",
-   "ptr": 2,
-   "jp": "誰かが嘘をついている。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/362~11/001:3",
-   "ptr": 3,
-   "jp": "そんな時、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/362~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/362~11/001:5",
    "ptr": 5,
-   "jp": "そんな時どうするか？",
+   "jp": "そんな時どうするか？\nそういう部分のリーダーではない\nそれを君に求めるのは酷ではある。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/362~11/001:6",
-   "ptr": 6,
-   "jp": "そういう部分のリーダーではない",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/362~11/001:7",
-   "ptr": 7,
-   "jp": "それを君に求めるのは酷ではある。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/362~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/362~11/001:9",
    "ptr": 9,
-   "jp": "でも君には君にしか出来ない",
+   "jp": "でも君には君にしか出来ない\nそういう事があるはずだ。\n僕はあると思っている」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/362~11/001:10",
-   "ptr": 10,
-   "jp": "そういう事があるはずだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/362~11/001:11",
-   "ptr": 11,
-   "jp": "僕はあると思っている」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/362~11/001:12",

@@ -8,26 +8,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/001~11/001:1",
    "ptr": 1,
-   "jp": "日誌？",
+   "jp": "日誌？\n手伝ってあげても良いわよ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/001~11/001:2",
-   "ptr": 2,
-   "jp": "手伝ってあげても良いわよ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/001~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "手伝って（記録）",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_choice",
    "status": "todo"
   },
   {
@@ -44,7 +40,7 @@
    "jp": "やめておく",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_choice",
    "status": "todo"
   },
   {

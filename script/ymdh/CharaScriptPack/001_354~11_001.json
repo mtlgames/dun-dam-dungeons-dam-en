@@ -8,26 +8,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/354~11/001:1",
    "ptr": 1,
-   "jp": "「ついに水を流すのか。",
+   "jp": "「ついに水を流すのか。\nそうかい、そいつは豪気だねぇ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/354~11/001:2",
-   "ptr": 2,
-   "jp": "そうかい、そいつは豪気だねぇ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/354~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/354~11/001:4",
    "ptr": 4,
-   "jp": "勢いだけじゃ出来ないだろうけど、",
+   "jp": "勢いだけじゃ出来ないだろうけど、\n時には勢いでの判断も必要さ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/354~11/001:5",
-   "ptr": 5,
-   "jp": "時には勢いでの判断も必要さ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/354~11/001:6",

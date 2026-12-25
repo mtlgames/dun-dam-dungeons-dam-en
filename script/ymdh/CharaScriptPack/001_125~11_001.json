@@ -8,26 +8,22 @@
    "jp": "モルコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/125~11/001:1",
    "ptr": 1,
-   "jp": "「住人の様子も台所事情を左右す",
+   "jp": "「住人の様子も台所事情を左右す\nる重要な要素なのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/125~11/001:2",
-   "ptr": 2,
-   "jp": "る重要な要素なのよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "モルコ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/125~11/001:3",

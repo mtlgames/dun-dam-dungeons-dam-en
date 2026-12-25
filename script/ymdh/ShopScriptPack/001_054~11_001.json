@@ -8,26 +8,22 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:1",
    "ptr": 1,
-   "jp": "「広いのよ！　明るいのよ！",
+   "jp": "「広いのよ！　明るいのよ！\nワシの樽と真逆なのよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/054~11/001:2",
-   "ptr": 2,
-   "jp": "ワシの樽と真逆なのよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:3",
@@ -35,62 +31,37 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:4",
    "ptr": 4,
-   "jp": "「この照明の出力なら、魔物にな",
+   "jp": "「この照明の出力なら、魔物にな\nんて絶対負けないのよ。ワシはこ\nの暗い樽の中から応援してるのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/054~11/001:5",
-   "ptr": 5,
-   "jp": "んて絶対負けないのよ。ワシはこ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/054~11/001:6",
-   "ptr": 6,
-   "jp": "の暗い樽の中から応援してるのよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:7",
    "ptr": 7,
-   "jp": "倉庫の耐久度が上昇した。",
+   "jp": "倉庫の耐久度が上昇した。\n夜間照明（基本命中上昇）が\n改良された。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/054~11/001:8",
-   "ptr": 8,
-   "jp": "夜間照明（基本命中上昇）が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/054~11/001:9",
-   "ptr": 9,
-   "jp": "改良された。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:10",
@@ -98,7 +69,7 @@
    "jp": "倉庫が広がった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
@@ -107,26 +78,22 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:12",
    "ptr": 12,
-   "jp": "「そう言えば、整理してたら",
+   "jp": "「そう言えば、整理してたら\nこんなのみつけたのよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/054~11/001:13",
-   "ptr": 13,
-   "jp": "こんなのみつけたのよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    12,
+    13
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:14",
@@ -134,53 +101,36 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:15",
    "ptr": 15,
-   "jp": "チミにあげるから資金の足し",
+   "jp": "チミにあげるから資金の足し\nにするのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/054~11/001:16",
-   "ptr": 16,
-   "jp": "にするのよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:17",
    "ptr": 17,
-   "jp": "豪華な王冠を手に入れた。",
+   "jp": "豪華な王冠を手に入れた。\n予算に組み込むことにした。\n10000sp　手に入れた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/054~11/001:18",
-   "ptr": 18,
-   "jp": "予算に組み込むことにした。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/054~11/001:19",
-   "ptr": 19,
-   "jp": "10000sp　手に入れた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    17,
+    18,
+    19
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/054~11/001:20",

@@ -8,35 +8,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/056~11/001:1",
    "ptr": 1,
-   "jp": "「{var:04}坊か",
+   "jp": "「{var:04}坊か\nダムが泣いておる。\n急ぎ補修を頼むぞ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/056~11/001:2",
-   "ptr": 2,
-   "jp": "ダムが泣いておる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/056~11/001:3",
-   "ptr": 3,
-   "jp": "急ぎ補修を頼むぞ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/056~11/001:4",

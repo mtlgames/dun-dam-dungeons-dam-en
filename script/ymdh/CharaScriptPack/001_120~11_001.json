@@ -8,35 +8,23 @@
    "jp": "ヴィオレッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/120~11/001:1",
    "ptr": 1,
-   "jp": "「私はヴィオレッタ、こんなトコ",
+   "jp": "「私はヴィオレッタ、こんなトコ\nに出入りしているけど、学生なん\nだよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/120~11/001:2",
-   "ptr": 2,
-   "jp": "に出入りしているけど、学生なん",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/120~11/001:3",
-   "ptr": 3,
-   "jp": "だよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヴィオレッタ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/120~11/001:4",

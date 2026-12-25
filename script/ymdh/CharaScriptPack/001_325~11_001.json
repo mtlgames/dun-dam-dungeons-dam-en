@@ -8,35 +8,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/325~11/001:1",
    "ptr": 1,
-   "jp": "「はぁ、この鋳造刀がたまらない",
+   "jp": "「はぁ、この鋳造刀がたまらない\nのですぅ……。削り出しの豪快さ\nが良いなぁ……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/325~11/001:2",
-   "ptr": 2,
-   "jp": "のですぅ……。削り出しの豪快さ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/325~11/001:3",
-   "ptr": 3,
-   "jp": "が良いなぁ……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/325~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/325~11/001:5",
    "ptr": 5,
-   "jp": "……あ、お兄さん。",
+   "jp": "……あ、お兄さん。\n防具についてウンチク……防具は\n布、軽装、重装の３種あるの……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/325~11/001:6",
-   "ptr": 6,
-   "jp": "防具についてウンチク……防具は",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/325~11/001:7",
-   "ptr": 7,
-   "jp": "布、軽装、重装の３種あるの……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/325~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/325~11/001:9",
    "ptr": 9,
-   "jp": "職業ごとにあう防具があるけど、",
+   "jp": "職業ごとにあう防具があるけど、\n重いほうが固い……。\n好みで選んでも良いよ……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/325~11/001:10",
-   "ptr": 10,
-   "jp": "重いほうが固い……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/325~11/001:11",
-   "ptr": 11,
-   "jp": "好みで選んでも良いよ……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/325~11/001:12",
@@ -116,35 +80,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/325~11/001:13",
    "ptr": 13,
-   "jp": "私？　趣味と仕事は別なの……。",
+   "jp": "私？　趣味と仕事は別なの……。\n買うのはコレクション。仕事は\nオススメしか装備しないよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/325~11/001:14",
-   "ptr": 14,
-   "jp": "買うのはコレクション。仕事は",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/325~11/001:15",
-   "ptr": 15,
-   "jp": "オススメしか装備しないよ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    13,
+    14,
+    15
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/325~11/001:16",

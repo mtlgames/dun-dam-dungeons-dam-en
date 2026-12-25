@@ -8,7 +8,7 @@
    "jp": "トシゾー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「ちくしょう誰がこんな事を",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トシゾー"
   },
   {
    "id": "CharaScriptPack.fbe/001/176~11/001:2",
@@ -26,35 +27,23 @@
    "jp": "トシゾー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/176~11/001:3",
    "ptr": 3,
-   "jp": "いや、朝起きたら夕方だったん",
+   "jp": "いや、朝起きたら夕方だったん\nだ。何かの国家的陰謀に違いな\nい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/176~11/001:4",
-   "ptr": 4,
-   "jp": "だ。何かの国家的陰謀に違いな",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/176~11/001:5",
-   "ptr": 5,
-   "jp": "い」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トシゾー",
+   "lines": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/176~11/001:6",

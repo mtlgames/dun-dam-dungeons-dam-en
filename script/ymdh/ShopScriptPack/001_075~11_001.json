@@ -8,35 +8,23 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/075~11/001:1",
    "ptr": 1,
-   "jp": "「倉庫もワシもボロボロなのよ。",
+   "jp": "「倉庫もワシもボロボロなのよ。\n早く補修しておくれ\nほい今日の油ね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/075~11/001:2",
-   "ptr": 2,
-   "jp": "早く補修しておくれ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/075~11/001:3",
-   "ptr": 3,
-   "jp": "ほい今日の油ね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/075~11/001:4",

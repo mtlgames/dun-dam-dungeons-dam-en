@@ -14,49 +14,47 @@
  "pool_prefix_hex": "",
  "entries": [
   {
-   "id": "ExplanationData.fbe/002@0x6c0",
-   "ptr": "0x6c0",
+   "id": "ExplanationData.fbe/002:0.0",
+   "ptr": 0,
    "slots": [
     [
      0,
      0
-    ],
-    [
-     0,
-     1
-    ],
-    [
-     0,
-     2
-    ],
-    [
-     0,
-     3
-    ],
-    [
-     0,
-     4
-    ],
-    [
-     0,
-     5
     ]
    ],
-   "jp": "装備してない",
+   "span": 2,
+   "jp": "装備してない\n装備してない",
    "en": "",
    "max": 0,
    "box": "myu0_expl_002",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x6cd",
-   "ptr": "0x6cd",
+   "id": "ExplanationData.fbe/002:0.2",
+   "ptr": 0,
+   "slots": [
+    [
+     0,
+     2
+    ]
+   ],
+   "span": 4,
+   "jp": "装備してない\n装備してない\n装備してない\n装備してない",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_002_detail",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/002:1.0",
+   "ptr": 1,
    "slots": [
     [
      1,
      0
     ]
    ],
+   "span": 2,
    "jp": "鉄をあしらった帽子。",
    "en": "",
    "max": 0,
@@ -64,505 +62,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x6e2",
-   "ptr": "0x6e2",
-   "slots": [
-    [
-     1,
-     1
-    ],
-    [
-     2,
-     1
-    ],
-    [
-     3,
-     1
-    ],
-    [
-     4,
-     1
-    ],
-    [
-     4,
-     5
-    ],
-    [
-     5,
-     1
-    ],
-    [
-     5,
-     5
-    ],
-    [
-     6,
-     1
-    ],
-    [
-     7,
-     1
-    ],
-    [
-     8,
-     1
-    ],
-    [
-     9,
-     1
-    ],
-    [
-     10,
-     1
-    ],
-    [
-     11,
-     1
-    ],
-    [
-     12,
-     1
-    ],
-    [
-     13,
-     1
-    ],
-    [
-     14,
-     1
-    ],
-    [
-     15,
-     1
-    ],
-    [
-     16,
-     1
-    ],
-    [
-     17,
-     1
-    ],
-    [
-     18,
-     1
-    ],
-    [
-     19,
-     1
-    ],
-    [
-     20,
-     1
-    ],
-    [
-     21,
-     1
-    ],
-    [
-     22,
-     1
-    ],
-    [
-     23,
-     1
-    ],
-    [
-     24,
-     1
-    ],
-    [
-     25,
-     1
-    ],
-    [
-     26,
-     1
-    ],
-    [
-     27,
-     1
-    ],
-    [
-     28,
-     1
-    ],
-    [
-     29,
-     1
-    ],
-    [
-     30,
-     1
-    ],
-    [
-     31,
-     1
-    ],
-    [
-     32,
-     1
-    ],
-    [
-     33,
-     1
-    ],
-    [
-     34,
-     1
-    ],
-    [
-     35,
-     1
-    ],
-    [
-     36,
-     1
-    ],
-    [
-     37,
-     1
-    ],
-    [
-     38,
-     1
-    ],
-    [
-     39,
-     1
-    ],
-    [
-     40,
-     1
-    ],
-    [
-     41,
-     1
-    ],
-    [
-     42,
-     1
-    ],
-    [
-     42,
-     5
-    ],
-    [
-     43,
-     1
-    ],
-    [
-     44,
-     1
-    ],
-    [
-     45,
-     1
-    ],
-    [
-     46,
-     1
-    ],
-    [
-     47,
-     1
-    ],
-    [
-     48,
-     1
-    ],
-    [
-     49,
-     1
-    ],
-    [
-     49,
-     5
-    ],
-    [
-     50,
-     1
-    ],
-    [
-     50,
-     5
-    ],
-    [
-     51,
-     1
-    ],
-    [
-     52,
-     1
-    ],
-    [
-     53,
-     1
-    ],
-    [
-     54,
-     1
-    ],
-    [
-     55,
-     1
-    ],
-    [
-     56,
-     1
-    ],
-    [
-     57,
-     1
-    ],
-    [
-     58,
-     1
-    ],
-    [
-     59,
-     1
-    ],
-    [
-     60,
-     1
-    ],
-    [
-     61,
-     1
-    ],
-    [
-     62,
-     1
-    ],
-    [
-     63,
-     1
-    ],
-    [
-     64,
-     1
-    ],
-    [
-     65,
-     0
-    ],
-    [
-     65,
-     1
-    ],
-    [
-     65,
-     2
-    ],
-    [
-     65,
-     3
-    ],
-    [
-     65,
-     4
-    ],
-    [
-     65,
-     5
-    ],
-    [
-     66,
-     1
-    ],
-    [
-     66,
-     2
-    ],
-    [
-     66,
-     3
-    ],
-    [
-     66,
-     4
-    ],
-    [
-     66,
-     5
-    ],
-    [
-     67,
-     1
-    ],
-    [
-     67,
-     2
-    ],
-    [
-     67,
-     3
-    ],
-    [
-     67,
-     4
-    ],
-    [
-     67,
-     5
-    ],
-    [
-     68,
-     1
-    ],
-    [
-     68,
-     2
-    ],
-    [
-     68,
-     3
-    ],
-    [
-     68,
-     4
-    ],
-    [
-     68,
-     5
-    ],
-    [
-     69,
-     1
-    ],
-    [
-     69,
-     2
-    ],
-    [
-     69,
-     3
-    ],
-    [
-     69,
-     4
-    ],
-    [
-     69,
-     5
-    ],
-    [
-     70,
-     1
-    ],
-    [
-     70,
-     2
-    ],
-    [
-     70,
-     3
-    ],
-    [
-     70,
-     4
-    ],
-    [
-     70,
-     5
-    ],
-    [
-     71,
-     1
-    ],
-    [
-     71,
-     2
-    ],
-    [
-     71,
-     3
-    ],
-    [
-     71,
-     4
-    ],
-    [
-     71,
-     5
-    ]
-   ],
-   "jp": "",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "data"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x6e3",
-   "ptr": "0x6e3",
+   "id": "ExplanationData.fbe/002:1.2",
+   "ptr": 1,
    "slots": [
     [
      1,
      2
     ]
    ],
-   "jp": "ところどころに鉄をあしらって作",
+   "span": 4,
+   "jp": "ところどころに鉄をあしらって作\nられた。\n広く冒険者にも普及している、\n一般的な帽子。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x702",
-   "ptr": "0x702",
-   "slots": [
-    [
-     1,
-     3
-    ]
-   ],
-   "jp": "られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x70b",
-   "ptr": "0x70b",
-   "slots": [
-    [
-     1,
-     4
-    ]
-   ],
-   "jp": "広く冒険者にも普及している、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x728",
-   "ptr": "0x728",
-   "slots": [
-    [
-     1,
-     5
-    ]
-   ],
-   "jp": "一般的な帽子。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x737",
-   "ptr": "0x737",
+   "id": "ExplanationData.fbe/002:2.0",
+   "ptr": 2,
    "slots": [
     [
      2,
      0
     ]
    ],
+   "span": 2,
    "jp": "羽の付いた帽子。",
    "en": "",
    "max": 0,
@@ -570,78 +94,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x748",
-   "ptr": "0x748",
+   "id": "ExplanationData.fbe/002:2.2",
+   "ptr": 2,
    "slots": [
     [
      2,
      2
     ]
    ],
-   "jp": "丈夫な布製の帽子に飾り羽が付い",
+   "span": 4,
+   "jp": "丈夫な布製の帽子に飾り羽が付い\nている。\n布と羽からできている為、かなり\n軽量。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x767",
-   "ptr": "0x767",
-   "slots": [
-    [
-     2,
-     3
-    ],
-    [
-     60,
-     5
-    ]
-   ],
-   "jp": "ている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x770",
-   "ptr": "0x770",
-   "slots": [
-    [
-     2,
-     4
-    ]
-   ],
-   "jp": "布と羽からできている為、かなり",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x78f",
-   "ptr": "0x78f",
-   "slots": [
-    [
-     2,
-     5
-    ]
-   ],
-   "jp": "軽量。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x796",
-   "ptr": "0x796",
+   "id": "ExplanationData.fbe/002:3.0",
+   "ptr": 3,
    "slots": [
     [
      3,
      0
     ]
    ],
+   "span": 2,
    "jp": "葉を合わせて作った帽子。",
    "en": "",
    "max": 0,
@@ -649,74 +126,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x7af",
-   "ptr": "0x7af",
+   "id": "ExplanationData.fbe/002:3.2",
+   "ptr": 3,
    "slots": [
     [
      3,
      2
     ]
    ],
-   "jp": "伸縮性のある繊維質の葉を寄り",
+   "span": 4,
+   "jp": "伸縮性のある繊維質の葉を寄り\n合わせて作られた。\n元が葉からできている為、軽量だ\nがあまり防御力は期待できない。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x7cc",
-   "ptr": "0x7cc",
-   "slots": [
-    [
-     3,
-     3
-    ]
-   ],
-   "jp": "合わせて作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x7df",
-   "ptr": "0x7df",
-   "slots": [
-    [
-     3,
-     4
-    ]
-   ],
-   "jp": "元が葉からできている為、軽量だ",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x7fe",
-   "ptr": "0x7fe",
-   "slots": [
-    [
-     3,
-     5
-    ]
-   ],
-   "jp": "があまり防御力は期待できない。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x81d",
-   "ptr": "0x81d",
+   "id": "ExplanationData.fbe/002:4.0",
+   "ptr": 4,
    "slots": [
     [
      4,
      0
     ]
    ],
+   "span": 2,
    "jp": "魔獣の卵の殻から作った帽子。",
    "en": "",
    "max": 0,
@@ -724,59 +158,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x83a",
-   "ptr": "0x83a",
+   "id": "ExplanationData.fbe/002:4.2",
+   "ptr": 4,
    "slots": [
     [
      4,
      2
     ]
    ],
-   "jp": "大型の魔獣の卵の殻を加工し、",
+   "span": 4,
+   "jp": "大型の魔獣の卵の殻を加工し、\n帽子状に加工したもの。\n軽量だが、硬度はそこそこある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x857",
-   "ptr": "0x857",
-   "slots": [
-    [
-     4,
-     3
-    ]
-   ],
-   "jp": "帽子状に加工したもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x86e",
-   "ptr": "0x86e",
-   "slots": [
-    [
-     4,
-     4
-    ]
-   ],
-   "jp": "軽量だが、硬度はそこそこある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x88d",
-   "ptr": "0x88d",
+   "id": "ExplanationData.fbe/002:5.0",
+   "ptr": 5,
    "slots": [
     [
      5,
      0
     ]
    ],
+   "span": 2,
    "jp": "木で作った帽子。",
    "en": "",
    "max": 0,
@@ -784,59 +190,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x89e",
-   "ptr": "0x89e",
+   "id": "ExplanationData.fbe/002:5.2",
+   "ptr": 5,
    "slots": [
     [
      5,
      2
     ]
    ],
-   "jp": "強度はあまり期待できないが、",
+   "span": 4,
+   "jp": "強度はあまり期待できないが、\n手軽で使いやすい。\nそこそこ軽量。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x8bb",
-   "ptr": "0x8bb",
-   "slots": [
-    [
-     5,
-     3
-    ]
-   ],
-   "jp": "手軽で使いやすい。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x8ce",
-   "ptr": "0x8ce",
-   "slots": [
-    [
-     5,
-     4
-    ]
-   ],
-   "jp": "そこそこ軽量。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x8dd",
-   "ptr": "0x8dd",
+   "id": "ExplanationData.fbe/002:6.0",
+   "ptr": 6,
    "slots": [
     [
      6,
      0
     ]
    ],
+   "span": 2,
    "jp": "樹皮をなめして作った帽子。",
    "en": "",
    "max": 0,
@@ -844,78 +222,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x8f8",
-   "ptr": "0x8f8",
+   "id": "ExplanationData.fbe/002:6.2",
+   "ptr": 6,
    "slots": [
     [
      6,
      2
     ]
    ],
-   "jp": "弾性に優れ、そこそこの防御力も",
+   "span": 4,
+   "jp": "弾性に優れ、そこそこの防御力も\nある。\n樹皮に含まれた水分により、やや\n重さがある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x917",
-   "ptr": "0x917",
-   "slots": [
-    [
-     6,
-     3
-    ],
-    [
-     37,
-     5
-    ]
-   ],
-   "jp": "ある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x91e",
-   "ptr": "0x91e",
-   "slots": [
-    [
-     6,
-     4
-    ]
-   ],
-   "jp": "樹皮に含まれた水分により、やや",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x93d",
-   "ptr": "0x93d",
-   "slots": [
-    [
-     6,
-     5
-    ]
-   ],
-   "jp": "重さがある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x94a",
-   "ptr": "0x94a",
+   "id": "ExplanationData.fbe/002:7.0",
+   "ptr": 7,
    "slots": [
     [
      7,
      0
     ]
    ],
+   "span": 2,
    "jp": "骨で出来た帽子。",
    "en": "",
    "max": 0,
@@ -923,74 +254,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x95b",
-   "ptr": "0x95b",
+   "id": "ExplanationData.fbe/002:7.2",
+   "ptr": 7,
    "slots": [
     [
      7,
      2
     ]
    ],
-   "jp": "魔物の骨を組み上げ、帽子型に加",
+   "span": 4,
+   "jp": "魔物の骨を組み上げ、帽子型に加\n工した物。\n保護されている面積があまりない\n為、防御力はそこそこ。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x97a",
-   "ptr": "0x97a",
-   "slots": [
-    [
-     7,
-     3
-    ]
-   ],
-   "jp": "工した物。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x985",
-   "ptr": "0x985",
-   "slots": [
-    [
-     7,
-     4
-    ]
-   ],
-   "jp": "保護されている面積があまりない",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x9a4",
-   "ptr": "0x9a4",
-   "slots": [
-    [
-     7,
-     5
-    ]
-   ],
-   "jp": "為、防御力はそこそこ。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x9bb",
-   "ptr": "0x9bb",
+   "id": "ExplanationData.fbe/002:8.0",
+   "ptr": 8,
    "slots": [
     [
      8,
      0
     ]
    ],
+   "span": 2,
    "jp": "鉄で出来た兜。",
    "en": "",
    "max": 0,
@@ -998,74 +286,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x9ca",
-   "ptr": "0x9ca",
+   "id": "ExplanationData.fbe/002:8.2",
+   "ptr": 8,
    "slots": [
     [
      8,
      2
     ]
    ],
-   "jp": "頭をすっぽりと覆うように鉄で作",
+   "span": 4,
+   "jp": "頭をすっぽりと覆うように鉄で作\nられた兜。\n全体が鉄でできている為、かなり\n重たい。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x9e9",
-   "ptr": "0x9e9",
-   "slots": [
-    [
-     8,
-     3
-    ]
-   ],
-   "jp": "られた兜。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x9f4",
-   "ptr": "0x9f4",
-   "slots": [
-    [
-     8,
-     4
-    ]
-   ],
-   "jp": "全体が鉄でできている為、かなり",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xa13",
-   "ptr": "0xa13",
-   "slots": [
-    [
-     8,
-     5
-    ]
-   ],
-   "jp": "重たい。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xa1c",
-   "ptr": "0xa1c",
+   "id": "ExplanationData.fbe/002:9.0",
+   "ptr": 9,
    "slots": [
     [
      9,
      0
     ]
    ],
+   "span": 2,
    "jp": "頑丈な紐で補強した帽子。",
    "en": "",
    "max": 0,
@@ -1073,78 +318,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xa35",
-   "ptr": "0xa35",
+   "id": "ExplanationData.fbe/002:9.2",
+   "ptr": 9,
    "slots": [
     [
      9,
      2
     ]
    ],
-   "jp": "ウッドハットに紐を巻きつけて防",
+   "span": 4,
+   "jp": "ウッドハットに紐を巻きつけて防\n御力を高めたもの。\n重さが増した分、防御力も増して\nいる。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xa54",
-   "ptr": "0xa54",
-   "slots": [
-    [
-     9,
-     3
-    ]
-   ],
-   "jp": "御力を高めたもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xa67",
-   "ptr": "0xa67",
-   "slots": [
-    [
-     9,
-     4
-    ]
-   ],
-   "jp": "重さが増した分、防御力も増して",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xa86",
-   "ptr": "0xa86",
-   "slots": [
-    [
-     9,
-     5
-    ],
-    [
-     45,
-     3
-    ]
-   ],
-   "jp": "いる。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xa8d",
-   "ptr": "0xa8d",
+   "id": "ExplanationData.fbe/002:10.0",
+   "ptr": 10,
    "slots": [
     [
      10,
      0
     ]
    ],
+   "span": 2,
    "jp": "革製の帽子。",
    "en": "",
    "max": 0,
@@ -1152,74 +350,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xa9a",
-   "ptr": "0xa9a",
+   "id": "ExplanationData.fbe/002:10.2",
+   "ptr": 10,
    "slots": [
     [
      10,
      2
     ]
    ],
-   "jp": "伸縮性のある革を使用して作られ",
+   "span": 4,
+   "jp": "伸縮性のある革を使用して作られ\nたもの。\n衝撃にそこそこ強く、ある程度軽\n量でもある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xab9",
-   "ptr": "0xab9",
-   "slots": [
-    [
-     10,
-     3
-    ]
-   ],
-   "jp": "たもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xac2",
-   "ptr": "0xac2",
-   "slots": [
-    [
-     10,
-     4
-    ]
-   ],
-   "jp": "衝撃にそこそこ強く、ある程度軽",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xae1",
-   "ptr": "0xae1",
-   "slots": [
-    [
-     10,
-     5
-    ]
-   ],
-   "jp": "量でもある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xaee",
-   "ptr": "0xaee",
+   "id": "ExplanationData.fbe/002:11.0",
+   "ptr": 11,
    "slots": [
     [
      11,
      0
     ]
    ],
+   "span": 2,
    "jp": "鋼鉄をあしらった帽子。",
    "en": "",
    "max": 0,
@@ -1227,102 +382,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xb05",
-   "ptr": "0xb05",
+   "id": "ExplanationData.fbe/002:11.2",
+   "ptr": 11,
    "slots": [
     [
      11,
      2
     ]
    ],
-   "jp": "ところどころに鋼鉄をあしらって",
+   "span": 4,
+   "jp": "ところどころに鋼鉄をあしらって\n作られた。\n鋼鉄製の為、鉄よりも硬いが、\nその分重い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xb24",
-   "ptr": "0xb24",
-   "slots": [
-    [
-     11,
-     3
-    ],
-    [
-     20,
-     3
-    ],
-    [
-     29,
-     3
-    ],
-    [
-     31,
-     3
-    ],
-    [
-     38,
-     3
-    ],
-    [
-     47,
-     3
-    ],
-    [
-     53,
-     3
-    ],
-    [
-     56,
-     3
-    ]
-   ],
-   "jp": "作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xb2f",
-   "ptr": "0xb2f",
-   "slots": [
-    [
-     11,
-     4
-    ]
-   ],
-   "jp": "鋼鉄製の為、鉄よりも硬いが、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xb4c",
-   "ptr": "0xb4c",
-   "slots": [
-    [
-     11,
-     5
-    ]
-   ],
-   "jp": "その分重い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xb59",
-   "ptr": "0xb59",
+   "id": "ExplanationData.fbe/002:12.0",
+   "ptr": 12,
    "slots": [
     [
      12,
      0
     ]
    ],
+   "span": 2,
    "jp": "布の間に綿の入った帽子。",
    "en": "",
    "max": 0,
@@ -1330,74 +414,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xb72",
-   "ptr": "0xb72",
+   "id": "ExplanationData.fbe/002:12.2",
+   "ptr": 12,
    "slots": [
     [
      12,
      2
     ]
    ],
-   "jp": "布を重ね、その間に綿を詰めるこ",
+   "span": 4,
+   "jp": "布を重ね、その間に綿を詰めるこ\nとで衝撃をやわらげている。\n軽量で使いやすい為、広く使われ\nている帽子。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xb91",
-   "ptr": "0xb91",
-   "slots": [
-    [
-     12,
-     3
-    ]
-   ],
-   "jp": "とで衝撃をやわらげている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xbac",
-   "ptr": "0xbac",
-   "slots": [
-    [
-     12,
-     4
-    ]
-   ],
-   "jp": "軽量で使いやすい為、広く使われ",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xbcb",
-   "ptr": "0xbcb",
-   "slots": [
-    [
-     12,
-     5
-    ]
-   ],
-   "jp": "ている帽子。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xbd8",
-   "ptr": "0xbd8",
+   "id": "ExplanationData.fbe/002:13.0",
+   "ptr": 13,
    "slots": [
     [
      13,
      0
     ]
    ],
+   "span": 2,
    "jp": "攻撃を反らすのに適した帽子。",
    "en": "",
    "max": 0,
@@ -1405,74 +446,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xbf5",
-   "ptr": "0xbf5",
+   "id": "ExplanationData.fbe/002:13.2",
+   "ptr": 13,
    "slots": [
     [
      13,
      2
     ]
    ],
-   "jp": "相手の攻撃を反らしやすいように",
+   "span": 4,
+   "jp": "相手の攻撃を反らしやすいように\n丸みを帯びた形状をしている。\nその形状も手伝って、そこそこの\n防御力を発揮する。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xc14",
-   "ptr": "0xc14",
-   "slots": [
-    [
-     13,
-     3
-    ]
-   ],
-   "jp": "丸みを帯びた形状をしている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xc31",
-   "ptr": "0xc31",
-   "slots": [
-    [
-     13,
-     4
-    ]
-   ],
-   "jp": "その形状も手伝って、そこそこの",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xc50",
-   "ptr": "0xc50",
-   "slots": [
-    [
-     13,
-     5
-    ]
-   ],
-   "jp": "防御力を発揮する。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xc63",
-   "ptr": "0xc63",
+   "id": "ExplanationData.fbe/002:14.0",
+   "ptr": 14,
    "slots": [
     [
      14,
      0
     ]
    ],
+   "span": 2,
    "jp": "幅広の帽子。",
    "en": "",
    "max": 0,
@@ -1480,74 +478,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xc70",
-   "ptr": "0xc70",
+   "id": "ExplanationData.fbe/002:14.2",
+   "ptr": 14,
    "slots": [
     [
      14,
      2
     ]
    ],
-   "jp": "広く取った鍔の部分によって、",
+   "span": 4,
+   "jp": "広く取った鍔の部分によって、\nある程度衝撃をやわらげられる。\n重くはないが、無駄に大きい為、\n多少邪魔になる。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xc8d",
-   "ptr": "0xc8d",
-   "slots": [
-    [
-     14,
-     3
-    ]
-   ],
-   "jp": "ある程度衝撃をやわらげられる。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xcac",
-   "ptr": "0xcac",
-   "slots": [
-    [
-     14,
-     4
-    ]
-   ],
-   "jp": "重くはないが、無駄に大きい為、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xccb",
-   "ptr": "0xccb",
-   "slots": [
-    [
-     14,
-     5
-    ]
-   ],
-   "jp": "多少邪魔になる。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xcdc",
-   "ptr": "0xcdc",
+   "id": "ExplanationData.fbe/002:15.0",
+   "ptr": 15,
    "slots": [
     [
      15,
      0
     ]
    ],
+   "span": 2,
    "jp": "魔獣の牙が付いた帽子。",
    "en": "",
    "max": 0,
@@ -1555,74 +510,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xcf3",
-   "ptr": "0xcf3",
+   "id": "ExplanationData.fbe/002:15.2",
+   "ptr": 15,
    "slots": [
     [
      15,
      2
     ]
    ],
-   "jp": "ところどころに魔獣の牙をあしら",
+   "span": 4,
+   "jp": "ところどころに魔獣の牙をあしら\nって作られた。\n魔獣の牙が付いている為、防御力\nが他より高い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xd12",
-   "ptr": "0xd12",
-   "slots": [
-    [
-     15,
-     3
-    ]
-   ],
-   "jp": "って作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xd21",
-   "ptr": "0xd21",
-   "slots": [
-    [
-     15,
-     4
-    ]
-   ],
-   "jp": "魔獣の牙が付いている為、防御力",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xd40",
-   "ptr": "0xd40",
-   "slots": [
-    [
-     15,
-     5
-    ]
-   ],
-   "jp": "が他より高い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xd4f",
-   "ptr": "0xd4f",
+   "id": "ExplanationData.fbe/002:16.0",
+   "ptr": 16,
    "slots": [
     [
      16,
      0
     ]
    ],
+   "span": 2,
    "jp": "網目状に鎖帷子が入った帽子。",
    "en": "",
    "max": 0,
@@ -1630,74 +542,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xd6c",
-   "ptr": "0xd6c",
+   "id": "ExplanationData.fbe/002:16.2",
+   "ptr": 16,
    "slots": [
     [
      16,
      2
     ]
    ],
-   "jp": "相手の攻撃を通しにくいように作",
+   "span": 4,
+   "jp": "相手の攻撃を通しにくいように作\nられている。\n格子状の金属を布のように加工し\nている為、高い柔軟性をつ。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xd8b",
-   "ptr": "0xd8b",
-   "slots": [
-    [
-     16,
-     3
-    ]
-   ],
-   "jp": "られている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xd98",
-   "ptr": "0xd98",
-   "slots": [
-    [
-     16,
-     4
-    ]
-   ],
-   "jp": "格子状の金属を布のように加工し",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xdb7",
-   "ptr": "0xdb7",
-   "slots": [
-    [
-     16,
-     5
-    ]
-   ],
-   "jp": "ている為、高い柔軟性をつ。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xdd2",
-   "ptr": "0xdd2",
+   "id": "ExplanationData.fbe/002:17.0",
+   "ptr": 17,
    "slots": [
     [
      17,
      0
     ]
    ],
+   "span": 2,
    "jp": "鋼鉄で出来た兜。",
    "en": "",
    "max": 0,
@@ -1705,86 +574,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xde3",
-   "ptr": "0xde3",
+   "id": "ExplanationData.fbe/002:17.2",
+   "ptr": 17,
    "slots": [
     [
      17,
      2
     ]
    ],
-   "jp": "頭をすっぽりと覆うように鋼鉄で",
+   "span": 4,
+   "jp": "頭をすっぽりと覆うように鋼鉄で\n作られた兜。\n全体が鋼鉄でできている為、かな\nりの重量がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xe02",
-   "ptr": "0xe02",
-   "slots": [
-    [
-     17,
-     3
-    ],
-    [
-     26,
-     3
-    ],
-    [
-     35,
-     3
-    ],
-    [
-     44,
-     3
-    ]
-   ],
-   "jp": "作られた兜。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xe0f",
-   "ptr": "0xe0f",
-   "slots": [
-    [
-     17,
-     4
-    ]
-   ],
-   "jp": "全体が鋼鉄でできている為、かな",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xe2e",
-   "ptr": "0xe2e",
-   "slots": [
-    [
-     17,
-     5
-    ]
-   ],
-   "jp": "りの重量がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xe3f",
-   "ptr": "0xe3f",
+   "id": "ExplanationData.fbe/002:18.0",
+   "ptr": 18,
    "slots": [
     [
      18,
      0
     ]
    ],
+   "span": 2,
    "jp": "騎士が普段好んで身につける帽子。",
    "en": "",
    "max": 0,
@@ -1792,74 +606,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xe60",
-   "ptr": "0xe60",
+   "id": "ExplanationData.fbe/002:18.2",
+   "ptr": 18,
    "slots": [
     [
      18,
      2
     ]
    ],
-   "jp": "通気性が良く、軽量な素材で作ら",
+   "span": 4,
+   "jp": "通気性が良く、軽量な素材で作ら\nれている。\nある程度バランスの取れた、でき\nのいい帽子。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xe7f",
-   "ptr": "0xe7f",
-   "slots": [
-    [
-     18,
-     3
-    ]
-   ],
-   "jp": "れている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xe8a",
-   "ptr": "0xe8a",
-   "slots": [
-    [
-     18,
-     4
-    ]
-   ],
-   "jp": "ある程度バランスの取れた、でき",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xea9",
-   "ptr": "0xea9",
-   "slots": [
-    [
-     18,
-     5
-    ]
-   ],
-   "jp": "のいい帽子。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xeb6",
-   "ptr": "0xeb6",
+   "id": "ExplanationData.fbe/002:19.0",
+   "ptr": 19,
    "slots": [
     [
      19,
      0
     ]
    ],
+   "span": 2,
    "jp": "竜をイメージした帽子。",
    "en": "",
    "max": 0,
@@ -1867,74 +638,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xecd",
-   "ptr": "0xecd",
+   "id": "ExplanationData.fbe/002:19.2",
+   "ptr": 19,
    "slots": [
     [
      19,
      2
     ]
    ],
-   "jp": "竜信仰のある古代種族が日常的に",
+   "span": 4,
+   "jp": "竜信仰のある古代種族が日常的に\n利用していた。\n丈夫な生地ではできているが、\n防御力は高くない。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xeec",
-   "ptr": "0xeec",
-   "slots": [
-    [
-     19,
-     3
-    ]
-   ],
-   "jp": "利用していた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xefb",
-   "ptr": "0xefb",
-   "slots": [
-    [
-     19,
-     4
-    ]
-   ],
-   "jp": "丈夫な生地ではできているが、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xf18",
-   "ptr": "0xf18",
-   "slots": [
-    [
-     19,
-     5
-    ]
-   ],
-   "jp": "防御力は高くない。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xf2b",
-   "ptr": "0xf2b",
+   "id": "ExplanationData.fbe/002:20.0",
+   "ptr": 20,
    "slots": [
     [
      20,
      0
     ]
    ],
+   "span": 2,
    "jp": "銅をあしらった帽子。",
    "en": "",
    "max": 0,
@@ -1942,59 +670,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xf40",
-   "ptr": "0xf40",
+   "id": "ExplanationData.fbe/002:20.2",
+   "ptr": 20,
    "slots": [
     [
      20,
      2
     ]
    ],
-   "jp": "ところどころに銅をあしらって",
+   "span": 4,
+   "jp": "ところどころに銅をあしらって\n作られた。\n銅は金属としての硬度が低い為、\n傷つきやすいのが難点。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xf5d",
-   "ptr": "0xf5d",
-   "slots": [
-    [
-     20,
-     4
-    ]
-   ],
-   "jp": "銅は金属としての硬度が低い為、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xf7c",
-   "ptr": "0xf7c",
-   "slots": [
-    [
-     20,
-     5
-    ]
-   ],
-   "jp": "傷つきやすいのが難点。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xf93",
-   "ptr": "0xf93",
+   "id": "ExplanationData.fbe/002:21.0",
+   "ptr": 21,
    "slots": [
     [
      21,
      0
     ]
    ],
+   "span": 2,
    "jp": "大地の加護を受けた帽子。",
    "en": "",
    "max": 0,
@@ -2002,86 +702,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xfac",
-   "ptr": "0xfac",
+   "id": "ExplanationData.fbe/002:21.2",
+   "ptr": 21,
    "slots": [
     [
      21,
      2
     ]
    ],
-   "jp": "大地の加護を受けた素材を利用し",
+   "span": 4,
+   "jp": "大地の加護を受けた素材を利用し\nて作り上げた。\n防御力よりも、地属性攻撃に対す\nる耐性が特徴。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0xfcb",
-   "ptr": "0xfcb",
-   "slots": [
-    [
-     21,
-     3
-    ]
-   ],
-   "jp": "て作り上げた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xfda",
-   "ptr": "0xfda",
-   "slots": [
-    [
-     21,
-     4
-    ]
-   ],
-   "jp": "防御力よりも、地属性攻撃に対す",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0xff9",
-   "ptr": "0xff9",
-   "slots": [
-    [
-     21,
-     5
-    ],
-    [
-     22,
-     5
-    ],
-    [
-     23,
-     5
-    ],
-    [
-     24,
-     5
-    ]
-   ],
-   "jp": "る耐性が特徴。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1008",
-   "ptr": "0x1008",
+   "id": "ExplanationData.fbe/002:22.0",
+   "ptr": 22,
    "slots": [
     [
      22,
      0
     ]
    ],
+   "span": 2,
    "jp": "風の加護を受けた帽子。",
    "en": "",
    "max": 0,
@@ -2089,67 +734,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x101f",
-   "ptr": "0x101f",
+   "id": "ExplanationData.fbe/002:22.2",
+   "ptr": 22,
    "slots": [
     [
      22,
      2
     ]
    ],
-   "jp": "風の加護を受けた素材を利用して",
+   "span": 4,
+   "jp": "風の加護を受けた素材を利用して\n作り上げた。\n防御力よりも、風属性攻撃に対す\nる耐性が特徴。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x103e",
-   "ptr": "0x103e",
-   "slots": [
-    [
-     22,
-     3
-    ],
-    [
-     23,
-     3
-    ],
-    [
-     24,
-     3
-    ]
-   ],
-   "jp": "作り上げた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x104b",
-   "ptr": "0x104b",
-   "slots": [
-    [
-     22,
-     4
-    ]
-   ],
-   "jp": "防御力よりも、風属性攻撃に対す",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x106a",
-   "ptr": "0x106a",
+   "id": "ExplanationData.fbe/002:23.0",
+   "ptr": 23,
    "slots": [
     [
      23,
      0
     ]
    ],
+   "span": 2,
    "jp": "炎の加護を受けた帽子。",
    "en": "",
    "max": 0,
@@ -2157,44 +766,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1081",
-   "ptr": "0x1081",
+   "id": "ExplanationData.fbe/002:23.2",
+   "ptr": 23,
    "slots": [
     [
      23,
      2
     ]
    ],
-   "jp": "炎の加護を受けた素材を利用して",
+   "span": 4,
+   "jp": "炎の加護を受けた素材を利用して\n作り上げた。\n防御力よりも、炎属性攻撃に対す\nる耐性が特徴。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x10a0",
-   "ptr": "0x10a0",
-   "slots": [
-    [
-     23,
-     4
-    ]
-   ],
-   "jp": "防御力よりも、炎属性攻撃に対す",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x10bf",
-   "ptr": "0x10bf",
+   "id": "ExplanationData.fbe/002:24.0",
+   "ptr": 24,
    "slots": [
     [
      24,
      0
     ]
    ],
+   "span": 2,
    "jp": "水の加護を受けた帽子。",
    "en": "",
    "max": 0,
@@ -2202,44 +798,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x10d6",
-   "ptr": "0x10d6",
+   "id": "ExplanationData.fbe/002:24.2",
+   "ptr": 24,
    "slots": [
     [
      24,
      2
     ]
    ],
-   "jp": "水の加護を受けた素材を利用して",
+   "span": 4,
+   "jp": "水の加護を受けた素材を利用して\n作り上げた。\n防御力よりも、水属性攻撃に対す\nる耐性が特徴。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x10f5",
-   "ptr": "0x10f5",
-   "slots": [
-    [
-     24,
-     4
-    ]
-   ],
-   "jp": "防御力よりも、水属性攻撃に対す",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1114",
-   "ptr": "0x1114",
+   "id": "ExplanationData.fbe/002:25.0",
+   "ptr": 25,
    "slots": [
     [
      25,
      0
     ]
    ],
+   "span": 2,
    "jp": "大型獣の爪が付いた帽子。",
    "en": "",
    "max": 0,
@@ -2247,78 +830,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x112d",
-   "ptr": "0x112d",
+   "id": "ExplanationData.fbe/002:25.2",
+   "ptr": 25,
    "slots": [
     [
      25,
      2
     ]
    ],
-   "jp": "大型の硬い魔獣の爪を帽子に",
+   "span": 4,
+   "jp": "大型の硬い魔獣の爪を帽子に\nあしらって作成されたもの。\n魔獣の爪の硬さを帽子の防御力に\n上乗せしている。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1148",
-   "ptr": "0x1148",
-   "slots": [
-    [
-     25,
-     3
-    ]
-   ],
-   "jp": "あしらって作成されたもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1163",
-   "ptr": "0x1163",
-   "slots": [
-    [
-     25,
-     4
-    ]
-   ],
-   "jp": "魔獣の爪の硬さを帽子の防御力に",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1182",
-   "ptr": "0x1182",
-   "slots": [
-    [
-     25,
-     5
-    ],
-    [
-     46,
-     5
-    ]
-   ],
-   "jp": "上乗せしている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1193",
-   "ptr": "0x1193",
+   "id": "ExplanationData.fbe/002:26.0",
+   "ptr": 26,
    "slots": [
     [
      26,
      0
     ]
    ],
+   "span": 2,
    "jp": "銅で出来た兜。",
    "en": "",
    "max": 0,
@@ -2326,59 +862,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x11a2",
-   "ptr": "0x11a2",
+   "id": "ExplanationData.fbe/002:26.2",
+   "ptr": 26,
    "slots": [
     [
      26,
      2
     ]
    ],
-   "jp": "頭をすっぽりと覆うように銅で",
+   "span": 4,
+   "jp": "頭をすっぽりと覆うように銅で\n作られた兜。\n全体が銅でできている為、重量が\nあり、傷が付きやすい。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x11bf",
-   "ptr": "0x11bf",
-   "slots": [
-    [
-     26,
-     4
-    ]
-   ],
-   "jp": "全体が銅でできている為、重量が",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x11de",
-   "ptr": "0x11de",
-   "slots": [
-    [
-     26,
-     5
-    ]
-   ],
-   "jp": "あり、傷が付きやすい。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x11f5",
-   "ptr": "0x11f5",
+   "id": "ExplanationData.fbe/002:27.0",
+   "ptr": 27,
    "slots": [
     [
      27,
      0
     ]
    ],
+   "span": 2,
    "jp": "大地の加護を受けた兜。",
    "en": "",
    "max": 0,
@@ -2386,86 +894,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x120c",
-   "ptr": "0x120c",
+   "id": "ExplanationData.fbe/002:27.2",
+   "ptr": 27,
    "slots": [
     [
      27,
      2
     ]
    ],
-   "jp": "強い大地の加護を受けた素材を利",
+   "span": 4,
+   "jp": "強い大地の加護を受けた素材を利\n用して作り上げた。\n防御力に加えて、高い地属性防御\n値が特徴の兜。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x122b",
-   "ptr": "0x122b",
-   "slots": [
-    [
-     27,
-     3
-    ]
-   ],
-   "jp": "用して作り上げた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x123e",
-   "ptr": "0x123e",
-   "slots": [
-    [
-     27,
-     4
-    ]
-   ],
-   "jp": "防御力に加えて、高い地属性防御",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x125d",
-   "ptr": "0x125d",
-   "slots": [
-    [
-     27,
-     5
-    ],
-    [
-     28,
-     5
-    ],
-    [
-     30,
-     5
-    ],
-    [
-     34,
-     5
-    ]
-   ],
-   "jp": "値が特徴の兜。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x126c",
-   "ptr": "0x126c",
+   "id": "ExplanationData.fbe/002:28.0",
+   "ptr": 28,
    "slots": [
     [
      28,
      0
     ]
    ],
+   "span": 2,
    "jp": "水の加護を受けた兜。",
    "en": "",
    "max": 0,
@@ -2473,67 +926,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1281",
-   "ptr": "0x1281",
+   "id": "ExplanationData.fbe/002:28.2",
+   "ptr": 28,
    "slots": [
     [
      28,
      2
     ]
    ],
-   "jp": "強い水の加護を受けた素材を利用",
+   "span": 4,
+   "jp": "強い水の加護を受けた素材を利用\nして作り上げた。\n防御力に加えて、高い水属性防御\n値が特徴の兜。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x12a0",
-   "ptr": "0x12a0",
-   "slots": [
-    [
-     28,
-     3
-    ],
-    [
-     30,
-     3
-    ],
-    [
-     34,
-     3
-    ]
-   ],
-   "jp": "して作り上げた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x12b1",
-   "ptr": "0x12b1",
-   "slots": [
-    [
-     28,
-     4
-    ]
-   ],
-   "jp": "防御力に加えて、高い水属性防御",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x12d0",
-   "ptr": "0x12d0",
+   "id": "ExplanationData.fbe/002:29.0",
+   "ptr": 29,
    "slots": [
     [
      29,
      0
     ]
    ],
+   "span": 2,
    "jp": "白銅をあしらった帽子。",
    "en": "",
    "max": 0,
@@ -2541,59 +958,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x12e7",
-   "ptr": "0x12e7",
+   "id": "ExplanationData.fbe/002:29.2",
+   "ptr": 29,
    "slots": [
     [
      29,
      2
     ]
    ],
-   "jp": "ところどころに白銅をあしらって",
+   "span": 4,
+   "jp": "ところどころに白銅をあしらって\n作られた。\n銅に他の金属を混ぜることで、\n硬度についてが改善された。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1306",
-   "ptr": "0x1306",
-   "slots": [
-    [
-     29,
-     4
-    ]
-   ],
-   "jp": "銅に他の金属を混ぜることで、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1323",
-   "ptr": "0x1323",
-   "slots": [
-    [
-     29,
-     5
-    ]
-   ],
-   "jp": "硬度についてが改善された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x133e",
-   "ptr": "0x133e",
+   "id": "ExplanationData.fbe/002:30.0",
+   "ptr": 30,
    "slots": [
     [
      30,
      0
     ]
    ],
+   "span": 2,
    "jp": "風の加護を受けた兜。",
    "en": "",
    "max": 0,
@@ -2601,44 +990,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1353",
-   "ptr": "0x1353",
+   "id": "ExplanationData.fbe/002:30.2",
+   "ptr": 30,
    "slots": [
     [
      30,
      2
     ]
    ],
-   "jp": "強い風の加護を受けた素材を利用",
+   "span": 4,
+   "jp": "強い風の加護を受けた素材を利用\nして作り上げた。\n防御力に加えて、高い風属性防御\n値が特徴の兜。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1372",
-   "ptr": "0x1372",
-   "slots": [
-    [
-     30,
-     4
-    ]
-   ],
-   "jp": "防御力に加えて、高い風属性防御",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1391",
-   "ptr": "0x1391",
+   "id": "ExplanationData.fbe/002:31.0",
+   "ptr": 31,
    "slots": [
     [
      31,
      0
     ]
    ],
+   "span": 2,
    "jp": "木で出来た兜。",
    "en": "",
    "max": 0,
@@ -2646,59 +1022,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x13a0",
-   "ptr": "0x13a0",
+   "id": "ExplanationData.fbe/002:31.2",
+   "ptr": 31,
    "slots": [
     [
      31,
      2
     ]
    ],
-   "jp": "特別な硬度を持つ木を原料にして",
+   "span": 4,
+   "jp": "特別な硬度を持つ木を原料にして\n作られた。\nそこそこ軽量でありながら、防御\n力もある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x13bf",
-   "ptr": "0x13bf",
-   "slots": [
-    [
-     31,
-     4
-    ]
-   ],
-   "jp": "そこそこ軽量でありながら、防御",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x13de",
-   "ptr": "0x13de",
-   "slots": [
-    [
-     31,
-     5
-    ]
-   ],
-   "jp": "力もある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x13e9",
-   "ptr": "0x13e9",
+   "id": "ExplanationData.fbe/002:32.0",
+   "ptr": 32,
    "slots": [
     [
      32,
      0
     ]
    ],
+   "span": 2,
    "jp": "狩人が好んで身につける帽子。",
    "en": "",
    "max": 0,
@@ -2706,74 +1054,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1406",
-   "ptr": "0x1406",
+   "id": "ExplanationData.fbe/002:32.2",
+   "ptr": 32,
    "slots": [
     [
      32,
      2
     ]
    ],
-   "jp": "強靱で伸縮性の高い布素材を原料",
+   "span": 4,
+   "jp": "強靱で伸縮性の高い布素材を原料\nにして作られた。\nかなり軽量でありながら、ある程\n度の防御力もある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1425",
-   "ptr": "0x1425",
-   "slots": [
-    [
-     32,
-     3
-    ]
-   ],
-   "jp": "にして作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1436",
-   "ptr": "0x1436",
-   "slots": [
-    [
-     32,
-     4
-    ]
-   ],
-   "jp": "かなり軽量でありながら、ある程",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1455",
-   "ptr": "0x1455",
-   "slots": [
-    [
-     32,
-     5
-    ]
-   ],
-   "jp": "度の防御力もある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1468",
-   "ptr": "0x1468",
+   "id": "ExplanationData.fbe/002:33.0",
+   "ptr": 33,
    "slots": [
     [
      33,
      0
     ]
    ],
+   "span": 2,
    "jp": "大型獣の骨で出来た兜。",
    "en": "",
    "max": 0,
@@ -2781,74 +1086,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x147f",
-   "ptr": "0x147f",
+   "id": "ExplanationData.fbe/002:33.2",
+   "ptr": 33,
    "slots": [
     [
      33,
      2
     ]
    ],
-   "jp": "強度の高い、大型の魔獣の骨を組",
+   "span": 4,
+   "jp": "強度の高い、大型の魔獣の骨を組\nみ上げて作成された。\nかなりの硬度はあるが、守れる面\n積は狭い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x149e",
-   "ptr": "0x149e",
-   "slots": [
-    [
-     33,
-     3
-    ]
-   ],
-   "jp": "み上げて作成された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x14b3",
-   "ptr": "0x14b3",
-   "slots": [
-    [
-     33,
-     4
-    ]
-   ],
-   "jp": "かなりの硬度はあるが、守れる面",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x14d2",
-   "ptr": "0x14d2",
-   "slots": [
-    [
-     33,
-     5
-    ]
-   ],
-   "jp": "積は狭い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x14dd",
-   "ptr": "0x14dd",
+   "id": "ExplanationData.fbe/002:34.0",
+   "ptr": 34,
    "slots": [
     [
      34,
      0
     ]
    ],
+   "span": 2,
    "jp": "炎の加護を受けた兜。",
    "en": "",
    "max": 0,
@@ -2856,44 +1118,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x14f2",
-   "ptr": "0x14f2",
+   "id": "ExplanationData.fbe/002:34.2",
+   "ptr": 34,
    "slots": [
     [
      34,
      2
     ]
    ],
-   "jp": "強い炎の加護を受けた素材を利用",
+   "span": 4,
+   "jp": "強い炎の加護を受けた素材を利用\nして作り上げた。\n防御力に加えて、高い炎属性防御\n値が特徴の兜。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1511",
-   "ptr": "0x1511",
-   "slots": [
-    [
-     34,
-     4
-    ]
-   ],
-   "jp": "防御力に加えて、高い炎属性防御",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1530",
-   "ptr": "0x1530",
+   "id": "ExplanationData.fbe/002:35.0",
+   "ptr": 35,
    "slots": [
     [
      35,
      0
     ]
    ],
+   "span": 2,
    "jp": "白銅で出来た兜。",
    "en": "",
    "max": 0,
@@ -2901,59 +1150,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1541",
-   "ptr": "0x1541",
+   "id": "ExplanationData.fbe/002:35.2",
+   "ptr": 35,
    "slots": [
     [
      35,
      2
     ]
    ],
-   "jp": "頭をすっぽりと覆うように白銅で",
+   "span": 4,
+   "jp": "頭をすっぽりと覆うように白銅で\n作られた兜。\n銅の兜に比べて硬く、重さについ\nても多少軽くなっている。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1560",
-   "ptr": "0x1560",
-   "slots": [
-    [
-     35,
-     4
-    ]
-   ],
-   "jp": "銅の兜に比べて硬く、重さについ",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x157f",
-   "ptr": "0x157f",
-   "slots": [
-    [
-     35,
-     5
-    ]
-   ],
-   "jp": "ても多少軽くなっている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1598",
-   "ptr": "0x1598",
+   "id": "ExplanationData.fbe/002:36.0",
+   "ptr": 36,
    "slots": [
     [
      36,
      0
     ]
    ],
+   "span": 2,
    "jp": "特殊な葉を寄り合わせた兜。",
    "en": "",
    "max": 0,
@@ -2961,74 +1182,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x15b3",
-   "ptr": "0x15b3",
+   "id": "ExplanationData.fbe/002:36.2",
+   "ptr": 36,
    "slots": [
     [
      36,
      2
     ]
    ],
-   "jp": "魔力を帯びた伸縮性のある葉を重",
+   "span": 4,
+   "jp": "魔力を帯びた伸縮性のある葉を重\nねて兜にしたもの。\nかなり軽量だが、魔力効果により\n防御力もある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x15d2",
-   "ptr": "0x15d2",
-   "slots": [
-    [
-     36,
-     3
-    ]
-   ],
-   "jp": "ねて兜にしたもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x15e5",
-   "ptr": "0x15e5",
-   "slots": [
-    [
-     36,
-     4
-    ]
-   ],
-   "jp": "かなり軽量だが、魔力効果により",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1604",
-   "ptr": "0x1604",
-   "slots": [
-    [
-     36,
-     5
-    ]
-   ],
-   "jp": "防御力もある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1613",
-   "ptr": "0x1613",
+   "id": "ExplanationData.fbe/002:37.0",
+   "ptr": 37,
    "slots": [
     [
      37,
      0
     ]
    ],
+   "span": 2,
    "jp": "表面を鱗状に加工した兜。",
    "en": "",
    "max": 0,
@@ -3036,59 +1214,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x162c",
-   "ptr": "0x162c",
+   "id": "ExplanationData.fbe/002:37.2",
+   "ptr": 37,
    "slots": [
     [
      37,
      2
     ]
    ],
-   "jp": "魔物の鱗を兜の外側に貼り付けた",
+   "span": 4,
+   "jp": "魔物の鱗を兜の外側に貼り付けた\nもの。\n元が魔物の鱗の為、高い防御力が\nある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x164b",
-   "ptr": "0x164b",
-   "slots": [
-    [
-     37,
-     3
-    ]
-   ],
-   "jp": "もの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1652",
-   "ptr": "0x1652",
-   "slots": [
-    [
-     37,
-     4
-    ]
-   ],
-   "jp": "元が魔物の鱗の為、高い防御力が",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1671",
-   "ptr": "0x1671",
+   "id": "ExplanationData.fbe/002:38.0",
+   "ptr": 38,
    "slots": [
     [
      38,
      0
     ]
    ],
+   "span": 2,
    "jp": "銀をあしらった帽子。",
    "en": "",
    "max": 0,
@@ -3096,59 +1246,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1686",
-   "ptr": "0x1686",
+   "id": "ExplanationData.fbe/002:38.2",
+   "ptr": 38,
    "slots": [
     [
      38,
      2
     ]
    ],
-   "jp": "ところどころに銀をあしらって",
+   "span": 4,
+   "jp": "ところどころに銀をあしらって\n作られた。\n防御力や硬度、対魔力など全般的\nに優秀だが、重さがある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x16a3",
-   "ptr": "0x16a3",
-   "slots": [
-    [
-     38,
-     4
-    ]
-   ],
-   "jp": "防御力や硬度、対魔力など全般的",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x16c2",
-   "ptr": "0x16c2",
-   "slots": [
-    [
-     38,
-     5
-    ]
-   ],
-   "jp": "に優秀だが、重さがある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x16db",
-   "ptr": "0x16db",
+   "id": "ExplanationData.fbe/002:39.0",
+   "ptr": 39,
    "slots": [
     [
      39,
      0
     ]
    ],
+   "span": 2,
    "jp": "怪鳥の羽を使った帽子。",
    "en": "",
    "max": 0,
@@ -3156,78 +1278,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x16f2",
-   "ptr": "0x16f2",
+   "id": "ExplanationData.fbe/002:39.2",
+   "ptr": 39,
    "slots": [
     [
      39,
      2
     ]
    ],
-   "jp": "全体に古鳥の羽をあしらって作ら",
+   "span": 4,
+   "jp": "全体に古鳥の羽をあしらって作ら\nれた。\n金属ではなく、魔獣素材ベースに\nしている為、軽量。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1711",
-   "ptr": "0x1711",
-   "slots": [
-    [
-     39,
-     3
-    ],
-    [
-     62,
-     3
-    ]
-   ],
-   "jp": "れた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1718",
-   "ptr": "0x1718",
-   "slots": [
-    [
-     39,
-     4
-    ]
-   ],
-   "jp": "金属ではなく、魔獣素材ベースに",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1737",
-   "ptr": "0x1737",
-   "slots": [
-    [
-     39,
-     5
-    ]
-   ],
-   "jp": "している為、軽量。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x174a",
-   "ptr": "0x174a",
+   "id": "ExplanationData.fbe/002:40.0",
+   "ptr": 40,
    "slots": [
     [
      40,
      0
     ]
    ],
+   "span": 2,
    "jp": "軽量素材で出来た兜。",
    "en": "",
    "max": 0,
@@ -3235,74 +1310,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x175f",
-   "ptr": "0x175f",
+   "id": "ExplanationData.fbe/002:40.2",
+   "ptr": 40,
    "slots": [
     [
      40,
      2
     ]
    ],
-   "jp": "軽い素材を集め、それを原料とす",
+   "span": 4,
+   "jp": "軽い素材を集め、それを原料とす\nることで軽量さを追求した。\n防御力はあまり高くないが、かな\nり軽量。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x177e",
-   "ptr": "0x177e",
-   "slots": [
-    [
-     40,
-     3
-    ]
-   ],
-   "jp": "ることで軽量さを追求した。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1799",
-   "ptr": "0x1799",
-   "slots": [
-    [
-     40,
-     4
-    ]
-   ],
-   "jp": "防御力はあまり高くないが、かな",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x17b8",
-   "ptr": "0x17b8",
-   "slots": [
-    [
-     40,
-     5
-    ]
-   ],
-   "jp": "り軽量。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x17c1",
-   "ptr": "0x17c1",
+   "id": "ExplanationData.fbe/002:41.0",
+   "ptr": 41,
    "slots": [
     [
      41,
      0
     ]
    ],
+   "span": 2,
    "jp": "魔物の強皮をなめして作った帽子。",
    "en": "",
    "max": 0,
@@ -3310,74 +1342,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x17e2",
-   "ptr": "0x17e2",
+   "id": "ExplanationData.fbe/002:41.2",
+   "ptr": 41,
    "slots": [
     [
      41,
      2
     ]
    ],
-   "jp": "厚く強靭な魔物の皮を原料として",
+   "span": 4,
+   "jp": "厚く強靭な魔物の皮を原料として\n帽子に加工している。\n弾性が強い為、軽くても防御力は\n優秀。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1801",
-   "ptr": "0x1801",
-   "slots": [
-    [
-     41,
-     3
-    ]
-   ],
-   "jp": "帽子に加工している。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1816",
-   "ptr": "0x1816",
-   "slots": [
-    [
-     41,
-     4
-    ]
-   ],
-   "jp": "弾性が強い為、軽くても防御力は",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1835",
-   "ptr": "0x1835",
-   "slots": [
-    [
-     41,
-     5
-    ]
-   ],
-   "jp": "優秀。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x183c",
-   "ptr": "0x183c",
+   "id": "ExplanationData.fbe/002:42.0",
+   "ptr": 42,
    "slots": [
     [
      42,
      0
     ]
    ],
+   "span": 2,
    "jp": "硬い魔獣の卵の殻を使った兜。",
    "en": "",
    "max": 0,
@@ -3385,59 +1374,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1859",
-   "ptr": "0x1859",
+   "id": "ExplanationData.fbe/002:42.2",
+   "ptr": 42,
    "slots": [
     [
      42,
      2
     ]
    ],
-   "jp": "大型の魔獣の硬い卵の殻を加工し、",
+   "span": 4,
+   "jp": "大型の魔獣の硬い卵の殻を加工し、\n兜状に加工したもの。\nかなりの硬度、防御力がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x187a",
-   "ptr": "0x187a",
-   "slots": [
-    [
-     42,
-     3
-    ]
-   ],
-   "jp": "兜状に加工したもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x188f",
-   "ptr": "0x188f",
-   "slots": [
-    [
-     42,
-     4
-    ]
-   ],
-   "jp": "かなりの硬度、防御力がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x18ac",
-   "ptr": "0x18ac",
+   "id": "ExplanationData.fbe/002:43.0",
+   "ptr": 43,
    "slots": [
     [
      43,
      0
     ]
    ],
+   "span": 2,
    "jp": "大型の獣の爪をあしらった兜。",
    "en": "",
    "max": 0,
@@ -3445,74 +1406,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x18c9",
-   "ptr": "0x18c9",
+   "id": "ExplanationData.fbe/002:43.2",
+   "ptr": 43,
    "slots": [
     [
      43,
      2
     ]
    ],
-   "jp": "大型の硬い魔獣の爪を兜にちりば",
+   "span": 4,
+   "jp": "大型の硬い魔獣の爪を兜にちりば\nめて作成された。\n魔獣の爪の硬さが兜の防御力に\n上乗せされている。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x18e8",
-   "ptr": "0x18e8",
-   "slots": [
-    [
-     43,
-     3
-    ]
-   ],
-   "jp": "めて作成された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x18f9",
-   "ptr": "0x18f9",
-   "slots": [
-    [
-     43,
-     4
-    ]
-   ],
-   "jp": "魔獣の爪の硬さが兜の防御力に",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1916",
-   "ptr": "0x1916",
-   "slots": [
-    [
-     43,
-     5
-    ]
-   ],
-   "jp": "上乗せされている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1929",
-   "ptr": "0x1929",
+   "id": "ExplanationData.fbe/002:44.0",
+   "ptr": 44,
    "slots": [
     [
      44,
      0
     ]
    ],
+   "span": 2,
    "jp": "銀で出来た兜。",
    "en": "",
    "max": 0,
@@ -3520,59 +1438,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1938",
-   "ptr": "0x1938",
+   "id": "ExplanationData.fbe/002:44.2",
+   "ptr": 44,
    "slots": [
     [
      44,
      2
     ]
    ],
-   "jp": "頭をすっぽりと覆うように銀で",
+   "span": 4,
+   "jp": "頭をすっぽりと覆うように銀で\n作られた兜。\nかなり高い防御力があるが、もの\nすごく重い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1955",
-   "ptr": "0x1955",
-   "slots": [
-    [
-     44,
-     4
-    ]
-   ],
-   "jp": "かなり高い防御力があるが、もの",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1974",
-   "ptr": "0x1974",
-   "slots": [
-    [
-     44,
-     5
-    ]
-   ],
-   "jp": "すごく重い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1981",
-   "ptr": "0x1981",
+   "id": "ExplanationData.fbe/002:45.0",
+   "ptr": 45,
    "slots": [
     [
      45,
      0
     ]
    ],
+   "span": 2,
    "jp": "丸みを帯びた兜。",
    "en": "",
    "max": 0,
@@ -3580,59 +1470,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1992",
-   "ptr": "0x1992",
+   "id": "ExplanationData.fbe/002:45.2",
+   "ptr": 45,
    "slots": [
     [
      45,
      2
     ]
    ],
-   "jp": "全体的に緩く弧を描く形状をして",
+   "span": 4,
+   "jp": "全体的に緩く弧を描く形状をして\nいる。\n相手の攻撃を反らしやすく、その\nため防御力が高い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x19b1",
-   "ptr": "0x19b1",
-   "slots": [
-    [
-     45,
-     4
-    ]
-   ],
-   "jp": "相手の攻撃を反らしやすく、その",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x19d0",
-   "ptr": "0x19d0",
-   "slots": [
-    [
-     45,
-     5
-    ]
-   ],
-   "jp": "ため防御力が高い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x19e3",
-   "ptr": "0x19e3",
+   "id": "ExplanationData.fbe/002:46.0",
+   "ptr": 46,
    "slots": [
     [
      46,
      0
     ]
    ],
+   "span": 2,
    "jp": "大型の獣の牙をあしらった兜。",
    "en": "",
    "max": 0,
@@ -3640,59 +1502,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1a00",
-   "ptr": "0x1a00",
+   "id": "ExplanationData.fbe/002:46.2",
+   "ptr": 46,
    "slots": [
     [
      46,
      2
     ]
    ],
-   "jp": "爪よりもさらに硬い、大型の魔獣",
+   "span": 4,
+   "jp": "爪よりもさらに硬い、大型の魔獣\nの牙をちりばめて作られた。\n魔獣の牙の硬さを兜の防御力に\n上乗せしている。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1a1f",
-   "ptr": "0x1a1f",
-   "slots": [
-    [
-     46,
-     3
-    ]
-   ],
-   "jp": "の牙をちりばめて作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1a3a",
-   "ptr": "0x1a3a",
-   "slots": [
-    [
-     46,
-     4
-    ]
-   ],
-   "jp": "魔獣の牙の硬さを兜の防御力に",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1a57",
-   "ptr": "0x1a57",
+   "id": "ExplanationData.fbe/002:47.0",
+   "ptr": 47,
    "slots": [
     [
      47,
      0
     ]
    ],
+   "span": 2,
    "jp": "白銀をあしらった帽子。",
    "en": "",
    "max": 0,
@@ -3700,59 +1534,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1a6e",
-   "ptr": "0x1a6e",
+   "id": "ExplanationData.fbe/002:47.2",
+   "ptr": 47,
    "slots": [
     [
      47,
      2
     ]
    ],
-   "jp": "ところどころに白銀をあしらって",
+   "span": 4,
+   "jp": "ところどころに白銀をあしらって\n作られた。\n銀に他の金属を混ぜることで、\n重さが多少緩和された。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1a8d",
-   "ptr": "0x1a8d",
-   "slots": [
-    [
-     47,
-     4
-    ]
-   ],
-   "jp": "銀に他の金属を混ぜることで、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1aaa",
-   "ptr": "0x1aaa",
-   "slots": [
-    [
-     47,
-     5
-    ]
-   ],
-   "jp": "重さが多少緩和された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1ac1",
-   "ptr": "0x1ac1",
+   "id": "ExplanationData.fbe/002:48.0",
+   "ptr": 48,
    "slots": [
     [
      48,
      0
     ]
    ],
+   "span": 2,
    "jp": "厚い金属で作られた兜。",
    "en": "",
    "max": 0,
@@ -3760,74 +1566,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1ad8",
-   "ptr": "0x1ad8",
+   "id": "ExplanationData.fbe/002:48.2",
+   "ptr": 48,
    "slots": [
     [
      48,
      2
     ]
    ],
-   "jp": "防御力のみにこだわり、厚い金属",
+   "span": 4,
+   "jp": "防御力のみにこだわり、厚い金属\nを重ねて作り上げた。\n防御力は随一だが、その重さもト\nップクラスに重い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1af7",
-   "ptr": "0x1af7",
-   "slots": [
-    [
-     48,
-     3
-    ]
-   ],
-   "jp": "を重ねて作り上げた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1b0c",
-   "ptr": "0x1b0c",
-   "slots": [
-    [
-     48,
-     4
-    ]
-   ],
-   "jp": "防御力は随一だが、その重さもト",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1b2b",
-   "ptr": "0x1b2b",
-   "slots": [
-    [
-     48,
-     5
-    ]
-   ],
-   "jp": "ップクラスに重い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1b3e",
-   "ptr": "0x1b3e",
+   "id": "ExplanationData.fbe/002:49.0",
+   "ptr": 49,
    "slots": [
     [
      49,
      0
     ]
    ],
+   "span": 2,
    "jp": "優秀な作りをした兜。",
    "en": "",
    "max": 0,
@@ -3835,59 +1598,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1b53",
-   "ptr": "0x1b53",
+   "id": "ExplanationData.fbe/002:49.2",
+   "ptr": 49,
    "slots": [
     [
      49,
      2
     ]
    ],
-   "jp": "重量と防御力を高い水準で両立さ",
+   "span": 4,
+   "jp": "重量と防御力を高い水準で両立さ\nせている。\nバランスの良さが一番の特徴。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1b72",
-   "ptr": "0x1b72",
-   "slots": [
-    [
-     49,
-     3
-    ]
-   ],
-   "jp": "せている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1b7d",
-   "ptr": "0x1b7d",
-   "slots": [
-    [
-     49,
-     4
-    ]
-   ],
-   "jp": "バランスの良さが一番の特徴。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1b9a",
-   "ptr": "0x1b9a",
+   "id": "ExplanationData.fbe/002:50.0",
+   "ptr": 50,
    "slots": [
     [
      50,
      0
     ]
    ],
+   "span": 2,
    "jp": "軽量素材の魔術師用帽子。",
    "en": "",
    "max": 0,
@@ -3895,59 +1630,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1bb3",
-   "ptr": "0x1bb3",
+   "id": "ExplanationData.fbe/002:50.2",
+   "ptr": 50,
    "slots": [
     [
      50,
      2
     ]
    ],
-   "jp": "魔力を帯びた素材を中心して、",
+   "span": 4,
+   "jp": "魔力を帯びた素材を中心して、\n作成された。\n魔術士向けなので、かなり軽量。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1bd0",
-   "ptr": "0x1bd0",
-   "slots": [
-    [
-     50,
-     3
-    ]
-   ],
-   "jp": "作成された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1bdd",
-   "ptr": "0x1bdd",
-   "slots": [
-    [
-     50,
-     4
-    ]
-   ],
-   "jp": "魔術士向けなので、かなり軽量。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1bfc",
-   "ptr": "0x1bfc",
+   "id": "ExplanationData.fbe/002:51.0",
+   "ptr": 51,
    "slots": [
     [
      51,
      0
     ]
    ],
+   "span": 2,
    "jp": "重く、硬い素材で作られた兜。",
    "en": "",
    "max": 0,
@@ -3955,78 +1662,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1c19",
-   "ptr": "0x1c19",
+   "id": "ExplanationData.fbe/002:51.2",
+   "ptr": 51,
    "slots": [
     [
      51,
      2
     ]
    ],
-   "jp": "何よりも防御力一番に考えて作成",
+   "span": 4,
+   "jp": "何よりも防御力一番に考えて作成\nされた。\n防御力はかなり高いが、それに比\n例して重さもかなりのもの。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1c38",
-   "ptr": "0x1c38",
-   "slots": [
-    [
-     51,
-     3
-    ],
-    [
-     59,
-     3
-    ]
-   ],
-   "jp": "された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1c41",
-   "ptr": "0x1c41",
-   "slots": [
-    [
-     51,
-     4
-    ]
-   ],
-   "jp": "防御力はかなり高いが、それに比",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1c60",
-   "ptr": "0x1c60",
-   "slots": [
-    [
-     51,
-     5
-    ]
-   ],
-   "jp": "例して重さもかなりのもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1c7b",
-   "ptr": "0x1c7b",
+   "id": "ExplanationData.fbe/002:52.0",
+   "ptr": 52,
    "slots": [
     [
      52,
      0
     ]
    ],
+   "span": 2,
    "jp": "網目状に鎖帷子が入った兜。",
    "en": "",
    "max": 0,
@@ -4034,74 +1694,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1c96",
-   "ptr": "0x1c96",
+   "id": "ExplanationData.fbe/002:52.2",
+   "ptr": 52,
    "slots": [
     [
      52,
      2
     ]
    ],
-   "jp": "兜の外側の金属の継ぎ目や下に、",
+   "span": 4,
+   "jp": "兜の外側の金属の継ぎ目や下に、\n鎖帷子が入っている。\n高い柔軟性と優秀な防御力が特徴\nの兜。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1cb5",
-   "ptr": "0x1cb5",
-   "slots": [
-    [
-     52,
-     3
-    ]
-   ],
-   "jp": "鎖帷子が入っている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1cca",
-   "ptr": "0x1cca",
-   "slots": [
-    [
-     52,
-     4
-    ]
-   ],
-   "jp": "高い柔軟性と優秀な防御力が特徴",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1ce9",
-   "ptr": "0x1ce9",
-   "slots": [
-    [
-     52,
-     5
-    ]
-   ],
-   "jp": "の兜。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1cf0",
-   "ptr": "0x1cf0",
+   "id": "ExplanationData.fbe/002:53.0",
+   "ptr": 53,
    "slots": [
     [
      53,
      0
     ]
    ],
+   "span": 2,
    "jp": "白銀で出来た兜。",
    "en": "",
    "max": 0,
@@ -4109,59 +1726,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1d01",
-   "ptr": "0x1d01",
+   "id": "ExplanationData.fbe/002:53.2",
+   "ptr": 53,
    "slots": [
     [
      53,
      2
     ]
    ],
-   "jp": "頭をすっぽりと覆うように白銀で",
+   "span": 4,
+   "jp": "頭をすっぽりと覆うように白銀で\n作られた。\n高い防御力を保ちつつ、銀の兜よ\nりも軽量化された。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1d20",
-   "ptr": "0x1d20",
-   "slots": [
-    [
-     53,
-     4
-    ]
-   ],
-   "jp": "高い防御力を保ちつつ、銀の兜よ",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1d3f",
-   "ptr": "0x1d3f",
-   "slots": [
-    [
-     53,
-     5
-    ]
-   ],
-   "jp": "りも軽量化された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1d52",
-   "ptr": "0x1d52",
+   "id": "ExplanationData.fbe/002:54.0",
+   "ptr": 54,
    "slots": [
     [
      54,
      0
     ]
    ],
+   "span": 2,
    "jp": "深い闇色をした兜。",
    "en": "",
    "max": 0,
@@ -4169,74 +1758,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1d65",
-   "ptr": "0x1d65",
+   "id": "ExplanationData.fbe/002:54.2",
+   "ptr": 54,
    "slots": [
     [
      54,
      2
     ]
    ],
-   "jp": "魔物の血を受けた兜が変化し、",
+   "span": 4,
+   "jp": "魔物の血を受けた兜が変化し、\n強い魔力を持つようになったもの。\n強力な魔力の効果で高い防御力が\n付加されている。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1d82",
-   "ptr": "0x1d82",
-   "slots": [
-    [
-     54,
-     3
-    ]
-   ],
-   "jp": "強い魔力を持つようになったもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1da3",
-   "ptr": "0x1da3",
-   "slots": [
-    [
-     54,
-     4
-    ]
-   ],
-   "jp": "強力な魔力の効果で高い防御力が",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1dc2",
-   "ptr": "0x1dc2",
-   "slots": [
-    [
-     54,
-     5
-    ]
-   ],
-   "jp": "付加されている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1dd3",
-   "ptr": "0x1dd3",
+   "id": "ExplanationData.fbe/002:55.0",
+   "ptr": 55,
    "slots": [
     [
      55,
      0
     ]
    ],
+   "span": 2,
    "jp": "特殊な魔力の宿る軽量の兜。",
    "en": "",
    "max": 0,
@@ -4244,74 +1790,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1dee",
-   "ptr": "0x1dee",
+   "id": "ExplanationData.fbe/002:55.2",
+   "ptr": 55,
    "slots": [
     [
      55,
      2
     ]
    ],
-   "jp": "硬度の高い魔力を帯びた素材を",
+   "span": 4,
+   "jp": "硬度の高い魔力を帯びた素材を\n使って作られた。\n魔力効果により重量が軽減されて\nいる為、かなり軽量。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1e0b",
-   "ptr": "0x1e0b",
-   "slots": [
-    [
-     55,
-     3
-    ]
-   ],
-   "jp": "使って作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1e1c",
-   "ptr": "0x1e1c",
-   "slots": [
-    [
-     55,
-     4
-    ]
-   ],
-   "jp": "魔力効果により重量が軽減されて",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1e3b",
-   "ptr": "0x1e3b",
-   "slots": [
-    [
-     55,
-     5
-    ]
-   ],
-   "jp": "いる為、かなり軽量。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1e50",
-   "ptr": "0x1e50",
+   "id": "ExplanationData.fbe/002:56.0",
+   "ptr": 56,
    "slots": [
     [
      56,
      0
     ]
    ],
+   "span": 2,
    "jp": "金をあしらった帽子。",
    "en": "",
    "max": 0,
@@ -4319,63 +1822,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1e65",
-   "ptr": "0x1e65",
+   "id": "ExplanationData.fbe/002:56.2",
+   "ptr": 56,
    "slots": [
     [
      56,
      2
     ]
    ],
-   "jp": "ところどころに金をあしらって",
+   "span": 4,
+   "jp": "ところどころに金をあしらって\n作られた。\n帽子の中ではトップクラスの防御\n力がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1e82",
-   "ptr": "0x1e82",
-   "slots": [
-    [
-     56,
-     4
-    ]
-   ],
-   "jp": "帽子の中ではトップクラスの防御",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1ea1",
-   "ptr": "0x1ea1",
-   "slots": [
-    [
-     56,
-     5
-    ],
-    [
-     58,
-     5
-    ]
-   ],
-   "jp": "力がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1eac",
-   "ptr": "0x1eac",
+   "id": "ExplanationData.fbe/002:57.0",
+   "ptr": 57,
    "slots": [
     [
      57,
      0
     ]
    ],
+   "span": 2,
    "jp": "魔力を帯びた布を使った帽子。",
    "en": "",
    "max": 0,
@@ -4383,74 +1854,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1ec9",
-   "ptr": "0x1ec9",
+   "id": "ExplanationData.fbe/002:57.2",
+   "ptr": 57,
    "slots": [
     [
      57,
      2
     ]
    ],
-   "jp": "高純度の魔力を秘めた自然素材と、",
+   "span": 4,
+   "jp": "高純度の魔力を秘めた自然素材と、\n魔物の素材を組み合わせたもの。\n圧倒的な魔力を秘め、それにより\nすさまじい防御力がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1eea",
-   "ptr": "0x1eea",
-   "slots": [
-    [
-     57,
-     3
-    ]
-   ],
-   "jp": "魔物の素材を組み合わせたもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1f09",
-   "ptr": "0x1f09",
-   "slots": [
-    [
-     57,
-     4
-    ]
-   ],
-   "jp": "圧倒的な魔力を秘め、それにより",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1f28",
-   "ptr": "0x1f28",
-   "slots": [
-    [
-     57,
-     5
-    ]
-   ],
-   "jp": "すさまじい防御力がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1f41",
-   "ptr": "0x1f41",
+   "id": "ExplanationData.fbe/002:58.0",
+   "ptr": 58,
    "slots": [
     [
      58,
      0
     ]
    ],
+   "span": 2,
    "jp": "古代文明の技術が使われた兜。",
    "en": "",
    "max": 0,
@@ -4458,59 +1886,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1f5e",
-   "ptr": "0x1f5e",
+   "id": "ExplanationData.fbe/002:58.2",
+   "ptr": 58,
    "slots": [
     [
      58,
      2
     ]
    ],
-   "jp": "過去の記録に登場する、古代文明",
+   "span": 4,
+   "jp": "過去の記録に登場する、古代文明\nの戦士が装備していた。\n高いレベルで安定した重量と防御\n力がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1f7d",
-   "ptr": "0x1f7d",
-   "slots": [
-    [
-     58,
-     3
-    ]
-   ],
-   "jp": "の戦士が装備していた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1f94",
-   "ptr": "0x1f94",
-   "slots": [
-    [
-     58,
-     4
-    ]
-   ],
-   "jp": "高いレベルで安定した重量と防御",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x1fb3",
-   "ptr": "0x1fb3",
+   "id": "ExplanationData.fbe/002:59.0",
+   "ptr": 59,
    "slots": [
     [
      59,
      0
     ]
    ],
+   "span": 2,
    "jp": "古代獣の爪や牙などを使用した兜。",
    "en": "",
    "max": 0,
@@ -4518,59 +1918,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1fd4",
-   "ptr": "0x1fd4",
+   "id": "ExplanationData.fbe/002:59.2",
+   "ptr": 59,
    "slots": [
     [
      59,
      2
     ]
    ],
-   "jp": "古代獣の頭骨を兜に加工して作成",
+   "span": 4,
+   "jp": "古代獣の頭骨を兜に加工して作成\nされた。\nサイズはかなり大きいが、それに\n見合わずそこそこ軽い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x1ff3",
-   "ptr": "0x1ff3",
-   "slots": [
-    [
-     59,
-     4
-    ]
-   ],
-   "jp": "サイズはかなり大きいが、それに",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x2012",
-   "ptr": "0x2012",
-   "slots": [
-    [
-     59,
-     5
-    ]
-   ],
-   "jp": "見合わずそこそこ軽い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x2029",
-   "ptr": "0x2029",
+   "id": "ExplanationData.fbe/002:60.0",
+   "ptr": 60,
    "slots": [
     [
      60,
      0
     ]
    ],
+   "span": 2,
    "jp": "幻獣素材が使われている帽子。",
    "en": "",
    "max": 0,
@@ -4578,59 +1950,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x2046",
-   "ptr": "0x2046",
+   "id": "ExplanationData.fbe/002:60.2",
+   "ptr": 60,
    "slots": [
     [
      60,
      2
     ]
    ],
-   "jp": "不思議な力を宿している幻獣の",
+   "span": 4,
+   "jp": "不思議な力を宿している幻獣の\n素材を利用して作られた。\n最高レベルの軽さと防御力を持っ\nている。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x2063",
-   "ptr": "0x2063",
-   "slots": [
-    [
-     60,
-     3
-    ]
-   ],
-   "jp": "素材を利用して作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x207c",
-   "ptr": "0x207c",
-   "slots": [
-    [
-     60,
-     4
-    ]
-   ],
-   "jp": "最高レベルの軽さと防御力を持っ",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x209b",
-   "ptr": "0x209b",
+   "id": "ExplanationData.fbe/002:61.0",
+   "ptr": 61,
    "slots": [
     [
      61,
      0
     ]
    ],
+   "span": 2,
    "jp": "一流の騎士が好んで身につける兜。",
    "en": "",
    "max": 0,
@@ -4638,74 +1982,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x20bc",
-   "ptr": "0x20bc",
+   "id": "ExplanationData.fbe/002:61.2",
+   "ptr": 61,
    "slots": [
     [
      61,
      2
     ]
    ],
-   "jp": "熟練の職人によって作られた、",
+   "span": 4,
+   "jp": "熟練の職人によって作られた、\n完成度の高いもの。\n無駄のないつくりと、高い防御力\nが特徴。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x20d9",
-   "ptr": "0x20d9",
-   "slots": [
-    [
-     61,
-     3
-    ]
-   ],
-   "jp": "完成度の高いもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x20ec",
-   "ptr": "0x20ec",
-   "slots": [
-    [
-     61,
-     4
-    ]
-   ],
-   "jp": "無駄のないつくりと、高い防御力",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x210b",
-   "ptr": "0x210b",
-   "slots": [
-    [
-     61,
-     5
-    ]
-   ],
-   "jp": "が特徴。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x2114",
-   "ptr": "0x2114",
+   "id": "ExplanationData.fbe/002:62.0",
+   "ptr": 62,
    "slots": [
     [
      62,
      0
     ]
    ],
+   "span": 2,
    "jp": "祝福を受けた金で出来た兜。",
    "en": "",
    "max": 0,
@@ -4713,59 +2014,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x212f",
-   "ptr": "0x212f",
+   "id": "ExplanationData.fbe/002:62.2",
+   "ptr": 62,
    "slots": [
     [
      62,
      2
     ]
    ],
-   "jp": "純度の高い金だけを利用して作ら",
+   "span": 4,
+   "jp": "純度の高い金だけを利用して作ら\nれた。\n防御力は最高レベルだが、その重\nさも最高レベル。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x214e",
-   "ptr": "0x214e",
-   "slots": [
-    [
-     62,
-     4
-    ]
-   ],
-   "jp": "防御力は最高レベルだが、その重",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x216d",
-   "ptr": "0x216d",
-   "slots": [
-    [
-     62,
-     5
-    ]
-   ],
-   "jp": "さも最高レベル。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x217e",
-   "ptr": "0x217e",
+   "id": "ExplanationData.fbe/002:63.0",
+   "ptr": 63,
    "slots": [
     [
      63,
      0
     ]
    ],
+   "span": 2,
    "jp": "神なる獣の力が宿っている兜。",
    "en": "",
    "max": 0,
@@ -4773,74 +2046,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x219b",
-   "ptr": "0x219b",
+   "id": "ExplanationData.fbe/002:63.2",
+   "ptr": 63,
    "slots": [
     [
      63,
      2
     ]
    ],
-   "jp": "幻獣の中でも、神格化されている",
+   "span": 4,
+   "jp": "幻獣の中でも、神格化されている\n獣の素材が利用されている。\n幻獣の帽子を超える、圧倒的な防\n御力と軽さが両立している。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x21ba",
-   "ptr": "0x21ba",
-   "slots": [
-    [
-     63,
-     3
-    ]
-   ],
-   "jp": "獣の素材が利用されている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x21d5",
-   "ptr": "0x21d5",
-   "slots": [
-    [
-     63,
-     4
-    ]
-   ],
-   "jp": "幻獣の帽子を超える、圧倒的な防",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x21f4",
-   "ptr": "0x21f4",
-   "slots": [
-    [
-     63,
-     5
-    ]
-   ],
-   "jp": "御力と軽さが両立している。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x220f",
-   "ptr": "0x220f",
+   "id": "ExplanationData.fbe/002:64.0",
+   "ptr": 64,
    "slots": [
     [
      64,
      0
     ]
    ],
+   "span": 2,
    "jp": "風精霊の王に祝福された兜。",
    "en": "",
    "max": 0,
@@ -4848,74 +2078,87 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x222a",
-   "ptr": "0x222a",
+   "id": "ExplanationData.fbe/002:64.2",
+   "ptr": 64,
    "slots": [
     [
      64,
      2
     ]
    ],
-   "jp": "戦いの代償に２柱が消滅し、１柱",
+   "span": 4,
+   "jp": "戦いの代償に２柱が消滅し、１柱\nが行方知れずとなった『精霊』。\n残りの３柱、火、地、風により世\n界は守護され続けている。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
+   "box": "myu0_expl_002_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x2249",
-   "ptr": "0x2249",
+   "id": "ExplanationData.fbe/002:65.0",
+   "ptr": 65,
    "slots": [
     [
-     64,
-     3
+     65,
+     0
     ]
    ],
-   "jp": "が行方知れずとなった『精霊』。",
+   "span": 2,
+   "jp": "",
    "en": "",
    "max": 0,
    "box": "myu0_expl_002",
-   "status": "todo"
+   "status": "data"
   },
   {
-   "id": "ExplanationData.fbe/002@0x2268",
-   "ptr": "0x2268",
+   "id": "ExplanationData.fbe/002:65.2",
+   "ptr": 65,
    "slots": [
     [
-     64,
-     4
-    ]
-   ],
-   "jp": "残りの３柱、火、地、風により世",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/002@0x2287",
-   "ptr": "0x2287",
-   "slots": [
+     65,
+     2
+    ],
     [
-     64,
-     5
+     66,
+     2
+    ],
+    [
+     67,
+     2
+    ],
+    [
+     68,
+     2
+    ],
+    [
+     69,
+     2
+    ],
+    [
+     70,
+     2
+    ],
+    [
+     71,
+     2
     ]
    ],
-   "jp": "界は守護され続けている。",
+   "span": 4,
+   "jp": "",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_002",
-   "status": "todo"
+   "box": "myu0_expl_002_detail",
+   "status": "data"
   },
   {
-   "id": "ExplanationData.fbe/002@0x22a0",
-   "ptr": "0x22a0",
+   "id": "ExplanationData.fbe/002:66.0",
+   "ptr": 66,
    "slots": [
     [
      66,
      0
     ]
    ],
+   "span": 2,
    "jp": "鉱山士の証にして象徴。通報もの。",
    "en": "",
    "max": 0,
@@ -4923,14 +2166,15 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x22c1",
-   "ptr": "0x22c1",
+   "id": "ExplanationData.fbe/002:67.0",
+   "ptr": 67,
    "slots": [
     [
      67,
      0
     ]
    ],
+   "span": 2,
    "jp": "大工組合で決まった組合員の証。",
    "en": "",
    "max": 0,
@@ -4938,14 +2182,15 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x22e0",
-   "ptr": "0x22e0",
+   "id": "ExplanationData.fbe/002:68.0",
+   "ptr": 68,
    "slots": [
     [
      68,
      0
     ]
    ],
+   "span": 2,
    "jp": "大人物を目指す者がつける。",
    "en": "",
    "max": 0,
@@ -4953,14 +2198,15 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x22fb",
-   "ptr": "0x22fb",
+   "id": "ExplanationData.fbe/002:69.0",
+   "ptr": 69,
    "slots": [
     [
      69,
      0
     ]
    ],
+   "span": 2,
    "jp": "遠見と解析の魔法を施したメガネ。",
    "en": "",
    "max": 0,
@@ -4968,14 +2214,15 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x231c",
-   "ptr": "0x231c",
+   "id": "ExplanationData.fbe/002:70.0",
+   "ptr": 70,
    "slots": [
     [
      70,
      0
     ]
    ],
+   "span": 2,
    "jp": "武士の証。偉い人ほど数が多い。",
    "en": "",
    "max": 0,
@@ -4983,14 +2230,15 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/002@0x233b",
-   "ptr": "0x233b",
+   "id": "ExplanationData.fbe/002:71.0",
+   "ptr": 71,
    "slots": [
     [
      71,
      0
     ]
    ],
+   "span": 2,
    "jp": "とりあえずの帽子",
    "en": "",
    "max": 0,

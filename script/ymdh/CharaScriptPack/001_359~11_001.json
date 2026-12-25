@@ -8,35 +8,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/359~11/001:1",
    "ptr": 1,
-   "jp": "「正しいと思う事が伝わらない。",
+   "jp": "「正しいと思う事が伝わらない。\nそんな時に、しちゃいけないのは\n相手が間違っていると思う事さ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/359~11/001:2",
-   "ptr": 2,
-   "jp": "そんな時に、しちゃいけないのは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/359~11/001:3",
-   "ptr": 3,
-   "jp": "相手が間違っていると思う事さ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/359~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/359~11/001:5",
    "ptr": 5,
-   "jp": "大丈夫。",
+   "jp": "大丈夫。\n君はそんな間違いをしない」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/359~11/001:6",
-   "ptr": 6,
-   "jp": "君はそんな間違いをしない」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/359~11/001:7",

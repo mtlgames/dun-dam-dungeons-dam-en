@@ -8,35 +8,23 @@
    "jp": "トゥガシ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/142~11/001:1",
    "ptr": 1,
-   "jp": "「乾燥地帯の酒って、昔からある",
+   "jp": "「乾燥地帯の酒って、昔からある\nヤツ以外は輸入品を選んだ方が無\n難だよな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/142~11/001:2",
-   "ptr": 2,
-   "jp": "ヤツ以外は輸入品を選んだ方が無",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/142~11/001:3",
-   "ptr": 3,
-   "jp": "難だよな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トゥガシ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/142~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "トゥガシ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/142~11/001:5",
    "ptr": 5,
-   "jp": "とはいえ、冒険しなくちゃ、開拓",
+   "jp": "とはいえ、冒険しなくちゃ、開拓\n出来ないからなぁ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/142~11/001:6",
-   "ptr": 6,
-   "jp": "出来ないからなぁ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トゥガシ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/142~11/001:7",

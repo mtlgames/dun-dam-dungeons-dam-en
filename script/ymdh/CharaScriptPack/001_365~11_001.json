@@ -8,26 +8,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/365~11/001:1",
    "ptr": 1,
-   "jp": "「お姉さんが、君を避ける？",
+   "jp": "「お姉さんが、君を避ける？\n……それは違うな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/365~11/001:2",
-   "ptr": 2,
-   "jp": "……それは違うな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/365~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/365~11/001:4",
    "ptr": 4,
-   "jp": "わからないかい？",
+   "jp": "わからないかい？\n避けられるのが怖いから\n距離を置こうとするんだよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/365~11/001:5",
-   "ptr": 5,
-   "jp": "避けられるのが怖いから",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/365~11/001:6",
-   "ptr": 6,
-   "jp": "距離を置こうとするんだよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/365~11/001:7",
@@ -71,26 +55,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/365~11/001:8",
    "ptr": 8,
-   "jp": "決して離れることは無い。",
+   "jp": "決して離れることは無い。\nそれを示してあげれば良いんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/365~11/001:9",
-   "ptr": 9,
-   "jp": "それを示してあげれば良いんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/365~11/001:10",

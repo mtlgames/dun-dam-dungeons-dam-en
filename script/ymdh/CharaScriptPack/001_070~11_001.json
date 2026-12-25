@@ -8,7 +8,7 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「私、乙女座Ａ型なんですよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ"
   },
   {
    "id": "CharaScriptPack.fbe/001/070~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "だったらいいなー。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ"
   },
   {
    "id": "CharaScriptPack.fbe/001/070~11/001:4",
@@ -44,7 +46,7 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -53,8 +55,9 @@
    "jp": "実は知らないんです」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ"
   },
   {
    "id": "CharaScriptPack.fbe/001/070~11/001:6",

@@ -8,26 +8,22 @@
    "jp": "トモヨ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/274~11/001:1",
    "ptr": 1,
-   "jp": "「ねえ、昨日の夕ご飯が思い出せ",
+   "jp": "「ねえ、昨日の夕ご飯が思い出せ\nないってことあるよね？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/274~11/001:2",
-   "ptr": 2,
-   "jp": "ないってことあるよね？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トモヨ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/274~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "トモヨ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/274~11/001:4",
    "ptr": 4,
-   "jp": "なら、いつからここにいるか思い",
+   "jp": "なら、いつからここにいるか思い\n出せないのもフツーだよね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/274~11/001:5",
-   "ptr": 5,
-   "jp": "出せないのもフツーだよね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トモヨ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/274~11/001:6",

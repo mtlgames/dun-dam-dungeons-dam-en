@@ -8,26 +8,22 @@
    "jp": "トシゾー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/187~11/001:1",
    "ptr": 1,
-   "jp": "「放流の振動を感じると、つい探",
+   "jp": "「放流の振動を感じると、つい探\nしてしまう画像ってあるよな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/187~11/001:2",
-   "ptr": 2,
-   "jp": "してしまう画像ってあるよな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トシゾー",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/187~11/001:3",

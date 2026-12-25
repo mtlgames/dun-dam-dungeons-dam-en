@@ -8,35 +8,23 @@
    "jp": "レイコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/019~11/001:1",
    "ptr": 1,
-   "jp": "「天気のいい日は雨が降らない。",
+   "jp": "「天気のいい日は雨が降らない。\nあたりまえの事だけど、水資源を\n考える上で重要よね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/019~11/001:2",
-   "ptr": 2,
-   "jp": "あたりまえの事だけど、水資源を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/019~11/001:3",
-   "ptr": 3,
-   "jp": "考える上で重要よね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "レイコ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/019~11/001:4",
@@ -44,7 +32,7 @@
    "jp": "レイコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -53,8 +41,9 @@
    "jp": "蒸発だってするんだし」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "レイコ"
   },
   {
    "id": "CharaScriptPack.fbe/001/019~11/001:6",

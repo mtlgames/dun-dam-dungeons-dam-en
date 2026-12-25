@@ -8,7 +8,7 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,35 +17,24 @@
    "jp": "「{var:04}君！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:2",
    "ptr": 2,
-   "jp": "{var:04}とフィアが開店準備を",
+   "jp": "{var:04}とフィアが開店準備を\nしていると、エーデルが珍しく、\n血相を変えてやってきた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:3",
-   "ptr": 3,
-   "jp": "していると、エーデルが珍しく、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:4",
-   "ptr": 4,
-   "jp": "血相を変えてやってきた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:5",
@@ -53,26 +42,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:6",
    "ptr": 6,
-   "jp": "「オニキスが見つかった",
+   "jp": "「オニキスが見つかった\nというのは本当かね！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:7",
-   "ptr": 7,
-   "jp": "というのは本当かね！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:8",
@@ -80,26 +65,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:9",
    "ptr": 9,
-   "jp": "「……ええ。",
+   "jp": "「……ええ。\n迷宮の奥で落ちていたようです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:10",
-   "ptr": 10,
-   "jp": "迷宮の奥で落ちていたようです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:11",
@@ -107,7 +88,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -116,8 +97,9 @@
    "jp": "……父の首飾りでした」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:13",
@@ -125,7 +107,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -134,8 +116,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:15",
@@ -143,35 +126,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:16",
    "ptr": 16,
-   "jp": "「……すまない。無神経だった。",
+   "jp": "「……すまない。無神経だった。\nしかし、それでも私は譲ってくれ\nと言わなくてはならない」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:17",
-   "ptr": 17,
-   "jp": "しかし、それでも私は譲ってくれ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:18",
-   "ptr": 18,
-   "jp": "と言わなくてはならない」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    16,
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:19",
@@ -179,7 +150,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -188,8 +159,9 @@
    "jp": "「それは……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:21",
@@ -197,35 +169,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:22",
    "ptr": 22,
-   "jp": "「……嫌、嫌よ！",
+   "jp": "「……嫌、嫌よ！\nだってこれは、お父様の手がかり\nなのよ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:23",
-   "ptr": 23,
-   "jp": "だってこれは、お父様の手がかり",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:24",
-   "ptr": 24,
-   "jp": "なのよ！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:25",
@@ -233,7 +193,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -242,26 +202,23 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:27",
    "ptr": 27,
-   "jp": "{var:04}も口には出さないが、",
+   "jp": "{var:04}も口には出さないが、\nフィアと同じ気持ちだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:28",
-   "ptr": 28,
-   "jp": "フィアと同じ気持ちだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    27,
+    28
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:29",
@@ -269,26 +226,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:30",
    "ptr": 30,
-   "jp": "「……少し私の話を聞いてくれる",
+   "jp": "「……少し私の話を聞いてくれる\nかな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:31",
-   "ptr": 31,
-   "jp": "かな？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    30,
+    31
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:32",
@@ -296,7 +249,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -305,8 +258,9 @@
    "jp": "「……何でしょう？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:34",
@@ -314,26 +268,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:35",
    "ptr": 35,
-   "jp": "「ありがとう。",
+   "jp": "「ありがとう。\n話というのはメーネのことだよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:36",
-   "ptr": 36,
-   "jp": "話というのはメーネのことだよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    35,
+    36
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:37",
@@ -341,7 +291,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -350,8 +300,9 @@
    "jp": "「メーネの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:39",
@@ -359,26 +310,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:40",
    "ptr": 40,
-   "jp": "「あの子の周りでは",
+   "jp": "「あの子の周りでは\n異常にトラブルが多い。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:41",
-   "ptr": 41,
-   "jp": "異常にトラブルが多い。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    40,
+    41
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:42",
@@ -386,26 +333,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:43",
    "ptr": 43,
-   "jp": "小さな失敗から大きな事故までね。",
+   "jp": "小さな失敗から大きな事故までね。\nこれは呪いによるものなのだよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:44",
-   "ptr": 44,
-   "jp": "これは呪いによるものなのだよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    43,
+    44
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:45",
@@ -413,7 +356,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -422,8 +365,9 @@
    "jp": "「呪い！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:47",
@@ -431,35 +375,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:48",
    "ptr": 48,
-   "jp": "「そう、呪いだ。",
+   "jp": "「そう、呪いだ。\nあの子の両親は高名な魔法使い\nでね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:49",
-   "ptr": 49,
-   "jp": "あの子の両親は高名な魔法使い",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:50",
-   "ptr": 50,
-   "jp": "でね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    48,
+    49,
+    50
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:51",
@@ -467,35 +399,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:52",
    "ptr": 52,
-   "jp": "長年の研究で人ならざるもの、",
+   "jp": "長年の研究で人ならざるもの、\n俗に言う『悪魔』らしきものと\n接触する術を見つけた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:53",
-   "ptr": 53,
-   "jp": "俗に言う『悪魔』らしきものと",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:54",
-   "ptr": 54,
-   "jp": "接触する術を見つけた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    52,
+    53,
+    54
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:55",
@@ -503,26 +423,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:56",
    "ptr": 56,
-   "jp": "しかしそれは人が関わって",
+   "jp": "しかしそれは人が関わって\nいいものではなかった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:57",
-   "ptr": 57,
-   "jp": "いいものではなかった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    56,
+    57
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:58",
@@ -530,35 +446,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:59",
    "ptr": 59,
-   "jp": "接触するだけで彼等は魔力の大半",
+   "jp": "接触するだけで彼等は魔力の大半\nを失い、さらにその時、腹の中に\n居たあの子には呪いがかけられた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:60",
-   "ptr": 60,
-   "jp": "を失い、さらにその時、腹の中に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:61",
-   "ptr": 61,
-   "jp": "居たあの子には呪いがかけられた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    59,
+    60,
+    61
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:62",
@@ -566,7 +470,7 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -575,8 +479,9 @@
    "jp": "不運を引き寄せる、死の呪いだよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:64",
@@ -584,7 +489,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -593,8 +498,9 @@
    "jp": "「死の呪い……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:66",
@@ -602,26 +508,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:67",
    "ptr": 67,
-   "jp": "「今は私の術で、ある程度は",
+   "jp": "「今は私の術で、ある程度は\n呪いを抑えられてはいる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:68",
-   "ptr": 68,
-   "jp": "呪いを抑えられてはいる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    67,
+    68
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:69",
@@ -629,35 +531,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:70",
    "ptr": 70,
-   "jp": "私があの子の保護者をしているの",
+   "jp": "私があの子の保護者をしているの\nも、呪いを抑えられる魔法使いが\n私以外に居なかったからだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:71",
-   "ptr": 71,
-   "jp": "も、呪いを抑えられる魔法使いが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:72",
-   "ptr": 72,
-   "jp": "私以外に居なかったからだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    70,
+    71,
+    72
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:73",
@@ -665,26 +555,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:74",
    "ptr": 74,
-   "jp": "しかし、この呪いは年々呪力が",
+   "jp": "しかし、この呪いは年々呪力が\n増していてね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:75",
-   "ptr": 75,
-   "jp": "増していてね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    74,
+    75
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:76",
@@ -692,35 +578,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:77",
    "ptr": 77,
-   "jp": "いつか私では抑えられなくなり、",
+   "jp": "いつか私では抑えられなくなり、\nちょっとしたドジなどでは済まさ\nれない、本当の災厄を招くだろう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:78",
-   "ptr": 78,
-   "jp": "ちょっとしたドジなどでは済まさ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:79",
-   "ptr": 79,
-   "jp": "れない、本当の災厄を招くだろう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    77,
+    78,
+    79
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:80",
@@ -728,35 +602,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:81",
    "ptr": 81,
-   "jp": "そしてその時、あの子は自らの",
+   "jp": "そしてその時、あの子は自らの\n意志に関係なく、周囲と自分の身\nを滅ぼすことになる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:82",
-   "ptr": 82,
-   "jp": "意志に関係なく、周囲と自分の身",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:83",
-   "ptr": 83,
-   "jp": "を滅ぼすことになる」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    81,
+    82,
+    83
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:84",
@@ -764,7 +626,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -773,8 +635,9 @@
    "jp": "「……そんな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:86",
@@ -782,26 +645,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:87",
    "ptr": 87,
-   "jp": "「だが、オニキスの力があれば、",
+   "jp": "「だが、オニキスの力があれば、\nその呪いを解呪することができる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:88",
-   "ptr": 88,
-   "jp": "その呪いを解呪することができる」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    87,
+    88
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:89",
@@ -809,7 +668,7 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -818,8 +677,9 @@
    "jp": "「渡してもらえないだろうか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:91",
@@ -827,7 +687,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -836,8 +696,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:93",
@@ -845,7 +706,7 @@
    "jp": "Ａ.オニキスを譲る",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -854,7 +715,7 @@
    "jp": "Ｂ.それでも渡せない",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -863,7 +724,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -872,8 +733,9 @@
    "jp": "「姉さん……僕は―― 」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:97",
@@ -881,26 +743,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:98",
    "ptr": 98,
-   "jp": "「{var:04}、わかってる。",
+   "jp": "「{var:04}、わかってる。\n……お譲りいたしますわ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:99",
-   "ptr": 99,
-   "jp": "……お譲りいたしますわ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    98,
+    99
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:100",
@@ -908,26 +766,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:101",
    "ptr": 101,
-   "jp": "「ありがとう。",
+   "jp": "「ありがとう。\n{var:04}君、フィア君」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:102",
-   "ptr": 102,
-   "jp": "{var:04}君、フィア君」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    101,
+    102
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:103",
@@ -935,26 +789,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:104",
    "ptr": 104,
-   "jp": "「……お父様もこの場にいれば",
+   "jp": "「……お父様もこの場にいれば\n同じ事をしたでしょうから」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:105",
-   "ptr": 105,
-   "jp": "同じ事をしたでしょうから」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    104,
+    105
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:106",
@@ -962,53 +812,36 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:107",
    "ptr": 107,
-   "jp": "「そうですね。",
+   "jp": "「そうですね。\n僕たちの父さんなら」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:108",
-   "ptr": 108,
-   "jp": "僕たちの父さんなら」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    107,
+    108
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:109",
    "ptr": 109,
-   "jp": "部屋の中、エーデルはメーネを",
+   "jp": "部屋の中、エーデルはメーネを\n向かい合うように目の前に立たせ\nる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:110",
-   "ptr": 110,
-   "jp": "向かい合うように目の前に立たせ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:111",
-   "ptr": 111,
-   "jp": "る。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    109,
+    110,
+    111
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:112",
@@ -1016,26 +849,22 @@
    "jp": "メーネ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:113",
    "ptr": 113,
-   "jp": "「えーと？",
+   "jp": "「えーと？\n先生、どうしたんですか……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:114",
-   "ptr": 114,
-   "jp": "先生、どうしたんですか……？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "メーネ",
+   "lines": [
+    113,
+    114
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:115",
@@ -1043,53 +872,37 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:116",
    "ptr": 116,
-   "jp": "「いいから、そのまま動かない",
+   "jp": "「いいから、そのまま動かない\nように」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:117",
-   "ptr": 117,
-   "jp": "ように」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    116,
+    117
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:118",
    "ptr": 118,
-   "jp": "そう言ってエーデルは、",
+   "jp": "そう言ってエーデルは、\n頭に疑問符を浮かべたメーネに\n向かって、オニキスをかざす。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:119",
-   "ptr": 119,
-   "jp": "頭に疑問符を浮かべたメーネに",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:120",
-   "ptr": 120,
-   "jp": "向かって、オニキスをかざす。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    118,
+    119,
+    120
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:121",
@@ -1097,26 +910,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:122",
    "ptr": 122,
-   "jp": "「力宿りし魔の石よ……",
+   "jp": "「力宿りし魔の石よ……\n秘めたる力を解き放ち……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:123",
-   "ptr": 123,
-   "jp": "秘めたる力を解き放ち……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    122,
+    123
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:124",
@@ -1124,7 +933,7 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1133,8 +942,9 @@
    "jp": "闇の呪いを打ち砕け！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:126",
@@ -1142,7 +952,7 @@
    "jp": "メーネ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1151,26 +961,23 @@
    "jp": "「きゃぁあああ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "メーネ"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:128",
    "ptr": 128,
-   "jp": "光がおさまった時、",
+   "jp": "光がおさまった時、\nメーネは気を失って倒れていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:129",
-   "ptr": 129,
-   "jp": "メーネは気を失って倒れていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "メーネ",
+   "lines": [
+    128,
+    129
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:130",
@@ -1178,53 +985,37 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:131",
    "ptr": 131,
-   "jp": "「……成功だ。",
+   "jp": "「……成功だ。\n呪いの気配は消滅したよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:132",
-   "ptr": 132,
-   "jp": "呪いの気配は消滅したよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    131,
+    132
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:133",
    "ptr": 133,
-   "jp": "エーデルが{var:04}たちに告げ",
+   "jp": "エーデルが{var:04}たちに告げ\nた瞬間、手の中のオニキスが音も\nなく砕けて砂になってしまう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:134",
-   "ptr": 134,
-   "jp": "た瞬間、手の中のオニキスが音も",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:135",
-   "ptr": 135,
-   "jp": "なく砕けて砂になってしまう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    133,
+    134,
+    135
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:136",
@@ -1232,35 +1023,23 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:137",
    "ptr": 137,
-   "jp": "「やはり保たなかったか……。",
+   "jp": "「やはり保たなかったか……。\nすまない、{var:04}君、\nフィア君」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:138",
-   "ptr": 138,
-   "jp": "すまない、{var:04}君、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:139",
-   "ptr": 139,
-   "jp": "フィア君」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    137,
+    138,
+    139
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:140",
@@ -1268,26 +1047,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:141",
    "ptr": 141,
-   "jp": "「仕方ありませんわ。",
+   "jp": "「仕方ありませんわ。\n……残念ではありますけど」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:142",
-   "ptr": 142,
-   "jp": "……残念ではありますけど」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    141,
+    142
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:143",
@@ -1295,35 +1070,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:144",
    "ptr": 144,
-   "jp": "「そうですね。",
+   "jp": "「そうですね。\nメーネさんの呪いが解けて\nよかったですよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:145",
-   "ptr": 145,
-   "jp": "メーネさんの呪いが解けて",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:146",
-   "ptr": 146,
-   "jp": "よかったですよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    144,
+    145,
+    146
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:147",
@@ -1331,26 +1094,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:148",
    "ptr": 148,
-   "jp": "「……この恩には私の出来る",
+   "jp": "「……この恩には私の出来る\n限りで報いるつもりだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:149",
-   "ptr": 149,
-   "jp": "限りで報いるつもりだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    148,
+    149
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:150",
@@ -1358,26 +1117,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:151",
    "ptr": 151,
-   "jp": "どんなことでも君たちの頼みなら",
+   "jp": "どんなことでも君たちの頼みなら\n叶えよう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:152",
-   "ptr": 152,
-   "jp": "叶えよう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    151,
+    152
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:153",
@@ -1385,7 +1140,7 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1394,8 +1149,9 @@
    "jp": "……忘れないでくれたまえ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:155",
@@ -1403,7 +1159,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1412,8 +1168,9 @@
    "jp": "「それでも……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:157",
@@ -1421,35 +1178,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:158",
    "ptr": 158,
-   "jp": "「……ええ。",
+   "jp": "「……ええ。\nお父様の命がかかってる以上、\n渡せませんわ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:159",
-   "ptr": 159,
-   "jp": "お父様の命がかかってる以上、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:160",
-   "ptr": 160,
-   "jp": "渡せませんわ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    158,
+    159,
+    160
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:161",
@@ -1457,26 +1202,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:162",
    "ptr": 162,
-   "jp": "「……父君の手がかりとあっては、",
+   "jp": "「……父君の手がかりとあっては、\n仕方ないね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:163",
-   "ptr": 163,
-   "jp": "仕方ないね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    162,
+    163
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:164",
@@ -1484,26 +1225,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:165",
    "ptr": 165,
-   "jp": "こちらはまだ時間もある。",
+   "jp": "こちらはまだ時間もある。\n他を探してみることにするよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:166",
-   "ptr": 166,
-   "jp": "他を探してみることにするよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    165,
+    166
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:167",
@@ -1511,7 +1248,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1520,8 +1257,9 @@
    "jp": "「ええ。でもそれは……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:169",
@@ -1529,26 +1267,22 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:170",
    "ptr": 170,
-   "jp": "「……まさか、誰かに譲ったと",
+   "jp": "「……まさか、誰かに譲ったと\n言うのでは無いだろうね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:171",
-   "ptr": 171,
-   "jp": "言うのでは無いだろうね？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    170,
+    171
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:172",
@@ -1556,7 +1290,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1565,8 +1299,9 @@
    "jp": "「すいません……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:174",
@@ -1574,7 +1309,7 @@
    "jp": "エーデル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1583,26 +1318,23 @@
    "jp": "「……そうか。残念だよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル"
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:176",
    "ptr": 176,
-   "jp": "エーデルは力なく酒場を出て",
+   "jp": "エーデルは力なく酒場を出て\n行くのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/116~11/001:177",
-   "ptr": 177,
-   "jp": "行くのだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "エーデル",
+   "lines": [
+    176,
+    177
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/116~11/001:178",

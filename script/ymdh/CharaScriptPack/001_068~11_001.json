@@ -8,26 +8,22 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/068~11/001:1",
    "ptr": 1,
-   "jp": "「この街は噴水がとってもキレイ",
+   "jp": "「この街は噴水がとってもキレイ\nですねぇ…」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/068~11/001:2",
-   "ptr": 2,
-   "jp": "ですねぇ…」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/068~11/001:3",

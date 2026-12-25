@@ -8,26 +8,22 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:1",
    "ptr": 1,
-   "jp": "「すごい、すごいですよ～！",
+   "jp": "「すごい、すごいですよ～！\nこんな精製法があったなんて！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:2",
-   "ptr": 2,
-   "jp": "こんな精製法があったなんて！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "地底人Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:4",
    "ptr": 4,
-   "jp": "「これ　解説書。",
+   "jp": "「これ　解説書。\n図で描いた。参考に」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:5",
-   "ptr": 5,
-   "jp": "図で描いた。参考に」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "地底人Ａ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:6",
@@ -62,35 +54,23 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:7",
    "ptr": 7,
-   "jp": "「……？　あなたの通訳ゴーレム",
+   "jp": "「……？　あなたの通訳ゴーレム\nはどうもナセルさんのよりも\n精度が悪いようですね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:8",
-   "ptr": 8,
-   "jp": "はどうもナセルさんのよりも",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:9",
-   "ptr": 9,
-   "jp": "精度が悪いようですね？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:10",
@@ -98,26 +78,22 @@
    "jp": "地底人Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:11",
    "ptr": 11,
-   "jp": "「いいゴーレム　高い",
+   "jp": "「いいゴーレム　高い\n悪いゴーレム　安い」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:12",
-   "ptr": 12,
-   "jp": "悪いゴーレム　安い」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "地底人Ａ",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:13",
@@ -125,26 +101,22 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:14",
    "ptr": 14,
-   "jp": "「ああ、そういうことですか～。",
+   "jp": "「ああ、そういうことですか～。\n大変ですね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:15",
-   "ptr": 15,
-   "jp": "大変ですね～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:16",
@@ -152,26 +124,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:17",
    "ptr": 17,
-   "jp": "「それでそれで？",
+   "jp": "「それでそれで？\nどんなもんなんだ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:18",
-   "ptr": 18,
-   "jp": "どんなもんなんだ！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:19",
@@ -179,7 +147,7 @@
    "jp": "地底人Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -188,8 +156,9 @@
    "jp": "「これ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "地底人Ｂ"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:21",
@@ -197,35 +166,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:22",
    "ptr": 22,
-   "jp": "「軽い……！",
+   "jp": "「軽い……！\nお、おい！\nこれは何の金属なんだ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:23",
-   "ptr": 23,
-   "jp": "お、おい！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:24",
-   "ptr": 24,
-   "jp": "これは何の金属なんだ！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:25",
@@ -233,7 +190,7 @@
    "jp": "地底人Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -242,8 +199,9 @@
    "jp": "「作り方　教える」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "地底人Ｂ"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:27",
@@ -251,7 +209,7 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -260,8 +218,9 @@
    "jp": "「おう！　そうこなくっちゃ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:29",
@@ -269,26 +228,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:30",
    "ptr": 30,
-   "jp": "「……これが、",
+   "jp": "「……これが、\n地底の技術ですか」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:31",
-   "ptr": 31,
-   "jp": "地底の技術ですか」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    30,
+    31
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:32",
@@ -296,35 +251,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:33",
    "ptr": 33,
-   "jp": "「ええ。",
+   "jp": "「ええ。\n僕には専門的なことは\nわかりませんけど、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:34",
-   "ptr": 34,
-   "jp": "僕には専門的なことは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:35",
-   "ptr": 35,
-   "jp": "わかりませんけど、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    33,
+    34,
+    35
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:36",
@@ -332,26 +275,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:37",
    "ptr": 37,
-   "jp": "とにかくすごいものみたい",
+   "jp": "とにかくすごいものみたい\nですね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:38",
-   "ptr": 38,
-   "jp": "ですね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    37,
+    38
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:39",
@@ -359,35 +298,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:40",
    "ptr": 40,
-   "jp": "「今まで戦ってた連中から",
+   "jp": "「今まで戦ってた連中から\n何かを教わるというのは\n複雑な心境ですが……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:41",
-   "ptr": 41,
-   "jp": "何かを教わるというのは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:42",
-   "ptr": 42,
-   "jp": "複雑な心境ですが……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    40,
+    41,
+    42
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:43",
@@ -395,35 +322,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:44",
    "ptr": 44,
-   "jp": "これで例のテレードとかを",
+   "jp": "これで例のテレードとかを\n倒せるんなら\n仕方ないのかもしれませんね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:45",
-   "ptr": 45,
-   "jp": "倒せるんなら",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:46",
-   "ptr": 46,
-   "jp": "仕方ないのかもしれませんね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    44,
+    45,
+    46
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:47",
@@ -431,26 +346,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:48",
    "ptr": 48,
-   "jp": "「ええ。それに、",
+   "jp": "「ええ。それに、\n彼らはもう敵じゃないんです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:49",
-   "ptr": 49,
-   "jp": "彼らはもう敵じゃないんです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    48,
+    49
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:50",
@@ -458,26 +369,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:51",
    "ptr": 51,
-   "jp": "できるだけ、",
+   "jp": "できるだけ、\n協力していかないと」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:52",
-   "ptr": 52,
-   "jp": "協力していかないと」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    51,
+    52
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:53",
@@ -485,26 +392,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:54",
    "ptr": 54,
-   "jp": "「……ええ、そうですね。",
+   "jp": "「……ええ、そうですね。\nそうなんですよね……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:55",
-   "ptr": 55,
-   "jp": "そうなんですよね……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    54,
+    55
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:56",
@@ -512,35 +415,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:57",
    "ptr": 57,
-   "jp": "ああ、坊ちゃん。",
+   "jp": "ああ、坊ちゃん。\n私はそろそろ店に戻ります。\n開店準備がありますから」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:58",
-   "ptr": 58,
-   "jp": "私はそろそろ店に戻ります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:59",
-   "ptr": 59,
-   "jp": "開店準備がありますから」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    57,
+    58,
+    59
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:60",
@@ -548,7 +439,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -557,305 +448,218 @@
    "jp": "「マクサさん……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:62",
    "ptr": 62,
-   "jp": "{var:04}が問いかけるが、",
+   "jp": "{var:04}が問いかけるが、\nマクサは聞こえなかったのか、\nそのまま歩き去ってしまった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:63",
-   "ptr": 63,
-   "jp": "マクサは聞こえなかったのか、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:64",
-   "ptr": 64,
-   "jp": "そのまま歩き去ってしまった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    62,
+    63,
+    64
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:65",
    "ptr": 65,
-   "jp": "ヘビーナイトが",
+   "jp": "ヘビーナイトが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:66",
-   "ptr": 66,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    65,
+    66
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:67",
    "ptr": 67,
-   "jp": "トレーダーが",
+   "jp": "トレーダーが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:68",
-   "ptr": 68,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    67,
+    68
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:69",
    "ptr": 69,
-   "jp": "探険家が",
+   "jp": "探険家が\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:70",
-   "ptr": 70,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    69,
+    70
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:71",
    "ptr": 71,
-   "jp": "大工が",
+   "jp": "大工が\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:72",
-   "ptr": 72,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    71,
+    72
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:73",
    "ptr": 73,
-   "jp": "シェフが",
+   "jp": "シェフが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:74",
-   "ptr": 74,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    73,
+    74
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:75",
    "ptr": 75,
-   "jp": "鉱山士が",
+   "jp": "鉱山士が\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:76",
-   "ptr": 76,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    75,
+    76
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:77",
    "ptr": 77,
-   "jp": "槍術士が",
+   "jp": "槍術士が\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:78",
-   "ptr": 78,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    77,
+    78
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:79",
    "ptr": 79,
-   "jp": "エンチャンターが",
+   "jp": "エンチャンターが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:80",
-   "ptr": 80,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    79,
+    80
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:81",
    "ptr": 81,
-   "jp": "サムライが",
+   "jp": "サムライが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:82",
-   "ptr": 82,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    81,
+    82
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:83",
    "ptr": 83,
-   "jp": "クノイチが",
+   "jp": "クノイチが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:84",
-   "ptr": 84,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    83,
+    84
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:85",
    "ptr": 85,
-   "jp": "ガンナーが",
+   "jp": "ガンナーが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:86",
-   "ptr": 86,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    85,
+    86
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:87",
    "ptr": 87,
-   "jp": "ボムマジシャンが",
+   "jp": "ボムマジシャンが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:88",
-   "ptr": 88,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    87,
+    88
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:89",
    "ptr": 89,
-   "jp": "砲術士が",
+   "jp": "砲術士が\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:90",
-   "ptr": 90,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    89,
+    90
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:91",
    "ptr": 91,
-   "jp": "ガードナイトが",
+   "jp": "ガードナイトが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:92",
-   "ptr": 92,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    91,
+    92
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:93",
    "ptr": 93,
-   "jp": "ブースターが",
+   "jp": "ブースターが\n雇用可能になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/084~11/001:94",
-   "ptr": 94,
-   "jp": "雇用可能になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    93,
+    94
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/084~11/001:95",

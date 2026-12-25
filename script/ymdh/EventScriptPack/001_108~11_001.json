@@ -5,47 +5,29 @@
   {
    "id": "EventScriptPack.fbe/001/108~11/001:0",
    "ptr": 0,
-   "jp": "アリサ、そしてグレンの弟子が",
+   "jp": "アリサ、そしてグレンの弟子が\n見守る中、マクサとグレンが\n互いに構えを取る。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:1",
-   "ptr": 1,
-   "jp": "見守る中、マクサとグレンが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:2",
-   "ptr": 2,
-   "jp": "互いに構えを取る。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:3",
    "ptr": 3,
-   "jp": "マクサは愛用の剣を持ち、対して",
+   "jp": "マクサは愛用の剣を持ち、対して\nグレンは素手のままだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:4",
-   "ptr": 4,
-   "jp": "グレンは素手のままだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:5",
@@ -53,7 +35,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -62,8 +44,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:7",
@@ -71,7 +54,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -80,26 +63,23 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:9",
    "ptr": 9,
-   "jp": "お互いに無言のまま、じりじりと",
+   "jp": "お互いに無言のまま、じりじりと\n距離を詰めていく。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:10",
-   "ptr": 10,
-   "jp": "距離を詰めていく。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:11",
@@ -107,35 +87,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:12",
    "ptr": 12,
-   "jp": "「マクサさん！？",
+   "jp": "「マクサさん！？\nグレンさん！？\n二人とも何を―― 」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:13",
-   "ptr": 13,
-   "jp": "グレンさん！？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:14",
-   "ptr": 14,
-   "jp": "二人とも何を―― 」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    12,
+    13,
+    14
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:15",
@@ -143,7 +111,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -152,8 +120,9 @@
    "jp": "「はっ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:17",
@@ -161,7 +130,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -170,8 +139,9 @@
    "jp": "「せいっ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:19",
@@ -179,7 +149,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -188,8 +158,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:21",
@@ -197,7 +168,7 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -206,8 +177,9 @@
    "jp": "「……くっ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:23",
@@ -215,8 +187,9 @@
    "jp": "グレンが脇腹を軽く手で押さえる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:24",
@@ -224,7 +197,7 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -233,8 +206,9 @@
    "jp": "「さすが、マクサさん！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:26",
@@ -242,7 +216,7 @@
    "jp": "グレンの弟子",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -251,8 +225,9 @@
    "jp": "「せ、先生っ！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレンの弟子"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:28",
@@ -260,26 +235,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:29",
    "ptr": 29,
-   "jp": "「グレンさん、大丈夫ですか！？",
+   "jp": "「グレンさん、大丈夫ですか！？\n一体これは――」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:30",
-   "ptr": 30,
-   "jp": "一体これは――」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:31",
@@ -287,26 +258,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:32",
    "ptr": 32,
-   "jp": "「落ち着けって。",
+   "jp": "「落ち着けって。\n単なる訓練だよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:33",
-   "ptr": 33,
-   "jp": "単なる訓練だよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:34",
@@ -314,7 +281,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -323,8 +290,9 @@
    "jp": "「……訓練？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:36",
@@ -332,26 +300,22 @@
    "jp": "グレンの弟子",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:37",
    "ptr": 37,
-   "jp": "「そうです。",
+   "jp": "「そうです。\nただの手合わせですよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:38",
-   "ptr": 38,
-   "jp": "ただの手合わせですよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレンの弟子",
+   "lines": [
+    37,
+    38
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:39",
@@ -359,7 +323,7 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -368,8 +332,9 @@
    "jp": "「そう、それで勝ったのは――」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:41",
@@ -377,7 +342,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -386,8 +351,9 @@
    "jp": "「……私の負けです」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:43",
@@ -395,7 +361,7 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -404,35 +370,24 @@
    "jp": "「え……ど、どうしてです！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:45",
    "ptr": 45,
-   "jp": "アリサが声を上げると、",
+   "jp": "アリサが声を上げると、\nマクサは自分の鎧の中央に\nくっきりとついた拳の跡を示した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:46",
-   "ptr": 46,
-   "jp": "マクサは自分の鎧の中央に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:47",
-   "ptr": 47,
-   "jp": "くっきりとついた拳の跡を示した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    45,
+    46,
+    47
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:48",
@@ -440,26 +395,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:49",
    "ptr": 49,
-   "jp": "「本気で打たれてたら、",
+   "jp": "「本気で打たれてたら、\n剣も届かず、倒されてたでしょう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:50",
-   "ptr": 50,
-   "jp": "剣も届かず、倒されてたでしょう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    49,
+    50
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:51",
@@ -467,26 +418,22 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:52",
    "ptr": 52,
-   "jp": "「さすがに大怪我をさせる",
+   "jp": "「さすがに大怪我をさせる\nわけにはいかないからな！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:53",
-   "ptr": 53,
-   "jp": "わけにはいかないからな！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    52,
+    53
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:54",
@@ -494,26 +441,22 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:55",
    "ptr": 55,
-   "jp": "ただ、峰打ちじゃなかったら、",
+   "jp": "ただ、峰打ちじゃなかったら、\n勝負はわからなかったぞ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:56",
-   "ptr": 56,
-   "jp": "勝負はわからなかったぞ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    55,
+    56
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:57",
@@ -521,7 +464,7 @@
    "jp": "グレンの弟子",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -530,8 +473,9 @@
    "jp": "「さすがは先生です！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレンの弟子"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:59",
@@ -539,26 +483,22 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:60",
    "ptr": 60,
-   "jp": "「さて、マクサ！",
+   "jp": "「さて、マクサ！\n晩飯は焼き魚だからな！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:61",
-   "ptr": 61,
-   "jp": "晩飯は焼き魚だからな！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    60,
+    61
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:62",
@@ -566,35 +506,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:63",
    "ptr": 63,
-   "jp": "「わかりました。",
+   "jp": "「わかりました。\n約束どおり、おカシラつきに\nしましょう！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:64",
-   "ptr": 64,
-   "jp": "約束どおり、おカシラつきに",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:65",
-   "ptr": 65,
-   "jp": "しましょう！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    63,
+    64,
+    65
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:66",
@@ -602,26 +530,22 @@
    "jp": "グレン",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:67",
    "ptr": 67,
-   "jp": "「そいつは、うれしいぞ！",
+   "jp": "「そいつは、うれしいぞ！\nはっはっはっは！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:68",
-   "ptr": 68,
-   "jp": "はっはっはっは！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレン",
+   "lines": [
+    67,
+    68
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:69",
@@ -629,26 +553,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:70",
    "ptr": 70,
-   "jp": "「ああ～、マクサさんが負ける",
+   "jp": "「ああ～、マクサさんが負ける\nなんて……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:71",
-   "ptr": 71,
-   "jp": "なんて……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    70,
+    71
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:72",
@@ -656,7 +576,7 @@
    "jp": "グレンの弟子",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -665,53 +585,36 @@
    "jp": "「先生は無敵です！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "グレンの弟子"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:74",
    "ptr": 74,
-   "jp": "マクサとグレンを追うように、",
+   "jp": "マクサとグレンを追うように、\nアリサと弟子たちも街に戻って\nいく。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:75",
-   "ptr": 75,
-   "jp": "アリサと弟子たちも街に戻って",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:76",
-   "ptr": 76,
-   "jp": "いく。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    74,
+    75,
+    76
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:77",
    "ptr": 77,
-   "jp": "一人残された{var:04}は、",
+   "jp": "一人残された{var:04}は、\nようやく事情を飲み込んで、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/108~11/001:78",
-   "ptr": 78,
-   "jp": "ようやく事情を飲み込んで、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    77,
+    78
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:79",
@@ -719,7 +622,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -728,8 +631,9 @@
    "jp": "「人騒がせな……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:81",
@@ -737,8 +641,9 @@
    "jp": "大きくため息をつくのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/108~11/001:82",

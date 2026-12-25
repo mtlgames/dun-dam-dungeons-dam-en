@@ -5,29 +5,16 @@
   {
    "id": "EventScriptPack.fbe/001/011~11/001:0",
    "ptr": 0,
-   "jp": "街を歩く{var:04}の耳に、",
+   "jp": "街を歩く{var:04}の耳に、\nリズミカルなハンマーの音が\n飛び込んできた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:1",
-   "ptr": 1,
-   "jp": "リズミカルなハンマーの音が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:2",
-   "ptr": 2,
-   "jp": "飛び込んできた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:3",
@@ -35,7 +22,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -44,8 +31,9 @@
    "jp": "「この音、もしかして……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:5",
@@ -53,26 +41,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:6",
    "ptr": 6,
-   "jp": "「やっぱり。",
+   "jp": "「やっぱり。\nアリサさん、こんにちは」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:7",
-   "ptr": 7,
-   "jp": "アリサさん、こんにちは」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:8",
@@ -80,35 +64,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:9",
    "ptr": 9,
-   "jp": "「ああ、{var:04}じゃないか！",
+   "jp": "「ああ、{var:04}じゃないか！\nおかげであたしの鍛冶屋も再開だよ！\nじゃんじゃん利用してくれよな！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:10",
-   "ptr": 10,
-   "jp": "おかげであたしの鍛冶屋も再開だよ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:11",
-   "ptr": 11,
-   "jp": "じゃんじゃん利用してくれよな！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:12",
@@ -116,7 +88,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -125,8 +97,9 @@
    "jp": "「はい、よろしくお願いします」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:14",
@@ -134,26 +107,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:15",
    "ptr": 15,
-   "jp": "「戦いにゃ必要だろう、",
+   "jp": "「戦いにゃ必要だろう、\nうちで出来ることを教えてやるよ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:16",
-   "ptr": 16,
-   "jp": "うちで出来ることを教えてやるよ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:17",
@@ -161,35 +130,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:18",
    "ptr": 18,
-   "jp": "まず、装備のメンテ、修理だ。",
+   "jp": "まず、装備のメンテ、修理だ。\n装備が壊れると戦力がガタ落ちだ\nから、毎日のメンテは重要だぞ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:19",
-   "ptr": 19,
-   "jp": "装備が壊れると戦力がガタ落ちだ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:20",
-   "ptr": 20,
-   "jp": "から、毎日のメンテは重要だぞ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    18,
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:21",
@@ -197,26 +154,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:22",
    "ptr": 22,
-   "jp": "『品質』が落ちたら、攻撃、防御",
+   "jp": "『品質』が落ちたら、攻撃、防御\nに不安を感じるはずだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:23",
-   "ptr": 23,
-   "jp": "に不安を感じるはずだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    22,
+    23
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:24",
@@ -224,26 +177,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:25",
    "ptr": 25,
-   "jp": "そしたら、修理してみるのが良い",
+   "jp": "そしたら、修理してみるのが良い\nと思うぜ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:26",
-   "ptr": 26,
-   "jp": "と思うぜ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    25,
+    26
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:27",
@@ -251,35 +200,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:28",
    "ptr": 28,
-   "jp": "次に装備の生産だな、素材になる",
+   "jp": "次に装備の生産だな、素材になる\nものを持ってきたら、格安で武器\nや防具を作ってやるよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:29",
-   "ptr": 29,
-   "jp": "ものを持ってきたら、格安で武器",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:30",
-   "ptr": 30,
-   "jp": "や防具を作ってやるよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    28,
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:31",
@@ -287,35 +224,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:32",
    "ptr": 32,
-   "jp": "ま、今は仕入れができないから、",
+   "jp": "ま、今は仕入れができないから、\n素材が無いと作れないってのが\n実情だ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:33",
-   "ptr": 33,
-   "jp": "素材が無いと作れないってのが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:34",
-   "ptr": 34,
-   "jp": "実情だ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    32,
+    33,
+    34
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:35",
@@ -323,35 +248,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:36",
    "ptr": 36,
-   "jp": "最後に合成だな。これは装備品",
+   "jp": "最後に合成だな。これは装備品\n同士を概念的に合成して魔法を\n付与したりするウチの目玉だ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:37",
-   "ptr": 37,
-   "jp": "同士を概念的に合成して魔法を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:38",
-   "ptr": 38,
-   "jp": "付与したりするウチの目玉だ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    36,
+    37,
+    38
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:39",
@@ -359,26 +272,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:40",
    "ptr": 40,
-   "jp": "装備が余ったら合成しとくのも",
+   "jp": "装備が余ったら合成しとくのも\n手だな。大抵良い効果がつく。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:41",
-   "ptr": 41,
-   "jp": "手だな。大抵良い効果がつく。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    40,
+    41
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:42",
@@ -386,26 +295,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:43",
    "ptr": 43,
-   "jp": "あとはまぁ買い取りもやってる",
+   "jp": "あとはまぁ買い取りもやってる\n金に困ったら言いな？",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:44",
-   "ptr": 44,
-   "jp": "金に困ったら言いな？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    43,
+    44
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:45",
@@ -413,26 +318,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:46",
    "ptr": 46,
-   "jp": "ってとこだな。",
+   "jp": "ってとこだな。\nいつでも来てくれよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/011~11/001:47",
-   "ptr": 47,
-   "jp": "いつでも来てくれよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    46,
+    47
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/011~11/001:48",

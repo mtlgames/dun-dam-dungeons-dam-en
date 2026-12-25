@@ -14,49 +14,47 @@
  "pool_prefix_hex": "",
  "entries": [
   {
-   "id": "ExplanationData.fbe/001@0x3c0",
-   "ptr": "0x3c0",
+   "id": "ExplanationData.fbe/001:0.0",
+   "ptr": 0,
    "slots": [
     [
      0,
      0
-    ],
-    [
-     0,
-     1
-    ],
-    [
-     0,
-     2
-    ],
-    [
-     0,
-     3
-    ],
-    [
-     0,
-     4
-    ],
-    [
-     0,
-     5
     ]
    ],
-   "jp": "装備してない",
+   "span": 2,
+   "jp": "装備してない\n装備してない",
    "en": "",
    "max": 0,
    "box": "myu0_expl_001",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x3cd",
-   "ptr": "0x3cd",
+   "id": "ExplanationData.fbe/001:0.2",
+   "ptr": 0,
+   "slots": [
+    [
+     0,
+     2
+    ]
+   ],
+   "span": 4,
+   "jp": "装備してない\n装備してない\n装備してない\n装備してない",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_001_detail",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/001:1.0",
+   "ptr": 1,
    "slots": [
     [
      1,
      0
     ]
    ],
+   "span": 2,
    "jp": "盾の部分に羽毛が付いた盾。",
    "en": "",
    "max": 0,
@@ -64,309 +62,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x3e8",
-   "ptr": "0x3e8",
-   "slots": [
-    [
-     1,
-     1
-    ],
-    [
-     2,
-     1
-    ],
-    [
-     3,
-     1
-    ],
-    [
-     3,
-     5
-    ],
-    [
-     4,
-     1
-    ],
-    [
-     5,
-     1
-    ],
-    [
-     6,
-     1
-    ],
-    [
-     7,
-     1
-    ],
-    [
-     8,
-     1
-    ],
-    [
-     9,
-     1
-    ],
-    [
-     10,
-     1
-    ],
-    [
-     11,
-     1
-    ],
-    [
-     12,
-     1
-    ],
-    [
-     13,
-     1
-    ],
-    [
-     14,
-     1
-    ],
-    [
-     15,
-     1
-    ],
-    [
-     16,
-     1
-    ],
-    [
-     17,
-     1
-    ],
-    [
-     18,
-     1
-    ],
-    [
-     19,
-     1
-    ],
-    [
-     20,
-     1
-    ],
-    [
-     21,
-     1
-    ],
-    [
-     22,
-     1
-    ],
-    [
-     23,
-     1
-    ],
-    [
-     23,
-     5
-    ],
-    [
-     24,
-     1
-    ],
-    [
-     25,
-     1
-    ],
-    [
-     25,
-     5
-    ],
-    [
-     26,
-     1
-    ],
-    [
-     27,
-     1
-    ],
-    [
-     28,
-     1
-    ],
-    [
-     29,
-     1
-    ],
-    [
-     30,
-     1
-    ],
-    [
-     31,
-     1
-    ],
-    [
-     32,
-     1
-    ],
-    [
-     33,
-     0
-    ],
-    [
-     33,
-     1
-    ],
-    [
-     33,
-     2
-    ],
-    [
-     33,
-     3
-    ],
-    [
-     33,
-     4
-    ],
-    [
-     33,
-     5
-    ],
-    [
-     34,
-     1
-    ],
-    [
-     34,
-     5
-    ],
-    [
-     35,
-     1
-    ],
-    [
-     35,
-     5
-    ],
-    [
-     36,
-     1
-    ],
-    [
-     36,
-     5
-    ],
-    [
-     37,
-     1
-    ],
-    [
-     37,
-     5
-    ],
-    [
-     38,
-     1
-    ],
-    [
-     38,
-     5
-    ],
-    [
-     39,
-     1
-    ],
-    [
-     39,
-     2
-    ],
-    [
-     39,
-     3
-    ],
-    [
-     39,
-     4
-    ],
-    [
-     39,
-     5
-    ]
-   ],
-   "jp": "",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "data"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x3e9",
-   "ptr": "0x3e9",
+   "id": "ExplanationData.fbe/001:1.2",
+   "ptr": 1,
    "slots": [
     [
      1,
      2
     ]
    ],
-   "jp": "表面に付けられた鳥の羽により、",
+   "span": 4,
+   "jp": "表面に付けられた鳥の羽により、\n衝撃を吸収する効果がある。\n元が木と鳥の羽からできている為、\nかなり軽量。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x408",
-   "ptr": "0x408",
-   "slots": [
-    [
-     1,
-     3
-    ]
-   ],
-   "jp": "衝撃を吸収する効果がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x423",
-   "ptr": "0x423",
-   "slots": [
-    [
-     1,
-     4
-    ]
-   ],
-   "jp": "元が木と鳥の羽からできている為、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x444",
-   "ptr": "0x444",
-   "slots": [
-    [
-     1,
-     5
-    ]
-   ],
-   "jp": "かなり軽量。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x451",
-   "ptr": "0x451",
+   "id": "ExplanationData.fbe/001:2.0",
+   "ptr": 2,
    "slots": [
     [
      2,
      0
     ]
    ],
+   "span": 2,
    "jp": "大きな葉を寄り合わせて作った盾。",
    "en": "",
    "max": 0,
@@ -374,74 +94,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x472",
-   "ptr": "0x472",
+   "id": "ExplanationData.fbe/001:2.2",
+   "ptr": 2,
    "slots": [
     [
      2,
      2
     ]
    ],
-   "jp": "伸縮性のある繊維質の葉を厚く",
+   "span": 4,
+   "jp": "伸縮性のある繊維質の葉を厚く\n重ねて作られた。\n元が葉からできている為、軽量だ\nがあまり防御力は期待できない。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x48f",
-   "ptr": "0x48f",
-   "slots": [
-    [
-     2,
-     3
-    ]
-   ],
-   "jp": "重ねて作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x4a0",
-   "ptr": "0x4a0",
-   "slots": [
-    [
-     2,
-     4
-    ]
-   ],
-   "jp": "元が葉からできている為、軽量だ",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x4bf",
-   "ptr": "0x4bf",
-   "slots": [
-    [
-     2,
-     5
-    ]
-   ],
-   "jp": "があまり防御力は期待できない。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x4de",
-   "ptr": "0x4de",
+   "id": "ExplanationData.fbe/001:3.0",
+   "ptr": 3,
    "slots": [
     [
      3,
      0
     ]
    ],
+   "span": 2,
    "jp": "木で出来た盾。",
    "en": "",
    "max": 0,
@@ -449,59 +126,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x4ed",
-   "ptr": "0x4ed",
+   "id": "ExplanationData.fbe/001:3.2",
+   "ptr": 3,
    "slots": [
     [
      3,
      2
     ]
    ],
-   "jp": "強度はあまり期待できないが、",
+   "span": 4,
+   "jp": "強度はあまり期待できないが、\n手軽。\n使いやすく、汎用性がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x50a",
-   "ptr": "0x50a",
-   "slots": [
-    [
-     3,
-     3
-    ]
-   ],
-   "jp": "手軽。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x511",
-   "ptr": "0x511",
-   "slots": [
-    [
-     3,
-     4
-    ]
-   ],
-   "jp": "使いやすく、汎用性がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x52c",
-   "ptr": "0x52c",
+   "id": "ExplanationData.fbe/001:4.0",
+   "ptr": 4,
    "slots": [
     [
      4,
      0
     ]
    ],
+   "span": 2,
    "jp": "樹皮をなめして作った盾。",
    "en": "",
    "max": 0,
@@ -509,74 +158,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x545",
-   "ptr": "0x545",
+   "id": "ExplanationData.fbe/001:4.2",
+   "ptr": 4,
    "slots": [
     [
      4,
      2
     ]
    ],
-   "jp": "弾性に優れ、そこそこの防御力も",
+   "span": 4,
+   "jp": "弾性に優れ、そこそこの防御力も\nある。\n樹皮には水分が多い為、軽量装備\nの中ではやや重さがある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x564",
-   "ptr": "0x564",
-   "slots": [
-    [
-     4,
-     3
-    ]
-   ],
-   "jp": "ある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x56b",
-   "ptr": "0x56b",
-   "slots": [
-    [
-     4,
-     4
-    ]
-   ],
-   "jp": "樹皮には水分が多い為、軽量装備",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x58a",
-   "ptr": "0x58a",
-   "slots": [
-    [
-     4,
-     5
-    ]
-   ],
-   "jp": "の中ではやや重さがある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x5a3",
-   "ptr": "0x5a3",
+   "id": "ExplanationData.fbe/001:5.0",
+   "ptr": 5,
    "slots": [
     [
      5,
      0
     ]
    ],
+   "span": 2,
    "jp": "魔物の骨を貼り付けて加工した盾。",
    "en": "",
    "max": 0,
@@ -584,74 +190,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x5c4",
-   "ptr": "0x5c4",
+   "id": "ExplanationData.fbe/001:5.2",
+   "ptr": 5,
    "slots": [
     [
      5,
      2
     ]
    ],
-   "jp": "骨を貼り付けた凹凸により攻撃の",
+   "span": 4,
+   "jp": "骨を貼り付けた凹凸により攻撃の\n威力を削ぐ。\n後付けで骨を貼り付けている為、\nそこそこの重さがある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x5e3",
-   "ptr": "0x5e3",
-   "slots": [
-    [
-     5,
-     3
-    ]
-   ],
-   "jp": "威力を削ぐ。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x5f0",
-   "ptr": "0x5f0",
-   "slots": [
-    [
-     5,
-     4
-    ]
-   ],
-   "jp": "後付けで骨を貼り付けている為、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x60f",
-   "ptr": "0x60f",
-   "slots": [
-    [
-     5,
-     5
-    ]
-   ],
-   "jp": "そこそこの重さがある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x626",
-   "ptr": "0x626",
+   "id": "ExplanationData.fbe/001:6.0",
+   "ptr": 6,
    "slots": [
     [
      6,
      0
     ]
    ],
+   "span": 2,
    "jp": "鋼鉄で出来た大盾。",
    "en": "",
    "max": 0,
@@ -659,78 +222,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x639",
-   "ptr": "0x639",
+   "id": "ExplanationData.fbe/001:6.2",
+   "ptr": 6,
    "slots": [
     [
      6,
      2
     ]
    ],
-   "jp": "鋼鉄を加工して、幅広かつ長くし",
+   "span": 4,
+   "jp": "鋼鉄を加工して、幅広かつ長くし\nたもの。\n防御力はそれなりにあるが、\n大きさと材質から、かなり重い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x658",
-   "ptr": "0x658",
-   "slots": [
-    [
-     6,
-     3
-    ],
-    [
-     26,
-     3
-    ]
-   ],
-   "jp": "たもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x661",
-   "ptr": "0x661",
-   "slots": [
-    [
-     6,
-     4
-    ]
-   ],
-   "jp": "防御力はそれなりにあるが、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x67c",
-   "ptr": "0x67c",
-   "slots": [
-    [
-     6,
-     5
-    ]
-   ],
-   "jp": "大きさと材質から、かなり重い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x69b",
-   "ptr": "0x69b",
+   "id": "ExplanationData.fbe/001:7.0",
+   "ptr": 7,
    "slots": [
     [
      7,
      0
     ]
    ],
+   "span": 2,
    "jp": "大きな葉の形をした盾。",
    "en": "",
    "max": 0,
@@ -738,74 +254,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x6b2",
-   "ptr": "0x6b2",
+   "id": "ExplanationData.fbe/001:7.2",
+   "ptr": 7,
    "slots": [
     [
      7,
      2
     ]
    ],
-   "jp": "葉をモチーフにして作成された小",
+   "span": 4,
+   "jp": "葉をモチーフにして作成された小\n盾の一種。\n木のベースに葉を重ねて作成され\nた為、見た目より防御力がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x6d1",
-   "ptr": "0x6d1",
-   "slots": [
-    [
-     7,
-     3
-    ]
-   ],
-   "jp": "盾の一種。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x6dc",
-   "ptr": "0x6dc",
-   "slots": [
-    [
-     7,
-     4
-    ]
-   ],
-   "jp": "木のベースに葉を重ねて作成され",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x6fb",
-   "ptr": "0x6fb",
-   "slots": [
-    [
-     7,
-     5
-    ]
-   ],
-   "jp": "た為、見た目より防御力がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x71a",
-   "ptr": "0x71a",
+   "id": "ExplanationData.fbe/001:8.0",
+   "ptr": 8,
    "slots": [
     [
      8,
      0
     ]
    ],
+   "span": 2,
    "jp": "攻撃を捌くのに適した盾。",
    "en": "",
    "max": 0,
@@ -813,74 +286,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x733",
-   "ptr": "0x733",
+   "id": "ExplanationData.fbe/001:8.2",
+   "ptr": 8,
    "slots": [
     [
      8,
      2
     ]
    ],
-   "jp": "相手の攻撃を受け流しやすいよう",
+   "span": 4,
+   "jp": "相手の攻撃を受け流しやすいよう\nに弧を描く形状をしている。\n防ぐのではなく、受け流す使い方\nの為、使い手の力量が問われる。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x752",
-   "ptr": "0x752",
-   "slots": [
-    [
-     8,
-     3
-    ]
-   ],
-   "jp": "に弧を描く形状をしている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x76d",
-   "ptr": "0x76d",
-   "slots": [
-    [
-     8,
-     4
-    ]
-   ],
-   "jp": "防ぐのではなく、受け流す使い方",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x78c",
-   "ptr": "0x78c",
-   "slots": [
-    [
-     8,
-     5
-    ]
-   ],
-   "jp": "の為、使い手の力量が問われる。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x7ab",
-   "ptr": "0x7ab",
+   "id": "ExplanationData.fbe/001:9.0",
+   "ptr": 9,
    "slots": [
     [
      9,
      0
     ]
    ],
+   "span": 2,
    "jp": "表面をなめした樹皮で覆った盾。",
    "en": "",
    "max": 0,
@@ -888,74 +318,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x7ca",
-   "ptr": "0x7ca",
+   "id": "ExplanationData.fbe/001:9.2",
+   "ptr": 9,
    "slots": [
     [
      9,
      2
     ]
    ],
-   "jp": "弾性に優れた樹皮の盾を大きくし",
+   "span": 4,
+   "jp": "弾性に優れた樹皮の盾を大きくし\nて強化したもの。\n防御力は増しているが、重さもか\nなり増している。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x7e9",
-   "ptr": "0x7e9",
-   "slots": [
-    [
-     9,
-     3
-    ]
-   ],
-   "jp": "て強化したもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x7fa",
-   "ptr": "0x7fa",
-   "slots": [
-    [
-     9,
-     4
-    ]
-   ],
-   "jp": "防御力は増しているが、重さもか",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x819",
-   "ptr": "0x819",
-   "slots": [
-    [
-     9,
-     5
-    ]
-   ],
-   "jp": "なり増している。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x82a",
-   "ptr": "0x82a",
+   "id": "ExplanationData.fbe/001:10.0",
+   "ptr": 10,
    "slots": [
     [
      10,
      0
     ]
    ],
+   "span": 2,
    "jp": "大型獣の骨から作った盾。",
    "en": "",
    "max": 0,
@@ -963,74 +350,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x843",
-   "ptr": "0x843",
+   "id": "ExplanationData.fbe/001:10.2",
+   "ptr": 10,
    "slots": [
     [
      10,
      2
     ]
    ],
-   "jp": "大型の魔獣の骨を組み上げて作成",
+   "span": 4,
+   "jp": "大型の魔獣の骨を組み上げて作成\nされたもの。\nそこそこ硬く、また重くもないが\n守れる面積が狭い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x862",
-   "ptr": "0x862",
-   "slots": [
-    [
-     10,
-     3
-    ]
-   ],
-   "jp": "されたもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x86f",
-   "ptr": "0x86f",
-   "slots": [
-    [
-     10,
-     4
-    ]
-   ],
-   "jp": "そこそこ硬く、また重くもないが",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x88e",
-   "ptr": "0x88e",
-   "slots": [
-    [
-     10,
-     5
-    ]
-   ],
-   "jp": "守れる面積が狭い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x8a1",
-   "ptr": "0x8a1",
+   "id": "ExplanationData.fbe/001:11.0",
+   "ptr": 11,
    "slots": [
     [
      11,
      0
     ]
    ],
+   "span": 2,
    "jp": "表面をギザギザに加工した盾。",
    "en": "",
    "max": 0,
@@ -1038,74 +382,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x8be",
-   "ptr": "0x8be",
+   "id": "ExplanationData.fbe/001:11.2",
+   "ptr": 11,
    "slots": [
     [
      11,
      2
     ]
    ],
-   "jp": "魔物の鱗や骨を棘状にしたものを",
+   "span": 4,
+   "jp": "魔物の鱗や骨を棘状にしたものを\n盾に組み合わせて作成された。\n武器を受け止めた時、それを削っ\nて破壊することが出来る。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x8dd",
-   "ptr": "0x8dd",
-   "slots": [
-    [
-     11,
-     3
-    ]
-   ],
-   "jp": "盾に組み合わせて作成された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x8fa",
-   "ptr": "0x8fa",
-   "slots": [
-    [
-     11,
-     4
-    ]
-   ],
-   "jp": "武器を受け止めた時、それを削っ",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x919",
-   "ptr": "0x919",
-   "slots": [
-    [
-     11,
-     5
-    ]
-   ],
-   "jp": "て破壊することが出来る。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x932",
-   "ptr": "0x932",
+   "id": "ExplanationData.fbe/001:12.0",
+   "ptr": 12,
    "slots": [
     [
      12,
      0
     ]
    ],
+   "span": 2,
    "jp": "銅で出来たやや小さい盾。",
    "en": "",
    "max": 0,
@@ -1113,78 +414,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x94b",
-   "ptr": "0x94b",
+   "id": "ExplanationData.fbe/001:12.2",
+   "ptr": 12,
    "slots": [
     [
      12,
      2
     ]
    ],
-   "jp": "なかなかの防御力はあるが、",
+   "span": 4,
+   "jp": "なかなかの防御力はあるが、\n小盾の為、守れる面積は狭い。\n金属としての硬度は低いため、\n傷つきやすいのが難点。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x966",
-   "ptr": "0x966",
-   "slots": [
-    [
-     12,
-     3
-    ],
-    [
-     15,
-     3
-    ]
-   ],
-   "jp": "小盾の為、守れる面積は狭い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x983",
-   "ptr": "0x983",
-   "slots": [
-    [
-     12,
-     4
-    ]
-   ],
-   "jp": "金属としての硬度は低いため、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x9a0",
-   "ptr": "0x9a0",
-   "slots": [
-    [
-     12,
-     5
-    ]
-   ],
-   "jp": "傷つきやすいのが難点。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x9b7",
-   "ptr": "0x9b7",
+   "id": "ExplanationData.fbe/001:13.0",
+   "ptr": 13,
    "slots": [
     [
      13,
      0
     ]
    ],
+   "span": 2,
    "jp": "銅で出来た大盾。",
    "en": "",
    "max": 0,
@@ -1192,74 +446,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x9c8",
-   "ptr": "0x9c8",
+   "id": "ExplanationData.fbe/001:13.2",
+   "ptr": 13,
    "slots": [
     [
      13,
      2
     ]
    ],
-   "jp": "銅を加工して、幅広かつ長くした",
+   "span": 4,
+   "jp": "銅を加工して、幅広かつ長くした\nもの。\n防御力は小盾より上昇しているが、\n硬度の低さは相変わらず弱点。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x9e7",
-   "ptr": "0x9e7",
-   "slots": [
-    [
-     13,
-     3
-    ]
-   ],
-   "jp": "もの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x9ee",
-   "ptr": "0x9ee",
-   "slots": [
-    [
-     13,
-     4
-    ]
-   ],
-   "jp": "防御力は小盾より上昇しているが、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xa0f",
-   "ptr": "0xa0f",
-   "slots": [
-    [
-     13,
-     5
-    ]
-   ],
-   "jp": "硬度の低さは相変わらず弱点。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xa2c",
-   "ptr": "0xa2c",
+   "id": "ExplanationData.fbe/001:14.0",
+   "ptr": 14,
    "slots": [
     [
      14,
      0
     ]
    ],
+   "span": 2,
    "jp": "強度の高い骨で作った盾。",
    "en": "",
    "max": 0,
@@ -1267,74 +478,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xa45",
-   "ptr": "0xa45",
+   "id": "ExplanationData.fbe/001:14.2",
+   "ptr": 14,
    "slots": [
     [
      14,
      2
     ]
    ],
-   "jp": "大型で硬い魔獣の骨を組み上げて",
+   "span": 4,
+   "jp": "大型で硬い魔獣の骨を組み上げて\n作成された。\nかなりの硬度はあるが、守れる面\n積は狭い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xa64",
-   "ptr": "0xa64",
-   "slots": [
-    [
-     14,
-     3
-    ]
-   ],
-   "jp": "作成された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xa71",
-   "ptr": "0xa71",
-   "slots": [
-    [
-     14,
-     4
-    ]
-   ],
-   "jp": "かなりの硬度はあるが、守れる面",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xa90",
-   "ptr": "0xa90",
-   "slots": [
-    [
-     14,
-     5
-    ]
-   ],
-   "jp": "積は狭い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xa9b",
-   "ptr": "0xa9b",
+   "id": "ExplanationData.fbe/001:15.0",
+   "ptr": 15,
    "slots": [
     [
      15,
      0
     ]
    ],
+   "span": 2,
    "jp": "白銅で出来たやや小さい盾。",
    "en": "",
    "max": 0,
@@ -1342,59 +510,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xab6",
-   "ptr": "0xab6",
+   "id": "ExplanationData.fbe/001:15.2",
+   "ptr": 15,
    "slots": [
     [
      15,
      2
     ]
    ],
-   "jp": "強度、重さ共にそこそこ優秀だが、",
+   "span": 4,
+   "jp": "強度、重さ共にそこそこ優秀だが、\n小盾の為、守れる面積は狭い。\n銅に他の金属を混ぜることで、\n硬度についても改善された。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xad7",
-   "ptr": "0xad7",
-   "slots": [
-    [
-     15,
-     4
-    ]
-   ],
-   "jp": "銅に他の金属を混ぜることで、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xaf4",
-   "ptr": "0xaf4",
-   "slots": [
-    [
-     15,
-     5
-    ]
-   ],
-   "jp": "硬度についても改善された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xb0f",
-   "ptr": "0xb0f",
+   "id": "ExplanationData.fbe/001:16.0",
+   "ptr": 16,
    "slots": [
     [
      16,
      0
     ]
    ],
+   "span": 2,
    "jp": "硬度の高い木で作った盾。",
    "en": "",
    "max": 0,
@@ -1402,74 +542,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xb28",
-   "ptr": "0xb28",
+   "id": "ExplanationData.fbe/001:16.2",
+   "ptr": 16,
    "slots": [
     [
      16,
      2
     ]
    ],
-   "jp": "特別な硬度を持つ木を原料にして",
+   "span": 4,
+   "jp": "特別な硬度を持つ木を原料にして\n作られた。\nそこそこ軽量でありながら、なか\nなかの防御力もある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xb47",
-   "ptr": "0xb47",
-   "slots": [
-    [
-     16,
-     3
-    ]
-   ],
-   "jp": "作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xb52",
-   "ptr": "0xb52",
-   "slots": [
-    [
-     16,
-     4
-    ]
-   ],
-   "jp": "そこそこ軽量でありながら、なか",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xb71",
-   "ptr": "0xb71",
-   "slots": [
-    [
-     16,
-     5
-    ]
-   ],
-   "jp": "なかの防御力もある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xb86",
-   "ptr": "0xb86",
+   "id": "ExplanationData.fbe/001:17.0",
+   "ptr": 17,
    "slots": [
     [
      17,
      0
     ]
    ],
+   "span": 2,
    "jp": "火竜の加護を受けた盾。",
    "en": "",
    "max": 0,
@@ -1477,78 +574,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xb9d",
-   "ptr": "0xb9d",
+   "id": "ExplanationData.fbe/001:17.2",
+   "ptr": 17,
    "slots": [
     [
      17,
      2
     ]
    ],
-   "jp": "竜のブレスで鋳造することにより、",
+   "span": 4,
+   "jp": "竜のブレスで鋳造することにより、\n強力な盾として作り上げた。\n防御力よりも、火属性攻撃に対す\nる耐性が特徴。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xbbe",
-   "ptr": "0xbbe",
-   "slots": [
-    [
-     17,
-     3
-    ]
-   ],
-   "jp": "強力な盾として作り上げた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xbd9",
-   "ptr": "0xbd9",
-   "slots": [
-    [
-     17,
-     4
-    ]
-   ],
-   "jp": "防御力よりも、火属性攻撃に対す",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xbf8",
-   "ptr": "0xbf8",
-   "slots": [
-    [
-     17,
-     5
-    ],
-    [
-     20,
-     5
-    ]
-   ],
-   "jp": "る耐性が特徴。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xc07",
-   "ptr": "0xc07",
+   "id": "ExplanationData.fbe/001:18.0",
+   "ptr": 18,
    "slots": [
     [
      18,
      0
     ]
    ],
+   "span": 2,
    "jp": "乾燥させ、硬度を高めた硬木の盾。",
    "en": "",
    "max": 0,
@@ -1556,74 +606,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xc28",
-   "ptr": "0xc28",
+   "id": "ExplanationData.fbe/001:18.2",
+   "ptr": 18,
    "slots": [
     [
      18,
      2
     ]
    ],
-   "jp": "特別な硬度を持つ木を加工して、",
+   "span": 4,
+   "jp": "特別な硬度を持つ木を加工して、\nさらに硬度を高めて原料とした。\n重さ、防御力共に硬木の盾を上回\nるもの。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xc47",
-   "ptr": "0xc47",
-   "slots": [
-    [
-     18,
-     3
-    ]
-   ],
-   "jp": "さらに硬度を高めて原料とした。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xc66",
-   "ptr": "0xc66",
-   "slots": [
-    [
-     18,
-     4
-    ]
-   ],
-   "jp": "重さ、防御力共に硬木の盾を上回",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xc85",
-   "ptr": "0xc85",
-   "slots": [
-    [
-     18,
-     5
-    ]
-   ],
-   "jp": "るもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xc8e",
-   "ptr": "0xc8e",
+   "id": "ExplanationData.fbe/001:19.0",
+   "ptr": 19,
    "slots": [
     [
      19,
      0
     ]
    ],
+   "span": 2,
    "jp": "表面に大型獣の爪をつけた盾。",
    "en": "",
    "max": 0,
@@ -1631,74 +638,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xcab",
-   "ptr": "0xcab",
+   "id": "ExplanationData.fbe/001:19.2",
+   "ptr": 19,
    "slots": [
     [
      19,
      2
     ]
    ],
-   "jp": "大型の硬い魔獣の爪を原料に、",
+   "span": 4,
+   "jp": "大型の硬い魔獣の爪を原料に、\nそれを盾の四方に配置したもの。\n魔獣の爪の硬さを盾の防御力に\n上乗せしている。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xcc8",
-   "ptr": "0xcc8",
-   "slots": [
-    [
-     19,
-     3
-    ]
-   ],
-   "jp": "それを盾の四方に配置したもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xce7",
-   "ptr": "0xce7",
-   "slots": [
-    [
-     19,
-     4
-    ]
-   ],
-   "jp": "魔獣の爪の硬さを盾の防御力に",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xd04",
-   "ptr": "0xd04",
-   "slots": [
-    [
-     19,
-     5
-    ]
-   ],
-   "jp": "上乗せしている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xd15",
-   "ptr": "0xd15",
+   "id": "ExplanationData.fbe/001:20.0",
+   "ptr": 20,
    "slots": [
     [
      20,
      0
     ]
    ],
+   "span": 2,
    "jp": "特殊な岩を加工して作った盾。",
    "en": "",
    "max": 0,
@@ -1706,59 +670,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xd32",
-   "ptr": "0xd32",
+   "id": "ExplanationData.fbe/001:20.2",
+   "ptr": 20,
    "slots": [
     [
      20,
      2
     ]
    ],
-   "jp": "岩をベースにすることで、地の加",
+   "span": 4,
+   "jp": "岩をベースにすることで、地の加\n護が付いている。\n防御力よりも、地属性攻撃に対す\nる耐性が特徴。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xd51",
-   "ptr": "0xd51",
-   "slots": [
-    [
-     20,
-     3
-    ]
-   ],
-   "jp": "護が付いている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xd62",
-   "ptr": "0xd62",
-   "slots": [
-    [
-     20,
-     4
-    ]
-   ],
-   "jp": "防御力よりも、地属性攻撃に対す",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xd81",
-   "ptr": "0xd81",
+   "id": "ExplanationData.fbe/001:21.0",
+   "ptr": 21,
    "slots": [
     [
      21,
      0
     ]
    ],
+   "span": 2,
    "jp": "軽量素材で出来た盾。",
    "en": "",
    "max": 0,
@@ -1766,74 +702,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xd96",
-   "ptr": "0xd96",
+   "id": "ExplanationData.fbe/001:21.2",
+   "ptr": 21,
    "slots": [
     [
      21,
      2
     ]
    ],
-   "jp": "軽い素材を集め、それを原料とす",
+   "span": 4,
+   "jp": "軽い素材を集め、それを原料とす\nることで軽量さを追求した。\n防御力はあまり高くないが、かな\nり軽量。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xdb5",
-   "ptr": "0xdb5",
-   "slots": [
-    [
-     21,
-     3
-    ]
-   ],
-   "jp": "ることで軽量さを追求した。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xdd0",
-   "ptr": "0xdd0",
-   "slots": [
-    [
-     21,
-     4
-    ]
-   ],
-   "jp": "防御力はあまり高くないが、かな",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xdef",
-   "ptr": "0xdef",
-   "slots": [
-    [
-     21,
-     5
-    ]
-   ],
-   "jp": "り軽量。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xdf8",
-   "ptr": "0xdf8",
+   "id": "ExplanationData.fbe/001:22.0",
+   "ptr": 22,
    "slots": [
     [
      22,
      0
     ]
    ],
+   "span": 2,
    "jp": "白銀をふんだんに使用した盾。",
    "en": "",
    "max": 0,
@@ -1841,74 +734,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xe15",
-   "ptr": "0xe15",
+   "id": "ExplanationData.fbe/001:22.2",
+   "ptr": 22,
    "slots": [
     [
      22,
      2
     ]
    ],
-   "jp": "高い防御力があるが、小盾の為、",
+   "span": 4,
+   "jp": "高い防御力があるが、小盾の為、\n守れる面積は狭い。\n銀の欠点である、重さを\nやや緩和した。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xe34",
-   "ptr": "0xe34",
-   "slots": [
-    [
-     22,
-     3
-    ]
-   ],
-   "jp": "守れる面積は狭い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xe47",
-   "ptr": "0xe47",
-   "slots": [
-    [
-     22,
-     4
-    ]
-   ],
-   "jp": "銀の欠点である、重さを",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xe5e",
-   "ptr": "0xe5e",
-   "slots": [
-    [
-     22,
-     5
-    ]
-   ],
-   "jp": "やや緩和した。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xe6d",
-   "ptr": "0xe6d",
+   "id": "ExplanationData.fbe/001:23.0",
+   "ptr": 23,
    "slots": [
     [
      23,
      0
     ]
    ],
+   "span": 2,
    "jp": "硬い魔獣の殻をベースにした盾。",
    "en": "",
    "max": 0,
@@ -1916,59 +766,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xe8c",
-   "ptr": "0xe8c",
+   "id": "ExplanationData.fbe/001:23.2",
+   "ptr": 23,
    "slots": [
     [
      23,
      2
     ]
    ],
-   "jp": "鱗や殻などの魔獣素材の中でも硬",
+   "span": 4,
+   "jp": "鱗や殻などの魔獣素材の中でも硬\nいものを集めて作成された。\n優秀な防御力を発揮する。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xeab",
-   "ptr": "0xeab",
-   "slots": [
-    [
-     23,
-     3
-    ]
-   ],
-   "jp": "いものを集めて作成された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xec6",
-   "ptr": "0xec6",
-   "slots": [
-    [
-     23,
-     4
-    ]
-   ],
-   "jp": "優秀な防御力を発揮する。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xedf",
-   "ptr": "0xedf",
+   "id": "ExplanationData.fbe/001:24.0",
+   "ptr": 24,
    "slots": [
     [
      24,
      0
     ]
    ],
+   "span": 2,
    "jp": "魔物が苦手とする盾。",
    "en": "",
    "max": 0,
@@ -1976,74 +798,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xef4",
-   "ptr": "0xef4",
+   "id": "ExplanationData.fbe/001:24.2",
+   "ptr": 24,
    "slots": [
     [
      24,
      2
     ]
    ],
-   "jp": "魔物の力を封じる宝玉を盾に埋め",
+   "span": 4,
+   "jp": "魔物の力を封じる宝玉を盾に埋め\n込んでいる。\n重量、防御力共に文句のつけよう\nがないレベル。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xf13",
-   "ptr": "0xf13",
-   "slots": [
-    [
-     24,
-     3
-    ]
-   ],
-   "jp": "込んでいる。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xf20",
-   "ptr": "0xf20",
-   "slots": [
-    [
-     24,
-     4
-    ]
-   ],
-   "jp": "重量、防御力共に文句のつけよう",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xf3f",
-   "ptr": "0xf3f",
-   "slots": [
-    [
-     24,
-     5
-    ]
-   ],
-   "jp": "がないレベル。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xf4e",
-   "ptr": "0xf4e",
+   "id": "ExplanationData.fbe/001:25.0",
+   "ptr": 25,
    "slots": [
     [
      25,
      0
     ]
    ],
+   "span": 2,
    "jp": "魔法障壁を宝石で再現した盾。",
    "en": "",
    "max": 0,
@@ -2051,59 +830,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xf6b",
-   "ptr": "0xf6b",
+   "id": "ExplanationData.fbe/001:25.2",
+   "ptr": 25,
    "slots": [
     [
      25,
      2
     ]
    ],
-   "jp": "甲羅状に透明度のある宝石系の",
+   "span": 4,
+   "jp": "甲羅状に透明度のある宝石系の\n鉱物を組み合わせて作成された。\n重さも防御力も高い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xf88",
-   "ptr": "0xf88",
-   "slots": [
-    [
-     25,
-     3
-    ]
-   ],
-   "jp": "鉱物を組み合わせて作成された。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xfa7",
-   "ptr": "0xfa7",
-   "slots": [
-    [
-     25,
-     4
-    ]
-   ],
-   "jp": "重さも防御力も高い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0xfbc",
-   "ptr": "0xfbc",
+   "id": "ExplanationData.fbe/001:26.0",
+   "ptr": 26,
    "slots": [
     [
      26,
      0
     ]
    ],
+   "span": 2,
    "jp": "白銀で出来た大盾。",
    "en": "",
    "max": 0,
@@ -2111,59 +862,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xfcf",
-   "ptr": "0xfcf",
+   "id": "ExplanationData.fbe/001:26.2",
+   "ptr": 26,
    "slots": [
     [
      26,
      2
     ]
    ],
-   "jp": "白銀を加工して、幅広かつ長くし",
+   "span": 4,
+   "jp": "白銀を加工して、幅広かつ長くし\nたもの。\n多少重いが、それ以上に高い防御\n力を誇る。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0xfee",
-   "ptr": "0xfee",
-   "slots": [
-    [
-     26,
-     4
-    ]
-   ],
-   "jp": "多少重いが、それ以上に高い防御",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x100d",
-   "ptr": "0x100d",
-   "slots": [
-    [
-     26,
-     5
-    ]
-   ],
-   "jp": "力を誇る。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x1018",
-   "ptr": "0x1018",
+   "id": "ExplanationData.fbe/001:27.0",
+   "ptr": 27,
    "slots": [
     [
      27,
      0
     ]
    ],
+   "span": 2,
    "jp": "深い闇色をした盾。",
    "en": "",
    "max": 0,
@@ -2171,74 +894,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x102b",
-   "ptr": "0x102b",
+   "id": "ExplanationData.fbe/001:27.2",
+   "ptr": 27,
    "slots": [
     [
      27,
      2
     ]
    ],
-   "jp": "魔物の血を受けた盾が変化し、",
+   "span": 4,
+   "jp": "魔物の血を受けた盾が変化し、\n強い魔力を持つようになったもの。\n強力な魔力の効果で高い防御力が\n付加されている。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x1048",
-   "ptr": "0x1048",
-   "slots": [
-    [
-     27,
-     3
-    ]
-   ],
-   "jp": "強い魔力を持つようになったもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x1069",
-   "ptr": "0x1069",
-   "slots": [
-    [
-     27,
-     4
-    ]
-   ],
-   "jp": "強力な魔力の効果で高い防御力が",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x1088",
-   "ptr": "0x1088",
-   "slots": [
-    [
-     27,
-     5
-    ]
-   ],
-   "jp": "付加されている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x1099",
-   "ptr": "0x1099",
+   "id": "ExplanationData.fbe/001:28.0",
+   "ptr": 28,
    "slots": [
     [
      28,
      0
     ]
    ],
+   "span": 2,
    "jp": "硬度の高い水晶を使った盾。",
    "en": "",
    "max": 0,
@@ -2246,74 +926,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x10b4",
-   "ptr": "0x10b4",
+   "id": "ExplanationData.fbe/001:28.2",
+   "ptr": 28,
    "slots": [
     [
      28,
      2
     ]
    ],
-   "jp": "鉱物から取り出した、透明度の",
+   "span": 4,
+   "jp": "鉱物から取り出した、透明度の\n高い水晶を利用して作られた。\n魔力を帯びやすく、魔力を受ける\nと白く光るという性質がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x10d1",
-   "ptr": "0x10d1",
-   "slots": [
-    [
-     28,
-     3
-    ]
-   ],
-   "jp": "高い水晶を利用して作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x10ee",
-   "ptr": "0x10ee",
-   "slots": [
-    [
-     28,
-     4
-    ]
-   ],
-   "jp": "魔力を帯びやすく、魔力を受ける",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x110d",
-   "ptr": "0x110d",
-   "slots": [
-    [
-     28,
-     5
-    ]
-   ],
-   "jp": "と白く光るという性質がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x112a",
-   "ptr": "0x112a",
+   "id": "ExplanationData.fbe/001:29.0",
+   "ptr": 29,
    "slots": [
     [
      29,
      0
     ]
    ],
+   "span": 2,
    "jp": "古代獣の爪や牙を使用した大盾。",
    "en": "",
    "max": 0,
@@ -2321,74 +958,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x1149",
-   "ptr": "0x1149",
+   "id": "ExplanationData.fbe/001:29.2",
+   "ptr": 29,
    "slots": [
     [
      29,
      2
     ]
    ],
-   "jp": "古代獣の頭骨を核にしつつ、金属",
+   "span": 4,
+   "jp": "古代獣の頭骨を核にしつつ、金属\nを貼り合わせて作られた。\nサイズはかなり大きいが、それに\n見合わずそこそこ軽い。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x1168",
-   "ptr": "0x1168",
-   "slots": [
-    [
-     29,
-     3
-    ]
-   ],
-   "jp": "を貼り合わせて作られた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x1181",
-   "ptr": "0x1181",
-   "slots": [
-    [
-     29,
-     4
-    ]
-   ],
-   "jp": "サイズはかなり大きいが、それに",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x11a0",
-   "ptr": "0x11a0",
-   "slots": [
-    [
-     29,
-     5
-    ]
-   ],
-   "jp": "見合わずそこそこ軽い。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x11b7",
-   "ptr": "0x11b7",
+   "id": "ExplanationData.fbe/001:30.0",
+   "ptr": 30,
    "slots": [
     [
      30,
      0
     ]
    ],
+   "span": 2,
    "jp": "邪悪や災厄を払うという伝説の盾。",
    "en": "",
    "max": 0,
@@ -2396,74 +990,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x11d8",
-   "ptr": "0x11d8",
+   "id": "ExplanationData.fbe/001:30.2",
+   "ptr": 30,
    "slots": [
     [
      30,
      2
     ]
    ],
-   "jp": "強力な力を秘めた宝玉と、それを",
+   "span": 4,
+   "jp": "強力な力を秘めた宝玉と、それを\n引き出す魔法金属からできている。\n盾の中では最強クラスの防御力を\n持つ。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x11f7",
-   "ptr": "0x11f7",
-   "slots": [
-    [
-     30,
-     3
-    ]
-   ],
-   "jp": "引き出す魔法金属からできている。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x1218",
-   "ptr": "0x1218",
-   "slots": [
-    [
-     30,
-     4
-    ]
-   ],
-   "jp": "盾の中では最強クラスの防御力を",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x1237",
-   "ptr": "0x1237",
-   "slots": [
-    [
-     30,
-     5
-    ]
-   ],
-   "jp": "持つ。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x123e",
-   "ptr": "0x123e",
+   "id": "ExplanationData.fbe/001:31.0",
+   "ptr": 31,
    "slots": [
     [
      31,
      0
     ]
    ],
+   "span": 2,
    "jp": "魔力を帯びた素材だけを使った盾。",
    "en": "",
    "max": 0,
@@ -2471,74 +1022,31 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x125f",
-   "ptr": "0x125f",
+   "id": "ExplanationData.fbe/001:31.2",
+   "ptr": 31,
    "slots": [
     [
      31,
      2
     ]
    ],
-   "jp": "高純度の魔力を秘めた自然素材と、",
+   "span": 4,
+   "jp": "高純度の魔力を秘めた自然素材と、\n魔物の素材を組み合わせたもの。\n圧倒的な魔力を秘め、それにより\nすさまじい防御力がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x1280",
-   "ptr": "0x1280",
-   "slots": [
-    [
-     31,
-     3
-    ]
-   ],
-   "jp": "魔物の素材を組み合わせたもの。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x129f",
-   "ptr": "0x129f",
-   "slots": [
-    [
-     31,
-     4
-    ]
-   ],
-   "jp": "圧倒的な魔力を秘め、それにより",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x12be",
-   "ptr": "0x12be",
-   "slots": [
-    [
-     31,
-     5
-    ]
-   ],
-   "jp": "すさまじい防御力がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x12d7",
-   "ptr": "0x12d7",
+   "id": "ExplanationData.fbe/001:32.0",
+   "ptr": 32,
    "slots": [
     [
      32,
      0
     ]
    ],
+   "span": 2,
    "jp": "古代文明の技術が使われた盾。",
    "en": "",
    "max": 0,
@@ -2546,68 +1054,60 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x12f4",
-   "ptr": "0x12f4",
+   "id": "ExplanationData.fbe/001:32.2",
+   "ptr": 32,
    "slots": [
     [
      32,
      2
     ]
    ],
-   "jp": "過去の記録に登場する、古代文明",
+   "span": 4,
+   "jp": "過去の記録に登場する、古代文明\nの戦士が装備していた。\n高いレベルで安定した重量と防御\n力がある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x1313",
-   "ptr": "0x1313",
+   "id": "ExplanationData.fbe/001:33.0",
+   "ptr": 33,
    "slots": [
     [
-     32,
-     3
+     33,
+     0
     ]
    ],
-   "jp": "の戦士が装備していた。",
+   "span": 2,
+   "jp": "",
    "en": "",
    "max": 0,
    "box": "myu0_expl_001",
-   "status": "todo"
+   "status": "data"
   },
   {
-   "id": "ExplanationData.fbe/001@0x132a",
-   "ptr": "0x132a",
+   "id": "ExplanationData.fbe/001:33.2",
+   "ptr": 33,
    "slots": [
     [
-     32,
-     4
-    ]
-   ],
-   "jp": "高いレベルで安定した重量と防御",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x1349",
-   "ptr": "0x1349",
-   "slots": [
+     33,
+     2
+    ],
     [
-     32,
-     5
+     39,
+     2
     ]
    ],
-   "jp": "力がある。",
+   "span": 4,
+   "jp": "",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
+   "box": "myu0_expl_001_detail",
+   "status": "data"
   },
   {
-   "id": "ExplanationData.fbe/001@0x1354",
-   "ptr": "0x1354",
+   "id": "ExplanationData.fbe/001:34.0",
+   "ptr": 34,
    "slots": [
     [
      34,
@@ -2630,6 +1130,7 @@
      0
     ]
    ],
+   "span": 2,
    "jp": "爆発力のある発火用の粉末。",
    "en": "",
    "max": 0,
@@ -2637,8 +1138,8 @@
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x136f",
-   "ptr": "0x136f",
+   "id": "ExplanationData.fbe/001:34.2",
+   "ptr": 34,
    "slots": [
     [
      34,
@@ -2661,83 +1162,23 @@
      2
     ]
    ],
-   "jp": "ほとんど威力はないが、近年魔法",
+   "span": 4,
+   "jp": "ほとんど威力はないが、近年魔法\nとの併用により見直されてきた。\n単体での爆発力はバネにおとる。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_001",
+   "box": "myu0_expl_001_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/001@0x138e",
-   "ptr": "0x138e",
-   "slots": [
-    [
-     34,
-     3
-    ],
-    [
-     35,
-     3
-    ],
-    [
-     36,
-     3
-    ],
-    [
-     37,
-     3
-    ],
-    [
-     38,
-     3
-    ]
-   ],
-   "jp": "との併用により見直されてきた。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x13ad",
-   "ptr": "0x13ad",
-   "slots": [
-    [
-     34,
-     4
-    ],
-    [
-     35,
-     4
-    ],
-    [
-     36,
-     4
-    ],
-    [
-     37,
-     4
-    ],
-    [
-     38,
-     4
-    ]
-   ],
-   "jp": "単体での爆発力はバネにおとる。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_001",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/001@0x13cc",
-   "ptr": "0x13cc",
+   "id": "ExplanationData.fbe/001:39.0",
+   "ptr": 39,
    "slots": [
     [
      39,
      0
     ]
    ],
+   "span": 2,
    "jp": "とりあえずの盾",
    "en": "",
    "max": 0,

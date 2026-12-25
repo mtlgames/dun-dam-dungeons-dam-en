@@ -8,26 +8,22 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/011~11/001:1",
    "ptr": 1,
-   "jp": "「おや、{var:04}君",
+   "jp": "「おや、{var:04}君\nゆっくりしていきたまえ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/011~11/001:2",
-   "ptr": 2,
-   "jp": "ゆっくりしていきたまえ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "カーマット",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/011~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "カーマット",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "「お金はもう充分なのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "カーマット"
   },
   {
    "id": "CharaScriptPack.fbe/001/011~11/001:5",

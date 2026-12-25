@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "data"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "…………",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "CharaScriptPack.fbe/001/267~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "data"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "…………日誌つけようか",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "CharaScriptPack.fbe/001/267~11/001:4",
@@ -44,7 +46,7 @@
    "jp": "日誌をつける（記録）",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_choice",
    "status": "todo"
   },
   {
@@ -53,7 +55,7 @@
    "jp": "やめておく",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_choice",
    "status": "todo"
   },
   {

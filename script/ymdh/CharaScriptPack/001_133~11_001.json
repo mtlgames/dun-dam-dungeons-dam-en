@@ -8,35 +8,23 @@
    "jp": "ナミ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/133~11/001:1",
    "ptr": 1,
-   "jp": "「若い頃は西国のワイドアイラン",
+   "jp": "「若い頃は西国のワイドアイラン\nドで、ダムに配達の仕事とかして\nたんだよ☆",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/133~11/001:2",
-   "ptr": 2,
-   "jp": "ドで、ダムに配達の仕事とかして",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/133~11/001:3",
-   "ptr": 3,
-   "jp": "たんだよ☆",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナミ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/133~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "ナミ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/133~11/001:5",
    "ptr": 5,
-   "jp": "冬山のダムって、意外と雪積もる",
+   "jp": "冬山のダムって、意外と雪積もる\nのよねー」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/133~11/001:6",
-   "ptr": 6,
-   "jp": "のよねー」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナミ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/133~11/001:7",

@@ -8,35 +8,23 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:1",
    "ptr": 1,
-   "jp": "「凄いわ～何もかも最新設備よ～",
+   "jp": "「凄いわ～何もかも最新設備よ～\nこれも{var:04}君のおかげよ～\n期待してくれてうれしい～",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:2",
-   "ptr": 2,
-   "jp": "これも{var:04}君のおかげよ～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:3",
-   "ptr": 3,
-   "jp": "期待してくれてうれしい～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:4",
@@ -44,53 +32,36 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:5",
    "ptr": 5,
-   "jp": "全力で頑張るわ～",
+   "jp": "全力で頑張るわ～\nこれからもよろしくね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:6",
-   "ptr": 6,
-   "jp": "これからもよろしくね～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:7",
    "ptr": 7,
-   "jp": "合成の費用がやや下がった。",
+   "jp": "合成の費用がやや下がった。\n精錬の費用がやや下がった。\n精錬の確率がやや上がった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:8",
-   "ptr": 8,
-   "jp": "精錬の費用がやや下がった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:9",
-   "ptr": 9,
-   "jp": "精錬の確率がやや上がった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:10",
@@ -98,7 +69,7 @@
    "jp": "研究所の耐久度が上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
@@ -107,35 +78,23 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:12",
    "ptr": 12,
-   "jp": "「凄いわ～何もかも最新設備よ～",
+   "jp": "「凄いわ～何もかも最新設備よ～\nこれも{var:04}君のおかげよ～\n期待してくれてうれしい～",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:13",
-   "ptr": 13,
-   "jp": "これも{var:04}君のおかげよ～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:14",
-   "ptr": 14,
-   "jp": "期待してくれてうれしい～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    12,
+    13,
+    14
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:15",
@@ -143,26 +102,22 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:16",
    "ptr": 16,
-   "jp": "火薬も最高の物を作れるわ～",
+   "jp": "火薬も最高の物を作れるわ～\nこれからもよろしくね～",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:17",
-   "ptr": 17,
-   "jp": "これからもよろしくね～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    16,
+    17
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:18",
@@ -170,80 +125,50 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:19",
    "ptr": 19,
-   "jp": "今日の分の火薬は～",
+   "jp": "今日の分の火薬は～\nもうできてるから～\n後で受け取ってね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:20",
-   "ptr": 20,
-   "jp": "もうできてるから～",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:21",
-   "ptr": 21,
-   "jp": "後で受け取ってね～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    19,
+    20,
+    21
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:22",
    "ptr": 22,
-   "jp": "合成の費用がやや下がった。",
+   "jp": "合成の費用がやや下がった。\n精錬の費用がやや下がった。\n精錬の確率がやや上がった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:23",
-   "ptr": 23,
-   "jp": "精錬の費用がやや下がった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:24",
-   "ptr": 24,
-   "jp": "精錬の確率がやや上がった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:25",
    "ptr": 25,
-   "jp": "研究所の耐久度が上昇した。",
+   "jp": "研究所の耐久度が上昇した。\n火薬の威力が最高になった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:26",
-   "ptr": 26,
-   "jp": "火薬の威力が最高になった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    25,
+    26
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:27",
@@ -251,53 +176,36 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:28",
    "ptr": 28,
-   "jp": "「あ、そうだ～良かったら～",
+   "jp": "「あ、そうだ～良かったら～\nこれもらって～プレゼントなの～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:29",
-   "ptr": 29,
-   "jp": "これもらって～プレゼントなの～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    28,
+    29
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:30",
    "ptr": 30,
-   "jp": "魔獣の剛鋭爪、魔獣の剛鋭牙、",
+   "jp": "魔獣の剛鋭爪、魔獣の剛鋭牙、\n魔獣の強曲骨、魔物の強長骨、\n重骨塊を手に入れた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:31",
-   "ptr": 31,
-   "jp": "魔獣の強曲骨、魔物の強長骨、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:32",
-   "ptr": 32,
-   "jp": "重骨塊を手に入れた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    30,
+    31,
+    32
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:33",
@@ -305,7 +213,7 @@
    "jp": "しかし倉庫は一杯だった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
@@ -314,35 +222,23 @@
    "jp": "マリア",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:35",
    "ptr": 35,
-   "jp": "「あら～今日いっぱいは置いてお",
+   "jp": "「あら～今日いっぱいは置いてお\nけるわ～良かったら倉庫を空けて\nまた来てね～」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:36",
-   "ptr": 36,
-   "jp": "けるわ～良かったら倉庫を空けて",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/034~11/001:37",
-   "ptr": 37,
-   "jp": "また来てね～」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マリア",
+   "lines": [
+    35,
+    36,
+    37
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/034~11/001:38",

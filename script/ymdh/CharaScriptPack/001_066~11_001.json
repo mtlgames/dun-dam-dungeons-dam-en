@@ -8,35 +8,23 @@
    "jp": "ムラサキ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/066~11/001:1",
    "ptr": 1,
-   "jp": "「攻撃と生存のバランスを考える",
+   "jp": "「攻撃と生存のバランスを考える\nと、一撃離脱型が一番いいのか\nなぁ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/066~11/001:2",
-   "ptr": 2,
-   "jp": "と、一撃離脱型が一番いいのか",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/066~11/001:3",
-   "ptr": 3,
-   "jp": "なぁ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ムラサキ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/066~11/001:4",

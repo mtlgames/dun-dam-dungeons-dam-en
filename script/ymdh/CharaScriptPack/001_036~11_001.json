@@ -8,26 +8,22 @@
    "jp": "ジンバ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/036~11/001:1",
    "ptr": 1,
-   "jp": "「んー、なんだか今日も放水のに",
+   "jp": "「んー、なんだか今日も放水のに\nおいがする。プンプンとな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/036~11/001:2",
-   "ptr": 2,
-   "jp": "おいがする。プンプンとな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ジンバ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/036~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ジンバ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/036~11/001:4",
    "ptr": 4,
-   "jp": "このにおいこそ、戦いのにおい",
+   "jp": "このにおいこそ、戦いのにおい\nだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/036~11/001:5",
-   "ptr": 5,
-   "jp": "だ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ジンバ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/036~11/001:6",

@@ -8,71 +8,50 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/060~11/001:1",
    "ptr": 1,
-   "jp": "「{var:04}坊、",
+   "jp": "「{var:04}坊、\n築ダムが終わったぞ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/060~11/001:2",
-   "ptr": 2,
-   "jp": "築ダムが終わったぞ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/060~11/001:3",
    "ptr": 3,
-   "jp": "戦いが終わった後にはさぞや",
+   "jp": "戦いが終わった後にはさぞや\n生活に活かせるじゃろうて」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/060~11/001:4",
-   "ptr": 4,
-   "jp": "生活に活かせるじゃろうて」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/060~11/001:5",
    "ptr": 5,
-   "jp": "築ダムが完了した。",
+   "jp": "築ダムが完了した。\nダムの性能が上昇した。\nダムの耐久度が上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/060~11/001:6",
-   "ptr": 6,
-   "jp": "ダムの性能が上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/060~11/001:7",
-   "ptr": 7,
-   "jp": "ダムの耐久度が上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/060~11/001:8",

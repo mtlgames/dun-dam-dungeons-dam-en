@@ -8,7 +8,7 @@
    "jp": "レイコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「放水も効果性を考えないと。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "レイコ"
   },
   {
    "id": "CharaScriptPack.fbe/001/023~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "レイコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/023~11/001:3",
    "ptr": 3,
-   "jp": "ヘタな鉄砲は数撃っても気持ち良",
+   "jp": "ヘタな鉄砲は数撃っても気持ち良\nいだけで終わるわよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/023~11/001:4",
-   "ptr": 4,
-   "jp": "いだけで終わるわよ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "レイコ",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/023~11/001:5",

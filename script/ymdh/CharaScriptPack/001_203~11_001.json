@@ -8,7 +8,7 @@
    "jp": "ウサコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「とにかく膝と腰にキツいかな？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ウサコ"
   },
   {
    "id": "CharaScriptPack.fbe/001/203~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "ウサコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "それに冷えは女性の大敵だからね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ウサコ"
   },
   {
    "id": "CharaScriptPack.fbe/001/203~11/001:4",
@@ -44,26 +46,22 @@
    "jp": "ウサコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/203~11/001:5",
    "ptr": 5,
-   "jp": "冬場の棚卸しを一回やる度に、冷",
+   "jp": "冬場の棚卸しを一回やる度に、冷\nえが２－３日続いちゃうのよね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/203~11/001:6",
-   "ptr": 6,
-   "jp": "えが２－３日続いちゃうのよね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ウサコ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/203~11/001:7",

@@ -5,20 +5,15 @@
   {
    "id": "EventScriptPack.fbe/001/172~11/001:0",
    "ptr": 0,
-   "jp": "珍しく患者が途切れ、{var:04}",
+   "jp": "珍しく患者が途切れ、{var:04}\nとダイドはお茶を飲んでいた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:1",
-   "ptr": 1,
-   "jp": "とダイドはお茶を飲んでいた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:2",
@@ -26,7 +21,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -35,8 +30,9 @@
    "jp": "「静かですね……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:4",
@@ -44,26 +40,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:5",
    "ptr": 5,
-   "jp": "「うむ……珍しいが、",
+   "jp": "「うむ……珍しいが、\nありがたいことじゃのう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:6",
-   "ptr": 6,
-   "jp": "ありがたいことじゃのう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:7",
@@ -71,35 +63,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:8",
    "ptr": 8,
-   "jp": "「……{var:04}君、少しこの老",
+   "jp": "「……{var:04}君、少しこの老\nいぼれの話に付き合ってもらえる\nかの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:9",
-   "ptr": 9,
-   "jp": "いぼれの話に付き合ってもらえる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:10",
-   "ptr": 10,
-   "jp": "かの？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:11",
@@ -107,7 +87,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -116,8 +96,9 @@
    "jp": "「ええ、いいですよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:13",
@@ -125,35 +106,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:14",
    "ptr": 14,
-   "jp": "「ありがとうの。",
+   "jp": "「ありがとうの。\n……そもそも始まりは、昔の\n水不足じゃった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:15",
-   "ptr": 15,
-   "jp": "……そもそも始まりは、昔の",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:16",
-   "ptr": 16,
-   "jp": "水不足じゃった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    14,
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:17",
@@ -161,35 +130,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:18",
    "ptr": 18,
-   "jp": "ダムの水が干上がり、深刻な水不",
+   "jp": "ダムの水が干上がり、深刻な水不\n足は作物を枯らせ、飢饉（ききん）\nになったのじゃ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:19",
-   "ptr": 19,
-   "jp": "足は作物を枯らせ、飢饉（ききん）",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:20",
-   "ptr": 20,
-   "jp": "になったのじゃ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    18,
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:21",
@@ -197,35 +154,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:22",
    "ptr": 22,
-   "jp": "ひどいものじゃった。",
+   "jp": "ひどいものじゃった。\nその時ワシはまだ医者でもなんで\nもなくての。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:23",
-   "ptr": 23,
-   "jp": "その時ワシはまだ医者でもなんで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:24",
-   "ptr": 24,
-   "jp": "もなくての。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:25",
@@ -233,26 +178,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:26",
    "ptr": 26,
-   "jp": "目の前で苦しむ家族を救うことが",
+   "jp": "目の前で苦しむ家族を救うことが\nできんかった……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:27",
-   "ptr": 27,
-   "jp": "できんかった……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    26,
+    27
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:28",
@@ -260,7 +201,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -269,8 +210,9 @@
    "jp": "「……そんなことが」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:30",
@@ -278,35 +220,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:31",
    "ptr": 31,
-   "jp": "「その時、ワシは街に医者が",
+   "jp": "「その時、ワシは街に医者が\n居ないということが、どういう\nことかわかったのじゃ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:32",
-   "ptr": 32,
-   "jp": "居ないということが、どういう",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:33",
-   "ptr": 33,
-   "jp": "ことかわかったのじゃ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    31,
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:34",
@@ -314,35 +244,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:35",
    "ptr": 35,
-   "jp": "助けられるはずの人が助からず、",
+   "jp": "助けられるはずの人が助からず、\n物言わぬ骸となるさまを目にして\nやっとな……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:36",
-   "ptr": 36,
-   "jp": "物言わぬ骸となるさまを目にして",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:37",
-   "ptr": 37,
-   "jp": "やっとな……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    35,
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:38",
@@ -350,26 +268,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:39",
    "ptr": 39,
-   "jp": "そして、誰もいないならワシが",
+   "jp": "そして、誰もいないならワシが\nなるしかないと思った」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:40",
-   "ptr": 40,
-   "jp": "なるしかないと思った」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:41",
@@ -377,7 +291,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -386,8 +300,9 @@
    "jp": "「それで医者に？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:43",
@@ -395,35 +310,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:44",
    "ptr": 44,
-   "jp": "「そうじゃ。",
+   "jp": "「そうじゃ。\n{var:04}君、戦っている者たち\nにも帰りを待つ家族がおる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:45",
-   "ptr": 45,
-   "jp": "{var:04}君、戦っている者たち",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:46",
-   "ptr": 46,
-   "jp": "にも帰りを待つ家族がおる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    44,
+    45,
+    46
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:47",
@@ -431,35 +334,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:48",
    "ptr": 48,
-   "jp": "無理が必要なこともあるじゃろう。",
+   "jp": "無理が必要なこともあるじゃろう。\n苦しい選択や、非情な指示が必要\nなこともあるかも知れぬ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:49",
-   "ptr": 49,
-   "jp": "苦しい選択や、非情な指示が必要",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:50",
-   "ptr": 50,
-   "jp": "なこともあるかも知れぬ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    48,
+    49,
+    50
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:51",
@@ -467,26 +358,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:52",
    "ptr": 52,
-   "jp": "しかし、出来るなら誰も死なぬ",
+   "jp": "しかし、出来るなら誰も死なぬ\nように注意して欲しいのじゃ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:53",
-   "ptr": 53,
-   "jp": "ように注意して欲しいのじゃ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    52,
+    53
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:54",
@@ -494,26 +381,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:55",
    "ptr": 55,
-   "jp": "生きて帰してくれさえすれば、",
+   "jp": "生きて帰してくれさえすれば、\n後はワシの分野じゃ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:56",
-   "ptr": 56,
-   "jp": "後はワシの分野じゃ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    55,
+    56
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:57",
@@ -521,26 +404,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:58",
    "ptr": 58,
-   "jp": "例えどんな怪我でもどうにかして",
+   "jp": "例えどんな怪我でもどうにかして\n見せる」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:59",
-   "ptr": 59,
-   "jp": "見せる」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    58,
+    59
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:60",
@@ -548,7 +427,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -557,8 +436,9 @@
    "jp": "「はい、それはもちろん……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:62",
@@ -566,7 +446,7 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -575,26 +455,23 @@
    "jp": "「……ありがとうの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド"
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:64",
    "ptr": 64,
-   "jp": "そんなダイドに、{var:04}も",
+   "jp": "そんなダイドに、{var:04}も\n笑顔でうなずくのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/172~11/001:65",
-   "ptr": 65,
-   "jp": "笑顔でうなずくのだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    64,
+    65
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/172~11/001:66",

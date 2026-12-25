@@ -8,26 +8,22 @@
    "jp": "サン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/118~11/001:1",
    "ptr": 1,
-   "jp": "「よろこべ、また面白くなっちまっ",
+   "jp": "「よろこべ、また面白くなっちまっ\nた！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/118~11/001:2",
-   "ptr": 2,
-   "jp": "た！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "サン",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/118~11/001:3",

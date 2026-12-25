@@ -8,26 +8,22 @@
    "jp": "ダイスケ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/170~11/001:1",
    "ptr": 1,
-   "jp": "「よし、俺も手伝うぜ",
+   "jp": "「よし、俺も手伝うぜ\nフェニックス放流！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/170~11/001:2",
-   "ptr": 2,
-   "jp": "フェニックス放流！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイスケ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/170~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ダイスケ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/170~11/001:4",
    "ptr": 4,
-   "jp": "ぬおー！　なにゆえ俺の股間だけ",
+   "jp": "ぬおー！　なにゆえ俺の股間だけ\nディスチャージ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/170~11/001:5",
-   "ptr": 5,
-   "jp": "ディスチャージ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイスケ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/170~11/001:6",

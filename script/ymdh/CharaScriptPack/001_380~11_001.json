@@ -8,35 +8,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/380~11/001:1",
    "ptr": 1,
-   "jp": "「あの巨大な蛇を破壊、か。",
+   "jp": "「あの巨大な蛇を破壊、か。\nただでさえ大きいのに\n水を吸って更に大きく",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/380~11/001:2",
-   "ptr": 2,
-   "jp": "ただでさえ大きいのに",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/380~11/001:3",
-   "ptr": 3,
-   "jp": "水を吸って更に大きく",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/380~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/380~11/001:5",
    "ptr": 5,
-   "jp": "『コア』とやらも簡単には",
+   "jp": "『コア』とやらも簡単には\n破壊出来ないかもしれないね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/380~11/001:6",
-   "ptr": 6,
-   "jp": "破壊出来ないかもしれないね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/380~11/001:7",

@@ -14,808 +14,387 @@
  "pool_prefix_hex": "",
  "entries": [
   {
-   "id": "ExplanationData.fbe/008@0x120",
-   "ptr": "0x120",
+   "id": "ExplanationData.fbe/008:0.0",
+   "ptr": 0,
    "slots": [
     [
      0,
      0
-    ],
-    [
-     0,
-     1
-    ],
-    [
-     0,
-     2
-    ],
-    [
-     0,
-     3
-    ],
-    [
-     0,
-     4
-    ],
-    [
-     0,
-     5
     ]
    ],
-   "jp": "なし",
+   "span": 2,
+   "jp": "なし\nなし",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x125",
-   "ptr": "0x125",
+   "id": "ExplanationData.fbe/008:0.2",
+   "ptr": 0,
+   "slots": [
+    [
+     0,
+     2
+    ]
+   ],
+   "span": 4,
+   "jp": "なし\nなし\nなし\nなし",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_008_detail",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/008:1.0",
+   "ptr": 1,
    "slots": [
     [
      1,
      0
     ]
    ],
-   "jp": "少しだけライフが回復する薬。",
+   "span": 2,
+   "jp": "少しだけライフが回復する薬。\nＨＰ回復　20",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x142",
-   "ptr": "0x142",
-   "slots": [
-    [
-     1,
-     1
-    ]
-   ],
-   "jp": "ＨＰ回復　20",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x14f",
-   "ptr": "0x14f",
+   "id": "ExplanationData.fbe/008:1.2",
+   "ptr": 1,
    "slots": [
     [
      1,
      2
-    ],
-    [
-     2,
-     2
-    ],
-    [
-     3,
-     2
-    ],
-    [
-     4,
-     2
-    ],
-    [
-     5,
-     2
-    ],
-    [
-     6,
-     2
-    ],
-    [
-     7,
-     2
-    ],
-    [
-     8,
-     2
-    ],
-    [
-     9,
-     2
-    ],
-    [
-     10,
-     2
     ]
    ],
-   "jp": "飲むことによって効力を発揮し、",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n使用者に活力を与える。\n内容量は２００ＭＬと手軽に飲\nめるサイズ。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x16e",
-   "ptr": "0x16e",
-   "slots": [
-    [
-     1,
-     3
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     3,
-     3
-    ]
-   ],
-   "jp": "使用者に活力を与える。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x185",
-   "ptr": "0x185",
-   "slots": [
-    [
-     1,
-     4
-    ],
-    [
-     4,
-     4
-    ]
-   ],
-   "jp": "内容量は２００ＭＬと手軽に飲",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x1a2",
-   "ptr": "0x1a2",
-   "slots": [
-    [
-     1,
-     5
-    ],
-    [
-     4,
-     5
-    ]
-   ],
-   "jp": "めるサイズ。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x1af",
-   "ptr": "0x1af",
+   "id": "ExplanationData.fbe/008:2.0",
+   "ptr": 2,
    "slots": [
     [
      2,
      0
     ]
    ],
-   "jp": "そこそこライフが回復する薬。",
+   "span": 2,
+   "jp": "そこそこライフが回復する薬。\nＨＰ回復　60",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x1cc",
-   "ptr": "0x1cc",
+   "id": "ExplanationData.fbe/008:2.2",
+   "ptr": 2,
    "slots": [
     [
      2,
-     1
+     2
     ]
    ],
-   "jp": "ＨＰ回復　60",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n使用者に活力を与える。\n内容量は３５０ＭＬと結構な量\nがある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x1d9",
-   "ptr": "0x1d9",
-   "slots": [
-    [
-     2,
-     4
-    ],
-    [
-     5,
-     4
-    ]
-   ],
-   "jp": "内容量は３５０ＭＬと結構な量",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x1f6",
-   "ptr": "0x1f6",
-   "slots": [
-    [
-     2,
-     5
-    ],
-    [
-     5,
-     5
-    ]
-   ],
-   "jp": "がある。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x1ff",
-   "ptr": "0x1ff",
+   "id": "ExplanationData.fbe/008:3.0",
+   "ptr": 3,
    "slots": [
     [
      3,
      0
     ]
    ],
-   "jp": "かなりライフが回復する薬。",
+   "span": 2,
+   "jp": "かなりライフが回復する薬。\nＨＰ回復　300",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x21a",
-   "ptr": "0x21a",
+   "id": "ExplanationData.fbe/008:3.2",
+   "ptr": 3,
    "slots": [
     [
      3,
-     1
+     2
     ]
    ],
-   "jp": "ＨＰ回復　300",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n使用者に活力を与える。\n内容量が５００ＭＬもあるので、\n飲むのが大変。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x228",
-   "ptr": "0x228",
-   "slots": [
-    [
-     3,
-     4
-    ]
-   ],
-   "jp": "内容量が５００ＭＬもあるので、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x247",
-   "ptr": "0x247",
-   "slots": [
-    [
-     3,
-     5
-    ],
-    [
-     6,
-     5
-    ]
-   ],
-   "jp": "飲むのが大変。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x256",
-   "ptr": "0x256",
+   "id": "ExplanationData.fbe/008:4.0",
+   "ptr": 4,
    "slots": [
     [
      4,
      0
     ]
    ],
-   "jp": "少しだけマナが回復する薬。",
+   "span": 2,
+   "jp": "少しだけマナが回復する薬。\nＭＰ回復　10",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x271",
-   "ptr": "0x271",
+   "id": "ExplanationData.fbe/008:4.2",
+   "ptr": 4,
    "slots": [
     [
      4,
-     1
+     2
     ]
    ],
-   "jp": "ＭＰ回復　10",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n使用者に気力を与える。\n内容量は２００ＭＬと手軽に飲\nめるサイズ。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x27e",
-   "ptr": "0x27e",
-   "slots": [
-    [
-     4,
-     3
-    ],
-    [
-     5,
-     3
-    ],
-    [
-     6,
-     3
-    ]
-   ],
-   "jp": "使用者に気力を与える。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x295",
-   "ptr": "0x295",
+   "id": "ExplanationData.fbe/008:5.0",
+   "ptr": 5,
    "slots": [
     [
      5,
      0
     ]
    ],
-   "jp": "そこそこマナが回復する薬。",
+   "span": 2,
+   "jp": "そこそこマナが回復する薬。\nＭＰ回復　30",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x2b0",
-   "ptr": "0x2b0",
+   "id": "ExplanationData.fbe/008:5.2",
+   "ptr": 5,
    "slots": [
     [
      5,
-     1
+     2
     ]
    ],
-   "jp": "ＭＰ回復　30",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n使用者に気力を与える。\n内容量は３５０ＭＬと結構な量\nがある。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x2bd",
-   "ptr": "0x2bd",
+   "id": "ExplanationData.fbe/008:6.0",
+   "ptr": 6,
    "slots": [
     [
      6,
      0
     ]
    ],
-   "jp": "かなりマナが回復する薬。",
+   "span": 2,
+   "jp": "かなりマナが回復する薬。\nＭＰ回復　100",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x2d6",
-   "ptr": "0x2d6",
+   "id": "ExplanationData.fbe/008:6.2",
+   "ptr": 6,
    "slots": [
     [
      6,
-     1
+     2
     ]
    ],
-   "jp": "ＭＰ回復　100",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n使用者に気力を与える。\n内容量は５００ＭＬもあるので、\n飲むのが大変。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x2e4",
-   "ptr": "0x2e4",
-   "slots": [
-    [
-     6,
-     4
-    ]
-   ],
-   "jp": "内容量は５００ＭＬもあるので、",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x303",
-   "ptr": "0x303",
+   "id": "ExplanationData.fbe/008:7.0",
+   "ptr": 7,
    "slots": [
     [
      7,
      0
     ]
    ],
-   "jp": "ライフとマナの両方が少し回復",
+   "span": 2,
+   "jp": "ライフとマナの両方が少し回復\nする薬。ＨＰ、ＭＰ20％回復",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x320",
-   "ptr": "0x320",
+   "id": "ExplanationData.fbe/008:7.2",
+   "ptr": 7,
    "slots": [
     [
      7,
-     1
+     2
     ]
    ],
-   "jp": "する薬。ＨＰ、ＭＰ20％回復",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n使用者に活力と気力を与える。\nライフ／マナポーションを混ぜた\nもので、内容量３５０ＭＬ。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x33b",
-   "ptr": "0x33b",
-   "slots": [
-    [
-     7,
-     3
-    ],
-    [
-     8,
-     3
-    ]
-   ],
-   "jp": "使用者に活力と気力を与える。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x358",
-   "ptr": "0x358",
-   "slots": [
-    [
-     7,
-     4
-    ],
-    [
-     8,
-     4
-    ]
-   ],
-   "jp": "ライフ／マナポーションを混ぜた",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x377",
-   "ptr": "0x377",
-   "slots": [
-    [
-     7,
-     5
-    ]
-   ],
-   "jp": "もので、内容量３５０ＭＬ。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x392",
-   "ptr": "0x392",
+   "id": "ExplanationData.fbe/008:8.0",
+   "ptr": 8,
    "slots": [
     [
      8,
      0
     ]
    ],
-   "jp": "ライフとマナの両方がそこそこ",
+   "span": 2,
+   "jp": "ライフとマナの両方がそこそこ\n回復する薬。ＨＰ、ＭＰ50％回復",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x3af",
-   "ptr": "0x3af",
+   "id": "ExplanationData.fbe/008:8.2",
+   "ptr": 8,
    "slots": [
     [
      8,
-     1
+     2
     ]
    ],
-   "jp": "回復する薬。ＨＰ、ＭＰ50％回復",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n使用者に活力と気力を与える。\nライフ／マナポーションを混ぜた\nもので、内容量５００ＭＬ。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x3ce",
-   "ptr": "0x3ce",
-   "slots": [
-    [
-     8,
-     5
-    ]
-   ],
-   "jp": "もので、内容量５００ＭＬ。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x3e9",
-   "ptr": "0x3e9",
+   "id": "ExplanationData.fbe/008:9.0",
+   "ptr": 9,
    "slots": [
     [
      9,
      0
     ]
    ],
-   "jp": "毒素を無効化する薬",
+   "span": 2,
+   "jp": "毒素を無効化する薬\nパラメータ下降効果を回復する。",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x3fc",
-   "ptr": "0x3fc",
+   "id": "ExplanationData.fbe/008:9.2",
+   "ptr": 9,
    "slots": [
     [
      9,
-     1
+     2
     ]
    ],
-   "jp": "パラメータ下降効果を回復する。",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n体内の毒素を根こそぎ排除する。\n毒は皮膚から排出するので、使用\n後は体臭に難が出る。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x41b",
-   "ptr": "0x41b",
-   "slots": [
-    [
-     9,
-     3
-    ]
-   ],
-   "jp": "体内の毒素を根こそぎ排除する。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x43a",
-   "ptr": "0x43a",
-   "slots": [
-    [
-     9,
-     4
-    ]
-   ],
-   "jp": "毒は皮膚から排出するので、使用",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x459",
-   "ptr": "0x459",
-   "slots": [
-    [
-     9,
-     5
-    ]
-   ],
-   "jp": "後は体臭に難が出る。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x46e",
-   "ptr": "0x46e",
+   "id": "ExplanationData.fbe/008:10.0",
+   "ptr": 10,
    "slots": [
     [
      10,
      0
     ]
    ],
-   "jp": "呪いを無効化する薬",
+   "span": 2,
+   "jp": "呪いを無効化する薬\n属性耐性減少を回復する。",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x481",
-   "ptr": "0x481",
+   "id": "ExplanationData.fbe/008:10.2",
+   "ptr": 10,
    "slots": [
     [
      10,
-     1
+     2
     ]
    ],
-   "jp": "属性耐性減少を回復する。",
+   "span": 4,
+   "jp": "飲むことによって効力を発揮し、\n魔法効果を解呪する。\n抗体機能の促進により魔法効果を\n解呪するので、使用後は疲れる。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x49a",
-   "ptr": "0x49a",
-   "slots": [
-    [
-     10,
-     3
-    ]
-   ],
-   "jp": "魔法効果を解呪する。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x4af",
-   "ptr": "0x4af",
-   "slots": [
-    [
-     10,
-     4
-    ]
-   ],
-   "jp": "抗体機能の促進により魔法効果を",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x4ce",
-   "ptr": "0x4ce",
-   "slots": [
-    [
-     10,
-     5
-    ]
-   ],
-   "jp": "解呪するので、使用後は疲れる。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x4ed",
-   "ptr": "0x4ed",
+   "id": "ExplanationData.fbe/008:11.0",
+   "ptr": 11,
    "slots": [
     [
      11,
      0
     ]
    ],
-   "jp": "戦闘不能になっても一度だけ",
+   "span": 2,
+   "jp": "戦闘不能になっても一度だけ\n全快復活する薬。",
    "en": "",
    "max": 0,
    "box": "myu0_expl_008",
    "status": "todo"
   },
   {
-   "id": "ExplanationData.fbe/008@0x508",
-   "ptr": "0x508",
-   "slots": [
-    [
-     11,
-     1
-    ]
-   ],
-   "jp": "全快復活する薬。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x519",
-   "ptr": "0x519",
+   "id": "ExplanationData.fbe/008:11.2",
+   "ptr": 11,
    "slots": [
     [
      11,
      2
     ]
    ],
-   "jp": "戦闘不能の者に飲ませることで",
+   "span": 4,
+   "jp": "戦闘不能の者に飲ませることで\n効力を発揮し、生命力を与える。\n回復効果が強すぎるため、戦闘不\n能の者以外に使うことはできない。",
    "en": "",
    "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x536",
-   "ptr": "0x536",
-   "slots": [
-    [
-     11,
-     3
-    ]
-   ],
-   "jp": "効力を発揮し、生命力を与える。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x555",
-   "ptr": "0x555",
-   "slots": [
-    [
-     11,
-     4
-    ]
-   ],
-   "jp": "回復効果が強すぎるため、戦闘不",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
-   "status": "todo"
-  },
-  {
-   "id": "ExplanationData.fbe/008@0x574",
-   "ptr": "0x574",
-   "slots": [
-    [
-     11,
-     5
-    ]
-   ],
-   "jp": "能の者以外に使うことはできない。",
-   "en": "",
-   "max": 0,
-   "box": "myu0_expl_008",
+   "box": "myu0_expl_008_detail",
    "status": "todo"
   }
  ]

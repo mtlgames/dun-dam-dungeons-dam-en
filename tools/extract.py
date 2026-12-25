@@ -22,6 +22,7 @@ from pathlib import Path
 
 import ndspy.rom
 
+import ai33
 import check_rom
 import fbe
 import textcodec
@@ -65,6 +66,18 @@ CODE_RANGES = {
     "overlay12": [(0x0E100, 0x0EFC0)],
 }
 
+# Bytes that decode as text by accident, by entry id: never written. Reason beside each.
+NOT_TEXT = {
+    # an animation object the loop at 0x0206de88 reads fields from; replacing it removed every sprite and box frame
+    "arm9@0x0209c02c": "data object, not text",
+}
+
+# Files no code loads, so the game never shows their text (docs/re/text.md, Unused text): status "data", never written.
+UNUSED = {
+    **{f"DataBase.fbe/{n:03}": "earlier draft of the ExplanationData texts, no loader" for n in (34, *range(39, 44), 48, 49, 50)},
+    **{f"TuriTest.fbe/{n:03}": "fishing test archive, its name is in no code" for n in (37, 38, 39)},
+}
+
 # Fixed-stride (0x14 = 20B) struct table in overlay05: u16 id, char title[14], u32 func_ptr.
 # Entry 8 (0x0f098) has title at 0x0f09a, which is also pointed directly as 0x020bde5a.
 OV05_STRUCT_TABLE = (0x0EFF8, 0x14, 9, 2, 13)  # (start_off, stride, count, str_off, max_bytes_excl_nul)
@@ -81,7 +94,7 @@ def _slug(leaf_path: str) -> str:
 
 def _status_for(jp: str, source: str, extra: str = "") -> str:
     plain = textcodec.TOKEN.sub("", jp)
-    if not plain.strip(" 　\n\r"):
+    if source in UNUSED or not plain.strip(" 　\n\r"):
         return "data"
     if source == "Ending.fbe/003":
         if ENDING_CMD.match(plain):
@@ -171,26 +184,78 @@ def code_modules(rom):
         yield f"overlay{k:02d}", o.ramAddress, bytes(o.data)
 
 
-def extract_ymdh(path: str, data: bytes, lang: str) -> dict:
+def extract_ymdh(path: str, data: bytes, lang: str, script: bytes | None = None) -> dict:
+    """`script`: the AI33 leaf that shows these strings; it tells names, lines, narration and choices apart, and gives
+    a line its speaker. The strings one box shows together are one entry, joined with a line break: `lines` lists them."""
     entries = []
     box = _ymdh_box(path)
-    for idx, raw in enumerate(fbe.strings(data)):
-        text_bytes = textcodec.strip_nul(raw)
-        jp = textcodec.decode_bytes(text_bytes)
-        entries.append({
+    texts = [textcodec.decode_bytes(textcodec.strip_nul(raw)) for raw in fbe.strings(data)]
+    roles, pages = ai33.roles(script, len(texts)) if script else ({}, [])
+    first = {p[0]: p for p in pages if "\n" not in "".join(texts[i] for i in p)}
+    rest = {i for p in first.values() for i in p[1:]}
+    for idx, jp in enumerate(texts):
+        if idx in rest:
+            continue
+        role, speaker = roles.get(idx, (None, None))
+        if idx in first:
+            jp = "\n".join(texts[i] for i in first[idx])
+        entry = {
             "id": f"{path}:{idx}",
             "ptr": idx,
             "jp": jp,
             lang: "",
             "max": 0,
-            "box": box,
+            "box": f"{box}_{role}" if role else box,
             "status": _status_for(jp, path),
-        })
+        }
+        if speaker is not None:
+            entry["speaker"] = texts[speaker]
+        if idx in first:
+            entry["lines"] = first[idx]
+        entries.append(entry)
     return {
         "format": "ymdh",
         "source": path,
         "entries": entries,
     }
+
+
+# Help texts stored one line per record field: (first field, lines) of each page.
+def line_fields(path: str):
+    if path.startswith("ExplanationData.fbe/"):
+        return ((0, 2), (2, 4))     # the short help, then the detail page
+    if path == "DataBase.fbe/009":
+        return ((9, 5),)            # the monster record
+    return ()
+
+
+def pages_of(path: str, fields: list, count: int):
+    """[(record, first field, lines)] of every multi-line page in a table."""
+    groups = line_fields(path)
+    assert all(f + i in fields for f, span in groups for i in range(span)), path
+    return [(r, f, span) for r in range(count) for f, span in groups]
+
+
+def _page_entries(path, paged, cells, lang):
+    """One entry per different page: its lines joined, `span` fields from each slot on."""
+    by_text = {}
+    for r, f, span in paged:
+        by_text.setdefault((tuple(cells[r, f + i] for i in range(span)), f, span), []).append([r, f])
+    out = []
+    for (lines, f, span), slots in by_text.items():
+        jp = "\n".join(lines).rstrip("\n")
+        out.append({
+            "id": f"{path}:{slots[0][0]}.{f}",
+            "ptr": slots[0][0],
+            "slots": slots,
+            "span": span,
+            "jp": jp,
+            lang: "",
+            "max": 0,
+            "box": _myu0_pool_box(path, [f]) + ("_detail" if f == 2 else ""),
+            "status": _status_for(jp, path),
+        })
+    return out
 
 
 def extract_myu0_pool(path: str, data: bytes, fields: list, lang: str) -> dict | None:
@@ -204,12 +269,19 @@ def extract_myu0_pool(path: str, data: bytes, fields: list, lang: str) -> dict |
             if base <= w < end:
                 refs[w].append([ri, fi])
     entries = []
-    has_jp = False
+    has_jp = any(JP.search(textcodec.decode_bytes(textcodec.strip_nul(data[16 + w:]))) for w in refs)
+    paged = pages_of(path, fields, len(recs))
+    if paged:
+        cells = {tuple(c): textcodec.decode_bytes(textcodec.strip_nul(data[16 + w:])) for w, cs in refs.items()
+                 for c in cs}
+        entries += _page_entries(path, paged, cells, lang)
+        in_page = {(r, f + i) for r, f, span in paged for i in range(span)}
+        refs = {w: [c for c in cs if tuple(c) not in in_page] for w, cs in refs.items()}
     for w in sorted(refs):
+        if not refs[w]:
+            continue
         raw = textcodec.strip_nul(data[16 + w:])
         jp = textcodec.decode_bytes(raw)
-        if JP.search(jp):
-            has_jp = True
         slot_fields = sorted({fi for _, fi in refs[w]})
         extra = "f0" if (path == "DataBase.fbe/009" and slot_fields == [0]) else ""
         entries.append({
@@ -224,8 +296,8 @@ def extract_myu0_pool(path: str, data: bytes, fields: list, lang: str) -> dict |
         })
     if not has_jp:
         return None
-    # Verify exact pool byte coverage (excluding alignment padding before the first string and trailing zeros).
-    first_w = min(refs)
+    # Before the first string: alignment padding with uninitialised bytes of the original tool.
+    first_w = min(w for r in recs for fi in fields if base <= (w := struct.unpack_from("<I", r, fi * 4)[0]) < end)
     return {
         "format": "myu0_pool",
         "source": path,
@@ -352,7 +424,9 @@ def extract_code_module(name: str, base: int, data: bytes, all_ptrs: dict, lang:
                 "box": box,
                 "status": _status_for(jp, name),
             }
-            if jp in seen_jp and JP.search(jp):
+            if entry["id"] in NOT_TEXT:
+                entry["status"], entry["notes"] = "data", NOT_TEXT[entry["id"]]
+            elif jp in seen_jp and JP.search(jp):
                 entry["notes"] = f"same JP as {seen_jp[jp]}"
             else:
                 seen_jp.setdefault(jp, entry["id"])
@@ -370,12 +444,14 @@ def extract_code_module(name: str, base: int, data: bytes, all_ptrs: dict, lang:
 def extract_all(rom, lang: str = "en") -> list[tuple[Path, dict]]:
     """Return [(relative_path_under_out, doc_dict)] for every text source in `rom`."""
     outputs = []
+    script = None   # an AI33 script stands right before its string table
     for path, data in fbe.rom_leaves(rom):
         if path == "arm9" or path.startswith("overlay"):
             continue
+        before, script = script, data if data[:4] == b"AI33" else None
         if data[:4] == b"YMDH":
             stem, name = _slug(path)
-            outputs.append((Path("ymdh") / stem / f"{name}.json", extract_ymdh(path, data, lang)))
+            outputs.append((Path("ymdh") / stem / f"{name}.json", extract_ymdh(path, data, lang, before)))
         elif data[:4] == b"MYU0":
             if path in FIXED_NAME_TABLES:
                 str_off, max_bytes = FIXED_NAME_TABLES[path]

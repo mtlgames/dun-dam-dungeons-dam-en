@@ -8,7 +8,7 @@
    "jp": "トシゾー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「まてよ、これも罠じゃないか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トシゾー"
   },
   {
    "id": "CharaScriptPack.fbe/001/184~11/001:2",

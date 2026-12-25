@@ -8,26 +8,22 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/074~11/001:1",
    "ptr": 1,
-   "jp": "「自分のしたい事を探しに旅に出",
+   "jp": "「自分のしたい事を探しに旅に出\nる事にしました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/074~11/001:2",
-   "ptr": 2,
-   "jp": "る事にしました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/074~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ロッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/074~11/001:4",
    "ptr": 4,
-   "jp": "次に会う時は、きっと違う名前だ",
+   "jp": "次に会う時は、きっと違う名前だ\nと思います」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/074~11/001:5",
-   "ptr": 5,
-   "jp": "と思います」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ロッタ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/074~11/001:6",

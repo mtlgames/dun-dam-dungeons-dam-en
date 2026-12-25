@@ -8,26 +8,22 @@
    "jp": "ソルダー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/152~11/001:1",
    "ptr": 1,
-   "jp": "「編成は目的に応じて大胆にやろ",
+   "jp": "「編成は目的に応じて大胆にやろ\nうぜ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/152~11/001:2",
-   "ptr": 2,
-   "jp": "うぜ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ソルダー",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/152~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ソルダー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/152~11/001:4",
    "ptr": 4,
-   "jp": "なーに、失敗だと思ったら、すぐ",
+   "jp": "なーに、失敗だと思ったら、すぐ\nかえればいいだけさ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/152~11/001:5",
-   "ptr": 5,
-   "jp": "かえればいいだけさ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ソルダー",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/152~11/001:6",

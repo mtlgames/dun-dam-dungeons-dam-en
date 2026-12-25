@@ -10,16 +10,20 @@ dialogue boxes in YMDH are one string per line, the speaker's name a string of i
 
 ## Control codes (verified: `tests/test_extract.py` roundtrips all 29,466 entries with 0 hex escapes)
 Inside strings, starting with `ff`; they hold zero bytes. Exact byte sequences seen across the entire script;
-meanings remain guesses until seen on screen (phase 5).
+meanings from the expander (`0x020316c8`, handlers `0x02049788`-`0x02049830`) and the marker ROM on screen.
+A code: `ff`, count of arguments, number as u16, arguments as u16.
 
-| Bytes | Length | Codec token | Seen | Guess |
+| Bytes | Length | Codec token | Seen | Meaning |
 |---|---|---|---|---|
-| `ff 00 00 00` | 4 | `{var:00}` | 242 | insert a variable (item/unit/word) |
-| `ff 00 01 00` | 4 | `{var:01}` | 15 | insert a variable (ResultPhase) |
-| `ff 00 04 00` | 4 | `{var:04}` | 2,597 | player name ("おや、{var:04}君") |
-| `ff 01 03 00 00 00` | 6 | `{ctl:03000000}` | 30 | timed or styled prefix (battle barks) |
-| `ff 01 03 00 01 00` | 6 | `{ctl:03000100}` | 7 | timed or styled prefix |
-| `ff ff 00 00 00` | 5 | `{end:000000}` | 5 | end of a `{var:00}` styled span (ResultPhase) |
+| `ff 00 00 00` | 4 | `{var:00}` | 242 | line break (DataBase and ResultPhase tables; other text uses `\n`) |
+| `ff 00 01 00` | 4 | `{var:01}` | 15 | ResultPhase only; keep it where it is (guess: pause) |
+| `ff 00 04 00` | 4 | `{var:04}` | 2,597 | the hero's name |
+| `ff 01 03 00 00 00` | 6 | `{ctl:03000000}` | 30 | first word the code inserts (party, monster, item, number) |
+| `ff 01 03 00 01 00` | 6 | `{ctl:03000100}` | 7 | second inserted word |
+| `ff ff 00 00 00` | 5 | `{end:000000}` | 5 | read as a line break by the extractor (ResultPhase) |
+
+Code number 2 sets a colour; the script does not use it. The original expander fails when a code sits at an odd address
+(after an odd count of one-byte letters): patched, see insert.md.
 
 Also `%s`, `%d`, `%2d`, `%D`, `%4d`, `%-5S` printf forms, and `[p]`/`[R]` in `TuriTest.fbe/037`.
 
@@ -78,4 +82,11 @@ Japanese characters.
 
 ## Font
 `FontData.NFTR`: 12x12 2bpp glyphs with per-glyph widths (HDWC), CMAPs for `0x20`-`0xDF` (ASCII and half-width
-kana) and Shift-JIS ranges. Verified from the file; whether the renderer uses the widths is phase 5's question.
+kana) and Shift-JIS ranges. The renderer (text entry `0x0206fe0c`) moves the pen by each glyph's own width, so no VWF code
+is needed (verified on screen). `tools/font_en.py` makes the English font from it: proportional ASCII (most letters 6 px,
+`W M m w` 8, `i I` 2, digits 6, space 4), cramped letters and `l` redrawn, missing signs added, full-width letters and
+digits drawn like the ASCII ones. All printable ASCII and double spaces checked in the message box.
+
+## Unused text (status `data` in script/)
+Old item texts in DataBase 034-050, the fishing test (TuriTest), blank fields. No code loads them; the marker ROM leaves
+them in Japanese.

@@ -8,26 +8,22 @@
    "jp": "ウサコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/202~11/001:1",
    "ptr": 1,
-   "jp": "「棚卸しの時期は、篭もりっぱな",
+   "jp": "「棚卸しの時期は、篭もりっぱな\nしになるのよね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/202~11/001:2",
-   "ptr": 2,
-   "jp": "しになるのよね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ウサコ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/202~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ウサコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/202~11/001:4",
    "ptr": 4,
-   "jp": "その時期は病気予防に玄米ごはん",
+   "jp": "その時期は病気予防に玄米ごはん\nを食べる習わしがあるのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/202~11/001:5",
-   "ptr": 5,
-   "jp": "を食べる習わしがあるのよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ウサコ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/202~11/001:6",

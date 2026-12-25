@@ -8,26 +8,22 @@
    "jp": "ランスロット",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/053~11/001:1",
    "ptr": 1,
-   "jp": "「この間の剣な、真っ赤なニセモ",
+   "jp": "「この間の剣な、真っ赤なニセモ\nノだったよ…",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/053~11/001:2",
-   "ptr": 2,
-   "jp": "ノだったよ…",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ランスロット",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/053~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ランスロット",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/053~11/001:4",
    "ptr": 4,
-   "jp": "安くしておくからさ、買　わ　な　",
+   "jp": "安くしておくからさ、買　わ　な　\nい　か　？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/053~11/001:5",
-   "ptr": 5,
-   "jp": "い　か　？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ランスロット",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/053~11/001:6",

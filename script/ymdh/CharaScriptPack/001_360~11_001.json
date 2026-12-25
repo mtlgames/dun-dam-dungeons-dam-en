@@ -8,7 +8,7 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「ちょっといいかな、と思っていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン"
   },
   {
    "id": "CharaScriptPack.fbe/001/360~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "そんな子が、女の子じゃない、と。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン"
   },
   {
    "id": "CharaScriptPack.fbe/001/360~11/001:4",
@@ -44,35 +46,23 @@
    "jp": "ヌノブキン",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/360~11/001:5",
    "ptr": 5,
-   "jp": "ハハハ。",
+   "jp": "ハハハ。\nその上、このままヒロインとして\n君臨しそうな勢いだね、ハハハ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/360~11/001:6",
-   "ptr": 6,
-   "jp": "その上、このままヒロインとして",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/360~11/001:7",
-   "ptr": 7,
-   "jp": "君臨しそうな勢いだね、ハハハ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヌノブキン",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/360~11/001:8",

@@ -8,26 +8,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/287~11/001:1",
    "ptr": 1,
-   "jp": "「お疲れ様です隊長！",
+   "jp": "「お疲れ様です隊長！\n第２１坑道、また潜ってきました！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/287~11/001:2",
-   "ptr": 2,
-   "jp": "第２１坑道、また潜ってきました！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/287~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/287~11/001:4",
    "ptr": 4,
-   "jp": "そしたら、なんと！",
+   "jp": "そしたら、なんと！\nゲートが復活しています！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/287~11/001:5",
-   "ptr": 5,
-   "jp": "ゲートが復活しています！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/287~11/001:6",
@@ -62,35 +54,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/287~11/001:7",
    "ptr": 7,
-   "jp": "よくわからないですけど、ラスト",
+   "jp": "よくわからないですけど、ラスト\nバイターみたいな魔力源が回復さ\nせてるみたいです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/287~11/001:8",
-   "ptr": 8,
-   "jp": "バイターみたいな魔力源が回復さ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/287~11/001:9",
-   "ptr": 9,
-   "jp": "せてるみたいです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/287~11/001:10",
@@ -98,35 +78,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/287~11/001:11",
    "ptr": 11,
-   "jp": "でも、姿を見せませんし、何とか",
+   "jp": "でも、姿を見せませんし、何とか\n居場所を探さないと……こっちで\nも、もう少し頑張ってみます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/287~11/001:12",
-   "ptr": 12,
-   "jp": "居場所を探さないと……こっちで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/287~11/001:13",
-   "ptr": 13,
-   "jp": "も、もう少し頑張ってみます」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    11,
+    12,
+    13
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/287~11/001:14",

@@ -8,26 +8,22 @@
    "jp": "トシゾー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/177~11/001:1",
    "ptr": 1,
-   "jp": "「弱い敵を倒すだけでもアイテムっ",
+   "jp": "「弱い敵を倒すだけでもアイテムっ\nて、手に入るもんだな…",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/177~11/001:2",
-   "ptr": 2,
-   "jp": "て、手に入るもんだな…",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トシゾー",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/177~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "トシゾー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/177~11/001:4",
    "ptr": 4,
-   "jp": "…どうみても土塊です、本当にあ",
+   "jp": "…どうみても土塊です、本当にあ\nりがとうございました」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/177~11/001:5",
-   "ptr": 5,
-   "jp": "りがとうございました」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トシゾー",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/177~11/001:6",

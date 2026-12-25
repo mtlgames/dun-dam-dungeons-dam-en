@@ -8,26 +8,22 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:1",
    "ptr": 1,
-   "jp": "「コフーコフー（キタッス、",
+   "jp": "「コフーコフー（キタッス、\n遂にキタッスよ！！！！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/296~11/001:2",
-   "ptr": 2,
-   "jp": "遂にキタッスよ！！！！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:4",
    "ptr": 4,
-   "jp": "光明宮ッスけど金が取れるッス。",
+   "jp": "光明宮ッスけど金が取れるッス。\n素晴らしいッス。我が目に狂いは\n無かったッス。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/296~11/001:5",
-   "ptr": 5,
-   "jp": "素晴らしいッス。我が目に狂いは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/296~11/001:6",
-   "ptr": 6,
-   "jp": "無かったッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:8",
    "ptr": 8,
-   "jp": "……まぁあそこは壁を掘ってる訳",
+   "jp": "……まぁあそこは壁を掘ってる訳\nなンスが、気にしちゃ負けッス。\n君には世話になったッスね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/296~11/001:9",
-   "ptr": 9,
-   "jp": "なンスが、気にしちゃ負けッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/296~11/001:10",
-   "ptr": 10,
-   "jp": "君には世話になったッスね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:11",
@@ -107,35 +79,23 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:12",
    "ptr": 12,
-   "jp": "君たちが魔物を引きつけてくれた",
+   "jp": "君たちが魔物を引きつけてくれた\nおかげで安全に採掘ができたッス。\n感謝感激ッス。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/296~11/001:13",
-   "ptr": 13,
-   "jp": "おかげで安全に採掘ができたッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/296~11/001:14",
-   "ptr": 14,
-   "jp": "感謝感激ッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    12,
+    13,
+    14
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:15",
@@ -143,26 +103,22 @@
    "jp": "マシアル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:16",
    "ptr": 16,
-   "jp": "さあこの金を元手に１０年は引き",
+   "jp": "さあこの金を元手に１０年は引き\nこもるッスよ！！！）」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/296~11/001:17",
-   "ptr": 17,
-   "jp": "こもるッスよ！！！）」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マシアル",
+   "lines": [
+    16,
+    17
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/296~11/001:18",

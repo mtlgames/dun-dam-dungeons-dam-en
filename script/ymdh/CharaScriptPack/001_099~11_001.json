@@ -8,7 +8,7 @@
    "jp": "ティセ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「おでんには玉子よね。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ティセ"
   },
   {
    "id": "CharaScriptPack.fbe/001/099~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "ティセ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/099~11/001:3",
    "ptr": 3,
-   "jp": "玉子がないと、そのおでんは私に",
+   "jp": "玉子がないと、そのおでんは私に\nとって価値が半減するの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/099~11/001:4",
-   "ptr": 4,
-   "jp": "とって価値が半減するの」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ティセ",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/099~11/001:5",

@@ -21,7 +21,7 @@
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
 
 Copied from the skill's assets/batches.py. Fit the ADAPTER section to this game's text format; the rest is shared.
---selftest exercises the shipped ADAPTER's format ([n], [var], max): refit its fixture or drop it once you fit yours.
+--selftest exercises the shipped ADAPTER's format ([n], {ctl:03000000}, max): refit its fixture or drop it once you fit yours.
 Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
@@ -33,6 +33,12 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import font_en
+import insert
+import marker
+import nftr
+import textcodec
+
 ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
@@ -43,11 +49,11 @@ JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
-TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
-PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
+TOKEN = re.compile(r"\{(?:var|ctl|end):[0-9A-Fa-f]+\}|\\n")  # control codes; must survive translation
+FREE = {"\\n"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
+VARIABLE = r"(?:\{(?:var:04|ctl:03[0-9A-Fa-f]+)\}|%[-0-9]*[dD])"  # text or a number the game draws
+PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdDiouxXeEfgGsS]")  # sprintf'd text: EN keeps JP's conversions in order
+HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "-kun", "様": "-sama", "さま": "-sama"}  # D1: per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
 NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
@@ -58,8 +64,48 @@ COLUMNS = {"id": "id", "jp": "jp", "en": "en", "max": "max", "speaker": "speaker
 ENTRIES = "entries"  # script/*.json: a list of entries, or an object holding it under this key ("strings"); an object
 # without the key (a width table) is skipped
 
+# script/ holds real line breaks and, in the item descriptions, the game's own break code {var:00} (= {end:000000}); all
+# of them read and write as \n here. The fishing test's strings hold a literal backslash-n instead: also \n here.
+BREAKS = re.compile(r"\n|\{var:00\}|\{end:000000\}")
+LITERAL_BREAKS = {"myu0_turitest_038", "myu0_turitest_039"}
+
+# Widest text a code draws, in px: the hero's or a recruit's name (8 letters on the name screen), an inserted unit or
+# mission name, a number per digit.
+DRAWN = {"{var:04}": 56, "{ctl:0": 90, "%s": 90, "%S": 56, "%d": 24, "%D": 24}
+BOXES = ROOT / "docs/boxes.tsv"
+LIMITS = ROOT / "docs/box_limits.tsv"  # id<TAB>px<TAB>lines: strings with a box of their own (menus in the program code)
+_font = _boxes = None
+
+
+def tsv(path):
+    return [r.split("\t") for r in path.read_text(encoding="utf-8").splitlines() if r and not r.startswith("#")]
+
+
+def limit(entry):
+    """(px per line, lines) measured in game: the string's own box, else its group's."""
+    global _boxes
+    if _boxes is None:
+        _boxes = {r[0]: (int(r[2]), int(r[5])) for r in tsv(BOXES)} | {r[0]: (int(r[1]), int(r[2])) for r in tsv(LIMITS)}
+    return _boxes.get(entry["id"]) or _boxes[entry["box"]]
+
+
+def font():
+    global _font
+    if _font is None:
+        _font = nftr.Font(font_en.build(nftr.load().data))
+    return _font
+
+
 _KEY = {}  # id(entry) -> (entry, its key): id, or file:id when the id repeats across script files; holding the
 # entry keeps its id from being reused by another dict
+
+
+def shown(entries):
+    """Script entries with every line break as \\n, on one TSV line; the Japanese as stored is kept in _script."""
+    for e in entries:
+        e["_script"] = e["jp"]
+        e["jp"], e["en"] = BREAKS.sub(r"\\n", e["jp"]), BREAKS.sub(r"\\n", e["en"])
+    return entries
 
 
 def docs():
@@ -71,7 +117,7 @@ def docs():
             doc = json.loads(path.read_text(encoding="utf-8"))
             if isinstance(doc, dict) and ENTRIES not in doc:  # a config beside the script (yggdra's windows.json)
                 continue
-            entries = doc[ENTRIES] if isinstance(doc, dict) else doc
+            entries = shown(doc[ENTRIES] if isinstance(doc, dict) else doc)
         else:
             with open(path, encoding="utf-8-sig", newline="") as f:
                 reader = csv.DictReader(f, **dialect(path))
@@ -102,7 +148,12 @@ def dialect(path):
 
 def write_doc(path, doc):
     if path.suffix == ".json":
-        path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+        out = dict(doc, entries=[{k: v for k, v in e.items() if k != "_script"} for e in doc[ENTRIES]])
+        for e, loaded in zip(out[ENTRIES], doc[ENTRIES]):
+            e["jp"] = loaded["_script"]
+            if e["box"] not in LITERAL_BREAKS:
+                e["en"] = e["en"].replace("\\n", "\n")
+        path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         return
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, doc["fields"], lineterminator="\n", **dialect(path))
@@ -111,8 +162,10 @@ def write_doc(path, doc):
 
 
 def needs_english(entry):
-    """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
+    """Only JP holding Japanese is "untranslated": codes and blanks ("[color]{ctl:03000000}[end]", 40 rows in tybo) or text
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
+    if entry["status"] == "data" or entry["box"] in marker.KEYBOARDS:
+        return False
     return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
 
 
@@ -130,24 +183,43 @@ def entry_key(entry):
 
 
 def limit_label(entry):
-    return f"{entry['max']}" if entry.get("max") else ""
+    """px per line x lines, then the byte or letter limit of a stored field."""
+    px, rows = limit(entry)
+    label = f"{px}px x{rows}"
+    if insert.is_name(entry):
+        return f"{label}, {insert.NAME_LENGTH} letters"
+    return label + (f", {entry['max']} bytes" if entry.get("max") else "")
 
 
 def lines(en):
-    """The English as the box shows it, one string per line."""
+    """The English as the box shows it, one string per line, codes removed."""
     return TOKEN.sub("", en.replace(NEWLINE, "\n")).split("\n")
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """Pixels one line takes, with every code and printf form at its widest."""
+    drawn = 0
+    for m in list(TOKEN.finditer(line)) + list(PRINTF.finditer(line)):
+        digits = re.search(r"\d+", m[0]) if m[0][0] == "%" else None
+        one = next((v for k, v in DRAWN.items() if m[0].startswith(k) or m[0][0] == "%" and m[0][-1] == k[-1]), 0)
+        drawn += max(one, int(digits[0]) * font_en.DIGIT if digits else 0)
+    return drawn + font().width(PRINTF.sub("", TOKEN.sub("", line)))
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    """Over the box's measured width or line count, or over a stored field's bytes or letters."""
+    out, shown = [], en.split(NEWLINE)
+    px, rows = limit(entry)
+    if (wide := max(width(line, entry) for line in shown)) > px:
+        out.append(f"{wide}px over the {px}px limit")
+    if len(shown) > rows:
+        out.append(f"{len(shown)} lines, the box draws {rows}")
+    if insert.is_name(entry):
+        if len(en) > insert.NAME_LENGTH:
+            out.append(f"over the {insert.NAME_LENGTH} letter limit")
+    elif entry.get("max") and len(textcodec.encode_text(en)) > entry["max"]:
+        out.append(f"over the {entry['max']} byte limit")
+    return out
 
 
 def story(synopsis):
@@ -161,21 +233,14 @@ def story(synopsis):
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
                     doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                    out[-1][1].extend(shown(doc[ENTRIES]))
     return out
 
 
-TABLES = []  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
-_glyphs = None
-
-
 def encodable(char):
-    """ASCII, or a glyph in TABLES (a heart, "‼"); replace for an encoding a .tbl doesn't describe."""
-    global _glyphs
-    if _glyphs is None:
-        _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
-                   if "=" in line and not line.startswith("#")}
-    return " " <= char <= "~" or char in _glyphs
+    """A character the English font draws: ASCII and the signs of the original font (♪, …, ×). Not the letters that
+    only exist in full width there: plain ASCII is the one spelling."""
+    return font().has(char) and not 0xFF01 <= ord(char) <= 0xFF9F
 # ---- end of ADAPTER ----
 
 
@@ -252,7 +317,7 @@ def problems(entry, en, terms):
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
-        out.append('ordinal suffix after a variable (write "No. [var]")')
+        out.append('ordinal suffix after a variable (write "No. {ctl:03000000}")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
@@ -625,15 +690,18 @@ def main(argv):
 
 def _selftest():
     import tempfile
-    global ROOT, TL, SCRIPT, GLOSSARY
+    global ROOT, TL, SCRIPT, GLOSSARY, _boxes
+    _boxes = {"t": (130, 2)}
     with tempfile.TemporaryDirectory() as d:
         ROOT = Path(d)
         TL, SCRIPT, GLOSSARY = ROOT / "work/tl", ROOT / "script", ROOT / "glossary.md"
         SCRIPT.mkdir()
         GLOSSARY.write_text("| JP | EN | max | notes | Avoid |\n|---|---|---|---|---|\n| ミン | Min | | | Mynn, Minn |\n", encoding="utf-8")
-        script = [{"id": "a", "jp": "ミンが来た[n]", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
-                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "[var]番", "en": "", "max": 8}]
-        (SCRIPT / "s.json").write_text(json.dumps(script), encoding="utf-8")
+        script = [{"id": "a", "jp": "ミンが\n来た", "en": "", "max": 20}, {"id": "b", "jp": "タイミング{var:00}", "en": ""},
+                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "{ctl:03000000}番", "en": ""}]
+        for e in script:
+            e.update(box="t", status="todo")
+        (SCRIPT / "s.json").write_text(json.dumps({"entries": script}), encoding="utf-8")
         assert main(["split"]) is None
         assert [r[0] for r in read_tsv(TL / "b001.tsv")] == ["a", "b", "d"]  # c has no JP
         assert "ミン\tMin" in (ROOT / "build/terms_b001.txt").read_text(encoding="utf-8")
@@ -642,20 +710,20 @@ def _selftest():
         out = TL / "b001.out.tsv"
         out.write_text("a\tHe came\nb\tTiming\n", encoding="utf-8")
         assert main(["check", "b001"]) == 1  # d missing, a lacks the glossary term
-        out.write_text("a\tMin came\nb\tTiming\nd\t[var]th\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tTiming\nd\t{ctl:03000000}th\n", encoding="utf-8")
         assert main(["merge", "b001"]) == 1  # ordinal after a variable: nothing written
         assert index()["a"]["en"] == ""
-        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. [var]\n", encoding="utf-8")
+        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. {ctl:03000000}\n", encoding="utf-8")
         assert main(["check", "b001"]) == 1  # the Avoid spelling
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and "status" not in index()["b"]
+        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. {ctl:03000000}\n", encoding="utf-8")
+        assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and index()["b"]["status"] == "done"
         assert main(["check"]) == 0
         assert main(["check", "--overflow-out", "work/over.tsv"]) == 0 and not (ROOT / "work/over.tsv").read_text()
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber [var] of many\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber {ctl:03000000} of many\n", encoding="utf-8")
         assert main(["check", "b001", "--overflow-out", "work/over.tsv"]) == 1
-        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t8\tover the 8 limit\t")
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
+        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t130px x2\t1")
+        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. {ctl:03000000}\n", encoding="utf-8")
+        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. {ctl:03000000}\n", encoding="utf-8")
         try:
             main(["merge", "b001"])
             raise AssertionError("merge replaced English")
@@ -680,8 +748,8 @@ def _selftest():
                             "| thou art / ye | you are | plain modern speech | human QA 003 |\n", encoding="utf-8")
         t = glossary()
         assert ([], ["you are"], ["thou art", "ye"]) in t and not any("Avoid" in j for j, _, _ in t)
-        assert problems({"jp": "タイミング"}, "Thou art late", t) == ["phrasing Avoid: thou art (prefer you are)"]
-        assert problems({"jp": "タイミング"}, "Yes, you are late", t) == []  # 'ye' only as a word
+        assert problems({"id": "x", "box": "t", "jp": "タイミング"}, "Thou art late", t) == ["phrasing Avoid: thou art (prefer you are)"]
+        assert problems({"id": "x", "box": "t", "jp": "タイミング"}, "Yes, you are late", t) == []  # 'ye' only as a word
     print("selftest ok")
 
 

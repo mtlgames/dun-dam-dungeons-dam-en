@@ -8,26 +8,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/286~11/001:1",
    "ptr": 1,
-   "jp": "「お疲れ様です隊長！",
+   "jp": "「お疲れ様です隊長！\n第２１坑道ですが何か変なのです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/286~11/001:2",
-   "ptr": 2,
-   "jp": "第２１坑道ですが何か変なのです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/286~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/286~11/001:4",
    "ptr": 4,
-   "jp": "壊れたゲートが前のと違うというか、",
+   "jp": "壊れたゲートが前のと違うというか、\nどうも完全に壊れてないみたいです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/286~11/001:5",
-   "ptr": 5,
-   "jp": "どうも完全に壊れてないみたいです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/286~11/001:6",
@@ -62,26 +54,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/286~11/001:7",
    "ptr": 7,
-   "jp": "何があるか分かりません。",
+   "jp": "何があるか分かりません。\n気を付けてくださいね！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/286~11/001:8",
-   "ptr": 8,
-   "jp": "気を付けてくださいね！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    7,
+    8
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/286~11/001:9",

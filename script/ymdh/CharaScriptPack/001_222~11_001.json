@@ -8,26 +8,22 @@
    "jp": "ミウィキ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/222~11/001:1",
    "ptr": 1,
-   "jp": "「後衛に配置すると行動出来ない",
+   "jp": "「後衛に配置すると行動出来ない\n職業もあるから注意が必要ですね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/222~11/001:2",
-   "ptr": 2,
-   "jp": "職業もあるから注意が必要ですね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミウィキ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/222~11/001:3",

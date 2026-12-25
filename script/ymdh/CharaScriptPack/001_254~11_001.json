@@ -8,26 +8,22 @@
    "jp": "アイネス",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/254~11/001:1",
    "ptr": 1,
-   "jp": "「この国以外にも、医療は旅の医",
+   "jp": "「この国以外にも、医療は旅の医\n師のみってトコがあるみたい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/254~11/001:2",
-   "ptr": 2,
-   "jp": "師のみってトコがあるみたい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "アイネス",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/254~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "アイネス",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/254~11/001:4",
    "ptr": 4,
-   "jp": "その人達は意外とスゴイ医療技術",
+   "jp": "その人達は意外とスゴイ医療技術\nを持ってるんだって。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/254~11/001:5",
-   "ptr": 5,
-   "jp": "を持ってるんだって。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "アイネス",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/254~11/001:6",
@@ -62,26 +54,22 @@
    "jp": "アイネス",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/254~11/001:7",
    "ptr": 7,
-   "jp": "特に薬草の知識は最先端の更に先",
+   "jp": "特に薬草の知識は最先端の更に先\nとも言われているわ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/254~11/001:8",
-   "ptr": 8,
-   "jp": "とも言われているわ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "アイネス",
+   "lines": [
+    7,
+    8
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/254~11/001:9",

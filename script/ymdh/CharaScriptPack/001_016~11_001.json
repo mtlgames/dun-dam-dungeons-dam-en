@@ -8,26 +8,22 @@
    "jp": "レイコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/016~11/001:1",
    "ptr": 1,
-   "jp": "「ここが壊れちゃ、話になんない",
+   "jp": "「ここが壊れちゃ、話になんない\nわよ？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/016~11/001:2",
-   "ptr": 2,
-   "jp": "わよ？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "レイコ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/016~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "レイコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "どーすんのよ！？　ここの生活！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "レイコ"
   },
   {
    "id": "CharaScriptPack.fbe/001/016~11/001:5",

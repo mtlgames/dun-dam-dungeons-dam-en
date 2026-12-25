@@ -8,35 +8,23 @@
    "jp": "モルコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/128~11/001:1",
    "ptr": 1,
-   "jp": "「活気があるって事は、税収も多",
+   "jp": "「活気があるって事は、税収も多\nいって事になるから、発展にも力\nを入れなきゃね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/128~11/001:2",
-   "ptr": 2,
-   "jp": "いって事になるから、発展にも力",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/128~11/001:3",
-   "ptr": 3,
-   "jp": "を入れなきゃね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "モルコ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/128~11/001:4",

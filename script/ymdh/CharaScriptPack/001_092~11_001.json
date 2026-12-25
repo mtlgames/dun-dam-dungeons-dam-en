@@ -8,7 +8,7 @@
    "jp": "ヒシオ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「オレサマの料理は最高だぜぇ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヒシオ"
   },
   {
    "id": "CharaScriptPack.fbe/001/092~11/001:2",

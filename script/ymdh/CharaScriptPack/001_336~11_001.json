@@ -8,35 +8,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/336~11/001:1",
    "ptr": 1,
-   "jp": "「ドモッス。学者、使っテル？",
+   "jp": "「ドモッス。学者、使っテル？\n学者で敵を『アナライズ』するこ\nとで、魔物録は埋まっていくッス。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/336~11/001:2",
-   "ptr": 2,
-   "jp": "学者で敵を『アナライズ』するこ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/336~11/001:3",
-   "ptr": 3,
-   "jp": "とで、魔物録は埋まっていくッス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/336~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/336~11/001:5",
    "ptr": 5,
-   "jp": "１００回アナライズすれば、",
+   "jp": "１００回アナライズすれば、\n全ての情報が埋まるカラ、\n頑張っテネ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/336~11/001:6",
-   "ptr": 6,
-   "jp": "全ての情報が埋まるカラ、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/336~11/001:7",
-   "ptr": 7,
-   "jp": "頑張っテネ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/336~11/001:8",

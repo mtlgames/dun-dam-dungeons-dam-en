@@ -8,26 +8,22 @@
    "jp": "ガラの悪い客Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:1",
    "ptr": 1,
-   "jp": "「俺たちは客だぞ？",
+   "jp": "「俺たちは客だぞ？\nてめえ何様だ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:2",
-   "ptr": 2,
-   "jp": "てめえ何様だ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ａ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ガラの悪い客Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:4",
    "ptr": 4,
-   "jp": "「おい兄ちゃん……、",
+   "jp": "「おい兄ちゃん……、\nもう一度言ってみろや！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:5",
-   "ptr": 5,
-   "jp": "もう一度言ってみろや！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ｂ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:6",
@@ -62,35 +54,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:7",
    "ptr": 7,
-   "jp": "「ええ、構いませんよ。",
+   "jp": "「ええ、構いませんよ。\n他のお客様の迷惑になるので、\nさっさと出て行って下さい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:8",
-   "ptr": 8,
-   "jp": "他のお客様の迷惑になるので、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:9",
-   "ptr": 9,
-   "jp": "さっさと出て行って下さい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:10",
@@ -98,26 +78,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:11",
    "ptr": 11,
-   "jp": "あ、もちろん飲み食いした分は",
+   "jp": "あ、もちろん飲み食いした分は\nきちんと払ってくださいね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:12",
-   "ptr": 12,
-   "jp": "きちんと払ってくださいね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:13",
@@ -125,26 +101,22 @@
    "jp": "ガラの悪い客Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:14",
    "ptr": 14,
-   "jp": "「兄ちゃん……よほど血が見たい",
+   "jp": "「兄ちゃん……よほど血が見たい\nらしいな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:15",
-   "ptr": 15,
-   "jp": "らしいな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ａ",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:16",
@@ -152,7 +124,7 @@
    "jp": "ガラの悪い客Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -161,8 +133,9 @@
    "jp": "「俺達が誰だかわからないのか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ｂ"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:18",
@@ -170,35 +143,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:19",
    "ptr": 19,
-   "jp": "「わからないし興味も無いので、",
+   "jp": "「わからないし興味も無いので、\n早く帰ってくれませんか？\n商売の邪魔なんですよ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:20",
-   "ptr": 20,
-   "jp": "早く帰ってくれませんか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:21",
-   "ptr": 21,
-   "jp": "商売の邪魔なんですよ……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    19,
+    20,
+    21
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:22",
@@ -206,26 +167,22 @@
    "jp": "ガラの悪い客Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:23",
    "ptr": 23,
-   "jp": "「てめぇ、どこまでも",
+   "jp": "「てめぇ、どこまでも\nふざけやがって！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:24",
-   "ptr": 24,
-   "jp": "ふざけやがって！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ａ",
+   "lines": [
+    23,
+    24
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:25",
@@ -233,7 +190,7 @@
    "jp": "ガラの悪い客Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -242,8 +199,9 @@
    "jp": "「賞金首なめてんじゃねえぞ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ｂ"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:27",
@@ -251,44 +209,35 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:28",
    "ptr": 28,
-   "jp": "「……賞金首だったんですか。",
+   "jp": "「……賞金首だったんですか。\nどうりで品が無いと思いました」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:29",
-   "ptr": 29,
-   "jp": "どうりで品が無いと思いました」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    28,
+    29
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:30",
    "ptr": 30,
-   "jp": "その次の瞬間、男達の武器は",
+   "jp": "その次の瞬間、男達の武器は\nマクサの手の中にあった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:31",
-   "ptr": 31,
-   "jp": "マクサの手の中にあった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    30,
+    31
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:32",
@@ -296,7 +245,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -305,8 +254,9 @@
    "jp": "「まだやります？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:34",
@@ -314,35 +264,23 @@
    "jp": "ガラの悪い客Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:35",
    "ptr": 35,
-   "jp": "「うるせえっ！",
+   "jp": "「うるせえっ！\n武器なんてまだまだあるんだよ！\nおい、やるぞ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:36",
-   "ptr": 36,
-   "jp": "武器なんてまだまだあるんだよ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:37",
-   "ptr": 37,
-   "jp": "おい、やるぞ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ａ",
+   "lines": [
+    35,
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:38",
@@ -350,7 +288,7 @@
    "jp": "ガラの悪い客Ｂ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -359,8 +297,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ｂ"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:40",
@@ -368,7 +307,7 @@
    "jp": "ガラの悪い客Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -377,26 +316,22 @@
    "jp": "「……おい？　どうした？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ａ"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:42",
    "ptr": 42,
-   "jp": "男が相棒に触れると、相棒はその",
+   "jp": "男が相棒に触れると、相棒はその\nまま床へと倒れた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:43",
-   "ptr": 43,
-   "jp": "まま床へと倒れた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    42,
+    43
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:44",
@@ -404,35 +339,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:45",
    "ptr": 45,
-   "jp": "「ああ、寝てしまいましたか。",
+   "jp": "「ああ、寝てしまいましたか。\nそちらは寝不足みたいですね。\nあなたは大丈夫ですか？",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:46",
-   "ptr": 46,
-   "jp": "そちらは寝不足みたいですね。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:47",
-   "ptr": 47,
-   "jp": "あなたは大丈夫ですか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    45,
+    46,
+    47
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:48",
@@ -440,35 +363,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:49",
    "ptr": 49,
-   "jp": "眠くなる前に帰らないと、",
+   "jp": "眠くなる前に帰らないと、\n起きたら牢屋、なんてことに\nなりかねないですよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:50",
-   "ptr": 50,
-   "jp": "起きたら牢屋、なんてことに",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:51",
-   "ptr": 51,
-   "jp": "なりかねないですよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    49,
+    50,
+    51
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:52",
@@ -476,35 +387,23 @@
    "jp": "ガラの悪い客Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:53",
    "ptr": 53,
-   "jp": "「……わ、悪かった。",
+   "jp": "「……わ、悪かった。\n頼むから見逃してくれ！\nすぐ帰るから！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:54",
-   "ptr": 54,
-   "jp": "頼むから見逃してくれ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:55",
-   "ptr": 55,
-   "jp": "すぐ帰るから！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ａ",
+   "lines": [
+    53,
+    54,
+    55
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:56",
@@ -512,26 +411,22 @@
    "jp": "ガラの悪い客Ａ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:57",
    "ptr": 57,
-   "jp": "「な、なんだよ……。",
+   "jp": "「な、なんだよ……。\nもういいだろう！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:58",
-   "ptr": 58,
-   "jp": "もういいだろう！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ガラの悪い客Ａ",
+   "lines": [
+    57,
+    58
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:59",
@@ -539,7 +434,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -548,35 +443,24 @@
    "jp": "「いえ、お代がまだですよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:61",
    "ptr": 61,
-   "jp": "相変わらずのマクサの笑みに、",
+   "jp": "相変わらずのマクサの笑みに、\n男は心底震え上がり、大急ぎで\nお金を置いて逃げ出すのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:62",
-   "ptr": 62,
-   "jp": "男は心底震え上がり、大急ぎで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:63",
-   "ptr": 63,
-   "jp": "お金を置いて逃げ出すのだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    61,
+    62,
+    63
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:64",
@@ -584,26 +468,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:65",
    "ptr": 65,
-   "jp": "「マクサさん、相変わらず",
+   "jp": "「マクサさん、相変わらず\n凄いですね……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:66",
-   "ptr": 66,
-   "jp": "凄いですね……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    65,
+    66
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:67",
@@ -611,7 +491,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -620,8 +500,9 @@
    "jp": "「何がです？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:69",
@@ -629,26 +510,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:70",
    "ptr": 70,
-   "jp": "「武器を持った人が相手なのに、",
+   "jp": "「武器を持った人が相手なのに、\n武器を使わずに倒すなんて」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:71",
-   "ptr": 71,
-   "jp": "武器を使わずに倒すなんて」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    70,
+    71
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:72",
@@ -656,26 +533,22 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:73",
    "ptr": 73,
-   "jp": "「いえ、あんなのを斬って私の",
+   "jp": "「いえ、あんなのを斬って私の\n剣を汚したくなかっただけですよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:74",
-   "ptr": 74,
-   "jp": "剣を汚したくなかっただけですよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    73,
+    74
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:75",
@@ -683,26 +556,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:76",
    "ptr": 76,
-   "jp": "「やっぱりマクサさんは強いです",
+   "jp": "「やっぱりマクサさんは強いです\nね……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:77",
-   "ptr": 77,
-   "jp": "ね……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    76,
+    77
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:78",
@@ -710,53 +579,37 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:79",
    "ptr": 79,
-   "jp": "「そんなことないですって。",
+   "jp": "「そんなことないですって。\nああ坊ちゃん、これ捨ててきます\nから」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:80",
-   "ptr": 80,
-   "jp": "ああ坊ちゃん、これ捨ててきます",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:81",
-   "ptr": 81,
-   "jp": "から」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    79,
+    80,
+    81
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:82",
    "ptr": 82,
-   "jp": "マクサはそう言うとゴミ箱を手に",
+   "jp": "マクサはそう言うとゴミ箱を手に\n外へと出て行こうと―― 。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:83",
-   "ptr": 83,
-   "jp": "外へと出て行こうと―― 。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    82,
+    83
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:84",
@@ -764,7 +617,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -773,8 +626,9 @@
    "jp": "「う、うわあああっ！！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:86",
@@ -782,26 +636,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:87",
    "ptr": 87,
-   "jp": "「ま、マクサさん！？",
+   "jp": "「ま、マクサさん！？\n一体何が！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:88",
-   "ptr": 88,
-   "jp": "一体何が！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    87,
+    88
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:89",
@@ -809,53 +659,36 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:90",
    "ptr": 90,
-   "jp": "「ぼ、ぼぼ坊ちゃん！",
+   "jp": "「ぼ、ぼぼ坊ちゃん！\nあ、あれを何とかしてください！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:91",
-   "ptr": 91,
-   "jp": "あ、あれを何とかしてください！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    90,
+    91
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:92",
    "ptr": 92,
-   "jp": "マクサが悲鳴を上げて指差す先に",
+   "jp": "マクサが悲鳴を上げて指差す先に\nは、一匹のねずみが顔を上げてこ\nちらを見ていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:93",
-   "ptr": 93,
-   "jp": "は、一匹のねずみが顔を上げてこ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:94",
-   "ptr": 94,
-   "jp": "ちらを見ていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    92,
+    93,
+    94
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:95",
@@ -863,7 +696,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -872,8 +705,9 @@
    "jp": "「えーと……マクサさん？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:97",
@@ -881,35 +715,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:98",
    "ptr": 98,
-   "jp": "「坊ちゃん！　お願いします！",
+   "jp": "「坊ちゃん！　お願いします！\n坊ちゃんしか頼れる人がいないん\nです！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:99",
-   "ptr": 99,
-   "jp": "坊ちゃんしか頼れる人がいないん",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:100",
-   "ptr": 100,
-   "jp": "です！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    98,
+    99,
+    100
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:101",
@@ -917,53 +739,37 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:102",
    "ptr": 102,
-   "jp": "小動物だけは……、",
+   "jp": "小動物だけは……、\nそれだけは無理なんです！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:103",
-   "ptr": 103,
-   "jp": "それだけは無理なんです！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    102,
+    103
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:104",
    "ptr": 104,
-   "jp": "{var:04}はマクサへの信頼が",
+   "jp": "{var:04}はマクサへの信頼が\nぐらつくのを感じながら、ネズミ\nを追い払うのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:105",
-   "ptr": 105,
-   "jp": "ぐらつくのを感じながら、ネズミ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/177~11/001:106",
-   "ptr": 106,
-   "jp": "を追い払うのだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    104,
+    105,
+    106
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/177~11/001:107",

@@ -8,35 +8,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/074~11/001:1",
    "ptr": 1,
-   "jp": "「そろそろ建物の被害が",
+   "jp": "「そろそろ建物の被害が\n大きくなってきました。\n補修の指示をお願いします」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/074~11/001:2",
-   "ptr": 2,
-   "jp": "大きくなってきました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/074~11/001:3",
-   "ptr": 3,
-   "jp": "補修の指示をお願いします」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/074~11/001:4",

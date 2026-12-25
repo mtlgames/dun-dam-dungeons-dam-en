@@ -8,35 +8,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/306~11/001:1",
    "ptr": 1,
-   "jp": "「のー、自分。",
+   "jp": "「のー、自分。\nちっとくらい大人しゅうてもええ\nから素早い子知り合いにおらん？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/306~11/001:2",
-   "ptr": 2,
-   "jp": "ちっとくらい大人しゅうてもええ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/306~11/001:3",
-   "ptr": 3,
-   "jp": "から素早い子知り合いにおらん？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/306~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/306~11/001:5",
    "ptr": 5,
-   "jp": "シーフのギルドが人募集しとんね",
+   "jp": "シーフのギルドが人募集しとんね\nや。シーフ言うても、別に盗っ人\nな仕事やあらへんで？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/306~11/001:6",
-   "ptr": 6,
-   "jp": "や。シーフ言うても、別に盗っ人",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/306~11/001:7",
-   "ptr": 7,
-   "jp": "な仕事やあらへんで？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/306~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "リ・クルト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/306~11/001:9",
    "ptr": 9,
-   "jp": "素早い動きで敵を翻弄、罠解除と",
+   "jp": "素早い動きで敵を翻弄、罠解除と\nかもお任せな、マルチタレントみ\nたいなもんや。カッコええやろ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/306~11/001:10",
-   "ptr": 10,
-   "jp": "かもお任せな、マルチタレントみ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/306~11/001:11",
-   "ptr": 11,
-   "jp": "たいなもんや。カッコええやろ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "リ・クルト",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/306~11/001:12",

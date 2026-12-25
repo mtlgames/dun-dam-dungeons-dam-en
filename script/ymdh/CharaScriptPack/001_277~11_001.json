@@ -8,7 +8,7 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「おつかれさまです隊長！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ"
   },
   {
    "id": "CharaScriptPack.fbe/001/277~11/001:2",
@@ -26,35 +27,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/277~11/001:3",
    "ptr": 3,
-   "jp": "第２１坑道は前より広くなってま",
+   "jp": "第２１坑道は前より広くなってま\nす。あと、何度かトラップに\nひっかかりました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/277~11/001:4",
-   "ptr": 4,
-   "jp": "す。あと、何度かトラップに",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/277~11/001:5",
-   "ptr": 5,
-   "jp": "ひっかかりました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/277~11/001:6",
@@ -62,35 +51,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/277~11/001:7",
    "ptr": 7,
-   "jp": "罠の解除ができるシーフを送る方",
+   "jp": "罠の解除ができるシーフを送る方\nが良いかもしれません。\n着実に攻略したいですしね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/277~11/001:8",
-   "ptr": 8,
-   "jp": "が良いかもしれません。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/277~11/001:9",
-   "ptr": 9,
-   "jp": "着実に攻略したいですしね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/277~11/001:10",

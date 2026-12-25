@@ -8,35 +8,23 @@
    "jp": "レイコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/017~11/001:1",
    "ptr": 1,
-   "jp": "「実際、土のゴーレムなら、水か",
+   "jp": "「実際、土のゴーレムなら、水か\nければなんとかなるんじゃないか\nしら？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/017~11/001:2",
-   "ptr": 2,
-   "jp": "ければなんとかなるんじゃないか",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/017~11/001:3",
-   "ptr": 3,
-   "jp": "しら？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "レイコ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/017~11/001:4",

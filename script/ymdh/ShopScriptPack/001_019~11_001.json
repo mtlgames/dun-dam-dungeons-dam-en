@@ -8,26 +8,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:1",
    "ptr": 1,
-   "jp": "「……大丈夫",
+   "jp": "「……大丈夫\nちゃんとできてる……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/019~11/001:2",
-   "ptr": 2,
-   "jp": "ちゃんとできてる……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:4",
    "ptr": 4,
-   "jp": "「よし、これからしばらく",
+   "jp": "「よし、これからしばらく\nエルカに手伝ってもらうから\n毎日神殿に来るね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/019~11/001:5",
-   "ptr": 5,
-   "jp": "エルカに手伝ってもらうから",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/019~11/001:6",
-   "ptr": 6,
-   "jp": "毎日神殿に来るね？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:7",
@@ -71,7 +55,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
@@ -80,8 +64,9 @@
    "jp": "「……うん。待ってる……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:9",
@@ -89,89 +74,62 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:10",
    "ptr": 10,
-   "jp": "「……もう一回",
+   "jp": "「……もう一回\nやったほうがいい……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/019~11/001:11",
-   "ptr": 11,
-   "jp": "やったほうがいい……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:12",
    "ptr": 12,
-   "jp": "隊列の横にある左右のアイコンに",
+   "jp": "隊列の横にある左右のアイコンに\nタッチしてみよう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/019~11/001:13",
-   "ptr": 13,
-   "jp": "タッチしてみよう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    12,
+    13
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:14",
    "ptr": 14,
-   "jp": "カージィがいる部隊があるので、",
+   "jp": "カージィがいる部隊があるので、\n下画面下部の余っている冒険者を\n足して四人の部隊を作ろう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/019~11/001:15",
-   "ptr": 15,
-   "jp": "下画面下部の余っている冒険者を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/019~11/001:16",
-   "ptr": 16,
-   "jp": "足して四人の部隊を作ろう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    14,
+    15,
+    16
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:17",
    "ptr": 17,
-   "jp": "リーダーはＹボタンで",
+   "jp": "リーダーはＹボタンで\n切り替えられます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/019~11/001:18",
-   "ptr": 18,
-   "jp": "切り替えられます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/019~11/001:19",

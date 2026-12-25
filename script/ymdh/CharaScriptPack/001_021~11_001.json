@@ -8,26 +8,22 @@
    "jp": "レイコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/021~11/001:1",
    "ptr": 1,
-   "jp": "「前の土地では国に雇われていた",
+   "jp": "「前の土地では国に雇われていた\nのよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/021~11/001:2",
-   "ptr": 2,
-   "jp": "のよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "レイコ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/021~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "レイコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/021~11/001:4",
    "ptr": 4,
-   "jp": "副業でモデルもやってたんだけど",
+   "jp": "副業でモデルもやってたんだけど\nね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/021~11/001:5",
-   "ptr": 5,
-   "jp": "ね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "レイコ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/021~11/001:6",

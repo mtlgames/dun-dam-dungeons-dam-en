@@ -5,29 +5,16 @@
   {
    "id": "EventScriptPack.fbe/001/085~11/001:0",
    "ptr": 0,
-   "jp": "マクサを先頭に布陣した味方と",
+   "jp": "マクサを先頭に布陣した味方と\n地底側の部隊が迷宮前で対峙して\nいる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:1",
-   "ptr": 1,
-   "jp": "地底側の部隊が迷宮前で対峙して",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:2",
-   "ptr": 2,
-   "jp": "いる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:3",
@@ -35,7 +22,7 @@
    "jp": "ミード",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -44,62 +31,39 @@
    "jp": "「我が名はミード！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:5",
    "ptr": 5,
-   "jp": "肩に通訳のゴーレムを置き、こち",
+   "jp": "肩に通訳のゴーレムを置き、こち\nらに向かって堂々と名乗りを上げ\nる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:6",
-   "ptr": 6,
-   "jp": "らに向かって堂々と名乗りを上げ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:7",
-   "ptr": 7,
-   "jp": "る。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:8",
    "ptr": 8,
-   "jp": "その威風堂々とした様子から、",
+   "jp": "その威風堂々とした様子から、\nこの地底人が部隊を率いているこ\nとは明らかだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:9",
-   "ptr": 9,
-   "jp": "この地底人が部隊を率いているこ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:10",
-   "ptr": 10,
-   "jp": "とは明らかだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:11",
@@ -107,7 +71,7 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -116,8 +80,9 @@
    "jp": "「そうか……この者が強硬派の」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:13",
@@ -125,35 +90,23 @@
    "jp": "ミード",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:14",
    "ptr": 14,
-   "jp": "「我が国を守るため、災厄の蛇を",
+   "jp": "「我が国を守るため、災厄の蛇を\n倒すため、我はダムと街を手に入\nれねばならぬ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:15",
-   "ptr": 15,
-   "jp": "倒すため、我はダムと街を手に入",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:16",
-   "ptr": 16,
-   "jp": "れねばならぬ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード",
+   "lines": [
+    14,
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:17",
@@ -161,35 +114,23 @@
    "jp": "ミード",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:18",
    "ptr": 18,
-   "jp": "よって我はお主らを滅ぼす！",
+   "jp": "よって我はお主らを滅ぼす！\n抵抗するなとは言わぬ、\nいくらでもするがいい！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:19",
-   "ptr": 19,
-   "jp": "抵抗するなとは言わぬ、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:20",
-   "ptr": 20,
-   "jp": "いくらでもするがいい！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード",
+   "lines": [
+    18,
+    19,
+    20
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:21",
@@ -197,26 +138,22 @@
    "jp": "ミード",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:22",
    "ptr": 22,
-   "jp": "我も戦士の誇りを持ってそれに",
+   "jp": "我も戦士の誇りを持ってそれに\n応えよう！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:23",
-   "ptr": 23,
-   "jp": "応えよう！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード",
+   "lines": [
+    22,
+    23
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:24",
@@ -224,7 +161,7 @@
    "jp": "魔物たち",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -233,26 +170,23 @@
    "jp": "「＃＄＆％＆＆＆＆！！！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "魔物たち"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:26",
    "ptr": 26,
-   "jp": "ミードの言葉に呼応するように、",
+   "jp": "ミードの言葉に呼応するように、\n魔物たちが雄叫びを上げる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:27",
-   "ptr": 27,
-   "jp": "魔物たちが雄叫びを上げる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "魔物たち",
+   "lines": [
+    26,
+    27
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:28",
@@ -260,26 +194,22 @@
    "jp": "ミード",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:29",
    "ptr": 29,
-   "jp": "「……そう構えるな。",
+   "jp": "「……そう構えるな。\n今回は挨拶したまで。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:30",
-   "ptr": 30,
-   "jp": "今回は挨拶したまで。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード",
+   "lines": [
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:31",
@@ -287,26 +217,22 @@
    "jp": "ミード",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:32",
    "ptr": 32,
-   "jp": "戦士としての誇りを持つ者ならば、",
+   "jp": "戦士としての誇りを持つ者ならば、\n向かってくるがいい！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:33",
-   "ptr": 33,
-   "jp": "向かってくるがいい！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:34",
@@ -314,26 +240,22 @@
    "jp": "ミード",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:35",
    "ptr": 35,
-   "jp": "誇り無き臆病者であるならば、",
+   "jp": "誇り無き臆病者であるならば、\n今のうちに逃げるがいい！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:36",
-   "ptr": 36,
-   "jp": "今のうちに逃げるがいい！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード",
+   "lines": [
+    35,
+    36
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:37",
@@ -341,53 +263,36 @@
    "jp": "ミード",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:38",
    "ptr": 38,
-   "jp": "我は戦場で会えるのを楽しみに",
+   "jp": "我は戦場で会えるのを楽しみに\nしているぞ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:39",
-   "ptr": 39,
-   "jp": "しているぞ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ミード",
+   "lines": [
+    38,
+    39
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:40",
    "ptr": 40,
-   "jp": "そこまで言うと、ミードと魔物",
+   "jp": "そこまで言うと、ミードと魔物\nたちはこちらに背を向け、迷宮へ\nと戻っていった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:41",
-   "ptr": 41,
-   "jp": "たちはこちらに背を向け、迷宮へ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:42",
-   "ptr": 42,
-   "jp": "と戻っていった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    40,
+    41,
+    42
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:43",
@@ -395,7 +300,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -404,44 +309,37 @@
    "jp": "「ミード……。あれが……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:45",
    "ptr": 45,
-   "jp": "ナセルから聞いた、強硬派のトッ",
+   "jp": "ナセルから聞いた、強硬派のトッ\nプであり、一番の要注意人物。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:46",
-   "ptr": 46,
-   "jp": "プであり、一番の要注意人物。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    45,
+    46
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:47",
    "ptr": 47,
-   "jp": "{var:04}は激闘の予感に、",
+   "jp": "{var:04}は激闘の予感に、\n体が震えるのを感じていた……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/085~11/001:48",
-   "ptr": 48,
-   "jp": "体が震えるのを感じていた……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    47,
+    48
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/085~11/001:49",

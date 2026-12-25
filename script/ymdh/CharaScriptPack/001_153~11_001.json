@@ -8,7 +8,7 @@
    "jp": "ソルダー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「記録はこまめにとっておこうな！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ソルダー"
   },
   {
    "id": "CharaScriptPack.fbe/001/153~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "ソルダー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/153~11/001:3",
    "ptr": 3,
-   "jp": "慣れるまでは１日に何回もやって",
+   "jp": "慣れるまでは１日に何回もやって\nいいと思うんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/153~11/001:4",
-   "ptr": 4,
-   "jp": "いいと思うんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ソルダー",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/153~11/001:5",

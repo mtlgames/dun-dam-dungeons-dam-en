@@ -8,35 +8,23 @@
    "jp": "モルコ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/126~11/001:1",
    "ptr": 1,
-   "jp": "「街がダメになったら、戦ってま",
+   "jp": "「街がダメになったら、戦ってま\nで守る価値を見いだせない人も出\nてくるわ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/126~11/001:2",
-   "ptr": 2,
-   "jp": "で守る価値を見いだせない人も出",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/126~11/001:3",
-   "ptr": 3,
-   "jp": "てくるわ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "モルコ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/126~11/001:4",

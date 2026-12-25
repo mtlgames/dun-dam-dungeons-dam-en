@@ -8,35 +8,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/339~11/001:1",
    "ptr": 1,
-   "jp": "「ドモッス。学者、最高デス。",
+   "jp": "「ドモッス。学者、最高デス。\nボクも学者になって長いケド、\n毎日がジュウジツしてマス。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/339~11/001:2",
-   "ptr": 2,
-   "jp": "ボクも学者になって長いケド、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/339~11/001:3",
-   "ptr": 3,
-   "jp": "毎日がジュウジツしてマス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/339~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/339~11/001:5",
    "ptr": 5,
-   "jp": "学者は本が武器デス。",
+   "jp": "学者は本が武器デス。\n本は街では作れないケド、\nたまに迷宮に落ちてマス。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/339~11/001:6",
-   "ptr": 6,
-   "jp": "本は街では作れないケド、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/339~11/001:7",
-   "ptr": 7,
-   "jp": "たまに迷宮に落ちてマス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/339~11/001:8",
@@ -80,7 +56,7 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -89,8 +65,9 @@
    "jp": "たくさん拾って装備させテネ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ"
   },
   {
    "id": "CharaScriptPack.fbe/001/339~11/001:10",

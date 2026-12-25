@@ -8,35 +8,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/276~11/001:1",
    "ptr": 1,
-   "jp": "「おつかれさまです隊長！",
+   "jp": "「おつかれさまです隊長！\n探索班、班長のミスティです。\nこれから頑張ります！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/276~11/001:2",
-   "ptr": 2,
-   "jp": "探索班、班長のミスティです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/276~11/001:3",
-   "ptr": 3,
-   "jp": "これから頑張ります！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/276~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/276~11/001:5",
    "ptr": 5,
-   "jp": "坑道が狭くて寒かったです。",
+   "jp": "坑道が狭くて寒かったです。\n敵は『ゲート』から次々出てきて\nました。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/276~11/001:6",
-   "ptr": 6,
-   "jp": "敵は『ゲート』から次々出てきて",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/276~11/001:7",
-   "ptr": 7,
-   "jp": "ました。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/276~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/276~11/001:9",
    "ptr": 9,
-   "jp": "『ゲート』が壊せれば楽になると",
+   "jp": "『ゲート』が壊せれば楽になると\n思いますが、手数が必要そうで\nした。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/276~11/001:10",
-   "ptr": 10,
-   "jp": "思いますが、手数が必要そうで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/276~11/001:11",
-   "ptr": 11,
-   "jp": "した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/276~11/001:12",
@@ -116,35 +80,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/276~11/001:13",
    "ptr": 13,
-   "jp": "人数が確保できるまでは、３人隊",
+   "jp": "人数が確保できるまでは、３人隊\nでも部隊が多い方が良いと思いま\nすよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/276~11/001:14",
-   "ptr": 14,
-   "jp": "でも部隊が多い方が良いと思いま",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/276~11/001:15",
-   "ptr": 15,
-   "jp": "すよ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    13,
+    14,
+    15
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/276~11/001:16",

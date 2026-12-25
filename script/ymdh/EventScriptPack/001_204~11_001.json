@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -17,80 +17,53 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/204~11/001:2",
    "ptr": 2,
-   "jp": "迷宮奥地での戦闘には勝利したが、",
+   "jp": "迷宮奥地での戦闘には勝利したが、\n司令官らしきあの魔物は取り逃が\nしてしまった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/204~11/001:3",
-   "ptr": 3,
-   "jp": "司令官らしきあの魔物は取り逃が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/204~11/001:4",
-   "ptr": 4,
-   "jp": "してしまった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/204~11/001:5",
    "ptr": 5,
-   "jp": "しかし、魔力源となっていたのは",
+   "jp": "しかし、魔力源となっていたのは\n他の魔物だったらしく、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/204~11/001:6",
-   "ptr": 6,
-   "jp": "他の魔物だったらしく、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/204~11/001:7",
    "ptr": 7,
-   "jp": "いつものように迷宮内に残る",
+   "jp": "いつものように迷宮内に残る\nゲートが消失し、魔物たちが\n撤退していく。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/204~11/001:8",
-   "ptr": 8,
-   "jp": "ゲートが消失し、魔物たちが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/204~11/001:9",
-   "ptr": 9,
-   "jp": "撤退していく。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/204~11/001:10",
@@ -98,7 +71,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -107,35 +80,24 @@
    "jp": "「……仕方ないか」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/204~11/001:12",
    "ptr": 12,
-   "jp": "勝つには勝ったが、あの魔物を",
+   "jp": "勝つには勝ったが、あの魔物を\n逃してしまったことが、心に\n引っかかる{var:04}だった……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/204~11/001:13",
-   "ptr": 13,
-   "jp": "逃してしまったことが、心に",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/204~11/001:14",
-   "ptr": 14,
-   "jp": "引っかかる{var:04}だった……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    12,
+    13,
+    14
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/204~11/001:15",
@@ -143,7 +105,7 @@
    "jp": "『炎の迷宮』を攻略した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {

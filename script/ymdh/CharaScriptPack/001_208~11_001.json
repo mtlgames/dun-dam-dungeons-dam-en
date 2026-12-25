@@ -8,35 +8,23 @@
    "jp": "マコト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/208~11/001:1",
    "ptr": 1,
-   "jp": "「それぞれの職業には、それぞれ",
+   "jp": "「それぞれの職業には、それぞれ\nの強さがあって、みんな頑張って\n戦っている」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/208~11/001:2",
-   "ptr": 2,
-   "jp": "の強さがあって、みんな頑張って",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/208~11/001:3",
-   "ptr": 3,
-   "jp": "戦っている」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マコト",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/208~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "マコト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/208~11/001:5",
    "ptr": 5,
-   "jp": "だから、安易な転職は良くないと",
+   "jp": "だから、安易な転職は良くないと\n思うんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/208~11/001:6",
-   "ptr": 6,
-   "jp": "思うんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マコト",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/208~11/001:7",

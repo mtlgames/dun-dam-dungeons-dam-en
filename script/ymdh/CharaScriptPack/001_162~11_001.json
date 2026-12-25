@@ -8,35 +8,23 @@
    "jp": "ベルヌイ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/162~11/001:1",
    "ptr": 1,
-   "jp": "「報償に不満がある冒険者がちゃ",
+   "jp": "「報償に不満がある冒険者がちゃ\nんと言ってきてくれるのは、むし\nろ楽な事だと思わない？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/162~11/001:2",
-   "ptr": 2,
-   "jp": "んと言ってきてくれるのは、むし",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/162~11/001:3",
-   "ptr": 3,
-   "jp": "ろ楽な事だと思わない？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ベルヌイ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/162~11/001:4",

@@ -8,35 +8,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/340~11/001:1",
    "ptr": 1,
-   "jp": "「……ドモッス。",
+   "jp": "「……ドモッス。\nもう隠しておけないデスから、\nここで告白しマス。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/340~11/001:2",
-   "ptr": 2,
-   "jp": "もう隠しておけないデスから、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/340~11/001:3",
-   "ptr": 3,
-   "jp": "ここで告白しマス。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/340~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/340~11/001:5",
    "ptr": 5,
-   "jp": "学者は……成長が遅いデス！",
+   "jp": "学者は……成長が遅いデス！\n雇用費が……高いデス！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/340~11/001:6",
-   "ptr": 6,
-   "jp": "雇用費が……高いデス！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/340~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/340~11/001:8",
    "ptr": 8,
-   "jp": "でも{var:04}さんナラ、少しの",
+   "jp": "でも{var:04}さんナラ、少しの\nマイナスよりも、プラスに目を向\nけてくれるって信じてマス……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/340~11/001:9",
-   "ptr": 9,
-   "jp": "マイナスよりも、プラスに目を向",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/340~11/001:10",
-   "ptr": 10,
-   "jp": "けてくれるって信じてマス……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/340~11/001:11",

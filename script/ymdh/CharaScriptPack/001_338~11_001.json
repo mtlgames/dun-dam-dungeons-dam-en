@@ -8,26 +8,22 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/338~11/001:1",
    "ptr": 1,
-   "jp": "「ドモッス。",
+   "jp": "「ドモッス。\n敵のアナライズ、進んデル？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/338~11/001:2",
-   "ptr": 2,
-   "jp": "敵のアナライズ、進んデル？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/338~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/338~11/001:4",
    "ptr": 4,
-   "jp": "アナライズ回数が増えると、",
+   "jp": "アナライズ回数が増えると、\nその敵との戦いがちょっとダケ\n有利になるヨ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/338~11/001:5",
-   "ptr": 5,
-   "jp": "その敵との戦いがちょっとダケ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/338~11/001:6",
-   "ptr": 6,
-   "jp": "有利になるヨ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/338~11/001:7",
@@ -71,35 +55,23 @@
    "jp": "セイジュ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/338~11/001:8",
    "ptr": 8,
-   "jp": "攻撃、回避、命中、ダメージ、",
+   "jp": "攻撃、回避、命中、ダメージ、\nクリティカル……気づけばいつも\nヨリ効果が上がってるカモ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/338~11/001:9",
-   "ptr": 9,
-   "jp": "クリティカル……気づけばいつも",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/338~11/001:10",
-   "ptr": 10,
-   "jp": "ヨリ効果が上がってるカモ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "セイジュ",
+   "lines": [
+    8,
+    9,
+    10
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/338~11/001:11",

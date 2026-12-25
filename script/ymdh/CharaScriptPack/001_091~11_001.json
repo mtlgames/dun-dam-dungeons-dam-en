@@ -8,35 +8,23 @@
    "jp": "ヒシオ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/091~11/001:1",
    "ptr": 1,
-   "jp": "「今日もダンジョンでフレッシュ",
+   "jp": "「今日もダンジョンでフレッシュ\nミートがオレサマを呼んでいる\nぜぇ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/091~11/001:2",
-   "ptr": 2,
-   "jp": "ミートがオレサマを呼んでいる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/091~11/001:3",
-   "ptr": 3,
-   "jp": "ぜぇ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヒシオ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/091~11/001:4",

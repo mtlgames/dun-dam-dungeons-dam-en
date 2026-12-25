@@ -8,35 +8,23 @@
    "jp": "トゥガシ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/141~11/001:1",
    "ptr": 1,
-   "jp": "「ゴーチさんが居なくなって酒の",
+   "jp": "「ゴーチさんが居なくなって酒の\n品揃えが……まぁ呑むって気分\nでも無いけどさ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/141~11/001:2",
-   "ptr": 2,
-   "jp": "品揃えが……まぁ呑むって気分",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/141~11/001:3",
-   "ptr": 3,
-   "jp": "でも無いけどさ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "トゥガシ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/141~11/001:4",

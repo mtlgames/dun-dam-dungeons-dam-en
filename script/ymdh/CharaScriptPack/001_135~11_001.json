@@ -8,26 +8,22 @@
    "jp": "ナミ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/135~11/001:1",
    "ptr": 1,
-   "jp": "「ダムの底には何があるんだろう",
+   "jp": "「ダムの底には何があるんだろう\nね？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/135~11/001:2",
-   "ptr": 2,
-   "jp": "ね？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナミ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/135~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "ナミ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "超合金で出来た巨大な何かとか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナミ"
   },
   {
    "id": "CharaScriptPack.fbe/001/135~11/001:5",

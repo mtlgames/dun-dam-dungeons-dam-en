@@ -8,26 +8,22 @@
    "jp": "ラジカル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/156~11/001:1",
    "ptr": 1,
-   "jp": "「こんにちは、戦いの方は調子如",
+   "jp": "「こんにちは、戦いの方は調子如\n何ですか？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/156~11/001:2",
-   "ptr": 2,
-   "jp": "何ですか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ラジカル",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/156~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "ラジカル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/156~11/001:4",
    "ptr": 4,
-   "jp": "いや、ボクは争い事は徹底的に苦",
+   "jp": "いや、ボクは争い事は徹底的に苦\n手なんもんで、見学だけさせて頂\nきます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/156~11/001:5",
-   "ptr": 5,
-   "jp": "手なんもんで、見学だけさせて頂",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/156~11/001:6",
-   "ptr": 6,
-   "jp": "きます」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ラジカル",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/156~11/001:7",

@@ -8,26 +8,22 @@
    "jp": "ヴィオレッタ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/121~11/001:1",
    "ptr": 1,
-   "jp": "「え、後ろのオッサンは誰かって？",
+   "jp": "「え、後ろのオッサンは誰かって？\n何言ってるの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/121~11/001:2",
-   "ptr": 2,
-   "jp": "何言ってるの？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヴィオレッタ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/121~11/001:3",

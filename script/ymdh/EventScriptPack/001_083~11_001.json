@@ -8,62 +8,36 @@
    "jp": "遠い昔。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:1",
    "ptr": 1,
-   "jp": "地上で高度な文明を築いていた",
+   "jp": "地上で高度な文明を築いていた\n我らの祖先は、錬金術の実験中、\n偶発的に１つの生物を生み出した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:2",
-   "ptr": 2,
-   "jp": "我らの祖先は、錬金術の実験中、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:3",
-   "ptr": 3,
-   "jp": "偶発的に１つの生物を生み出した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:4",
    "ptr": 4,
-   "jp": "それは巨大な蛇に似た姿と、",
+   "jp": "それは巨大な蛇に似た姿と、\n体内に飲み込んだ物体の『時』を\n加速する力を持つ生物で―― ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:5",
-   "ptr": 5,
-   "jp": "体内に飲み込んだ物体の『時』を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:6",
-   "ptr": 6,
-   "jp": "加速する力を持つ生物で―― ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:7",
@@ -71,260 +45,157 @@
    "jp": "『テレード』と呼ばれた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_line",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:8",
    "ptr": 8,
-   "jp": "『テレード』はその成り立ちから、",
+   "jp": "『テレード』はその成り立ちから、\n長い間研究されていたのだが、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:9",
-   "ptr": 9,
-   "jp": "長い間研究されていたのだが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:10",
    "ptr": 10,
-   "jp": "ある時、それは暴走し、街を、",
+   "jp": "ある時、それは暴走し、街を、\n地上の全てを飲み込み始めた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:11",
-   "ptr": 11,
-   "jp": "地上の全てを飲み込み始めた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:12",
    "ptr": 12,
-   "jp": "錬金術師たちはテレードを止める",
+   "jp": "錬金術師たちはテレードを止める\nため、封印用のダムと、破壊用の\n特別なゴーレムを作り、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:13",
-   "ptr": 13,
-   "jp": "ため、封印用のダムと、破壊用の",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:14",
-   "ptr": 14,
-   "jp": "特別なゴーレムを作り、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    12,
+    13,
+    14
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:15",
    "ptr": 15,
-   "jp": "それらの力で厳しい戦いの末に、",
+   "jp": "それらの力で厳しい戦いの末に、\n『テレード』の封印に成功した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:16",
-   "ptr": 16,
-   "jp": "『テレード』の封印に成功した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:17",
    "ptr": 17,
-   "jp": "しかし、その戦いの傷跡は深く、",
+   "jp": "しかし、その戦いの傷跡は深く、\n地上は荒廃し、もはや人が\n住める土地では無くなった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:18",
-   "ptr": 18,
-   "jp": "地上は荒廃し、もはや人が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:19",
-   "ptr": 19,
-   "jp": "住める土地では無くなった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    17,
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:20",
    "ptr": 20,
-   "jp": "そうして我らは地下に新天地を",
+   "jp": "そうして我らは地下に新天地を\n求め、その深くに都市を築いて\n生活することとなった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:21",
-   "ptr": 21,
-   "jp": "求め、その深くに都市を築いて",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:22",
-   "ptr": 22,
-   "jp": "生活することとなった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    20,
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:23",
    "ptr": 23,
-   "jp": "地下での生活が千年以上も続き",
+   "jp": "地下での生活が千年以上も続き\n我々の間でも『テレード』は\n単なる伝説になりかけていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:24",
-   "ptr": 24,
-   "jp": "我々の間でも『テレード』は",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:25",
-   "ptr": 25,
-   "jp": "単なる伝説になりかけていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    23,
+    24,
+    25
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:26",
    "ptr": 26,
-   "jp": "しかしある日、『テレード』が",
+   "jp": "しかしある日、『テレード』が\n動き出す兆候が見つかったのだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:27",
-   "ptr": 27,
-   "jp": "動き出す兆候が見つかったのだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    26,
+    27
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:28",
    "ptr": 28,
-   "jp": "我々は対応策として",
+   "jp": "我々は対応策として\nまずダムを確保しようと\n地上に向かった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:29",
-   "ptr": 29,
-   "jp": "まずダムを確保しようと",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:30",
-   "ptr": 30,
-   "jp": "地上に向かった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    28,
+    29,
+    30
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:31",
    "ptr": 31,
-   "jp": "そこで我々の先遣隊は",
+   "jp": "そこで我々の先遣隊は\n既に目覚めていた\nテレードの幼体と、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:32",
-   "ptr": 32,
-   "jp": "既に目覚めていた",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:33",
-   "ptr": 33,
-   "jp": "テレードの幼体と、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    31,
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:34",
    "ptr": 34,
-   "jp": "そして君たちと",
+   "jp": "そして君たちと\n出くわしてしまい……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:35",
-   "ptr": 35,
-   "jp": "出くわしてしまい……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    34,
+    35
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:36",
@@ -332,26 +203,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:37",
    "ptr": 37,
-   "jp": "「ちょっと待ってください！",
+   "jp": "「ちょっと待ってください！\n幼体？　この前のがですか！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:38",
-   "ptr": 38,
-   "jp": "幼体？　この前のがですか！？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    37,
+    38
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:39",
@@ -359,35 +226,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:40",
    "ptr": 40,
-   "jp": "「ああ、そうだ。",
+   "jp": "「ああ、そうだ。\n本来のテレードはあんなものでは\nない。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:41",
-   "ptr": 41,
-   "jp": "本来のテレードはあんなものでは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:42",
-   "ptr": 42,
-   "jp": "ない。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    40,
+    41,
+    42
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:43",
@@ -395,26 +250,22 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:44",
    "ptr": 44,
-   "jp": "文献によると、ダムと同等に近い",
+   "jp": "文献によると、ダムと同等に近い\n大きさがあるらしい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:45",
-   "ptr": 45,
-   "jp": "大きさがあるらしい」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    44,
+    45
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:46",
@@ -422,7 +273,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -431,53 +282,38 @@
    "jp": "「ダムと同等……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:48",
    "ptr": 48,
-   "jp": "{var:04}やナセルが話す度に、",
+   "jp": "{var:04}やナセルが話す度に、\nナセルの肩にある小さな人形が\nそれぞれに分かる言葉を話す。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:49",
-   "ptr": 49,
-   "jp": "ナセルの肩にある小さな人形が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:50",
-   "ptr": 50,
-   "jp": "それぞれに分かる言葉を話す。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    48,
+    49,
+    50
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:51",
    "ptr": 51,
-   "jp": "どうやら肩の人形は同時通訳を行",
+   "jp": "どうやら肩の人形は同時通訳を行\nうものらしい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:52",
-   "ptr": 52,
-   "jp": "うものらしい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    51,
+    52
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:53",
@@ -485,26 +321,22 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:54",
    "ptr": 54,
-   "jp": "「それにしても、申し訳ない",
+   "jp": "「それにしても、申し訳ない\n限りだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:55",
-   "ptr": 55,
-   "jp": "限りだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    54,
+    55
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:56",
@@ -512,26 +344,22 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:57",
    "ptr": 57,
-   "jp": "まさか、大昔に地上に",
+   "jp": "まさか、大昔に地上に\n取り残された人々が生き残り、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:58",
-   "ptr": 58,
-   "jp": "取り残された人々が生き残り、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    57,
+    58
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:59",
@@ -539,26 +367,22 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:60",
    "ptr": 60,
-   "jp": "独自の文明を築いていようとは",
+   "jp": "独自の文明を築いていようとは\nまるで予想していなかったのだよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:61",
-   "ptr": 61,
-   "jp": "まるで予想していなかったのだよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    60,
+    61
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:62",
@@ -566,35 +390,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:63",
    "ptr": 63,
-   "jp": "そのせいで、我々は君たちの事を",
+   "jp": "そのせいで、我々は君たちの事を\nテレードに汚染された種族だと\n誤解してしまったのだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:64",
-   "ptr": 64,
-   "jp": "テレードに汚染された種族だと",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:65",
-   "ptr": 65,
-   "jp": "誤解してしまったのだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    63,
+    64,
+    65
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:66",
@@ -602,26 +414,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:67",
    "ptr": 67,
-   "jp": "「……僕たちも、あなたたちを",
+   "jp": "「……僕たちも、あなたたちを\n魔物だと思い込んでいました」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:68",
-   "ptr": 68,
-   "jp": "魔物だと思い込んでいました」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    67,
+    68
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:69",
@@ -629,7 +437,7 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -638,8 +446,9 @@
    "jp": "「そうだろうね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:71",
@@ -647,26 +456,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:72",
    "ptr": 72,
-   "jp": "「どうして、もっと早く",
+   "jp": "「どうして、もっと早く\nわからなかったんだろう……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:73",
-   "ptr": 73,
-   "jp": "わからなかったんだろう……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    72,
+    73
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:74",
@@ -674,35 +479,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:75",
    "ptr": 75,
-   "jp": "わかってさえいれば、",
+   "jp": "わかってさえいれば、\n無駄な血を流さなくても\n済んだのに……！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:76",
-   "ptr": 76,
-   "jp": "無駄な血を流さなくても",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:77",
-   "ptr": 77,
-   "jp": "済んだのに……！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    75,
+    76,
+    77
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:78",
@@ -710,26 +503,22 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:79",
    "ptr": 79,
-   "jp": "「気持ちはわかる。",
+   "jp": "「気持ちはわかる。\nそれは、こちらとて同じことだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:80",
-   "ptr": 80,
-   "jp": "それは、こちらとて同じことだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    79,
+    80
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:81",
@@ -737,35 +526,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:82",
    "ptr": 82,
-   "jp": "こちらも当初は君たちと",
+   "jp": "こちらも当初は君たちと\n意思疎通が可能だなどとは\n夢にも思っていなかったのだ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:83",
-   "ptr": 83,
-   "jp": "意思疎通が可能だなどとは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:84",
-   "ptr": 84,
-   "jp": "夢にも思っていなかったのだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    82,
+    83,
+    84
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:85",
@@ -773,7 +550,7 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -782,8 +559,9 @@
    "jp": "もっと早く気づいていれば……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:87",
@@ -791,7 +569,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -800,8 +578,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:89",
@@ -809,35 +588,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:90",
    "ptr": 90,
-   "jp": "「とにかく、",
+   "jp": "「とにかく、\n今の我々の共通の敵は\n『テレード』だ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:91",
-   "ptr": 91,
-   "jp": "今の我々の共通の敵は",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:92",
-   "ptr": 92,
-   "jp": "『テレード』だ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    90,
+    91,
+    92
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:93",
@@ -845,35 +612,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:94",
    "ptr": 94,
-   "jp": "幼体と成体は精神で繋がっている。",
+   "jp": "幼体と成体は精神で繋がっている。\n幼体が現れた以上、そう遠くない\nいつかに成体が現れるだろう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:95",
-   "ptr": 95,
-   "jp": "幼体が現れた以上、そう遠くない",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:96",
-   "ptr": 96,
-   "jp": "いつかに成体が現れるだろう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    94,
+    95,
+    96
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:97",
@@ -881,35 +636,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:98",
    "ptr": 98,
-   "jp": "それを倒すためには",
+   "jp": "それを倒すためには\n地上と地底、双方の\n協力が必要だと思う」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:99",
-   "ptr": 99,
-   "jp": "地上と地底、双方の",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:100",
-   "ptr": 100,
-   "jp": "協力が必要だと思う」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    98,
+    99,
+    100
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:101",
@@ -917,35 +660,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:102",
    "ptr": 102,
-   "jp": "「そうですね。",
+   "jp": "「そうですね。\n僕もそう思います。\nただ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:103",
-   "ptr": 103,
-   "jp": "僕もそう思います。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:104",
-   "ptr": 104,
-   "jp": "ただ……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    102,
+    103,
+    104
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:105",
@@ -953,26 +684,22 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:106",
    "ptr": 106,
-   "jp": "「そのことを良く思わない",
+   "jp": "「そのことを良く思わない\n連中もいる、ということか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:107",
-   "ptr": 107,
-   "jp": "連中もいる、ということか？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    106,
+    107
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:108",
@@ -980,26 +707,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:109",
    "ptr": 109,
-   "jp": "「ええ。",
+   "jp": "「ええ。\nそちらも同じでしょう？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:110",
-   "ptr": 110,
-   "jp": "そちらも同じでしょう？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    109,
+    110
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:111",
@@ -1007,35 +730,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:112",
    "ptr": 112,
-   "jp": "「その通り。",
+   "jp": "「その通り。\n大多数は君たち地上人との\n協力に賛成してはいるのだが、",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:113",
-   "ptr": 113,
-   "jp": "大多数は君たち地上人との",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:114",
-   "ptr": 114,
-   "jp": "協力に賛成してはいるのだが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    112,
+    113,
+    114
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:115",
@@ -1043,26 +754,22 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:116",
    "ptr": 116,
-   "jp": "頭の古い頑固者というのは",
+   "jp": "頭の古い頑固者というのは\n全く困った連中でね……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:117",
-   "ptr": 117,
-   "jp": "全く困った連中でね……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    116,
+    117
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:118",
@@ -1070,35 +777,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:119",
    "ptr": 119,
-   "jp": "だが、お互いに孤立して",
+   "jp": "だが、お互いに孤立して\n戦っていたのでは\nいずれ蛇に飲み込まれる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:120",
-   "ptr": 120,
-   "jp": "戦っていたのでは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:121",
-   "ptr": 121,
-   "jp": "いずれ蛇に飲み込まれる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    119,
+    120,
+    121
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:122",
@@ -1106,35 +801,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:123",
    "ptr": 123,
-   "jp": "どうにか双方の反対派を抑え",
+   "jp": "どうにか双方の反対派を抑え\n協力できるように\nしていかねばな……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:124",
-   "ptr": 124,
-   "jp": "協力できるように",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:125",
-   "ptr": 125,
-   "jp": "していかねばな……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    123,
+    124,
+    125
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:126",
@@ -1142,26 +825,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:127",
    "ptr": 127,
-   "jp": "「……そうですね。",
+   "jp": "「……そうですね。\n何とかやってみます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:128",
-   "ptr": 128,
-   "jp": "何とかやってみます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    127,
+    128
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:129",
@@ -1169,26 +848,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:130",
    "ptr": 130,
-   "jp": "そちらの方も、",
+   "jp": "そちらの方も、\nよろしくお願いします」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:131",
-   "ptr": 131,
-   "jp": "よろしくお願いします」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    130,
+    131
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:132",
@@ -1196,44 +871,35 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:133",
    "ptr": 133,
-   "jp": "「任せてくれ。",
+   "jp": "「任せてくれ。\nああ、それから……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:134",
-   "ptr": 134,
-   "jp": "ああ、それから……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    133,
+    134
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:135",
    "ptr": 135,
-   "jp": "ナセルは、{var:04}に向けて",
+   "jp": "ナセルは、{var:04}に向けて\n右手を差し出す。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:136",
-   "ptr": 136,
-   "jp": "右手を差し出す。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    135,
+    136
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:137",
@@ -1241,35 +907,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:138",
    "ptr": 138,
-   "jp": "「地上では、",
+   "jp": "「地上では、\nこのようにするのかな？\nフィア君から教わったのだが」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:139",
-   "ptr": 139,
-   "jp": "このようにするのかな？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:140",
-   "ptr": 140,
-   "jp": "フィア君から教わったのだが」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    138,
+    139,
+    140
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:141",
@@ -1277,7 +931,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1286,8 +940,9 @@
    "jp": "「よろしく……お願いします！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:143",
@@ -1295,26 +950,22 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:144",
    "ptr": 144,
-   "jp": "「こちらこそ。",
+   "jp": "「こちらこそ。\nああ、そうだ……",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:145",
-   "ptr": 145,
-   "jp": "ああ、そうだ……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    144,
+    145
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:146",
@@ -1322,35 +973,23 @@
    "jp": "ナセル",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:147",
    "ptr": 147,
-   "jp": "君の父上の事は、",
+   "jp": "君の父上の事は、\n悪いようにはしないつもりだ。\nそちらもまかせてくれ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:148",
-   "ptr": 148,
-   "jp": "悪いようにはしないつもりだ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:149",
-   "ptr": 149,
-   "jp": "そちらもまかせてくれ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ナセル",
+   "lines": [
+    147,
+    148,
+    149
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:150",
@@ -1358,26 +997,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:151",
    "ptr": 151,
-   "jp": "「……父さん！？",
+   "jp": "「……父さん！？\n父さんは……無事なんですか！？",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:152",
-   "ptr": 152,
-   "jp": "父さんは……無事なんですか！？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    151,
+    152
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:153",
@@ -1385,26 +1020,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:154",
    "ptr": 154,
-   "jp": "お願いします！",
+   "jp": "お願いします！\n会わせて下さい！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:155",
-   "ptr": 155,
-   "jp": "会わせて下さい！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    154,
+    155
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:156",
@@ -1412,7 +1043,7 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1421,35 +1052,24 @@
    "jp": "「……{var:04}。今は無理よ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:158",
    "ptr": 158,
-   "jp": "後ろで黙って{var:04}たちの",
+   "jp": "後ろで黙って{var:04}たちの\n会話を聞いていたフィアが\nなだめるように言った。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:159",
-   "ptr": 159,
-   "jp": "会話を聞いていたフィアが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:160",
-   "ptr": 160,
-   "jp": "なだめるように言った。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    158,
+    159,
+    160
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:161",
@@ -1457,26 +1077,22 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:162",
    "ptr": 162,
-   "jp": "「お父様は、",
+   "jp": "「お父様は、\nまだ本調子じゃないの。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:163",
-   "ptr": 163,
-   "jp": "まだ本調子じゃないの。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    162,
+    163
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:164",
@@ -1484,35 +1100,23 @@
    "jp": "フィア",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:165",
    "ptr": 165,
-   "jp": "一度会わせてもらったけど……",
+   "jp": "一度会わせてもらったけど……\nまだしばらくは\n休息が必要だそうよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:166",
-   "ptr": 166,
-   "jp": "まだしばらくは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:167",
-   "ptr": 167,
-   "jp": "休息が必要だそうよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "フィア",
+   "lines": [
+    165,
+    166,
+    167
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:168",
@@ -1520,62 +1124,38 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:169",
    "ptr": 169,
-   "jp": "「……わかりました。",
+   "jp": "「……わかりました。\nでも……会えるんですね？\n父さんに……！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:170",
-   "ptr": 170,
-   "jp": "でも……会えるんですね？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:171",
-   "ptr": 171,
-   "jp": "父さんに……！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    169,
+    170,
+    171
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:172",
    "ptr": 172,
-   "jp": "{var:04}は、心の中に",
+   "jp": "{var:04}は、心の中に\n希望がわきあがってくるのを\n感じた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:173",
-   "ptr": 173,
-   "jp": "希望がわきあがってくるのを",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/083~11/001:174",
-   "ptr": 174,
-   "jp": "感じた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    172,
+    173,
+    174
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/083~11/001:175",

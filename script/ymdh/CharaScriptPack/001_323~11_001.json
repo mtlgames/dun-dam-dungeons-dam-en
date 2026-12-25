@@ -8,35 +8,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/323~11/001:1",
    "ptr": 1,
-   "jp": "「はぁ、この刃紋がたまらないの",
+   "jp": "「はぁ、この刃紋がたまらないの\nですぅ……。欲しいなぁ……。\nでも使えないしなぁ……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/323~11/001:2",
-   "ptr": 2,
-   "jp": "ですぅ……。欲しいなぁ……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/323~11/001:3",
-   "ptr": 3,
-   "jp": "でも使えないしなぁ……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/323~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/323~11/001:5",
    "ptr": 5,
-   "jp": "……あ、お兄さん武器のメンテ？",
+   "jp": "……あ、お兄さん武器のメンテ？\n良いこと教えるから見せて欲しい\nなぁ……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/323~11/001:6",
-   "ptr": 6,
-   "jp": "良いこと教えるから見せて欲しい",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/323~11/001:7",
-   "ptr": 7,
-   "jp": "なぁ……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/323~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "ハマニー",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/323~11/001:9",
    "ptr": 9,
-   "jp": "装備のメンテは大事なの……効果",
+   "jp": "装備のメンテは大事なの……効果\nにして倍は違うの……忘れないで。\n……あぁ使い込まれた風合い……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/323~11/001:10",
-   "ptr": 10,
-   "jp": "にして倍は違うの……忘れないで。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/323~11/001:11",
-   "ptr": 11,
-   "jp": "……あぁ使い込まれた風合い……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ハマニー",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/323~11/001:12",

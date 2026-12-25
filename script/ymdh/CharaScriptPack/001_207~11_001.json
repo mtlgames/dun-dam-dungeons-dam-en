@@ -8,35 +8,23 @@
    "jp": "マコト",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/207~11/001:1",
    "ptr": 1,
-   "jp": "「学者が真面目にコツコツと敵を",
+   "jp": "「学者が真面目にコツコツと敵を\n調べているのを、役に立たないと\nか思わないで欲しいんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/207~11/001:2",
-   "ptr": 2,
-   "jp": "調べているのを、役に立たないと",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/207~11/001:3",
-   "ptr": 3,
-   "jp": "か思わないで欲しいんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マコト",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/207~11/001:4",

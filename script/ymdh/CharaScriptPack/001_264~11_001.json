@@ -8,26 +8,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:1",
    "ptr": 1,
-   "jp": "「ここでは毎日、薬草から薬を",
+   "jp": "「ここでは毎日、薬草から薬を\n作っておる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/264~11/001:2",
-   "ptr": 2,
-   "jp": "作っておる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:4",
    "ptr": 4,
-   "jp": "ポーションのたぐいを部隊に持",
+   "jp": "ポーションのたぐいを部隊に持\nたすなら買っていくと良いぞ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/264~11/001:5",
-   "ptr": 5,
-   "jp": "たすなら買っていくと良いぞ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:6",
@@ -62,35 +54,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:7",
    "ptr": 7,
-   "jp": "他に、薬の効果を上げる秘薬があ",
+   "jp": "他に、薬の効果を上げる秘薬があ\nる。これは扱いが難しく、日ごと\nに調合せんといかんが、",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/264~11/001:8",
-   "ptr": 8,
-   "jp": "る。これは扱いが難しく、日ごと",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/264~11/001:9",
-   "ptr": 9,
-   "jp": "に調合せんといかんが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:10",
@@ -98,26 +78,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:11",
    "ptr": 11,
-   "jp": "ヒーラーには『救急箱』に詰めて",
+   "jp": "ヒーラーには『救急箱』に詰めて\n毎日渡しておる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/264~11/001:12",
-   "ptr": 12,
-   "jp": "毎日渡しておる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:13",
@@ -125,35 +101,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:14",
    "ptr": 14,
-   "jp": "揃えていた薬草が燃えてしもうた",
+   "jp": "揃えていた薬草が燃えてしもうた\nからの、充分な薬は用意できんが、\n予算を回してくれれば良い薬も",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/264~11/001:15",
-   "ptr": 15,
-   "jp": "からの、充分な薬は用意できんが、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/264~11/001:16",
-   "ptr": 16,
-   "jp": "予算を回してくれれば良い薬も",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    14,
+    15,
+    16
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:17",
@@ -161,26 +125,22 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:18",
    "ptr": 18,
-   "jp": "用意できるかもしれんから、余裕",
+   "jp": "用意できるかもしれんから、余裕\nがあれば『投資』しとくれの」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/264~11/001:19",
-   "ptr": 19,
-   "jp": "があれば『投資』しとくれの」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/264~11/001:20",

@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「よし、これで良いな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:3",
    "ptr": 3,
-   "jp": "「む、見つからないな。",
+   "jp": "「む、見つからないな。\nもう一度やってみよう……",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/015~11/001:4",
-   "ptr": 4,
-   "jp": "もう一度やってみよう……",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:5",
@@ -53,89 +50,65 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:6",
    "ptr": 6,
-   "jp": "迷宮内のどこかに敵部隊がいる。",
+   "jp": "迷宮内のどこかに敵部隊がいる。\n探そう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/015~11/001:7",
-   "ptr": 7,
-   "jp": "探そう」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:8",
    "ptr": 8,
-   "jp": "迷宮内はタッチペンか十字ボタン",
+   "jp": "迷宮内はタッチペンか十字ボタン\nで視点を変えることができます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/015~11/001:9",
-   "ptr": 9,
-   "jp": "で視点を変えることができます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    8,
+    9
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:10",
    "ptr": 10,
-   "jp": "また、注目する部隊や敵をタッチ",
+   "jp": "また、注目する部隊や敵をタッチ\nするか、カーソルを合わせてＡボ\nタンを押すことで、",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/015~11/001:11",
-   "ptr": 11,
-   "jp": "するか、カーソルを合わせてＡボ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/015~11/001:12",
-   "ptr": 12,
-   "jp": "タンを押すことで、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    10,
+    11,
+    12
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:13",
    "ptr": 13,
-   "jp": "上画面を切り替え、下画面で注目",
+   "jp": "上画面を切り替え、下画面で注目\nすることができます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/015~11/001:14",
-   "ptr": 14,
-   "jp": "することができます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    13,
+    14
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:15",
@@ -143,26 +116,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:16",
    "ptr": 16,
-   "jp": "「迷宮内のどこかにいる敵部隊がい",
+   "jp": "「迷宮内のどこかにいる敵部隊がい\nるはずだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/015~11/001:17",
-   "ptr": 17,
-   "jp": "るはずだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    16,
+    17
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/015~11/001:18",

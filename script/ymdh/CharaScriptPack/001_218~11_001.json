@@ -8,26 +8,22 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/218~11/001:1",
    "ptr": 1,
-   "jp": "「倉庫が良くなると、街の物流が",
+   "jp": "「倉庫が良くなると、街の物流が\n円滑になるだろ？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/218~11/001:2",
-   "ptr": 2,
-   "jp": "円滑になるだろ？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/218~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "在庫も安定するし。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ"
   },
   {
    "id": "CharaScriptPack.fbe/001/218~11/001:5",
@@ -53,26 +50,22 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/218~11/001:6",
    "ptr": 6,
-   "jp": "だから物価を下げる効果が出てく",
+   "jp": "だから物価を下げる効果が出てく\nるんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/218~11/001:7",
-   "ptr": 7,
-   "jp": "るんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/218~11/001:8",

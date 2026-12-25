@@ -8,7 +8,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「……今日も来るかも知れない」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:3",
    "ptr": 3,
-   "jp": "「え？",
+   "jp": "「え？\n昨日の魔物たちのこと？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:4",
-   "ptr": 4,
-   "jp": "昨日の魔物たちのこと？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:5",
@@ -53,26 +50,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:6",
    "ptr": 6,
-   "jp": "「……まだ、終わってない。",
+   "jp": "「……まだ、終わってない。\nそんな感じがするの……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:7",
-   "ptr": 7,
-   "jp": "そんな感じがするの……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:8",
@@ -80,35 +73,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:9",
    "ptr": 9,
-   "jp": "「分かりました。",
+   "jp": "「分かりました。\n今夜から夜警を厳にします。\n後で準備をしておきますよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:10",
-   "ptr": 10,
-   "jp": "今夜から夜警を厳にします。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:11",
-   "ptr": 11,
-   "jp": "後で準備をしておきますよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:12",
@@ -116,7 +97,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -125,8 +106,9 @@
    "jp": "僕は……",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:14",
@@ -134,7 +116,7 @@
    "jp": "マクサと一緒に",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
@@ -143,7 +125,7 @@
    "jp": "エルカと一緒に",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
@@ -152,26 +134,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:17",
    "ptr": 17,
-   "jp": "「マクサさん。",
+   "jp": "「マクサさん。\n僕も準備、手伝いますよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:18",
-   "ptr": 18,
-   "jp": "僕も準備、手伝いますよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    17,
+    18
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:19",
@@ -179,26 +157,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:20",
    "ptr": 20,
-   "jp": "「……だめ。",
+   "jp": "「……だめ。\n{var:04}はこっち」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:21",
-   "ptr": 21,
-   "jp": "{var:04}はこっち」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    20,
+    21
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:22",
@@ -206,7 +180,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -215,8 +189,9 @@
    "jp": "「エルカ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:24",
@@ -224,35 +199,23 @@
    "jp": "マクサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:25",
    "ptr": 25,
-   "jp": "「そうですね。",
+   "jp": "「そうですね。\n坊ちゃんは巫女様の方を手伝って\nあげて下さい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:26",
-   "ptr": 26,
-   "jp": "坊ちゃんは巫女様の方を手伝って",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:27",
-   "ptr": 27,
-   "jp": "あげて下さい」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "マクサ",
+   "lines": [
+    25,
+    26,
+    27
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:28",
@@ -260,35 +223,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:29",
    "ptr": 29,
-   "jp": "「わかりました。",
+   "jp": "「わかりました。\nそれじゃエルカ、\n僕は何をすればいいのかな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:30",
-   "ptr": 30,
-   "jp": "それじゃエルカ、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:31",
-   "ptr": 31,
-   "jp": "僕は何をすればいいのかな？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    29,
+    30,
+    31
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:32",
@@ -296,26 +247,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:33",
    "ptr": 33,
-   "jp": "「エルカ。",
+   "jp": "「エルカ。\n何かすることってあるかな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:34",
-   "ptr": 34,
-   "jp": "何かすることってあるかな？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    33,
+    34
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:35",
@@ -323,26 +270,22 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:36",
    "ptr": 36,
-   "jp": "「{var:04}には防衛の人たちに",
+   "jp": "「{var:04}には防衛の人たちに\n任務の指示をして欲しい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:37",
-   "ptr": 37,
-   "jp": "任務の指示をして欲しい」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    36,
+    37
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:38",
@@ -350,7 +293,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -359,8 +302,9 @@
    "jp": "「任務の指示？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:40",
@@ -368,7 +312,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
@@ -377,8 +321,9 @@
    "jp": "「そう。これから説明する」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:42",
@@ -386,305 +331,184 @@
    "jp": "任務の指示",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:43",
    "ptr": 43,
-   "jp": "神殿でエルカに話しかけると、",
+   "jp": "神殿でエルカに話しかけると、\nこのような画面になります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:44",
-   "ptr": 44,
-   "jp": "このような画面になります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    43,
+    44
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:45",
    "ptr": 45,
-   "jp": "下画面のこの部分は編成箇所の",
+   "jp": "下画面のこの部分は編成箇所の\n選択ボタンです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:46",
-   "ptr": 46,
-   "jp": "選択ボタンです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    45,
+    46
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:47",
    "ptr": 47,
-   "jp": "それぞれ、",
+   "jp": "それぞれ、\n編成　：部隊メンバーの変更\n支給薬：持たせる薬品の変更",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:48",
-   "ptr": 48,
-   "jp": "編成　：部隊メンバーの変更",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:49",
-   "ptr": 49,
-   "jp": "支給薬：持たせる薬品の変更",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    47,
+    48,
+    49
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:50",
    "ptr": 50,
-   "jp": "任務　：部隊に与える任務の変更",
+   "jp": "任務　：部隊に与える任務の変更\nと、なります。\n今回は任務について説明します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:51",
-   "ptr": 51,
-   "jp": "と、なります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:52",
-   "ptr": 52,
-   "jp": "今回は任務について説明します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    50,
+    51,
+    52
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:53",
    "ptr": 53,
-   "jp": "任務を選択するとこの画面に切り",
+   "jp": "任務を選択するとこの画面に切り\n替わります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:54",
-   "ptr": 54,
-   "jp": "替わります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    53,
+    54
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:55",
    "ptr": 55,
-   "jp": "上画面には現在の任務の割り振り",
+   "jp": "上画面には現在の任務の割り振り\n状況が表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:56",
-   "ptr": 56,
-   "jp": "状況が表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    55,
+    56
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:57",
    "ptr": 57,
-   "jp": "割り振り状況はＬ・Ｒボタンで任",
+   "jp": "割り振り状況はＬ・Ｒボタンで任\n務詳細に切り替えることができま\nす。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:58",
-   "ptr": 58,
-   "jp": "務詳細に切り替えることができま",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:59",
-   "ptr": 59,
-   "jp": "す。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    57,
+    58,
+    59
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:60",
    "ptr": 60,
-   "jp": "任務詳細では任務の細かい内容を",
+   "jp": "任務詳細では任務の細かい内容を\n確認できます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:61",
-   "ptr": 61,
-   "jp": "確認できます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    60,
+    61
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:62",
    "ptr": 62,
-   "jp": "下画面は、部隊の情報と現在の",
+   "jp": "下画面は、部隊の情報と現在の\n任務が表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:63",
-   "ptr": 63,
-   "jp": "任務が表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    62,
+    63
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:64",
    "ptr": 64,
-   "jp": "部隊上のウィンドウには現在の",
+   "jp": "部隊上のウィンドウには現在の\n任務種別、左ウィンドウには部隊\nの情報が表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:65",
-   "ptr": 65,
-   "jp": "任務種別、左ウィンドウには部隊",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:66",
-   "ptr": 66,
-   "jp": "の情報が表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    64,
+    65,
+    66
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:67",
    "ptr": 67,
-   "jp": "休息、防衛、補修、侵攻、探索。",
+   "jp": "休息、防衛、補修、侵攻、探索。\n以上の５つが、割り振ることの\n出来る任務の種別です。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:68",
-   "ptr": 68,
-   "jp": "以上の５つが、割り振ることの",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:69",
-   "ptr": 69,
-   "jp": "出来る任務の種別です。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    67,
+    68,
+    69
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:70",
    "ptr": 70,
-   "jp": "それぞれの内容は、",
+   "jp": "それぞれの内容は、\n休息：１日休ませて体調を回復する\n防衛：市街地の防衛",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:71",
-   "ptr": 71,
-   "jp": "休息：１日休ませて体調を回復する",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:72",
-   "ptr": 72,
-   "jp": "防衛：市街地の防衛",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    70,
+    71,
+    72
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:73",
    "ptr": 73,
-   "jp": "補修：壊れた施設の補修",
+   "jp": "補修：壊れた施設の補修\n侵攻：迷宮へ攻め込む\n探索：迷宮へ何かを探しに行く",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:74",
-   "ptr": 74,
-   "jp": "侵攻：迷宮へ攻め込む",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:75",
-   "ptr": 75,
-   "jp": "探索：迷宮へ何かを探しに行く",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    73,
+    74,
+    75
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:76",
@@ -692,26 +516,21 @@
    "jp": "と、なります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:77",
    "ptr": 77,
-   "jp": "任務の指定は、まず左の種別を選",
+   "jp": "任務の指定は、まず左の種別を選\n択し、Ａボタンかタッチすると、",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:78",
-   "ptr": 78,
-   "jp": "択し、Ａボタンかタッチすると、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    77,
+    78
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:79",
@@ -719,80 +538,49 @@
    "jp": "詳細目標が表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:80",
    "ptr": 80,
-   "jp": "内容を確認してＡボタンか、",
+   "jp": "内容を確認してＡボタンか、\nタッチすることで、任務を指定\nします。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:81",
-   "ptr": 81,
-   "jp": "タッチすることで、任務を指定",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:82",
-   "ptr": 82,
-   "jp": "します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    80,
+    81,
+    82
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:83",
    "ptr": 83,
-   "jp": "任務の指定が終わったら、",
+   "jp": "任務の指定が終わったら、\nＢボタンか、右上の戻るボタンを\nタッチして編成メニューへ戻り、",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:84",
-   "ptr": 84,
-   "jp": "Ｂボタンか、右上の戻るボタンを",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:85",
-   "ptr": 85,
-   "jp": "タッチして編成メニューへ戻り、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    83,
+    84,
+    85
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:86",
    "ptr": 86,
-   "jp": "さらにＢボタンか、戻るボタンを",
+   "jp": "さらにＢボタンか、戻るボタンを\nタッチして神殿へ戻ります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:87",
-   "ptr": 87,
-   "jp": "タッチして神殿へ戻ります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    86,
+    87
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:88",
@@ -800,7 +588,7 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
@@ -809,8 +597,9 @@
    "jp": "「……もう一度確認する？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:90",
@@ -818,7 +607,7 @@
    "jp": "お願い",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
@@ -827,7 +616,7 @@
    "jp": "もう大丈夫",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
@@ -836,35 +625,23 @@
    "jp": "エルカ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:93",
    "ptr": 93,
-   "jp": "「……実際にやってみよう。",
+   "jp": "「……実際にやってみよう。\nカージィの部隊に市街防衛を\n指示してみて」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:94",
-   "ptr": 94,
-   "jp": "カージィの部隊に市街防衛を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:95",
-   "ptr": 95,
-   "jp": "指示してみて」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "エルカ",
+   "lines": [
+    93,
+    94,
+    95
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:96",
@@ -872,296 +649,183 @@
    "jp": "任務の指示",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:97",
    "ptr": 97,
-   "jp": "神殿でエルカに話しかけると、",
+   "jp": "神殿でエルカに話しかけると、\nこのような画面になります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:98",
-   "ptr": 98,
-   "jp": "このような画面になります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    97,
+    98
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:99",
    "ptr": 99,
-   "jp": "下画面のこの部分は編成箇所の",
+   "jp": "下画面のこの部分は編成箇所の\n選択ボタンです。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:100",
-   "ptr": 100,
-   "jp": "選択ボタンです。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    99,
+    100
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:101",
    "ptr": 101,
-   "jp": "それぞれ、",
+   "jp": "それぞれ、\n編成　：部隊メンバーの変更\n支給薬：持たせる薬品の変更",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:102",
-   "ptr": 102,
-   "jp": "編成　：部隊メンバーの変更",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:103",
-   "ptr": 103,
-   "jp": "支給薬：持たせる薬品の変更",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    101,
+    102,
+    103
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:104",
    "ptr": 104,
-   "jp": "任務　：部隊に与える任務の変更",
+   "jp": "任務　：部隊に与える任務の変更\nと、なります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:105",
-   "ptr": 105,
-   "jp": "と、なります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    104,
+    105
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:106",
    "ptr": 106,
-   "jp": "任務を選択するとこの画面に切り",
+   "jp": "任務を選択するとこの画面に切り\n替わります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:107",
-   "ptr": 107,
-   "jp": "替わります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    106,
+    107
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:108",
    "ptr": 108,
-   "jp": "上画面には現在の任務の割り振り",
+   "jp": "上画面には現在の任務の割り振り\n状況が表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:109",
-   "ptr": 109,
-   "jp": "状況が表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    108,
+    109
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:110",
    "ptr": 110,
-   "jp": "割り振り状況はＬ・Ｒボタンで任",
+   "jp": "割り振り状況はＬ・Ｒボタンで任\n務詳細に切り替えることができま\nす。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:111",
-   "ptr": 111,
-   "jp": "務詳細に切り替えることができま",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:112",
-   "ptr": 112,
-   "jp": "す。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    110,
+    111,
+    112
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:113",
    "ptr": 113,
-   "jp": "任務詳細では任務の細かい内容を",
+   "jp": "任務詳細では任務の細かい内容を\n確認できます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:114",
-   "ptr": 114,
-   "jp": "確認できます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    113,
+    114
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:115",
    "ptr": 115,
-   "jp": "下画面は、部隊の情報と現在の",
+   "jp": "下画面は、部隊の情報と現在の\n任務が表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:116",
-   "ptr": 116,
-   "jp": "任務が表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    115,
+    116
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:117",
    "ptr": 117,
-   "jp": "部隊上のウィンドウには現在の",
+   "jp": "部隊上のウィンドウには現在の\n任務種別、左ウィンドウには部隊\nの情報が表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:118",
-   "ptr": 118,
-   "jp": "任務種別、左ウィンドウには部隊",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:119",
-   "ptr": 119,
-   "jp": "の情報が表示されます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    117,
+    118,
+    119
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:120",
    "ptr": 120,
-   "jp": "休息、防衛、補修、侵攻、探索。",
+   "jp": "休息、防衛、補修、侵攻、探索。\n以上の５つが、割り振ることの\n出来る任務の種別です。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:121",
-   "ptr": 121,
-   "jp": "以上の５つが、割り振ることの",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:122",
-   "ptr": 122,
-   "jp": "出来る任務の種別です。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    120,
+    121,
+    122
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:123",
    "ptr": 123,
-   "jp": "それぞれの内容は、",
+   "jp": "それぞれの内容は、\n休息：１日休ませて体調を回復する\n防衛：市街地の防衛",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:124",
-   "ptr": 124,
-   "jp": "休息：１日休ませて体調を回復する",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:125",
-   "ptr": 125,
-   "jp": "防衛：市街地の防衛",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    123,
+    124,
+    125
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:126",
    "ptr": 126,
-   "jp": "補修：壊れた施設の補修",
+   "jp": "補修：壊れた施設の補修\n侵攻：迷宮へ攻め込む\n探索：迷宮へ何かを探しに行く",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:127",
-   "ptr": 127,
-   "jp": "侵攻：迷宮へ攻め込む",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:128",
-   "ptr": 128,
-   "jp": "探索：迷宮へ何かを探しに行く",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    126,
+    127,
+    128
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:129",
@@ -1169,26 +833,21 @@
    "jp": "と、なります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:130",
    "ptr": 130,
-   "jp": "任務の指定は、まず左の種別を選",
+   "jp": "任務の指定は、まず左の種別を選\n択し、Ａボタンかタッチすると、",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:131",
-   "ptr": 131,
-   "jp": "択し、Ａボタンかタッチすると、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    130,
+    131
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:132",
@@ -1196,80 +855,49 @@
    "jp": "詳細目標が表示されます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:133",
    "ptr": 133,
-   "jp": "内容を確認してＡボタンか、",
+   "jp": "内容を確認してＡボタンか、\nタッチすることで、任務を指定\nします。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:134",
-   "ptr": 134,
-   "jp": "タッチすることで、任務を指定",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:135",
-   "ptr": 135,
-   "jp": "します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    133,
+    134,
+    135
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:136",
    "ptr": 136,
-   "jp": "任務の指定が終わったら、",
+   "jp": "任務の指定が終わったら、\nＢボタンか、右上の戻るボタンを\nタッチして編成メニューへ戻り、",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:137",
-   "ptr": 137,
-   "jp": "Ｂボタンか、右上の戻るボタンを",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:138",
-   "ptr": 138,
-   "jp": "タッチして編成メニューへ戻り、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    136,
+    137,
+    138
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:139",
    "ptr": 139,
-   "jp": "さらにＢボタンか、戻るボタンを",
+   "jp": "さらにＢボタンか、戻るボタンを\nタッチして神殿へ戻ります。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/020~11/001:140",
-   "ptr": 140,
-   "jp": "タッチして神殿へ戻ります。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    139,
+    140
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:141",

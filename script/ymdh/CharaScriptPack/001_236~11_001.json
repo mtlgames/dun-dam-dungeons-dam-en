@@ -8,35 +8,23 @@
    "jp": "イオリ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/236~11/001:1",
    "ptr": 1,
-   "jp": "「お金がその時に無くても、医療",
+   "jp": "「お金がその時に無くても、医療\nが受けられる制度を作らないと、\nと思う。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/236~11/001:2",
-   "ptr": 2,
-   "jp": "が受けられる制度を作らないと、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/236~11/001:3",
-   "ptr": 3,
-   "jp": "と思う。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "イオリ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/236~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "イオリ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/236~11/001:5",
    "ptr": 5,
-   "jp": "それが出来るまでは、私のような",
+   "jp": "それが出来るまでは、私のような\nものが必要なんだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/236~11/001:6",
-   "ptr": 6,
-   "jp": "ものが必要なんだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "イオリ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/236~11/001:7",

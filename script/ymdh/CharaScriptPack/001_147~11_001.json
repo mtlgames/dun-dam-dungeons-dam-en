@@ -8,7 +8,7 @@
    "jp": "ヘルメシール",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「冒険者は最大４８人。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヘルメシール"
   },
   {
    "id": "CharaScriptPack.fbe/001/147~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "ヘルメシール",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/147~11/001:3",
    "ptr": 3,
-   "jp": "要る時になって居ない職業のない",
+   "jp": "要る時になって居ない職業のない\nようにしないとね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/147~11/001:4",
-   "ptr": 4,
-   "jp": "ようにしないとね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヘルメシール",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/147~11/001:5",

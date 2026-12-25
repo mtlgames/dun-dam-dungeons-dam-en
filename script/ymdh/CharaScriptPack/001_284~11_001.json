@@ -8,26 +8,22 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/284~11/001:1",
    "ptr": 1,
-   "jp": "「ふぁー、あれ？　先輩？",
+   "jp": "「ふぁー、あれ？　先輩？\nあ、隊長！……んーと？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/284~11/001:2",
-   "ptr": 2,
-   "jp": "あ、隊長！……んーと？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/284~11/001:3",
@@ -35,35 +31,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/284~11/001:4",
    "ptr": 4,
-   "jp": "そうそう、私そろそろ実家に帰る",
+   "jp": "そうそう、私そろそろ実家に帰る\nんですよ。隊長も機会があったら、\n一度遊びに来てください。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/284~11/001:5",
-   "ptr": 5,
-   "jp": "んですよ。隊長も機会があったら、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/284~11/001:6",
-   "ptr": 6,
-   "jp": "一度遊びに来てください。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/284~11/001:7",
@@ -71,7 +55,7 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -80,8 +64,9 @@
    "jp": "ヒダって言うんですよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ"
   },
   {
    "id": "CharaScriptPack.fbe/001/284~11/001:9",

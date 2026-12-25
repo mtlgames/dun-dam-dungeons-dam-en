@@ -8,26 +8,22 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/219~11/001:1",
    "ptr": 1,
-   "jp": "「他もそうだけど、倉庫は特に投",
+   "jp": "「他もそうだけど、倉庫は特に投\n資が地味にジワジワ効くからな。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/219~11/001:2",
-   "ptr": 2,
-   "jp": "資が地味にジワジワ効くからな。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/219~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/219~11/001:4",
    "ptr": 4,
-   "jp": "見落とさないように、気を付ける",
+   "jp": "見落とさないように、気を付ける\nんだぜ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/219~11/001:5",
-   "ptr": 5,
-   "jp": "んだぜ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/219~11/001:6",

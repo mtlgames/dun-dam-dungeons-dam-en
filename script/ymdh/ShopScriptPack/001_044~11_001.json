@@ -8,35 +8,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/044~11/001:1",
    "ptr": 1,
-   "jp": "「おぉ、良く来たのう。",
+   "jp": "「おぉ、良く来たのう。\nついに貴重な薬草が揃ったんじゃ\n大陸でも指折りの品揃えじゃと",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/044~11/001:2",
-   "ptr": 2,
-   "jp": "ついに貴重な薬草が揃ったんじゃ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/044~11/001:3",
-   "ptr": 3,
-   "jp": "大陸でも指折りの品揃えじゃと",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/044~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/044~11/001:5",
    "ptr": 5,
-   "jp": "思うぞ。死んでない限りは大抵の",
+   "jp": "思うぞ。死んでない限りは大抵の\n傷は治してやるからの。いつでも\n頼ってくれて良いんじゃよ？",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/044~11/001:6",
-   "ptr": 6,
-   "jp": "傷は治してやるからの。いつでも",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/044~11/001:7",
-   "ptr": 7,
-   "jp": "頼ってくれて良いんじゃよ？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/044~11/001:8",
@@ -80,44 +56,35 @@
    "jp": "ダイド",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/044~11/001:9",
    "ptr": 9,
-   "jp": "ほれ、今日の分の救急箱じゃ",
+   "jp": "ほれ、今日の分の救急箱じゃ\nよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/044~11/001:10",
-   "ptr": 10,
-   "jp": "よ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "ダイド",
+   "lines": [
+    9,
+    10
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/044~11/001:11",
    "ptr": 11,
-   "jp": "購入できる薬品が増えた。",
+   "jp": "購入できる薬品が増えた。\n養生所の耐久度が上昇した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/044~11/001:12",
-   "ptr": 12,
-   "jp": "養生所の耐久度が上昇した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/044~11/001:13",

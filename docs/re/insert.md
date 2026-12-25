@@ -1,0 +1,60 @@
+# Insertion, engine patches, boxes
+
+Code: `tools/build.py` → `tools/insert.py` (text), `tools/engine.py` (code patches), `tools/font_en.py` (font),
+`tools/marker.py` (marker texts). Tests: `tests/test_insert.py`. State: verified in game on the marker ROM (phase 5).
+
+## Where the English goes
+- **YMDH tables and MYU0 pools** are written anew; leaf, archive and file may grow.
+- **Fixed-width names** (DataBase) and the struct titles of overlay 5 stay in place: the byte limit is an error.
+- **Code strings** stay in place when they fit their slot, else they go to a resident block: an extra ARM9 autoload
+  block at the old main arena start (`ARENA_LO`), the arena-lo literal moved behind it. All pointer slots are
+  rewritten; the old Japanese is zeroed unless another string shares its tail (one dead tail stays: overlay06
+  `0x020ef010`).
+- The heap moves by the size of that block, so heap addresses from the original ROM are off in an English build.
+  `warp.lua` takes the event number's address from the load hook for that reason.
+- **One entry, several pool fields** (`span` in script/*.json): an item description is one entry with line breaks,
+  stored as one field per line. More lines than `span` is an error.
+
+## Engine patches (`tools/engine.py`: each row is address, old word, new word)
+| Set | Why |
+|---|---|
+| `UNALIGNED_CODES` (arm9) | A control code after an odd number of one-byte letters sits at an odd address; the expander (`0x020316c8`) read halfwords there, got a wrong number and called a garbage address (freeze). It reads bytes now. |
+| `NAME_ENTRY` (ov6) | Name screen: 8 letters instead of 5. |
+| `HERO_NAME` (arm9) | The hero's record holds 12 bytes. The setter `0x020341f8` stores typed full-width letters and digits as ASCII. Symbols stay two bytes: four or more of them cut an 8-letter name short. |
+| `RECRUIT_NAME` (ov6) | A recruit's 16-byte record had no room for the end mark after 8 two-byte letters; the name goes through the same setter. |
+| `NAME_IN_USE` (ov6) | The check for a name in use compares with strcmp: it gets the ASCII form too. |
+
+Verified: typed names, suggested names and the refusal of a used name on screen; names survive save and load.
+
+## Names: 8 letters
+A stored name has at most 15 bytes and 8 letters (keys on the name screen). This holds for the story members
+(`myu0_fixed_db_030`) and the suggested names (`myu0_name_entry_007`) as well: the same boxes show them. A suggested name
+must not equal a name in `myu0_name_entry_008` (names the screen refuses).
+
+## Boxes
+- `docs/boxes.tsv`: px per line and lines per text group, with the proof shot. `docs/box_limits.tsv`: the same per
+  string, for groups whose strings go to different boxes (menus in the code, result pages, battle hints).
+  `tools/batches.py` holds every English line to them; `tools/box_check.py` is the phase 5 gate.
+- Measuring: warps and tours of the marker ROM with `--var DRAWLOG=1` log each drawn string with canvas and position;
+  `tools/debug/measure.py RUNS --limits docs/box_limits.tsv` turns them into limits, `--missing` lists groups never
+  drawn, `--shots DIR` picks a proof shot per group. A build with 44-column rulers (`build.py --marker --columns 44`)
+  shows where the art of a panel ends; those edges are the tables `PANELS`, `SMALLER`, `FIELDS` in measure.py.
+- Text past the edge of its canvas is cut, except in the daily report: there it leaves dirt at the right edge.
+- Never drawn, so the row in boxes.tsv borrows a shot: `myu0_ScriptResource_007` (file never loaded),
+  `myu0_fixed_db_031` (default party names, only stored), `myu0_name_entry_008` (only compared),
+  `myu0_expl_006_detail` and `_007_detail` (placeholders). Not seen drawn: `myu0_expl_008_detail`, and `code_overlay12`
+  (wireless exchange, black without a second console).
+
+## Marker ROM
+`python -X utf8 tools/build.py --marker`: every string is its number and a ruler as wide as the Japanese.
+`python -X utf8 tools/marker.py find NUMBER` gives the string. No Japanese is drawn in 440 tours except the name
+keyboards, whose keys are not numbered.
+
+## For the translation (phases 6-7)
+- **Numbers written over blanks.** In ResultPhase 021, 026-029 and 032 the code writes digits at fixed byte offsets of
+  the string (`被害   ％`, `耐久値   ％`, `選択数残り  まで`, `Lv 5 → Lv 6`, `     kl`, `     m`). The blanks must stay at
+  the same byte offsets (a full-width letter is two bytes), or the offsets in overlay 5 must move with the English.
+- **Item names in lists** may be prefix + name + `＋N` (`%s%s＋%D`) in about 130 px: prefixes 44 px, names short.
+- **Name keyboard**: page 3 (`NameEntryData/006`, Latin) should come up first in place of page 1; letters and digits
+  only. The tiles behind the 8 cells are 8 wide at tiles 8-23.
+- Skill names (`DataBase/015` field 0) share an 80 px panel; the Japanese runs over it in 10 cases.

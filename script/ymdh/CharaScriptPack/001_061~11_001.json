@@ -8,35 +8,23 @@
    "jp": "ムラサキ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/061~11/001:1",
    "ptr": 1,
-   "jp": "「試作品は機能を詰め込み過ぎた",
+   "jp": "「試作品は機能を詰め込み過ぎた\nカナ？　新作はバランス重視\nカナ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/061~11/001:2",
-   "ptr": 2,
-   "jp": "カナ？　新作はバランス重視",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/061~11/001:3",
-   "ptr": 3,
-   "jp": "カナ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ムラサキ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/061~11/001:4",

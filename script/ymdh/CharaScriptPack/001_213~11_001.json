@@ -8,35 +8,23 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/213~11/001:1",
    "ptr": 1,
-   "jp": "「俺も冒険者を指揮してみたかっ",
+   "jp": "「俺も冒険者を指揮してみたかっ\nたけど、手柄たてちまった以上、\nそっちのもんだからなぁ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/213~11/001:2",
-   "ptr": 2,
-   "jp": "たけど、手柄たてちまった以上、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/213~11/001:3",
-   "ptr": 3,
-   "jp": "そっちのもんだからなぁ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/213~11/001:4",
@@ -44,26 +32,22 @@
    "jp": "ナクヮノ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/213~11/001:5",
    "ptr": 5,
-   "jp": "せいぜい知っている事を教えてや",
+   "jp": "せいぜい知っている事を教えてや\nるとすっかな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/213~11/001:6",
-   "ptr": 6,
-   "jp": "るとすっかな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナクヮノ",
+   "lines": [
+    5,
+    6
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/213~11/001:7",

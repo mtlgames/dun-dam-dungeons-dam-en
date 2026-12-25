@@ -8,35 +8,23 @@
    "jp": "マツィダ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/106~11/001:1",
    "ptr": 1,
-   "jp": "「研究所の施設次第で精錬出来る",
+   "jp": "「研究所の施設次第で精錬出来る\nアイテムも増えるから、そこのバ\nランスも考慮したまえ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/106~11/001:2",
-   "ptr": 2,
-   "jp": "アイテムも増えるから、そこのバ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/106~11/001:3",
-   "ptr": 3,
-   "jp": "ランスも考慮したまえ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "マツィダ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/106~11/001:4",

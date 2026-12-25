@@ -8,35 +8,23 @@
    "jp": "サカイ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/077~11/001:1",
    "ptr": 1,
-   "jp": "「東方の島国には、更に鉄とメナ",
+   "jp": "「東方の島国には、更に鉄とメナ\nカイトを混ぜて加工出来る技術が\nあるらしい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/077~11/001:2",
-   "ptr": 2,
-   "jp": "カイトを混ぜて加工出来る技術が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/077~11/001:3",
-   "ptr": 3,
-   "jp": "あるらしい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "サカイ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/077~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "サカイ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/077~11/001:5",
    "ptr": 5,
-   "jp": "その国でも、一部の港町とかじゃ",
+   "jp": "その国でも、一部の港町とかじゃ\nないと、作れないって話だけど\nな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/077~11/001:6",
-   "ptr": 6,
-   "jp": "ないと、作れないって話だけど",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/077~11/001:7",
-   "ptr": 7,
-   "jp": "な」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "サカイ",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/077~11/001:8",

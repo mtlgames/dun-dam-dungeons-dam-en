@@ -12,7 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| containers.md | FBE archives, compression, leaf types, free space | verified; free space for code strings is a guess |
-| text.md | encoding, control codes, string storage and pointers, text ranges, fixed widths, font | verified by `tests/test_extract.py`; control-code meanings to confirm on screen (phase 5) |
-| flow.md | game phases, script loading, warp hooks, save format | verified by the debug tool's scene list |
+| containers.md | FBE archives, compression, leaf types, free space | verified |
+| text.md | encoding, control codes, string storage and pointers, text ranges, fixed widths, font, unused text | verified by `tests/test_extract.py` and on the marker ROM |
+| insert.md | where the English goes, engine patches, name length, boxes and how they were measured, notes for the translation | verified by `tests/test_insert.py` and on the marker ROM |
+| flow.md | game phases, scripts and their message commands, player data, daily report, warp hooks, save format | verified by the debug tool's scene list |
 | graphics.md | drawn Japanese: what to redraw and where | static sweep; readings to confirm on screen |

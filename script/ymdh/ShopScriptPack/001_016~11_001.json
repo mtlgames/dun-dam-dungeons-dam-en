@@ -8,7 +8,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -17,62 +17,37 @@
    "jp": "部隊への指示も確認しておこう",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:2",
    "ptr": 2,
-   "jp": "迷宮内の部隊へは画面上部の指示",
+   "jp": "迷宮内の部隊へは画面上部の指示\nボタンから指示を出すことができ\nます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:3",
-   "ptr": 3,
-   "jp": "ボタンから指示を出すことができ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:4",
-   "ptr": 4,
-   "jp": "ます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:5",
    "ptr": 5,
-   "jp": "部隊を選択した状態で、表示さ",
+   "jp": "部隊を選択した状態で、表示さ\nれる指示ボタンは、タッチする\nか、Ｘボタンを押すことで",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:6",
-   "ptr": 6,
-   "jp": "れる指示ボタンは、タッチする",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:7",
-   "ptr": 7,
-   "jp": "か、Ｘボタンを押すことで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:8",
@@ -80,107 +55,74 @@
    "jp": "指示の状態が変更できます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:9",
    "ptr": 9,
-   "jp": "迷宮部隊へは前進、停止、後退",
+   "jp": "迷宮部隊へは前進、停止、後退\nの３種の指示を出すことができ\nます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:10",
-   "ptr": 10,
-   "jp": "の３種の指示を出すことができ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:11",
-   "ptr": 11,
-   "jp": "ます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:12",
    "ptr": 12,
-   "jp": "前進時は編成時の任務目標に向",
+   "jp": "前進時は編成時の任務目標に向\nけて移動します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:13",
-   "ptr": 13,
-   "jp": "けて移動します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    12,
+    13
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:14",
    "ptr": 14,
-   "jp": "停止時はその場にとどまり、",
+   "jp": "停止時はその場にとどまり、\nＨＰを少しずつ回復します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:15",
-   "ptr": 15,
-   "jp": "ＨＰを少しずつ回復します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    14,
+    15
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:16",
    "ptr": 16,
-   "jp": "後退時は入り口方向へ戻り、",
+   "jp": "後退時は入り口方向へ戻り、\n最終的には撤退します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:17",
-   "ptr": 17,
-   "jp": "最終的には撤退します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    16,
+    17
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:18",
    "ptr": 18,
-   "jp": "状況を見て指示を変えるのも",
+   "jp": "状況を見て指示を変えるのも\n良いでしょう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:19",
-   "ptr": 19,
-   "jp": "良いでしょう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:20",
@@ -188,7 +130,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
@@ -197,8 +139,9 @@
    "jp": "大体理解できたような……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:22",
@@ -206,7 +149,7 @@
    "jp": "もう一回見とこうかな",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
@@ -215,7 +158,7 @@
    "jp": "もう大丈夫",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_choice",
    "status": "todo"
   },
   {
@@ -224,80 +167,50 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "data"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:25",
    "ptr": 25,
-   "jp": "試しに部隊にゲートの前、この辺",
+   "jp": "試しに部隊にゲートの前、この辺\nりで待機してもらおう",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:26",
-   "ptr": 26,
-   "jp": "りで待機してもらおう",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    25,
+    26
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:27",
    "ptr": 27,
-   "jp": "迷宮内の部隊へは画面上部の指示",
+   "jp": "迷宮内の部隊へは画面上部の指示\nボタンから指示を出すことができ\nます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:28",
-   "ptr": 28,
-   "jp": "ボタンから指示を出すことができ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:29",
-   "ptr": 29,
-   "jp": "ます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    27,
+    28,
+    29
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:30",
    "ptr": 30,
-   "jp": "部隊を選択した状態で、表示さ",
+   "jp": "部隊を選択した状態で、表示さ\nれる指示ボタンは、タッチする\nか、Ｘボタンを押すことで",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:31",
-   "ptr": 31,
-   "jp": "れる指示ボタンは、タッチする",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:32",
-   "ptr": 32,
-   "jp": "か、Ｘボタンを押すことで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    30,
+    31,
+    32
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:33",
@@ -305,107 +218,74 @@
    "jp": "指示の状態が変更できます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_line",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:34",
    "ptr": 34,
-   "jp": "迷宮部隊へは前進、停止、後退",
+   "jp": "迷宮部隊へは前進、停止、後退\nの３種の指示を出すことができ\nます。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:35",
-   "ptr": 35,
-   "jp": "の３種の指示を出すことができ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:36",
-   "ptr": 36,
-   "jp": "ます。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    34,
+    35,
+    36
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:37",
    "ptr": 37,
-   "jp": "前進時は編成時の任務目標に向",
+   "jp": "前進時は編成時の任務目標に向\nけて移動します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:38",
-   "ptr": 38,
-   "jp": "けて移動します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    37,
+    38
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:39",
    "ptr": 39,
-   "jp": "停止時はその場にとどまり、",
+   "jp": "停止時はその場にとどまり、\nＨＰを少しずつ回復します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:40",
-   "ptr": 40,
-   "jp": "ＨＰを少しずつ回復します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:41",
    "ptr": 41,
-   "jp": "後退時は入り口方向へ戻り、",
+   "jp": "後退時は入り口方向へ戻り、\n最終的には撤退します。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:42",
-   "ptr": 42,
-   "jp": "最終的には撤退します。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    41,
+    42
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:43",
    "ptr": 43,
-   "jp": "状況を見て指示を変えるのも",
+   "jp": "状況を見て指示を変えるのも\n良いでしょう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/016~11/001:44",
-   "ptr": 44,
-   "jp": "良いでしょう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "lines": [
+    43,
+    44
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:45",

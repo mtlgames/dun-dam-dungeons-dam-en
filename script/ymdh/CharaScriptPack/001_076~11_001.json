@@ -8,35 +8,23 @@
    "jp": "サカイ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/076~11/001:1",
    "ptr": 1,
-   "jp": "「東方の島国や、大陸の奥地には",
+   "jp": "「東方の島国や、大陸の奥地には\n鋼を積層化させて鍛える技術があ\nるらしい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/076~11/001:2",
-   "ptr": 2,
-   "jp": "鋼を積層化させて鍛える技術があ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/076~11/001:3",
-   "ptr": 3,
-   "jp": "るらしい」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "サカイ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/076~11/001:4",

@@ -8,7 +8,7 @@
    "jp": "ナミ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「続編はどうしよう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナミ"
   },
   {
    "id": "CharaScriptPack.fbe/001/136~11/001:2",
@@ -26,7 +27,7 @@
    "jp": "ナミ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -35,8 +36,9 @@
    "jp": "「ダン←ダム戎」とかかなぁ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ナミ"
   },
   {
    "id": "CharaScriptPack.fbe/001/136~11/001:4",

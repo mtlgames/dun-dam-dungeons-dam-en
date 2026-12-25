@@ -8,26 +8,22 @@
    "jp": "ラジカル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/157~11/001:1",
    "ptr": 1,
-   "jp": "「こんにちは、冒険者集まってま",
+   "jp": "「こんにちは、冒険者集まってま\nす？",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/157~11/001:2",
-   "ptr": 2,
-   "jp": "す？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ラジカル",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/157~11/001:3",
@@ -35,26 +31,22 @@
    "jp": "ラジカル",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/157~11/001:4",
    "ptr": 4,
-   "jp": "事情さえなければ、冒険って楽し",
+   "jp": "事情さえなければ、冒険って楽し\nいですよね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/157~11/001:5",
-   "ptr": 5,
-   "jp": "いですよね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ラジカル",
+   "lines": [
+    4,
+    5
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/157~11/001:6",

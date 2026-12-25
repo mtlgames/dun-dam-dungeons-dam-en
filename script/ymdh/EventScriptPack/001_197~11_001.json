@@ -8,7 +8,7 @@
    "jp": "ウォリアーＡ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -17,8 +17,9 @@
    "jp": "「どこだったかなぁ……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＡ"
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:2",
@@ -26,26 +27,22 @@
    "jp": "ウォリアーＢ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:3",
    "ptr": 3,
-   "jp": "「ったく、剣を落とすなんて、",
+   "jp": "「ったく、剣を落とすなんて、\nお前素人かよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:4",
-   "ptr": 4,
-   "jp": "お前素人かよ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＢ",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:5",
@@ -53,26 +50,22 @@
    "jp": "ウォリアーＡ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:6",
    "ptr": 6,
-   "jp": "「……ん？",
+   "jp": "「……ん？\nあそこにあるのは……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:7",
-   "ptr": 7,
-   "jp": "あそこにあるのは……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＡ",
+   "lines": [
+    6,
+    7
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:8",
@@ -80,7 +73,7 @@
    "jp": "ウォリアーＢ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -89,8 +82,9 @@
    "jp": "「見つけたのか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＢ"
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:10",
@@ -98,26 +92,22 @@
    "jp": "ウォリアーＡ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:11",
    "ptr": 11,
-   "jp": "「あったあった！",
+   "jp": "「あったあった！\nこれに間違いない！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:12",
-   "ptr": 12,
-   "jp": "これに間違いない！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＡ",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:13",
@@ -125,7 +115,7 @@
    "jp": "ウォリアーＡ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -134,26 +124,23 @@
    "jp": "「なっ！？　これは……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＡ"
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:15",
    "ptr": 15,
-   "jp": "錆びてボロボロになった刀身が",
+   "jp": "錆びてボロボロになった刀身が\n目に入った。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:16",
-   "ptr": 16,
-   "jp": "目に入った。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＡ",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:17",
@@ -161,26 +148,22 @@
    "jp": "ウォリアーＢ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:18",
    "ptr": 18,
-   "jp": "「お、おい、おかしいぞ。",
+   "jp": "「お、おい、おかしいぞ。\nゲートが復活してる……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:19",
-   "ptr": 19,
-   "jp": "ゲートが復活してる……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＢ",
+   "lines": [
+    18,
+    19
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:20",
@@ -188,26 +171,22 @@
    "jp": "ウォリアーＡ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:21",
    "ptr": 21,
-   "jp": "「げ、ラ、ラストバイター！？",
+   "jp": "「げ、ラ、ラストバイター！？\nひえぇぇぇっ！！！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:22",
-   "ptr": 22,
-   "jp": "ひえぇぇぇっ！！！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＡ",
+   "lines": [
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:23",
@@ -215,7 +194,7 @@
    "jp": "ウォリアーＢ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -224,71 +203,49 @@
    "jp": "「ま、待て！？　置いてくな！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "ウォリアーＢ"
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:25",
    "ptr": 25,
-   "jp": "『錆食らい』と有名な魔物の姿に、",
+   "jp": "『錆食らい』と有名な魔物の姿に、\n冒険者たちは一目散に逃げ出した。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:26",
-   "ptr": 26,
-   "jp": "冒険者たちは一目散に逃げ出した。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    25,
+    26
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:27",
    "ptr": 27,
-   "jp": "『錆食らい』は冒険者たちを見送",
+   "jp": "『錆食らい』は冒険者たちを見送\nると、魔力を溢れさせながら迷宮\nの奥へ帰っていった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:28",
-   "ptr": 28,
-   "jp": "ると、魔力を溢れさせながら迷宮",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:29",
-   "ptr": 29,
-   "jp": "の奥へ帰っていった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    27,
+    28,
+    29
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:30",
    "ptr": 30,
-   "jp": "侵攻任務に『魔力源討伐』が",
+   "jp": "侵攻任務に『魔力源討伐』が\n追加された。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/197~11/001:31",
-   "ptr": 31,
-   "jp": "追加された。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    30,
+    31
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/197~11/001:32",

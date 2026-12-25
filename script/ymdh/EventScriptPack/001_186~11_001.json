@@ -5,20 +5,15 @@
   {
    "id": "EventScriptPack.fbe/001/186~11/001:0",
    "ptr": 0,
-   "jp": "今日も街は慌ただしい雰囲気に",
+   "jp": "今日も街は慌ただしい雰囲気に\n満ち溢れている。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:1",
-   "ptr": 1,
-   "jp": "満ち溢れている。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:2",
@@ -26,26 +21,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:3",
    "ptr": 3,
-   "jp": "「さて、どこかに見回りにでも行",
+   "jp": "「さて、どこかに見回りにでも行\nこうかな？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:4",
-   "ptr": 4,
-   "jp": "こうかな？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    3,
+    4
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:5",
@@ -53,7 +44,7 @@
    "jp": "Ａ.鍛冶屋",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -62,7 +53,7 @@
    "jp": "Ｂ.研究所",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -71,7 +62,7 @@
    "jp": "Ｃ.倉庫",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -80,35 +71,23 @@
    "jp": "物知り職人",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:9",
    "ptr": 9,
-   "jp": "「よう{var:04}。",
+   "jp": "「よう{var:04}。\n当たり前な事だけど、\n一番重要な事を教えてやるよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:10",
-   "ptr": 10,
-   "jp": "当たり前な事だけど、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:11",
-   "ptr": 11,
-   "jp": "一番重要な事を教えてやるよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "物知り職人",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:12",
@@ -116,7 +95,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -125,8 +104,9 @@
    "jp": "「なんですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:14",
@@ -134,26 +114,22 @@
    "jp": "物知り職人",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:15",
    "ptr": 15,
-   "jp": "「装備品ってのは装備しないと",
+   "jp": "「装備品ってのは装備しないと\n意味無いんだぜ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:16",
-   "ptr": 16,
-   "jp": "意味無いんだぜ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "物知り職人",
+   "lines": [
+    15,
+    16
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:17",
@@ -161,7 +137,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -170,8 +146,9 @@
    "jp": "「……そりゃそうでしょ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:19",
@@ -179,35 +156,23 @@
    "jp": "物知りポーター",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:20",
    "ptr": 20,
-   "jp": "「あら、{var:04}くん。",
+   "jp": "「あら、{var:04}くん。\n当たり前な事だけど、\nかなり重要な事を教えてあげるわ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:21",
-   "ptr": 21,
-   "jp": "当たり前な事だけど、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:22",
-   "ptr": 22,
-   "jp": "かなり重要な事を教えてあげるわ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "物知りポーター",
+   "lines": [
+    20,
+    21,
+    22
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:23",
@@ -215,7 +180,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -224,8 +189,9 @@
    "jp": "「なんですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:25",
@@ -233,35 +199,23 @@
    "jp": "物知りポーター",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:26",
    "ptr": 26,
-   "jp": "「リーダーを決める時は、",
+   "jp": "「リーダーを決める時は、\nその部隊の特色を見て\n決めた方がいいのよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:27",
-   "ptr": 27,
-   "jp": "その部隊の特色を見て",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:28",
-   "ptr": 28,
-   "jp": "決めた方がいいのよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "物知りポーター",
+   "lines": [
+    26,
+    27,
+    28
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:29",
@@ -269,7 +223,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -278,8 +232,9 @@
    "jp": "「どういう意味ですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:31",
@@ -287,26 +242,22 @@
    "jp": "物知りポーター",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:32",
    "ptr": 32,
-   "jp": "「リーダースキルを上手く",
+   "jp": "「リーダースキルを上手く\n部隊に反映させろって事ね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:33",
-   "ptr": 33,
-   "jp": "部隊に反映させろって事ね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "物知りポーター",
+   "lines": [
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:34",
@@ -314,7 +265,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -323,8 +274,9 @@
    "jp": "「なるほど……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:36",
@@ -332,35 +284,23 @@
    "jp": "物知りアーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:37",
    "ptr": 37,
-   "jp": "「あ、{var:04}くん。",
+   "jp": "「あ、{var:04}くん。\n当たり前な事だけど、ものすごく\n重要な事を教えてあげるね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:38",
-   "ptr": 38,
-   "jp": "当たり前な事だけど、ものすごく",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:39",
-   "ptr": 39,
-   "jp": "重要な事を教えてあげるね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "物知りアーチャー",
+   "lines": [
+    37,
+    38,
+    39
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:40",
@@ -368,7 +308,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -377,8 +317,9 @@
    "jp": "「なんですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:42",
@@ -386,26 +327,22 @@
    "jp": "物知りアーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:43",
    "ptr": 43,
-   "jp": "「街の施設ってのは発展させれば",
+   "jp": "「街の施設ってのは発展させれば\nさせるほどいいんだよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:44",
-   "ptr": 44,
-   "jp": "させるほどいいんだよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "物知りアーチャー",
+   "lines": [
+    43,
+    44
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:45",
@@ -413,7 +350,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -422,8 +359,9 @@
    "jp": "「……そりゃそうでしょ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:47",
@@ -431,35 +369,23 @@
    "jp": "物知りアーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:48",
    "ptr": 48,
-   "jp": "「その顔はわかってないなぁ。",
+   "jp": "「その顔はわかってないなぁ。\n発展すると来訪者も増えるんだよ。\nって事は……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:49",
-   "ptr": 49,
-   "jp": "発展すると来訪者も増えるんだよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:50",
-   "ptr": 50,
-   "jp": "って事は……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "物知りアーチャー",
+   "lines": [
+    48,
+    49,
+    50
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:51",
@@ -467,7 +393,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -476,8 +402,9 @@
    "jp": "「って事は……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:53",
@@ -485,26 +412,22 @@
    "jp": "物知りアーチャー",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:54",
    "ptr": 54,
-   "jp": "「寄付金が増えてさらに",
+   "jp": "「寄付金が増えてさらに\n発展できるってことさ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/186~11/001:55",
-   "ptr": 55,
-   "jp": "発展できるってことさ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "物知りアーチャー",
+   "lines": [
+    54,
+    55
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:56",
@@ -512,7 +435,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -521,8 +444,9 @@
    "jp": "「なるほど。勉強になります」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:58",

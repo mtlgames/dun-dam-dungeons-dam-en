@@ -8,26 +8,22 @@
    "jp": "オマツ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/194~11/001:1",
    "ptr": 1,
-   "jp": "「樽にね、爆竹入れると、面白い",
+   "jp": "「樽にね、爆竹入れると、面白い\n声が出るんだよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/194~11/001:2",
-   "ptr": 2,
-   "jp": "声が出るんだよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オマツ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/194~11/001:3",
@@ -35,7 +31,7 @@
    "jp": "オマツ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -44,8 +40,9 @@
    "jp": "ほいっ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オマツ"
   },
   {
    "id": "CharaScriptPack.fbe/001/194~11/001:5",
@@ -53,35 +50,23 @@
    "jp": "オマツ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/194~11/001:6",
    "ptr": 6,
-   "jp": "パン、パパパパパパパパパパパパ",
+   "jp": "パン、パパパパパパパパパパパパ\nパパパパパパパパパパパパパパパ\nパパパパパパパパーン！！！",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/194~11/001:7",
-   "ptr": 7,
-   "jp": "パパパパパパパパパパパパパパパ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/194~11/001:8",
-   "ptr": 8,
-   "jp": "パパパパパパパパーン！！！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オマツ",
+   "lines": [
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/194~11/001:9",
@@ -89,7 +74,7 @@
    "jp": "オマツ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
@@ -98,8 +83,9 @@
    "jp": "あー、たのしー」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "オマツ"
   },
   {
    "id": "CharaScriptPack.fbe/001/194~11/001:11",

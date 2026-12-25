@@ -8,26 +8,22 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/073~11/001:1",
    "ptr": 1,
-   "jp": "「かなりガタがきてるんだ。",
+   "jp": "「かなりガタがきてるんだ。\n急ぎの補修を頼むよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/073~11/001:2",
-   "ptr": 2,
-   "jp": "急ぎの補修を頼むよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/073~11/001:3",

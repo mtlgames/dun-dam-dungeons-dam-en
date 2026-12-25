@@ -5,20 +5,15 @@
   {
    "id": "EventScriptPack.fbe/001/175~11/001:0",
    "ptr": 0,
-   "jp": "{var:04}とカージィは",
+   "jp": "{var:04}とカージィは\nダムへと向かっていた。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:1",
-   "ptr": 1,
-   "jp": "ダムへと向かっていた。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    0,
+    1
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:2",
@@ -26,7 +21,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -35,8 +30,9 @@
    "jp": "「あ～つ～い～！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:4",
@@ -44,7 +40,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -53,8 +49,9 @@
    "jp": "「言ったらもっと暑くなるよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:6",
@@ -62,7 +59,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -71,8 +68,9 @@
    "jp": "「どっちにしても暑いよ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:8",
@@ -80,7 +78,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -89,8 +87,9 @@
    "jp": "「やっと着いた～！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:10",
@@ -98,26 +97,22 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:11",
    "ptr": 11,
-   "jp": "長老～。",
+   "jp": "長老～。\nダム湖に入って涼んでもいい？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:12",
-   "ptr": 12,
-   "jp": "ダム湖に入って涼んでもいい？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ",
+   "lines": [
+    11,
+    12
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:13",
@@ -125,7 +120,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -134,8 +129,9 @@
    "jp": "「沈むし錆びるよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:15",
@@ -143,7 +139,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -152,8 +148,9 @@
    "jp": "「じゃ僕にどうしろってのさ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:17",
@@ -161,7 +158,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -170,8 +167,9 @@
    "jp": "「僕にキレないでよ……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:19",
@@ -179,26 +177,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:20",
    "ptr": 20,
-   "jp": "「長老、やっぱり熱波の",
+   "jp": "「長老、やっぱり熱波の\n影響は大きいみたいですね……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:21",
-   "ptr": 21,
-   "jp": "影響は大きいみたいですね……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    20,
+    21
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:22",
@@ -206,7 +200,7 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -215,8 +209,9 @@
    "jp": "「……おかしい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:24",
@@ -224,7 +219,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -233,8 +228,9 @@
    "jp": "「何がですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:26",
@@ -242,7 +238,7 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -251,8 +247,9 @@
    "jp": "「湖の水位が低すぎるのじゃ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:28",
@@ -260,7 +257,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -269,8 +266,9 @@
    "jp": "「熱波のせいじゃないんですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:30",
@@ -278,35 +276,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:31",
    "ptr": 31,
-   "jp": "「いや、違う。",
+   "jp": "「いや、違う。\n川からの流水量とダムの水位が\n明らかにあっておらん。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:32",
-   "ptr": 32,
-   "jp": "川からの流水量とダムの水位が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:33",
-   "ptr": 33,
-   "jp": "明らかにあっておらん。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    31,
+    32,
+    33
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:34",
@@ -314,35 +300,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:35",
    "ptr": 35,
-   "jp": "これだけの流水量があるなら、",
+   "jp": "これだけの流水量があるなら、\nここまで水位が低くなることは\n無いはずじゃ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:36",
-   "ptr": 36,
-   "jp": "ここまで水位が低くなることは",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:37",
-   "ptr": 37,
-   "jp": "無いはずじゃ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    35,
+    36,
+    37
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:38",
@@ -350,26 +324,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:39",
    "ptr": 39,
-   "jp": "「……？",
+   "jp": "「……？\n僕にはわかりませんけど……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:40",
-   "ptr": 40,
-   "jp": "僕にはわかりませんけど……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    39,
+    40
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:41",
@@ -377,26 +347,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:42",
    "ptr": 42,
-   "jp": "「川の上流で何か異変が",
+   "jp": "「川の上流で何か異変が\n起こっているのかもしれん」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:43",
-   "ptr": 43,
-   "jp": "起こっているのかもしれん」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    42,
+    43
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:44",
@@ -404,26 +370,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:45",
    "ptr": 45,
-   "jp": "「{var:04}坊。",
+   "jp": "「{var:04}坊。\nわしは上流を調べてくるが……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:46",
-   "ptr": 46,
-   "jp": "わしは上流を調べてくるが……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    45,
+    46
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:47",
@@ -431,26 +393,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:48",
    "ptr": 48,
-   "jp": "「僕も行きます。",
+   "jp": "「僕も行きます。\nカージィ、君も……ん？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:49",
-   "ptr": 49,
-   "jp": "カージィ、君も……ん？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    48,
+    49
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:50",
@@ -458,7 +416,7 @@
    "jp": "カージィ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -467,8 +425,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "カージィ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:52",
@@ -476,26 +435,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:53",
    "ptr": 53,
-   "jp": "「ああっ！？",
+   "jp": "「ああっ！？\nカージィ、しっかり！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:54",
-   "ptr": 54,
-   "jp": "カージィ、しっかり！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    53,
+    54
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:55",
@@ -503,53 +458,37 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:56",
    "ptr": 56,
-   "jp": "「っていうか、暑くて気を失う",
+   "jp": "「っていうか、暑くて気を失う\nくらいなら鎧脱いで涼んでよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:57",
-   "ptr": 57,
-   "jp": "くらいなら鎧脱いで涼んでよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    56,
+    57
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:58",
    "ptr": 58,
-   "jp": "暑さで気絶したカージィを小屋へ",
+   "jp": "暑さで気絶したカージィを小屋へ\nと運び、クロヴェと{var:04}は\n川の調査へ向かうのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:59",
-   "ptr": 59,
-   "jp": "と運び、クロヴェと{var:04}は",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:60",
-   "ptr": 60,
-   "jp": "川の調査へ向かうのだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    58,
+    59,
+    60
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:61",
@@ -557,7 +496,7 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -566,8 +505,9 @@
    "jp": "「……う～む」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:63",
@@ -575,7 +515,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -584,8 +524,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:65",
@@ -593,26 +534,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:66",
    "ptr": 66,
-   "jp": "「やはり川の流れに異常は",
+   "jp": "「やはり川の流れに異常は\n見られん。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:67",
-   "ptr": 67,
-   "jp": "見られん。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    66,
+    67
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:68",
@@ -620,26 +557,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:69",
    "ptr": 69,
-   "jp": "しかしダムの水位は明らかに",
+   "jp": "しかしダムの水位は明らかに\nおかしい……。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:70",
-   "ptr": 70,
-   "jp": "おかしい……。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    69,
+    70
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:71",
@@ -647,26 +580,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:72",
    "ptr": 72,
-   "jp": "原因はわからんが、一時的に",
+   "jp": "原因はわからんが、一時的に\n何かあったとしか……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:73",
-   "ptr": 73,
-   "jp": "何かあったとしか……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    72,
+    73
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:74",
@@ -674,35 +603,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:75",
    "ptr": 75,
-   "jp": "「川の流れが減るような",
+   "jp": "「川の流れが減るような\n何かですか？\nそんなの聞いたことないですよ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:76",
-   "ptr": 76,
-   "jp": "何かですか？",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:77",
-   "ptr": 77,
-   "jp": "そんなの聞いたことないですよ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    75,
+    76,
+    77
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:78",
@@ -710,35 +627,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:79",
    "ptr": 79,
-   "jp": "「……いや、無いこともない。",
+   "jp": "「……いや、無いこともない。\nあまり当たって欲しくない想像\nじゃがな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:80",
-   "ptr": 80,
-   "jp": "あまり当たって欲しくない想像",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:81",
-   "ptr": 81,
-   "jp": "じゃがな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    79,
+    80,
+    81
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:82",
@@ -746,35 +651,23 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:83",
    "ptr": 83,
-   "jp": "「……？",
+   "jp": "「……？\nあ、長老。ここから川の流れが\n二手に分かれてるみたいですね」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:84",
-   "ptr": 84,
-   "jp": "あ、長老。ここから川の流れが",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:85",
-   "ptr": 85,
-   "jp": "二手に分かれてるみたいですね」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    83,
+    84,
+    85
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:86",
@@ -782,35 +675,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:87",
    "ptr": 87,
-   "jp": "「うむ、そのようじゃな。",
+   "jp": "「うむ、そのようじゃな。\n{var:04}坊、\nどっちがいいかね？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:88",
-   "ptr": 88,
-   "jp": "{var:04}坊、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:89",
-   "ptr": 89,
-   "jp": "どっちがいいかね？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    87,
+    88,
+    89
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:90",
@@ -818,26 +699,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:91",
    "ptr": 91,
-   "jp": "「僕ですか！？",
+   "jp": "「僕ですか！？\nそうですね……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:92",
-   "ptr": 92,
-   "jp": "そうですね……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    91,
+    92
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:93",
@@ -845,7 +722,7 @@
    "jp": "Ａ.右の川の上流へ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -854,7 +731,7 @@
    "jp": "Ｂ.左の川の上流へ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_choice",
    "status": "todo"
   },
   {
@@ -863,7 +740,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -872,8 +749,9 @@
    "jp": "「右に行ってみましょう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:97",
@@ -881,7 +759,7 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -890,8 +768,9 @@
    "jp": "「うむ、そうじゃな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:99",
@@ -899,26 +778,22 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:100",
    "ptr": 100,
-   "jp": "「ずいぶん進みましたけど、",
+   "jp": "「ずいぶん進みましたけど、\n特に何も見当たりませんね……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:101",
-   "ptr": 101,
-   "jp": "特に何も見当たりませんね……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    100,
+    101
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:102",
@@ -926,26 +801,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:103",
    "ptr": 103,
-   "jp": "「こっちの川ではなかったよう",
+   "jp": "「こっちの川ではなかったよう\nじゃな」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:104",
-   "ptr": 104,
-   "jp": "じゃな」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    103,
+    104
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:105",
@@ -953,7 +824,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -962,26 +833,22 @@
    "jp": "「戻りましょう」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:107",
    "ptr": 107,
-   "jp": "{var:04}とクロヴェは左の川の",
+   "jp": "{var:04}とクロヴェは左の川の\n上流へ足を向ける。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:108",
-   "ptr": 108,
-   "jp": "上流へ足を向ける。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    107,
+    108
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:109",
@@ -989,26 +856,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:110",
    "ptr": 110,
-   "jp": "「{var:04}坊！",
+   "jp": "「{var:04}坊！\n川を見るんじゃ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:111",
-   "ptr": 111,
-   "jp": "川を見るんじゃ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    110,
+    111
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:112",
@@ -1016,7 +879,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1025,26 +888,23 @@
    "jp": "「え……？　これは！？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:114",
    "ptr": 114,
-   "jp": "川の水量は明らかに減り、",
+   "jp": "川の水量は明らかに減り、\nほとんど流れていない。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:115",
-   "ptr": 115,
-   "jp": "ほとんど流れていない。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}",
+   "lines": [
+    114,
+    115
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:116",
@@ -1052,26 +912,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:117",
    "ptr": 117,
-   "jp": "「やはり……急ぐんじゃ！",
+   "jp": "「やはり……急ぐんじゃ！\nもう少し上流じゃ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:118",
-   "ptr": 118,
-   "jp": "もう少し上流じゃ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    117,
+    118
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:119",
@@ -1079,7 +935,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1088,8 +944,9 @@
    "jp": "「は、はい！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:121",
@@ -1097,7 +954,7 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1106,8 +963,9 @@
    "jp": "「あれじゃ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:123",
@@ -1115,7 +973,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1124,35 +982,23 @@
    "jp": "「あの人！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:125",
    "ptr": 125,
-   "jp": "{var:04}とクロヴェの前には、",
+   "jp": "{var:04}とクロヴェの前には、\n川に作られた堰（せき）から水を\nくむ男の姿があった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:126",
-   "ptr": 126,
-   "jp": "川に作られた堰（せき）から水を",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:127",
-   "ptr": 127,
-   "jp": "くむ男の姿があった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "lines": [
+    125,
+    126,
+    127
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:128",
@@ -1160,26 +1006,22 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:129",
    "ptr": 129,
-   "jp": "「……！　長老と{var:04}！？",
+   "jp": "「……！　長老と{var:04}！？\n……もうバレたのか」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:130",
-   "ptr": 130,
-   "jp": "……もうバレたのか」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男",
+   "lines": [
+    129,
+    130
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:131",
@@ -1187,7 +1029,7 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1196,8 +1038,9 @@
    "jp": "「お主は、街外れの……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:133",
@@ -1205,7 +1048,7 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1214,8 +1057,9 @@
    "jp": "「……ああ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:135",
@@ -1223,7 +1067,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -1232,8 +1076,9 @@
    "jp": "「どうしてこんなことを？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:137",
@@ -1241,35 +1086,23 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:138",
    "ptr": 138,
-   "jp": "「ちょっとくらい良いだろ？",
+   "jp": "「ちょっとくらい良いだろ？\nこれだけ暑いのに、節水、節水っ\nてロクに水をくれないじゃないか。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:139",
-   "ptr": 139,
-   "jp": "これだけ暑いのに、節水、節水っ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:140",
-   "ptr": 140,
-   "jp": "てロクに水をくれないじゃないか。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男",
+   "lines": [
+    138,
+    139,
+    140
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:141",
@@ -1277,35 +1110,23 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:142",
    "ptr": 142,
-   "jp": "ダムの水は長老が管理してるから",
+   "jp": "ダムの水は長老が管理してるから\nどうにもならないし、それ以外\nじゃ買うしかない。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:143",
-   "ptr": 143,
-   "jp": "どうにもならないし、それ以外",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:144",
-   "ptr": 144,
-   "jp": "じゃ買うしかない。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男",
+   "lines": [
+    142,
+    143,
+    144
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:145",
@@ -1313,26 +1134,22 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:146",
    "ptr": 146,
-   "jp": "川から取ればタダじゃないか。",
+   "jp": "川から取ればタダじゃないか。\n川は誰の物でもないだろう？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:147",
-   "ptr": 147,
-   "jp": "川は誰の物でもないだろう？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男",
+   "lines": [
+    146,
+    147
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:148",
@@ -1340,35 +1157,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:149",
    "ptr": 149,
-   "jp": "「バカモン！",
+   "jp": "「バカモン！\nお主は自分のわがままで街の\n人々を殺すつもりか！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:150",
-   "ptr": 150,
-   "jp": "お主は自分のわがままで街の",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:151",
-   "ptr": 151,
-   "jp": "人々を殺すつもりか！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    149,
+    150,
+    151
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:152",
@@ -1376,7 +1181,7 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1385,8 +1190,9 @@
    "jp": "「え……？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:154",
@@ -1394,35 +1200,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:155",
    "ptr": 155,
-   "jp": "「よいか、お主がここに堰を",
+   "jp": "「よいか、お主がここに堰を\n作ったことで、今ダムへの流水量\nが減っておる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:156",
-   "ptr": 156,
-   "jp": "作ったことで、今ダムへの流水量",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:157",
-   "ptr": 157,
-   "jp": "が減っておる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    155,
+    156,
+    157
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:158",
@@ -1430,35 +1224,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:159",
    "ptr": 159,
-   "jp": "元々熱波で厳しいところに、",
+   "jp": "元々熱波で厳しいところに、\nお主がこんな事をしたせいで\n水位は危険な領域じゃ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:160",
-   "ptr": 160,
-   "jp": "お主がこんな事をしたせいで",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:161",
-   "ptr": 161,
-   "jp": "水位は危険な領域じゃ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    159,
+    160,
+    161
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:162",
@@ -1466,35 +1248,23 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:163",
    "ptr": 163,
-   "jp": "「何言ってるんだよ！",
+   "jp": "「何言ってるんだよ！\nダムにはまだあんなに水があるじゃ\nないか！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:164",
-   "ptr": 164,
-   "jp": "ダムにはまだあんなに水があるじゃ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:165",
-   "ptr": 165,
-   "jp": "ないか！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男",
+   "lines": [
+    163,
+    164,
+    165
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:166",
@@ -1502,26 +1272,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:167",
    "ptr": 167,
-   "jp": "「お主は一日であの水がどれだけ",
+   "jp": "「お主は一日であの水がどれだけ\n使われているかわからんのか！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:168",
-   "ptr": 168,
-   "jp": "使われているかわからんのか！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    167,
+    168
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:169",
@@ -1529,35 +1295,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:170",
    "ptr": 170,
-   "jp": "水の入量と出量、ギリギリの",
+   "jp": "水の入量と出量、ギリギリの\nバランスだったのをお主が崩した\nんじゃぞ！",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:171",
-   "ptr": 171,
-   "jp": "バランスだったのをお主が崩した",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:172",
-   "ptr": 172,
-   "jp": "んじゃぞ！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    170,
+    171,
+    172
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:173",
@@ -1565,26 +1319,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:174",
    "ptr": 174,
-   "jp": "既にわしの試算では５メートル",
+   "jp": "既にわしの試算では５メートル\n以上も水位がさがっとるわ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:175",
-   "ptr": 175,
-   "jp": "以上も水位がさがっとるわ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    174,
+    175
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:176",
@@ -1592,35 +1342,23 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:177",
    "ptr": 177,
-   "jp": "「そ、そんな……俺はほんの数回、",
+   "jp": "「そ、そんな……俺はほんの数回、\n流れを止めて水をくんだだけなの\nに……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:178",
-   "ptr": 178,
-   "jp": "流れを止めて水をくんだだけなの",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:179",
-   "ptr": 179,
-   "jp": "に……」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男",
+   "lines": [
+    177,
+    178,
+    179
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:180",
@@ -1628,26 +1366,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:181",
    "ptr": 181,
-   "jp": "「一度水を止めれば、その水は",
+   "jp": "「一度水を止めれば、その水は\n堰の周囲に流れ出す。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:182",
-   "ptr": 182,
-   "jp": "堰の周囲に流れ出す。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    181,
+    182
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:183",
@@ -1655,26 +1389,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:184",
    "ptr": 184,
-   "jp": "汲んだ分以上に消費されるのは",
+   "jp": "汲んだ分以上に消費されるのは\n当たり前じゃ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:185",
-   "ptr": 185,
-   "jp": "当たり前じゃ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    184,
+    185
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:186",
@@ -1682,35 +1412,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:187",
    "ptr": 187,
-   "jp": "そして流れ出した分だけ岸の土が",
+   "jp": "そして流れ出した分だけ岸の土が\n削られ、場合によってはそこから\n川の支流が発生する。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:188",
-   "ptr": 188,
-   "jp": "削られ、場合によってはそこから",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:189",
-   "ptr": 189,
-   "jp": "川の支流が発生する。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    187,
+    188,
+    189
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:190",
@@ -1718,26 +1436,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:191",
    "ptr": 191,
-   "jp": "ほれ、そこにもあるじゃろうが。",
+   "jp": "ほれ、そこにもあるじゃろうが。\n支流が出来れば本流の水量が減る。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:192",
-   "ptr": 192,
-   "jp": "支流が出来れば本流の水量が減る。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    191,
+    192
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:193",
@@ -1745,35 +1459,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:194",
    "ptr": 194,
-   "jp": "結果としてダムへの流水量は",
+   "jp": "結果としてダムへの流水量は\n一度止めただけでも大幅に減るこ\nとになるんじゃ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:195",
-   "ptr": 195,
-   "jp": "一度止めただけでも大幅に減るこ",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:196",
-   "ptr": 196,
-   "jp": "とになるんじゃ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    194,
+    195,
+    196
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:197",
@@ -1781,7 +1483,7 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1790,8 +1492,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:199",
@@ -1799,35 +1502,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:200",
    "ptr": 200,
-   "jp": "「もう一つ教えてやろう。",
+   "jp": "「もう一つ教えてやろう。\nこのままでは街では断水が\n必要になる。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:201",
-   "ptr": 201,
-   "jp": "このままでは街では断水が",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:202",
-   "ptr": 202,
-   "jp": "必要になる。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    200,
+    201,
+    202
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:203",
@@ -1835,26 +1526,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:204",
    "ptr": 204,
-   "jp": "そうなればお主のように誰もが",
+   "jp": "そうなればお主のように誰もが\n水を川から取ろうとするじゃろう。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:205",
-   "ptr": 205,
-   "jp": "水を川から取ろうとするじゃろう。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    204,
+    205
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:206",
@@ -1862,26 +1549,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:207",
    "ptr": 207,
-   "jp": "結果としてダムはかれ果て、",
+   "jp": "結果としてダムはかれ果て、\n断水どころか街全体が渇水じゃ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:208",
-   "ptr": 208,
-   "jp": "断水どころか街全体が渇水じゃ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    207,
+    208
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:209",
@@ -1889,35 +1572,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:210",
    "ptr": 210,
-   "jp": "渇水は街を殺す。",
+   "jp": "渇水は街を殺す。\n水を巡って争いが起き、\n食料が不足する。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:211",
-   "ptr": 211,
-   "jp": "水を巡って争いが起き、",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:212",
-   "ptr": 212,
-   "jp": "食料が不足する。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    210,
+    211,
+    212
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:213",
@@ -1925,26 +1596,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:214",
    "ptr": 214,
-   "jp": "飢餓が蔓延し、亡くなる者が",
+   "jp": "飢餓が蔓延し、亡くなる者が\nあれば今度は伝染病じゃ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:215",
-   "ptr": 215,
-   "jp": "あれば今度は伝染病じゃ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    214,
+    215
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:216",
@@ -1952,35 +1619,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:217",
    "ptr": 217,
-   "jp": "１年もすれば誰一人として",
+   "jp": "１年もすれば誰一人として\nこの街からいなくなっておる\nだろうよ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:218",
-   "ptr": 218,
-   "jp": "この街からいなくなっておる",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:219",
-   "ptr": 219,
-   "jp": "だろうよ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    217,
+    218,
+    219
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:220",
@@ -1988,7 +1643,7 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -1997,8 +1652,9 @@
    "jp": "「……すいません、長老」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:222",
@@ -2006,7 +1662,7 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -2015,8 +1671,9 @@
    "jp": "「……自らの罪を理解できたか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:224",
@@ -2024,7 +1681,7 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -2033,8 +1690,9 @@
    "jp": "「はい……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:226",
@@ -2042,7 +1700,7 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -2051,8 +1709,9 @@
    "jp": "「{var:04}」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:228",
@@ -2060,7 +1719,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -2069,8 +1728,9 @@
    "jp": "「はい」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:230",
@@ -2078,26 +1738,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:231",
    "ptr": 231,
-   "jp": "「堰を破壊したいのじゃが、",
+   "jp": "「堰を破壊したいのじゃが、\n誰か人を頼めるかの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:232",
-   "ptr": 232,
-   "jp": "誰か人を頼めるかの？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    231,
+    232
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:233",
@@ -2105,7 +1761,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -2114,8 +1770,9 @@
    "jp": "「手配しておきます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:235",
@@ -2123,7 +1780,7 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -2132,8 +1789,9 @@
    "jp": "「それと、この男じゃが……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:237",
@@ -2141,7 +1799,7 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -2150,8 +1808,9 @@
    "jp": "「……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:239",
@@ -2159,7 +1818,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -2168,8 +1827,9 @@
    "jp": "「……捕まえるんですか？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:241",
@@ -2177,35 +1837,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:242",
    "ptr": 242,
-   "jp": "「……いや、罰としてこれから",
+   "jp": "「……いや、罰としてこれから\n毎日この川の見回りをするという\nことでどうじゃ？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:243",
-   "ptr": 243,
-   "jp": "毎日この川の見回りをするという",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:244",
-   "ptr": 244,
-   "jp": "ことでどうじゃ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    242,
+    243,
+    244
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:245",
@@ -2213,7 +1861,7 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -2222,8 +1870,9 @@
    "jp": "「え……」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:247",
@@ -2231,7 +1880,7 @@
    "jp": "{var:04}",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "data"
   },
   {
@@ -2240,8 +1889,9 @@
    "jp": "「僕は構いません」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:249",
@@ -2249,26 +1899,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:250",
    "ptr": 250,
-   "jp": "「うむ。",
+   "jp": "「うむ。\nさすがは{var:04}坊じゃ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:251",
-   "ptr": 251,
-   "jp": "さすがは{var:04}坊じゃ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    250,
+    251
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:252",
@@ -2276,26 +1922,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:253",
    "ptr": 253,
-   "jp": "「……お主はもう無知ではない。",
+   "jp": "「……お主はもう無知ではない。\n水の大切さは理解したはずじゃ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:254",
-   "ptr": 254,
-   "jp": "水の大切さは理解したはずじゃ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    253,
+    254
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:255",
@@ -2303,35 +1945,23 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:256",
    "ptr": 256,
-   "jp": "だから、もしお主と同じように",
+   "jp": "だから、もしお主と同じように\n大局が見えず、私欲で水を汲む者\nが居たなら止めてほしい。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:257",
-   "ptr": 257,
-   "jp": "大局が見えず、私欲で水を汲む者",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:258",
-   "ptr": 258,
-   "jp": "が居たなら止めてほしい。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    256,
+    257,
+    258
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:259",
@@ -2339,26 +1969,22 @@
    "jp": "クロヴェ",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:260",
    "ptr": 260,
-   "jp": "どうじゃ？",
+   "jp": "どうじゃ？\nやってもらえるかの？」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:261",
-   "ptr": 261,
-   "jp": "やってもらえるかの？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "クロヴェ",
+   "lines": [
+    260,
+    261
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:262",
@@ -2366,7 +1992,7 @@
    "jp": "街の男",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
+   "box": "ymdh_event_name",
    "status": "todo"
   },
   {
@@ -2375,26 +2001,23 @@
    "jp": "「……ありがとうございます」",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男"
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:264",
    "ptr": 264,
-   "jp": "街の男はクロヴェに深く頭を",
+   "jp": "街の男はクロヴェに深く頭を\n下げるのだった。",
    "en": "",
    "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
-  },
-  {
-   "id": "EventScriptPack.fbe/001/175~11/001:265",
-   "ptr": 265,
-   "jp": "下げるのだった。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_event",
-   "status": "todo"
+   "box": "ymdh_event_line",
+   "status": "todo",
+   "speaker": "街の男",
+   "lines": [
+    264,
+    265
+   ]
   },
   {
    "id": "EventScriptPack.fbe/001/175~11/001:266",

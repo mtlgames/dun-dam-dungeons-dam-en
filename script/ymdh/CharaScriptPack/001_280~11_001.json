@@ -8,35 +8,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/280~11/001:1",
    "ptr": 1,
-   "jp": "「あ、隊長！",
+   "jp": "「あ、隊長！\nおつかれさまです！\n『深淵の門』厄介そうですよ。",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/280~11/001:2",
-   "ptr": 2,
-   "jp": "おつかれさまです！",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/280~11/001:3",
-   "ptr": 3,
-   "jp": "『深淵の門』厄介そうですよ。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/280~11/001:4",
@@ -44,35 +32,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/280~11/001:5",
    "ptr": 5,
-   "jp": "まず、中が魔力にあふれてました。",
+   "jp": "まず、中が魔力にあふれてました。\n強力な魔物がいるのかと思います。\n次に、警備なのかゲート周辺をう",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/280~11/001:6",
-   "ptr": 6,
-   "jp": "強力な魔物がいるのかと思います。",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/280~11/001:7",
-   "ptr": 7,
-   "jp": "次に、警備なのかゲート周辺をう",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/280~11/001:8",
@@ -80,35 +56,23 @@
    "jp": "ミスティ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/280~11/001:9",
    "ptr": 9,
-   "jp": "ろつく魔物がいました。彼らは近",
+   "jp": "ろつく魔物がいました。彼らは近\nづくと向かってきます。侵攻部隊\nは戦闘が増えるかもしれません」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/280~11/001:10",
-   "ptr": 10,
-   "jp": "づくと向かってきます。侵攻部隊",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/280~11/001:11",
-   "ptr": 11,
-   "jp": "は戦闘が増えるかもしれません」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ミスティ",
+   "lines": [
+    9,
+    10,
+    11
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/280~11/001:12",

@@ -8,26 +8,22 @@
    "jp": "プランバ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/047~11/001:1",
    "ptr": 1,
-   "jp": "「流水経路の強化は、効率の良い",
+   "jp": "「流水経路の強化は、効率の良い\n放水に繋がるはずだ」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/047~11/001:2",
-   "ptr": 2,
-   "jp": "放水に繋がるはずだ」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "プランバ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/047~11/001:3",

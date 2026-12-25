@@ -8,35 +8,23 @@
    "jp": "アリサ",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
+   "box": "ymdh_shop_name",
    "status": "todo"
   },
   {
    "id": "ShopScriptPack.fbe/001/066~11/001:1",
    "ptr": 1,
-   "jp": "「そろそろ来ると思ってたぜ。",
+   "jp": "「そろそろ来ると思ってたぜ。\n毎日じゃ大変だろ？」\nゆっくりしていけよ！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/066~11/001:2",
-   "ptr": 2,
-   "jp": "毎日じゃ大変だろ？」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
-  },
-  {
-   "id": "ShopScriptPack.fbe/001/066~11/001:3",
-   "ptr": 3,
-   "jp": "ゆっくりしていけよ！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_shop",
-   "status": "todo"
+   "box": "ymdh_shop_line",
+   "status": "todo",
+   "speaker": "アリサ",
+   "lines": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "ShopScriptPack.fbe/001/066~11/001:4",

@@ -8,26 +8,22 @@
    "jp": "ヒシオ",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
+   "box": "ymdh_chara_name",
    "status": "todo"
   },
   {
    "id": "CharaScriptPack.fbe/001/093~11/001:1",
    "ptr": 1,
-   "jp": "「オレサマの料理は誰にも負けん！",
+   "jp": "「オレサマの料理は誰にも負けん！\nクカカカカカー！」",
    "en": "",
    "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
-  },
-  {
-   "id": "CharaScriptPack.fbe/001/093~11/001:2",
-   "ptr": 2,
-   "jp": "クカカカカカー！」",
-   "en": "",
-   "max": 0,
-   "box": "ymdh_chara",
-   "status": "todo"
+   "box": "ymdh_chara_line",
+   "status": "todo",
+   "speaker": "ヒシオ",
+   "lines": [
+    1,
+    2
+   ]
   },
   {
    "id": "CharaScriptPack.fbe/001/093~11/001:3",
