@@ -54,7 +54,8 @@ def width(text):
     while at < len(text):
         c = text[at]
         step = 2 if 0x81 <= c < 0xA0 or c >= 0xE0 else 1
-        px += 13 if step == 2 else c - 0xB0 if 0xB0 <= c <= 0xBC else ADVANCE
+        full = c == 0x82 and 0x4F <= text[at + 1] < 0x9B   # full-width digits and letters are drawn like ASCII
+        px += 13 if step == 2 and not full else c - 0xB0 if 0xB0 <= c <= 0xBC else ADVANCE
         at += step
     return px
 
@@ -82,6 +83,15 @@ def test_fix_name_fills_exactly_up_to_the_next_column():
         out, length = call(FIX_NAME, BUF, engine.NAME_FIELD, 160, name=name)
         assert length == engine.NAME_FIELD and out[:len(name)] == name and 0 not in out[:length]
         assert width(out[:length]) == max(width(name), min(160, width(name) + 12 * (length - len(name))))
+
+
+def test_full_width_digits_are_measured_by_their_glyph():
+    name = "Longsword+５".encode("cp932")   # an enhanced item: "+%D" prints full-width digits
+    assert width(name) == 11 * ADVANCE
+    padded = pad(name, engine.LONG_NAMES)    # the column is 18 bytes: 117 px
+    assert width(padded) == 117 and padded.startswith(name)
+    out, length = call(FIX_NAME, BUF, engine.NAME_FIELD, 160, name=name)
+    assert width(out[:length]) == 160
 
 
 def test_set_name_stores_letters_as_ascii_and_kana_whole():
@@ -120,4 +130,5 @@ def test_item_names_with_prefix_fit_their_field():
     names = [e["en"] for d in docs if d["source"].startswith("DataBase.fbe/0") and d["format"] == "myu0_fixed"
              for e in d["entries"] if e.get("en")]
     longest = max(map(len, prefixes)) + max(map(len, names)) + len("＋9".encode("cp932"))
+    # NAME_FIELD is the tightest buffer a whole item name goes into (the equip list's has 64, EQUIP_NAME)
     assert longest < engine.NAME_FIELD

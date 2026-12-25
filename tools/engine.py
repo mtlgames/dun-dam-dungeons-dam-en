@@ -154,10 +154,11 @@ two:
     bgt pad
     strb r6, [r1, r4]
     add r4, r4, #1
-    ldrb r6, [r0, r4]
-    strb r6, [r1, r4]
+    ldrb r12, [r0, r4]
+    strb r12, [r1, r4]
     add r4, r4, #1
-    add r5, r5, #13
+    bl wide_px
+    add r5, r5, r12
     b copy
 pad:
     subs r12, r3, r5
@@ -200,8 +201,11 @@ narrow:
     add r5, r5, r12
     b measure
 wide:
-    add r4, r4, #2
-    add r5, r5, #13
+    add r4, r4, #1
+    ldrb r12, [r0, r4]
+    add r4, r4, #1
+    bl wide_px
+    add r5, r5, r12
     b measure
 fill:
     cmp r4, r1
@@ -281,6 +285,20 @@ cut:
     mov r2, #0
     strb r2, [r4]
     pop {{r4, pc}}
+wide_px:                        @ r6, r12 = a two-byte character -> r12 = its advance
+    cmp r6, #0x82               @ 82 4f-9a: full-width digits and letters (an item's "+5"), drawn like ASCII
+    bne kana
+    cmp r12, #0x4f
+    blo kana
+    cmp r12, #0x9b
+    bhs kana
+    sub r12, r12, r12, lsr #7   @ small letters: one less
+    sub r12, r12, #0x3f         @ the ASCII code - 0x20
+    ldrb r12, [r7, r12]
+    bx lr
+kana:
+    mov r12, #13
+    bx lr
 widths:
 """
 # the item list cut the padded name at 18 bytes itself; PAD ends the string
@@ -347,11 +365,20 @@ ITEM_COLUMNS = (
              (0x0206CADC, 0xE5C60020), (0x0206CAE4, 0xE5C60021), (0x0206CAEC, 0xE5C60022)], 0x16))
 
 # Padded labels and names that the caller cut at the old byte width; PAD ends the string. The building list's names
-# ("Laboratory") also get a 10-byte column.
+# ("Laboratory") also get a 10-byte column. PAD writes up to MIN_CUT + 1 bytes there, more than the 8 in front of the
+# list row at sp+0xc: the frame grows by 16 bytes and the name goes on top.
 PAD_CUTS = ([(at, old, 0xE1A00000) for at, old in (
     (0x020D7EC8, 0xE5CD000A), (0x020B90A8, 0xE5CD100E), (0x020B90C8, 0xE5CD000E), (0x020B90F4, 0xE5CD000E),
-    (0x020B9120, 0xE5CD000E), (0x020B914C, 0xE5CD000E))]
-    + [(0x020D7EBC, 0xE3A02006, 0xE3A0200A)])
+    (0x020B9120, 0xE5CD000E), (0x020B914C, 0xE5CD000E), (0x020BA988, 0xE5CD002A), (0x020C3E44, 0xE5CD0016))]
+    + [(0x020D7EBC, 0xE3A02006, 0xE3A0200A),
+       (0x020D7E5C, 0xE24DD058, 0xE24DD068),     # sub sp, sp, #0x68
+       (0x020D7E7C, 0x028DD058, 0x028DD068),
+       (0x020D7E94, 0xE28D5004, 0xE28D5058),     # add r5, sp, #0x58: the name's buffer
+       (0x020D7F24, 0xE28DD058, 0xE28DD068)])
+
+# The equip list formats the whole item name (up to NAME_FIELD bytes) at sp+0x20, 32 bytes under the saved registers:
+# use the whole 64-byte frame.
+EQUIP_NAME = [(at, 0xE28D1020, 0xE28D1000) for at in (0x020B6EA0, 0x020B6EAC)]   # add r1, sp, #0
 
 MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 = 0xE1A00004, 0xE1A00006, 0xE284000C
 LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000, 0xE7C43000)
@@ -363,7 +390,7 @@ PATCHES = {  # module (overlay number): [(address, old word, new word)]
     + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000, 0xE7C43000), MOV_R0_R4, 195, 0x0206CA40)
     + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000, 0xE7C63000), MOV_R0_R6, 160, 0x0206CAAC),
     5: REPORT_DIGITS,
-    6: NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS
+    6: NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
     + moved([(0x020B6EFC, 0xE350001C)], 0x1C)
     + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000, 0xE2800002), ADD_R0_R4_12, 182, 0x020B6F2C),
 }

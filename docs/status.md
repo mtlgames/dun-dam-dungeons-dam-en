@@ -24,9 +24,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   missed (typed kana names were stored as garbage; the dam works menu cut "Survey Inflow"). Seen on screen: mission
   list rows of every kind, forge list with the longest prefix + item + `+9`, building repair list, squad names. The
   mission list and building list rows were forced with exec hooks (locked at that story point).
+- **Second phase 7 review** (failed, same file): its two Critical (stack overflows: building repair list, equip
+  candidate list) and two Important findings (full-width digit widths, two more cuts of player names) are fixed and the
+  gate passes. Repair list seen on screen. Open from its Minor list: `batches.py` counts the hero's name as 56 px
+  (8 wide letters are 64 px, 22 lines then run past the box); `romcheck.py` does not check the ARM9 past `list_at` or
+  branches into hooks.
 - **`explore.py` reads files from `build/marker.nds` unless given `--rom`**; pass the ROM the state was made with.
 - **Next, phase 8**, to look at first:
-  - Not seen on screen yet: the dam works menu (`0x020b9044`: "Survey Inflow" is 5 px wider than its column), sell and
+  - Not seen on screen yet: the equip candidate list with rows in it (empty at the town tutorial), the dam works menu (`0x020b9044`: "Survey Inflow" is 5 px wider than its column), sell and
     refine lists with prefixed items, full parties of 8-letter names, skill lists, the daily report's dam, loot and
     item-choice pages (036:24 `%-6S:` columns), the mission list's Details view, wireless menus (`code_overlay12`).
   - `KIN` boxes of `tools/debug/measure.py` were set by hand: confirm `ResultPhase.fbe/035`:43, 44, 62 and all of 036.
