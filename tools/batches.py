@@ -206,6 +206,30 @@ def width(line, entry):
     return drawn + font().width(PRINTF.sub("", TOKEN.sub("", line)))
 
 
+def wrap(entry, en):
+    """English for a box of several lines with a line too wide, or too many lines, broken anew: as few lines as it
+    takes, as even as possible. English that fits keeps its own breaks; an empty line stays a paragraph break."""
+    px, rows = limit(entry)
+    shown = en.split(NEWLINE)
+    if rows < 2 or len(shown) <= rows and all(width(line, entry) <= px for line in shown):
+        return en
+    out = []
+    for part in en.split(NEWLINE * 2):
+        words = part.replace(NEWLINE, " ").split(" ")
+        best = {0: (0, 0, [])}  # words placed -> (lines, raggedness, lines so far)
+        for end in range(1, len(words) + 1):
+            options = []
+            for start in range(end):
+                line = " ".join(words[start:end])
+                w = width(line, entry)
+                if w <= px or start == end - 1:
+                    n, rag, done = best[start]
+                    options.append((n + 1, rag + (px - w) ** 2, done + [line]))
+            best[end] = min(options)
+        out.append(NEWLINE.join(best[len(words)][2]))
+    return (NEWLINE * 2).join(out)
+
+
 def width_problems(entry, en):
     """Over the box's measured width or line count, or over a stored field's bytes or letters."""
     out, shown = [], en.split(NEWLINE)
@@ -445,6 +469,7 @@ def check_batch(batch, entries, terms):
         dup = sorted(i for i, c in Counter(got).items() if c > 1)
         bad.append(f"ids differ: missing {sorted(set(want) - set(got))[:8]} extra {sorted(set(got) - set(want))[:8]} "
                    f"duplicate {dup[:8]} (order must match too)")
+    rows = [(eid, wrap(entries[eid], en) if eid in entries else en) for eid, en in rows]
     for eid, en in rows:
         if eid in entries:
             bad += [f"{eid}: {p}: {en!r}" for p in problems(entries[eid], en, terms)]
@@ -494,7 +519,7 @@ def check_all(entries, terms, strict):
 def overflow(path, rows, entries):
     """id, limit, problem, JP, English for each line over its box: the fit agent's whole input, nothing that fits."""
     out = [f"{i}\t{limit_label(entries[i])}\t{'; '.join(w)}\t{entries[i]['jp']}\t{en}" for i, en in rows
-           if i in entries and en and (w := width_problems(entries[i], en))]
+           if i in entries and en and (w := width_problems(entries[i], wrap(entries[i], en)))]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("".join(r + "\n" for r in out), encoding="utf-8", newline="\n")
     print(f"{len(out)} lines over their box to {path}")
@@ -581,6 +606,7 @@ def fit(text, box=None, key=None):
     entry = index().get(key) if key else next((e for e in index().values() if e.get("box") == box), None) if box else {}
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
+    text = wrap(entry, text) if entry else text
     for line in lines(text):
         print(f"{width(line, entry):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
@@ -657,6 +683,7 @@ def main(argv):
                       "--since none writes them anyway):")
                 print("\n".join(f"  {i}" for i, _ in old))
         entries, terms_ = index(), glossary()
+        rows = [(i, wrap(entries[i], en) if i in entries else en) for i, en in rows]
         bad = [f"{i}: {p}: {en!r}" for i, en in rows
                for p in (problems(entries[i], en, terms_) if i in entries else ["unknown id"])]
         print(f"{names[0]}: " + ("OK" if not bad else f"{len(bad)} problems"))
@@ -721,7 +748,7 @@ def _selftest():
         assert main(["check", "--overflow-out", "work/over.tsv"]) == 0 and not (ROOT / "work/over.tsv").read_text()
         out.write_text("a\tMin came\nb\tThe timing\nd\tNumber {ctl:03000000} of many\n", encoding="utf-8")
         assert main(["check", "b001", "--overflow-out", "work/over.tsv"]) == 1
-        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t130px x2\t1")
+        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t130px x2\t3 lines")
         out.write_text("a\tMin came\nb\tThe timing\nd\tNo. {ctl:03000000}\n", encoding="utf-8")
         out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. {ctl:03000000}\n", encoding="utf-8")
         try:
