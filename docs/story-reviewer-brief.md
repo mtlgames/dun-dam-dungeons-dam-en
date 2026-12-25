@@ -22,6 +22,9 @@ One line per finding, four fields separated by ` || `:
 `SEVERITY || id || problem, quoting the Japanese (short) || full corrected English for that entry`
 SEVERITY: CRITICAL (continuity break, reveal given away, wrong speaker), IMPORTANT (voice drift, emotional beat lost, setup or
 callback dropped, joke dead), MINOR (polish). The corrected English is complete, with every control code, no line breaks, plain ASCII.
-Last two lines:
+A blank at its end counts (", " between names): write it, and don't add one that isn't meant.
+Findings listed under ALREADY RULED ON are settled: don't report them again.
+Last three lines:
 `READ: N entries`
-`ASSESSMENT: ok` (no CRITICAL or IMPORTANT) or `ASSESSMENT: issue - one sentence why`
+`### Assessment`
+`ok` (no CRITICAL or IMPORTANT) or `issue - one sentence why`

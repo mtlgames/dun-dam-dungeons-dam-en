@@ -64,7 +64,7 @@
     ]
    ],
    "jp": "数",
-   "en": "No.",
+   "en": "Use",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -1221,7 +1221,7 @@
     ]
    ],
    "jp": "隊員情報",
-   "en": "Squad Info",
+   "en": "Members",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -1736,7 +1736,7 @@
     ]
    ],
    "jp": "%dspじゃな\n預かるぞ",
-   "en": "%d sp, eh?\nI'll look after it for you.",
+   "en": "%d sp, lad.\nI'll look after it for you.",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -1947,7 +1947,7 @@
     ]
    ],
    "jp": "%sより%sへ転職します。",
-   "en": "Change from %s to %s.",
+   "en": "Change from %s\nto %s.",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -2732,7 +2732,7 @@
     ]
    ],
    "jp": "%sが%s中じゃ\nあと、%d日かかりそうじゃの",
-   "en": "%s: %s underway.\nDays left, I reckon: %d",
+   "en": "%s: %s.\nDays left, I reckon: %d",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"

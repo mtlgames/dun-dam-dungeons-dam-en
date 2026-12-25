@@ -30,6 +30,9 @@ ScriptResource, MiniMapData, ItemIconData, TestData.
 - Already English: PUSH START, NEXT MESSAGE, LEADER, LevelUP, L VUP, MAX, CRITICAL, MISS, stat arrows, Close, the
   copyright line, the movies' "Discharge!", the report header EXP (`ResultPhase.fbe/013`, G9 in earlier notes).
 - `CommonInterface.fbe/046` (G7 in earlier notes) holds portraits, no text.
+- Unused copies of redrawn tiles: background tile sets `WMode.fbe/007` (the buttons of G1) and `ResultPhase.fbe/010` (G8, G11).
+  The screen maps that draw from them (`WMode.fbe/001`; `ResultPhase.fbe/001`-`007`) use none of those tiles, and with both
+  sets overwritten in a test ROM (2026-12-26) the title's sprites didn't change, only its wall did.
 
 ## Not covered by the sweep
 `CharaCellData`, `WeaponCellData` (thousands of character and weapon frames, most with transfer data), `BustUpCharaList`

@@ -19,3 +19,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - translation.md §Glossary: a term inside a longer one (squad in "Formation") fails lint in merged lines; check longer terms first and take their text out before the shorter ones.
 - pipeline.md §Marker: marker numbers depend on which entries are translatable, so turning a `keep` entry into `done` shifts every later number and the box limits read from the draw logs go to the wrong strings.
 - emulator-qa.md §Debug tool: a warp that presses A a fixed number of times stops short on the translated build, where text takes longer to type out; make the count depend on the ROM.
+- graphics.md §Edit and re-import: 4bpp cells can stack objects of two palette rows; compare and test the lettering objects on their own (or index them +16), since a flattened cell hides leftover Japanese pixels that share the plate's index.
+- translation.md §Review: a blank at the end of a suggested fix (", " between names) is lost by `.strip()` in a report parser and by the file-write tool at a line's end; check such rows with `cat -A` or repr.
+- translation.md §Story pass: a verdict file can be written by hand after the fixes; keep the hash of the text each report was written about and let the phase check compare it with the chapter as it stands.

@@ -54,7 +54,9 @@ keyboards, whose keys are not numbered.
 - **Numbers written over blanks.** In ResultPhase 021, 026-029 and 032 the code writes digits at fixed byte offsets of
   the string (`被害   ％`, `耐久値   ％`, `選択数残り  まで`, `Lv 5 → Lv 6`, `     kl`, `     m`). The blanks must stay at
   the same byte offsets (a full-width letter is two bytes), or the offsets in overlay 5 must move with the English.
-- **Item names in lists** may be prefix + name + `＋N` (`%s%s＋%D`) in about 130 px: prefixes 44 px, names short.
+- **Item names in lists** may be prefix + name + `＋N` (`%s%s＋%D`) in about 130 px: prefixes 48 px, names short. The
+  game joins the two without a blank (func `0x02065194`, second format `%s%s` at `0x0209B58C`), so each English prefix
+  (`DataBase.fbe/028`, field 0) ends in one: "Sharp ".
 - **Name keyboard**: page 3 (`NameEntryData/006`, Latin) should come up first in place of page 1; letters and digits
   only. The tiles behind the 8 cells are 8 wide at tiles 8-23.
 - Skill names (`DataBase/015` field 0) share an 80 px panel; the Japanese runs over it in 10 cases.

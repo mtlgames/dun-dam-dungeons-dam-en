@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TEXTS = ROOT / "gfx" / "texts.tsv"
 EN = ROOT / "gfx" / "en"
 BARS = {"CommonInterface.fbe/019": 1, "DayPhaseData.fbe/004~11/000": 2}  # lettering objects before the bar's own
+LAYERED = "WMode.fbe/012"  # 4bpp: four lettering objects in one palette row over a plate in the row before it
 
 
 # --- the original art ---
@@ -33,10 +34,35 @@ def split(key):
     return key.split("/", 1)[0], key + "/001", key + "/002"
 
 
+def lettering(key, objs):
+    """How many of a cell's objects, from the front, hold only its lettering (all of them where it has no layer)."""
+    return min(4, len(objs)) if key == LAYERED else BARS.get(key, len(objs))
+
+
+def draw_cell(key, objs, shift, tiles):
+    """gfx.draw_cell(); in LAYERED the lettering's indices count from 16, as it has the next palette row: the same index in
+    both layers is two colours, so a leftover letter pixel must not pass for the plate below it."""
+    img = gfx.draw_cell(objs, shift, tiles)
+    if key != LAYERED or not objs:
+        return img
+    front = objs[:lettering(key, objs)]
+    ink = gfx.draw_cell(front, shift, tiles).point(lambda v: v + 16 if v else 0)
+    at = min(o[0] for o in front) - min(o[0] for o in objs), min(o[1] for o in front) - min(o[1] for o in objs)
+    img.paste(ink, at, ink.point(lambda v: 255 if v else 0))
+    return img
+
+
+def cell_images(key, tiles):
+    """[image of colour indices or None] of every cell of set `key`, drawn from tile leaf `tiles`."""
+    ncer = files(split(key)[0])[split(key)[1]]
+    shift, table = gfx.cells(ncer)
+    moved = gfx.transfers(ncer) or [(0, len(tiles))] * len(table)
+    return [draw_cell(key, objs, shift, tiles[off:off + size]) for objs, (off, size) in zip(table, moved)]
+
+
 @lru_cache(None)
 def originals(key):
-    name, ncer, tiles = split(key)
-    return gfx.cell_images(files(name)[ncer], files(name)[tiles])
+    return cell_images(key, files(split(key)[0])[split(key)[2]])
 
 
 def rows():
@@ -49,14 +75,11 @@ def png(key, cell):
     return EN / f"{name.split('.')[0]}_{leaf.replace('/', '-')}_{cell}.png"
 
 
-def palette(key):
-    """768 RGB values that show the set's indices as the game does."""
+def palette(key, cell):
+    """768 RGB values that show the cell's indices as the game does."""
     name = key.split("/", 1)[0]
-    if name == "WMode.fbe":  # 4bpp: the plate uses palette row 0, the lettering (mostly indices 1, 4, 9) row 1
-        d = files(name)["WMode.fbe/002"]
-        raw = bytearray(d[:32])
-        for i in (1, 4, 9):
-            raw[2 * i:2 * i + 2] = d[32 + 2 * i:34 + 2 * i]
+    if key == LAYERED:  # each button's three states have two rows each: plate, lettering
+        raw = files(name)["WMode.fbe/002"][cell % 3 * 64:cell % 3 * 64 + 64]
     elif name == "TownObject.fbe":
         raw = files(name)["TownObject.fbe/043/001"]
     else:  # all 8bpp interface sprites: row 8 of the extended palette
@@ -140,8 +163,8 @@ def button(img, en, key, cell):
     img.paste(plate)
     ink, w = fit(en, 108, [dict(font=BIG, bold=1, stretch=(2, 6), space=5)])
     x, y = (img.width - w) // 2, 8 + 1
-    put(img, around(ink), x, y, 1)
-    put(img, ink, x, y, 9)  # 1 and 9 are outline and face in every state's palette
+    put(img, around(ink), x, y, 16 + 1)
+    put(img, ink, x, y, 16 + 9)  # 1 and 9 are outline and face in every state's palette
 
 
 def money(img, en, key, cell):
@@ -260,7 +283,8 @@ def title(img, en, key, cell):
     """Screen banners: yellow, shaded below, black outline and shadow, big first letter, left-aligned."""
     img.paste(0, (0, 0, *img.size))
     room = 61  # ink from x = 1, then a pixel of outline and one of shadow
-    heavy, light, narrow = dict(font=BIG, bold=1, space=4), dict(font=BIG), dict(font=SMALL, stretch=(4,))
+    # between words the outlines (and the shadow) of both sides need 3 px, and one of background to tell them apart
+    heavy, light, narrow = dict(font=BIG, bold=1, space=5), dict(font=BIG, space=5), dict(font=SMALL, stretch=(4,), space=5)
     wide = lambda c: initial(c, BIG)
     tall = lambda c: glyph(BIG, c, 1, (2, 4, 6))
     # a single word may go narrow on one line; several words get two lines instead
@@ -315,7 +339,7 @@ def draw(sheet=None):
             failed.append(f"{key}:{cell} {jp} {en}: {e}")
             continue
         out = Image.frombytes("P", img.size, img.tobytes())
-        out.putpalette(palette(key))
+        out.putpalette(palette(key, cell))
         out.save(png(key, cell), transparency=0)
         done.setdefault(key, []).append((cell, out))
     if sheet:
@@ -336,7 +360,7 @@ def sheets(done, out):
         for k, (cell, en) in enumerate(cells):
             x, y = k % cols * w, k // cols * (2 * h + 14)
             jp = Image.frombytes("P", originals(key)[cell].size, originals(key)[cell].tobytes())
-            jp.putpalette(palette(key))
+            jp.putpalette(palette(key, cell))
             ImageDraw.Draw(page).text((x + 1, y), str(cell), fill=(255, 255, 255))
             for i, img in enumerate((jp, en)):
                 mask = Image.frombytes("L", img.size, img.tobytes()).point(lambda v: 255 if v else 0)
@@ -357,11 +381,10 @@ def write(key, images, old):
     tiles = bytearray(old)
     for cell, image in images.items():
         objs, (start, size) = table[cell], moved[cell]
-        now = gfx.draw_cell(objs, shift, tiles[start:start + size])
+        now = draw_cell(key, objs, shift, tiles[start:start + size])
         if image.size != now.size:
             raise ValueError(f"{key}:{cell} is {image.size}, the cell is {now.size}")
-        # WMode: only the four lettering objects change; the two bars: only their lettering objects
-        own = 4 if name == "WMode.fbe" else BARS.get(key, len(objs))
+        own = lettering(key, objs)  # only these change
         below = gfx.draw_cell(objs[own:], shift, tiles[start:start + size]) if own < len(objs) else None
         x0, y0 = min(o[0] for o in objs), min(o[1] for o in objs)
         if below:
@@ -388,11 +411,11 @@ def write(key, images, old):
                     else:
                         i = at + ly % 8 * 4 + lx % 8 // 2
                         s = 4 * (lx % 2)
-                        tiles[i] = tiles[i] & ~(15 << s) & 255 | value << s
+                        tiles[i] = tiles[i] & ~(15 << s) & 255 | (value & 15) << s
                     placed = True
                 if not placed:
                     raise ValueError(f"{key}:{cell}: no object covers {px},{py}")
-    result = gfx.cell_images(ncer, bytes(tiles))
+    result = cell_images(key, bytes(tiles))
     for cell, image in images.items():
         if result[cell].tobytes() != image.tobytes():
             raise ValueError(f"{key}:{cell} can't show its image (tiles shared with a different picture?)")

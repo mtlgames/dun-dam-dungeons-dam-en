@@ -63,7 +63,7 @@ KIN = {
     210: ((r"arm9@0x0209b580"), 1),   # item name with prefix and "+N"
     132: ((r"arm9@0x0209a4c0"), 1),
     224: ((r"arm9@0x0209bb90|overlay06@0x020ee(c38|f4c)|overlay06@0x020ef158|overlay12@0x020bd(6ac|728)"), 3),
-    272: ((r"overlay06@0x020ee(f00)|overlay06@0x020ef584"), 2),
+    220: ((r"overlay06@0x020ee(f00)|overlay06@0x020ef584"), 2),  # the same message box; the source has at most two lines
 }
 # Mission names stand in the mission list at x = 8 with the squad at x = 78. English needs 92: phase 7 moves the squad
 # column right (docs/status.md).
@@ -72,7 +72,7 @@ KIN[93] = (r"arm9@0x0209b(948|954|960|96c|984|990|99c|9cc|9f0|a2c|a38|a44)", 1)
 FIELDS = {
     ("myu0_DataBase_015", 0): 80,     # skill name: the 80x80 party panel
     ("myu0_DataBase_015", 6): 142,    # its effect: right half of the member screen
-    ("myu0_DataBase_028", 0): 44,     # goes before an item name ("%s%s+%D")
+    ("myu0_DataBase_028", 0): 48,     # goes before an item name ("%s%s+%D") and brings the 4 px blank between them
     ("myu0_DataBase_028", 1): 172,    # its effect: item window
     ("myu0_DataBase_028", 2): 172,
 }

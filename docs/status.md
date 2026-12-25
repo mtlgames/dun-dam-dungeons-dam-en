@@ -9,8 +9,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (20,850 entries), batch-reviewed, story-reviewed in 18 chapters; 120 sprites redrawn (`gfx/`, `docs/re/graphics.md`) and
   built in.
 - **How phase 6 was proven:** `python -X utf8 tools/translate_check.py` (lint, a full review report per batch with every
-  serious finding dealt with, story verdicts, every survey row redrawn). The reports and verdicts are in `work/`
-  (gitignored), so the check runs only on this machine.
+  serious finding dealt with, every story chapter passed by the review agent as its text stands now, every survey row
+  redrawn). The reports and verdicts are in `work/` (gitignored), so the check runs only on this machine.
+- **After the failed review of phase 6 (2026-12-26):** Japanese pixels left in the title buttons removed and tested for;
+  story verdicts now come only from `tools/review.py verdict`, which refuses a report about older text, so **any script edit
+  needs** `batches.py chapters`, `qa_gate.py init`, `review.py story` and `review.py verdict` again for the chapters it
+  changed; lint checks closing quotes and honorifics after the hero's name. The reviewer always finds more Minor wording:
+  apply what is wrong, give the rest a reason in `docs/polish.md`, and it won't come back (the prompt lists those).
 - **Phase checks run by the harness** may start with an invalid stdin handle: every `subprocess` call in one needs
   `stdin=subprocess.DEVNULL`, or it fails with WinError 6 there and passes in a terminal.
 - **Tools of phase 6:** `tools/review.py` (reviews through the review agent, `fixes` takes a report over; my own wording
@@ -29,8 +34,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `tools/debug/measure.py` on screen (`ResultPhase.fbe/035`:43, 44, 62 and all of 036).
   6. Squad names up to 8 letters + "'s Squad" in the 80x80 party panel.
 - **For phase 8:** Japanese drawn as pictures can still turn up where the survey didn't look (end of
-  `docs/re/graphics.md`); the bar on the Bestiary was found that way. Stress the longest prefix + item + `＋N` and full
-  parties of 8-letter names. `code_overlay12` (wireless exchange) needs a second console; `myu0_expl_008_detail` was never
+  `docs/re/graphics.md`); the bar on the Bestiary was found that way. Stress the longest prefix + item + `＋N` (the
+  prefixes now end in a blank, "Sharp Longsword+1": not seen on screen yet) and full parties of 8-letter names. `code_overlay12` (wireless exchange) needs a second console; `myu0_expl_008_detail` was never
   seen on screen.
 - **Open bugs:** the layout list above.
 - **Waiting on the user:** (not blocking) keyboard input in the DeSmuME window was not tried by hand; scripted input

@@ -53,7 +53,9 @@ TOKEN = re.compile(r"\{(?:var|ctl|end):[0-9A-Fa-f]+\}|\\n")  # control codes; mu
 FREE = {"\\n"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
 VARIABLE = r"(?:\{(?:var:04|ctl:03[0-9A-Fa-f]+)\}|%[-0-9]*[dD])"  # text or a number the game draws
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdDiouxXeEfgGsS]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "-kun", "様": "-sama", "さま": "-sama"}  # D1: per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
+HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "-kun", "様": "-sama", "さま": "-sama",
+              "殿": "-dono"}  # D1: per the glossary rulingempty if honorifics are dropped
+HERO = "{var:04}"  # the typed name takes honorifics like a glossary name
 NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
@@ -364,9 +366,13 @@ def problems(entry, en, terms):
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
+    said = re.sub(r"(\w)\1{2,}", r"\1", en.lower())  # "-kuuun~" is a drawn-out -kun
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        after = any(n + jp_form in jp_plain and n + jp_form not in names for n in names) or HERO + jp_form in jp
+        if after and en_form not in said and not (jp_form == "殿" and re.search(r"\b(sir|lady)\s", said.replace(NEWLINE, " "))):
             out.append(f"honorific {jp_form} needs {en_form}")
+    if jp_plain.rstrip(BLANK).endswith("」") and not plain.rstrip(BLANK).endswith('"'):
+        out.append("the quote closes in the JP, not in the English")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)

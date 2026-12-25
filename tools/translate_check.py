@@ -5,13 +5,16 @@
 - `batches.py lint`: every entry has English (or a reason in script/keep_jp.txt) that passes the text checks;
 - every batch in work/tl has a complete review report (work/review), and each Critical or Important finding was dealt with: the
   line has changed since that review, or docs/polish.md names the reason it hasn't;
-- every story chapter has a current ok/fixed verdict (`qa_gate.py check`);
+- every story chapter, as script/ has it now, was read and passed by the reviewer (tools/review.py passed()), has a current
+  verdict and no unticked line in docs/polish.md (`qa_gate.py check`);
 - every "To redraw" row of docs/re/graphics.md has its cells in gfx/texts.tsv and gfx/en, and tests/test_gfx.py passes.
 """
 import re
 import subprocess
 import sys
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 import batches
 import gfx_en
@@ -52,6 +55,22 @@ def reviews():
     return out
 
 
+def chapters():
+    """Chapters whose text, as script/ has it now, was not passed by the reviewer (a verdict alone could be self-made)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        code, text = run("tools/batches.py", "chapters", "--out", tmp)
+        if code:
+            return [f"chapters: {text[-300:]}"]
+        out = []
+        for fresh in sorted(Path(tmp).glob("*.txt")):
+            kept = review.STORY / "chapters" / fresh.name
+            if not kept.exists() or kept.read_bytes() != fresh.read_bytes():
+                out.append(f"{fresh.stem}: changed since `batches.py chapters`")
+            elif why := review.passed(fresh.stem):
+                out.append(f"{fresh.stem}: {why}")
+    return out if out or list(review.STORY.glob("chapters/*.txt")) else ["no story chapters"]
+
+
 def graphics():
     """Survey rows whose cells have no English image."""
     survey = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8").split("## To redraw")[1].split("\n## ")[0]
@@ -71,9 +90,10 @@ def main():
     gate = str(SKILL) + "/scripts/qa_gate.py"
     with ThreadPoolExecutor(5) as pool:
         lint = pool.submit(run, "tools/batches.py", "lint")
-        story = pool.submit(run, gate, "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts")
+        story = pool.submit(run, gate, "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts",
+                            "--polish", "docs/polish.md")
         tests = pool.submit(run, "-m", "pytest", "-q", "tests/test_gfx.py")
-        bad = reviews() + graphics()
+        bad = reviews() + chapters() + graphics()
         for name, job in (("lint", lint), ("story pass", story), ("graphics test", tests)):
             code, text = job.result()
             if code:

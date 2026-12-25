@@ -17,6 +17,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   closes in a later one does the same in English. Lines without 「」 are narration (third person, past tense), even with a
   speaker's label.
 - Choices: `Ａ.` `Ｂ.` -> `A. ` `B. `. Digits and Latin letters: ASCII.
+- Stutters: "Y-yes", "I-it's"; both capitals only for names and forms of address ("M-Macsa", "S-Sis").
 - US spelling (armor, defense, color).
 
 ## Characters
@@ -116,13 +117,13 @@ Official romaji spellings from the game's own staff roll (`Ending.fbe/003`).
 | 炎の迷宮 | Flame Labyrinth | | dungeon | |
 | 深淵の門 | Abyssal Gate | | dungeon | |
 | 光明宮 | Palace of Light | | dungeon | |
-| 神殿 | Temple | | facility | |
-| 酒場 | Tavern | | facility | |
-| 鍛冶屋 / 鍛冶場 | Smithy / smith | | facility | |
-| 研究所 | Laboratory / Lab | | facility | |
-| 養生所 | Clinic | | facility | |
-| 倉庫 | Depot | | facility | |
-| 広場 | Plaza | | | |
+| 神殿 | Temple | | the town's facility has a capital ("the Temple"), others don't ("a clinic") | the temple / The temple |
+| 酒場 | Tavern | | facility | the tavern / The tavern |
+| 鍛冶屋 / 鍛冶場 | Smithy / smith | | facility | the smithy / The smithy |
+| 研究所 | Laboratory / Lab | | facility | the lab / The lab / the laboratory / The laboratory |
+| 養生所 | Clinic | | facility | the clinic / The clinic |
+| 倉庫 | Depot | | facility | the depot / The depot |
+| 広場 | Plaza | | | the plaza / The plaza |
 
 ## Enemies and world
 | JP | EN | max | notes | Avoid |
