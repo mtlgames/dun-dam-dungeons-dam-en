@@ -18,6 +18,7 @@ import font_en
 import gfx_en
 import insert
 import marker
+import name_screen
 import ndsrom
 import nftr
 
@@ -36,6 +37,7 @@ def build(orig, texts=None, documents=None, font=False):
         rom.setFileByName(nftr.NAME, english)
         engine.apply(rom)
         graphics(rom)
+        name_screen.apply(rom)
     return ndsrom.save(rom, orig)
 
 
