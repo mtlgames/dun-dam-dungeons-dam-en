@@ -10,7 +10,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (not written yet, phase 9: copy it from the skill's `assets/release.py`; never publish without the user)
-- Warp:     not written yet (phase 2); never ask the user to play to a scene
+- Warp:     `python -X utf8 tools/debug/regen.py` (every scene from a cold boot, states in work/states; scene names
+  in tools/debug/warp.lua); strings: `python -X utf8 tools/debug/view.py ID`; never ask the user to play to a scene
 
 ## Paths
 - Original ROM: `rom/Dun-Dam - Dungeons & Dam.nds` (gitignored; quote the name; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own copy in `tools/desmume/` (DeSmuME QA fork, release and URL in `tools/desmume/SOURCE.txt`, https://github.com/mtlgames/desmume/releases; gitignored; default settings). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
