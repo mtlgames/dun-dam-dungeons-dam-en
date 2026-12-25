@@ -4,7 +4,7 @@ turn-by-turn session.
     python -X utf8 tools/debug/explore.py STATE.dst "KEYS" [--rom ROM] [--out DIR] [--wait 40] [--lua FILE]
 
 KEYS: comma-separated, each pressed 8 frames then --wait frames of nothing: a, b, x, y, l, r, up, down, left, right,
-start, select, tX:Y (touch), - (nothing), key*N (N times), key/60 (wait 60 after it). Writes DIR/sheet.png (one tile
+start, select, tX:Y (touch), - (nothing), key*N (N times), key/60 (wait 60 after it), (a,b)*N (the group N times). Writes DIR/sheet.png (one tile
 per step, named by step) and log.txt with the DRAW lines (tools/debug/drawlog.lua, tools/debug/measure.py reads them).
 The state must come from the same ROM. Use it on the marker build to reach text groups."""
 import argparse
@@ -20,6 +20,8 @@ from skill import SKILL  # noqa: E402
 
 def steps(keys, wait):
     out = []
+    # "(a,b*2)*3" stands for a,b*2,a,b*2,a,b*2
+    keys = re.sub(r"\(([^()]*)\)\*(\d+)", lambda m: ",".join([m[1]] * int(m[2])), keys)
     for part in keys.split(","):
         m = re.fullmatch(r"([a-z]+|t\d+:\d+|-)(?:\*(\d+))?(?:/(\d+))?", part.strip())
         if not m:

@@ -1,0 +1,33 @@
+-- Shows strings no walk reaches: the game's own code draws them, only the table, row or layout number is changed.
+-- SWAP picks which: quote45, quote47 (character lines), skill28, building2, loot31, levelup25 (tools/menutour.py).
+local function set(r, v) memory.setregister("arm9." .. r, v) end
+local function quote(tab, row)
+  L.on_exec(0x0203f7f4, function() set("r1", tab); set("r2", row) end)
+end
+local swaps = {
+  quote45 = function() quote(45, 13) end,
+  quote47 = function() quote(47, 14) end,
+  skill28 = function() L.on_exec(0x0203f854, function() set("r0", 28) end) end,
+  building2 = function()
+    L.on_exec(0x020553a4, function() memory.writedword(memory.getregister("arm9.r0") + 0x1a8, 2) end)
+  end,
+  loot31 = function()   -- the loot list's layout 030 -> 031: r2 = its offset in the archive at r3
+    L.on_exec(0x020af9e0, function()
+      if memory.readdword(0x020af9e0) == 0xe3a01000 then
+        set("r2", memory.readdword(memory.getregister("arm9.r3") + 0x108))
+      end
+    end)
+  end,
+  levelup25 = function()   -- the level-up list's layout 033 -> 025
+    L.on_exec(0x020b2018, function()
+      if memory.readdword(0x020b2014) % 0x1000 ~= 0x118 then return end
+      local base = memory.getregister("arm9.r3")
+      for _, r in ipairs({ "r0", "r1", "r2", "r3" }) do
+        if memory.getregister("arm9." .. r) == memory.readdword(base + 0x118) then
+          set(r, memory.readdword(base + 0xd8))
+        end
+      end
+    end)
+  end,
+}
+assert(swaps[SWAP], "swap.lua: no swap " .. tostring(SWAP))()

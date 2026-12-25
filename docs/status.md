@@ -30,6 +30,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (8 wide letters are 64 px, 22 lines then run past the box); `romcheck.py` does not check the ARM9 past `list_at` or
   branches into hooks.
 - **`explore.py` reads files from `build/marker.nds` unless given `--rom`**; pass the ROM the state was made with.
+- **Phase 8 tools** (outputs in `work/qa/`, all resumable): `tools/tour.py` (every message page of all 647 scripts, about
+  10 minutes), `tools/menutour.py` (routes of `tools/debug/menus.tsv`; `--rom` the original and `--out work/qa/menus_jp`
+  for the twins), `tools/qa_sheets.py` (sheets for the reviewer), `tools/qa_cover.py --missing` (strings never shown).
+- **Found on screen, to fix:** status screen cuts labels at 8 letters ("Knowledg", "Toughnes", "Disconte") and shows a
+  lowercase "cost"; mission menu: "Exploration" runs past its button; forge: the "Used" and "Owned" heads touch.
 - **Next, phase 8**, to look at first:
   - Not seen on screen yet: the equip candidate list with rows in it (empty at the town tutorial), the dam works menu (`0x020b9044`: "Survey Inflow" is 5 px wider than its column), sell and
     refine lists with prefixed items, full parties of 8-letter names, skill lists, the daily report's dam, loot and

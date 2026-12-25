@@ -39,6 +39,21 @@ Hero's name at `+0` (12 bytes, flags after it); 64 members of `0x34` bytes at `+
 `+0x185a`; percent known per monster `+0x18c5`; money u32 `+0x1938`. `warp.lua --var RICH=1` fills items, money and both books, so
 that no list is empty.
 
+## Progress (verified by poking RAM; accessors at `0x0205e5e4`-`0x0205e72c`)
+Story step u16 `0x020ae9a8`; buildings, one signed byte each, `0x020ae9bc`-`0x020ae9c5`; counters, signed bytes, from
+`0x020ae9c6`; event flags, bits, from `0x020aea34` and `0x020aea44`. A menu looks at them when it opens, so set them during
+the warp: `warp.lua --var PROGRESS=N` (1 story step 200, 2 all flags, 4 all buildings). At step 200 the town has no
+tutorial: give a small `TOWN_PRESSES`.
+
+## Script interpreter (verified: `tools/tour.py` plays every script with it)
+`0x0203de90` runs a script: state = {code, .., depth u16 `+4`, pc u16 `+6` from the start of the AI33 file, handler table
+`+0x28`}. `0x0203dec8` (`blx r1`) calls the handler with r0 = {state, arguments}. It returns bits: 1 go past this
+command, 2 run on in this frame, 4 the script is over. `0x0204fbd0` is a handler that does nothing (returns 3).
+Events, characters and shops share the table at overlay 6 `0x020f0848`, so any of them runs in the event slot:
+`0x0205e5d8` loads a pack entry (r0 = pack name, r1 = number). The message box shows the "A" sprite at 232,176 (upper
+screen, further left in a shout box) once a page is typed; lines followed by command 22 close by themselves, and
+narration (window kind 4) waits for a key without the sprite.
+
 ## Daily report (overlay 5, verified on screen)
 Its pages are a queue chosen by the story step (u16 `0x020ae9a8`) against the 9 records at `0x020bddb8`: 0 funds and
 investment (from step 2), 1 (4), 2-4 (always), 5 loot (8), 6 level up (2), 7 (18), 8 last. RICH sets step 20, so all of them
