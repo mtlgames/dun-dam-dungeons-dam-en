@@ -1,0 +1,951 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/131~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:1",
+   "ptr": 1,
+   "jp": "「姫様」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:2",
+   "ptr": 2,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:3",
+   "ptr": 3,
+   "jp": "「姫か。久しいな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:4",
+   "ptr": 4,
+   "jp": "その呼び方も」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:5",
+   "ptr": 5,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:6",
+   "ptr": 6,
+   "jp": "「……もしかして嫌ですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:7",
+   "ptr": 7,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:8",
+   "ptr": 8,
+   "jp": "「いや、そんなことはない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:9",
+   "ptr": 9,
+   "jp": "皇女の誇りはまだこの胸にある。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:10",
+   "ptr": 10,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:11",
+   "ptr": 11,
+   "jp": "姫と呼ばれるにふさわしい自分で",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:12",
+   "ptr": 12,
+   "jp": "あろうとずっと思ってきたからな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:13",
+   "ptr": 13,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:14",
+   "ptr": 14,
+   "jp": "どちらかと言えば嬉しい」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:15",
+   "ptr": 15,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:16",
+   "ptr": 16,
+   "jp": "「それなら良かったです」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:17",
+   "ptr": 17,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:18",
+   "ptr": 18,
+   "jp": "「……{var:04}。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:19",
+   "ptr": 19,
+   "jp": "そなたは、この街の防衛を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:20",
+   "ptr": 20,
+   "jp": "任されているらしいな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:21",
+   "ptr": 21,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:22",
+   "ptr": 22,
+   "jp": "「はい、一応……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:23",
+   "ptr": 23,
+   "jp": "そんな器ではないのは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:24",
+   "ptr": 24,
+   "jp": "わかってますけど」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:25",
+   "ptr": 25,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:26",
+   "ptr": 26,
+   "jp": "「人を率いる者が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:27",
+   "ptr": 27,
+   "jp": "そんな弱気でどうする」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:28",
+   "ptr": 28,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:29",
+   "ptr": 29,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:30",
+   "ptr": 30,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:31",
+   "ptr": 31,
+   "jp": "「よいか。王とは国を支える柱。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:32",
+   "ptr": 32,
+   "jp": "確固たる意志と揺るがぬ自信。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:33",
+   "ptr": 33,
+   "jp": "倒れるわけにはいかぬ使命。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:34",
+   "ptr": 34,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:35",
+   "ptr": 35,
+   "jp": "それらの重責に正面から",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:36",
+   "ptr": 36,
+   "jp": "向き合わねばならんのだ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:37",
+   "ptr": 37,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:38",
+   "ptr": 38,
+   "jp": "「僕は王じゃないんですが……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:39",
+   "ptr": 39,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:40",
+   "ptr": 40,
+   "jp": "「そなたは自分の守れる限りの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:41",
+   "ptr": 41,
+   "jp": "人々を守りたくはないのか？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:42",
+   "ptr": 42,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:43",
+   "ptr": 43,
+   "jp": "あそこで遊ぶ子供達の笑顔を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:44",
+   "ptr": 44,
+   "jp": "守りたくはないのか？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:45",
+   "ptr": 45,
+   "jp": "その意志こそ最も尊いのだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:46",
+   "ptr": 46,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:47",
+   "ptr": 47,
+   "jp": "一国の王であろうと、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:48",
+   "ptr": 48,
+   "jp": "小さな村の長であろうと、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:49",
+   "ptr": 49,
+   "jp": "根底は変わらぬ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:50",
+   "ptr": 50,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:51",
+   "ptr": 51,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:52",
+   "ptr": 52,
+   "jp": "子供Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:53",
+   "ptr": 53,
+   "jp": "「あ、{var:04}だ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:54",
+   "ptr": 54,
+   "jp": "{var:04}に気付いた子供たちが",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:55",
+   "ptr": 55,
+   "jp": "寄ってきた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:56",
+   "ptr": 56,
+   "jp": "子供Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:57",
+   "ptr": 57,
+   "jp": "「{var:04}！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:58",
+   "ptr": 58,
+   "jp": "まものはまだ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:59",
+   "ptr": 59,
+   "jp": "やっつけられないの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:60",
+   "ptr": 60,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:61",
+   "ptr": 61,
+   "jp": "「そうだね。みんなには悪いけど",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:62",
+   "ptr": 62,
+   "jp": "夜は外に出ちゃダメだよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:63",
+   "ptr": 63,
+   "jp": "子供Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:64",
+   "ptr": 64,
+   "jp": "「むー、つまんない！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:65",
+   "ptr": 65,
+   "jp": "子供Ｂ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:66",
+   "ptr": 66,
+   "jp": "「そとであそびたいよ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:67",
+   "ptr": 67,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:68",
+   "ptr": 68,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:69",
+   "ptr": 69,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:70",
+   "ptr": 70,
+   "jp": "「……もう少し待ってね。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:71",
+   "ptr": 71,
+   "jp": "みんながゆっくり遊べるように、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:72",
+   "ptr": 72,
+   "jp": "僕らもがんばるから」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:73",
+   "ptr": 73,
+   "jp": "子供Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:74",
+   "ptr": 74,
+   "jp": "「ぜったいだよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:75",
+   "ptr": 75,
+   "jp": "子供Ｂ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:76",
+   "ptr": 76,
+   "jp": "「やくそくだからね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:77",
+   "ptr": 77,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:78",
+   "ptr": 78,
+   "jp": "「……{var:04}。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:79",
+   "ptr": 79,
+   "jp": "私も戦わせてくれないか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:80",
+   "ptr": 80,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:81",
+   "ptr": 81,
+   "jp": "「え、姫様！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:82",
+   "ptr": 82,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:83",
+   "ptr": 83,
+   "jp": "「大丈夫だ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:84",
+   "ptr": 84,
+   "jp": "これでも祖国においては銃姫と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:85",
+   "ptr": 85,
+   "jp": "呼ばれていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:86",
+   "ptr": 86,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:87",
+   "ptr": 87,
+   "jp": "銃の扱いについては並ぶ者は無い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:88",
+   "ptr": 88,
+   "jp": "と自負している」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:89",
+   "ptr": 89,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:90",
+   "ptr": 90,
+   "jp": "「いえ……いいんですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:91",
+   "ptr": 91,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:92",
+   "ptr": 92,
+   "jp": "「私には戦う力がある。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:93",
+   "ptr": 93,
+   "jp": "そしてこの街には守られるべき",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:94",
+   "ptr": 94,
+   "jp": "人々がいる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:95",
+   "ptr": 95,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:96",
+   "ptr": 96,
+   "jp": "すぐ側にいながら、守られるべき",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:97",
+   "ptr": 97,
+   "jp": "人を守らずにどうする？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:98",
+   "ptr": 98,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:99",
+   "ptr": 99,
+   "jp": "「姫様……ありがとう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:100",
+   "ptr": 100,
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:101",
+   "ptr": 101,
+   "jp": "「うむ。オンデルトの火の力、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:102",
+   "ptr": 102,
+   "jp": "頼りにするがよい」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:103",
+   "ptr": 103,
+   "jp": "トリニティが仲間になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/131~11/001:104",
+   "ptr": 104,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

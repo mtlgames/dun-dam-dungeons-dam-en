@@ -1,0 +1,924 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/181~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:1",
+   "ptr": 1,
+   "jp": "「ねえ、カージィ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:2",
+   "ptr": 2,
+   "jp": "前から聞いてみたかったことが",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:3",
+   "ptr": 3,
+   "jp": "あるんだけど」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:4",
+   "ptr": 4,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:5",
+   "ptr": 5,
+   "jp": "「前から？　何を？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:6",
+   "ptr": 6,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:7",
+   "ptr": 7,
+   "jp": "「うん……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:8",
+   "ptr": 8,
+   "jp": "あのさ、どうして、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:9",
+   "ptr": 9,
+   "jp": "その格好のままなのかなって」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:10",
+   "ptr": 10,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:11",
+   "ptr": 11,
+   "jp": "「え！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:12",
+   "ptr": 12,
+   "jp": "この格好って、何かおかしい？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:13",
+   "ptr": 13,
+   "jp": "普通じゃない？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:14",
+   "ptr": 14,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:15",
+   "ptr": 15,
+   "jp": "「むしろ今までそれを普通だと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:16",
+   "ptr": 16,
+   "jp": "思っていたことが驚きだよ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:17",
+   "ptr": 17,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:18",
+   "ptr": 18,
+   "jp": "「何言ってるんだよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:19",
+   "ptr": 19,
+   "jp": "今は戦時なんだから、鎧でいる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:20",
+   "ptr": 20,
+   "jp": "のは当たり前じゃないか！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:21",
+   "ptr": 21,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:22",
+   "ptr": 22,
+   "jp": "「……カージィ、魔物が来る",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:23",
+   "ptr": 23,
+   "jp": "ようになる前から、ずっと鎧",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:24",
+   "ptr": 24,
+   "jp": "着てたよね？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:25",
+   "ptr": 25,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:26",
+   "ptr": 26,
+   "jp": "あと戦時でも常に鎧を着続ける",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:27",
+   "ptr": 27,
+   "jp": "人は君くらいだと思う……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:28",
+   "ptr": 28,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:29",
+   "ptr": 29,
+   "jp": "「いつでも戦えるっていう",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:30",
+   "ptr": 30,
+   "jp": "戦士のたしなみだよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:31",
+   "ptr": 31,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:32",
+   "ptr": 32,
+   "jp": "「……うん、もうそれでいいや」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:33",
+   "ptr": 33,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:34",
+   "ptr": 34,
+   "jp": "「なんだよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:35",
+   "ptr": 35,
+   "jp": "言いたいことがあるなら、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:36",
+   "ptr": 36,
+   "jp": "ハッキリ言ってよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:37",
+   "ptr": 37,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:38",
+   "ptr": 38,
+   "jp": "「鎧に引きこもった原因は？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:39",
+   "ptr": 39,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:40",
+   "ptr": 40,
+   "jp": "「本当にド直球で来たね……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:41",
+   "ptr": 41,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:42",
+   "ptr": 42,
+   "jp": "「まあね、カージィに遠慮しても",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:43",
+   "ptr": 43,
+   "jp": "仕方ないし」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:44",
+   "ptr": 44,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:45",
+   "ptr": 45,
+   "jp": "「……まあいいけど。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:46",
+   "ptr": 46,
+   "jp": "鎧を着るようになった最初か。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:47",
+   "ptr": 47,
+   "jp": "多分あの時だと思う」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:48",
+   "ptr": 48,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:49",
+   "ptr": 49,
+   "jp": "「いつ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:50",
+   "ptr": 50,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:51",
+   "ptr": 51,
+   "jp": "「ほら、一昨年の誕生日。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:52",
+   "ptr": 52,
+   "jp": "あの時パパからプレゼントで鎧を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:53",
+   "ptr": 53,
+   "jp": "もらったんだ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:54",
+   "ptr": 54,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:55",
+   "ptr": 55,
+   "jp": "「そうだったの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:56",
+   "ptr": 56,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:57",
+   "ptr": 57,
+   "jp": "「うん。それで着てみたら……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:58",
+   "ptr": 58,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:59",
+   "ptr": 59,
+   "jp": "「着てみたら？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:60",
+   "ptr": 60,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:61",
+   "ptr": 61,
+   "jp": "「脱ぎ方がわからなくて」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:62",
+   "ptr": 62,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:63",
+   "ptr": 63,
+   "jp": "「……は？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:64",
+   "ptr": 64,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:65",
+   "ptr": 65,
+   "jp": "「仕方ないじゃないか。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:66",
+   "ptr": 66,
+   "jp": "あの時は鎧なんて初めて着たんだ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:67",
+   "ptr": 67,
+   "jp": "し」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:68",
+   "ptr": 68,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:69",
+   "ptr": 69,
+   "jp": "「……それでどうして今も？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:70",
+   "ptr": 70,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:71",
+   "ptr": 71,
+   "jp": "「うん、それがそのまま三日",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:72",
+   "ptr": 72,
+   "jp": "くらい過ごして、いざ脱いだ時に、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:73",
+   "ptr": 73,
+   "jp": "鎧のすばらしさに気づいたんだ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:74",
+   "ptr": 74,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:75",
+   "ptr": 75,
+   "jp": "暗くて狭くて暖かい……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:76",
+   "ptr": 76,
+   "jp": "ああ、僕という存在は鎧に丸ごと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:77",
+   "ptr": 77,
+   "jp": "包まれていたんだ……とね！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:78",
+   "ptr": 78,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:79",
+   "ptr": 79,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:80",
+   "ptr": 80,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:81",
+   "ptr": 81,
+   "jp": "「僕は悟ったんだよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:82",
+   "ptr": 82,
+   "jp": "はるか昔、人の祖先が初めて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:83",
+   "ptr": 83,
+   "jp": "服を着た時と同じだ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:84",
+   "ptr": 84,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:85",
+   "ptr": 85,
+   "jp": "本来人は服ではなく、鎧を着て",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:86",
+   "ptr": 86,
+   "jp": "過ごすはずだったんだと！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:87",
+   "ptr": 87,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:88",
+   "ptr": 88,
+   "jp": "「……帰ろう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:89",
+   "ptr": 89,
+   "jp": "熱弁を振るうカージィをそのまま",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:90",
+   "ptr": 90,
+   "jp": "に、{var:04}は帰って行った。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:91",
+   "ptr": 91,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:92",
+   "ptr": 92,
+   "jp": "「悟ってしまった以上、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:93",
+   "ptr": 93,
+   "jp": "僕はこれを身をもってみんなに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:94",
+   "ptr": 94,
+   "jp": "広める義務があるんだ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:95",
+   "ptr": 95,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:96",
+   "ptr": 96,
+   "jp": "「さあ、{var:04}も一緒にどう？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:97",
+   "ptr": 97,
+   "jp": "今なら家に布教用の鎧が余ってる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:98",
+   "ptr": 98,
+   "jp": "から……って、あれ？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:99",
+   "ptr": 99,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:100",
+   "ptr": 100,
+   "jp": "{var:04}？　{var:04}！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/181~11/001:101",
+   "ptr": 101,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

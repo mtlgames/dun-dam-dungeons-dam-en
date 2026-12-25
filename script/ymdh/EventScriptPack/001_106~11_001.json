@@ -1,0 +1,1284 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/106~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:0",
+   "ptr": 0,
+   "jp": "よく晴れた日の酒場の店先。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:1",
+   "ptr": 1,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:2",
+   "ptr": 2,
+   "jp": "「あれ？　姉さん。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:3",
+   "ptr": 3,
+   "jp": "それ何ですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:4",
+   "ptr": 4,
+   "jp": "店の前には何か薄汚れた大きな",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:5",
+   "ptr": 5,
+   "jp": "塊が落ちていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:6",
+   "ptr": 6,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:7",
+   "ptr": 7,
+   "jp": "「なにって……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:8",
+   "ptr": 8,
+   "jp": "ボロ雑巾じゃないの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:9",
+   "ptr": 9,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:10",
+   "ptr": 10,
+   "jp": "「え？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:11",
+   "ptr": 11,
+   "jp": "それどう見ても雑巾には……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:12",
+   "ptr": 12,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:13",
+   "ptr": 13,
+   "jp": "……姉さん、これ人ですよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:14",
+   "ptr": 14,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:15",
+   "ptr": 15,
+   "jp": "「ふん。バカね。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:16",
+   "ptr": 16,
+   "jp": "こんな汚らしい人間が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:17",
+   "ptr": 17,
+   "jp": "いるわけないでしょ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:18",
+   "ptr": 18,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:19",
+   "ptr": 19,
+   "jp": "「ふンが…ふンが…」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:20",
+   "ptr": 20,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:21",
+   "ptr": 21,
+   "jp": "「あっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:22",
+   "ptr": 22,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:23",
+   "ptr": 23,
+   "jp": "「ちょっと、{var:04}。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:24",
+   "ptr": 24,
+   "jp": "あんた、わたしの話",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:25",
+   "ptr": 25,
+   "jp": "聞いてるの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:26",
+   "ptr": 26,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:27",
+   "ptr": 27,
+   "jp": "「しっ。静かに、姉さん。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:28",
+   "ptr": 28,
+   "jp": "この人動いて……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:29",
+   "ptr": 29,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:30",
+   "ptr": 30,
+   "jp": "「ふンが…ふンがぁあ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:31",
+   "ptr": 31,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:32",
+   "ptr": 32,
+   "jp": "「な、なにっ？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:33",
+   "ptr": 33,
+   "jp": "しゃ、しゃべったわっ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:34",
+   "ptr": 34,
+   "jp": "ボロ雑巾が！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:35",
+   "ptr": 35,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:36",
+   "ptr": 36,
+   "jp": "「姉さん、人ですってば」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:37",
+   "ptr": 37,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:38",
+   "ptr": 38,
+   "jp": "「そこの人！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:39",
+   "ptr": 39,
+   "jp": "しっかりしてください！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:40",
+   "ptr": 40,
+   "jp": "何が言いたいんです？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:41",
+   "ptr": 41,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:42",
+   "ptr": 42,
+   "jp": "「{var:04}！　危ないわよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:43",
+   "ptr": 43,
+   "jp": "っていうか何なのよその塊」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:44",
+   "ptr": 44,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:45",
+   "ptr": 45,
+   "jp": "「えーと……ハ……ラ……原？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:46",
+   "ptr": 46,
+   "jp": "違う？　ああ、腹ですか。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:47",
+   "ptr": 47,
+   "jp": "へっ……た……減った？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:48",
+   "ptr": 48,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:49",
+   "ptr": 49,
+   "jp": "何…でも…いいから……？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:50",
+   "ptr": 50,
+   "jp": "食わせて…くれ……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:51",
+   "ptr": 51,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:52",
+   "ptr": 52,
+   "jp": "「何ですって？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:53",
+   "ptr": 53,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:54",
+   "ptr": 54,
+   "jp": "「空腹で倒れてたみたいです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:55",
+   "ptr": 55,
+   "jp": "何か食べさせて欲しいと」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:56",
+   "ptr": 56,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:57",
+   "ptr": 57,
+   "jp": "「まぁ、ボロ雑巾のくせに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:58",
+   "ptr": 58,
+   "jp": "なんて厚かましいの！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:59",
+   "ptr": 59,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:60",
+   "ptr": 60,
+   "jp": "「あの……姉さん。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:61",
+   "ptr": 61,
+   "jp": "さすがにそろそろ人だと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:62",
+   "ptr": 62,
+   "jp": "認めてあげてください……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:63",
+   "ptr": 63,
+   "jp": "生き倒れの人を包んでいた葉や",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:64",
+   "ptr": 64,
+   "jp": "ゴミを取り除くと、東方で見かけ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:65",
+   "ptr": 65,
+   "jp": "る軽装をした男が現れた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:66",
+   "ptr": 66,
+   "jp": "男",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:67",
+   "ptr": 67,
+   "jp": "「うまい！　うまいっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:68",
+   "ptr": 68,
+   "jp": "うまぁあーい！！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:69",
+   "ptr": 69,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:70",
+   "ptr": 70,
+   "jp": "「おかわりを持ってきましょう",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:71",
+   "ptr": 71,
+   "jp": "か？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:72",
+   "ptr": 72,
+   "jp": "男",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:73",
+   "ptr": 73,
+   "jp": "「いや！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:74",
+   "ptr": 74,
+   "jp": "もう十分いただいた！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:75",
+   "ptr": 75,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:76",
+   "ptr": 76,
+   "jp": "「……それは、これだけ食べれば",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:77",
+   "ptr": 77,
+   "jp": "十分でしょうよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:78",
+   "ptr": 78,
+   "jp": "男の前には、テーブルに収まり",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:79",
+   "ptr": 79,
+   "jp": "きらないほどの空の食器の山が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:80",
+   "ptr": 80,
+   "jp": "出現していた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:81",
+   "ptr": 81,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:82",
+   "ptr": 82,
+   "jp": "「ところで、そろそろ名前を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:83",
+   "ptr": 83,
+   "jp": "教えてもらえますか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:84",
+   "ptr": 84,
+   "jp": "グレン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:85",
+   "ptr": 85,
+   "jp": "「おぉっ、これは失礼した！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:86",
+   "ptr": 86,
+   "jp": "俺の名はグレン！！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:87",
+   "ptr": 87,
+   "jp": "ダイラスからやって来た！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:88",
+   "ptr": 88,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:89",
+   "ptr": 89,
+   "jp": "「ダイラス？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:90",
+   "ptr": 90,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:91",
+   "ptr": 91,
+   "jp": "「ずっと東の方にある",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:92",
+   "ptr": 92,
+   "jp": "小さな国ですよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:93",
+   "ptr": 93,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:94",
+   "ptr": 94,
+   "jp": "なんでも、素手で行う武術が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:95",
+   "ptr": 95,
+   "jp": "盛んな国だと聞いています」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:96",
+   "ptr": 96,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:97",
+   "ptr": 97,
+   "jp": "「へえ……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:98",
+   "ptr": 98,
+   "jp": "それじゃグレンさんも",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:99",
+   "ptr": 99,
+   "jp": "それをやられてるんですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:100",
+   "ptr": 100,
+   "jp": "グレン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:101",
+   "ptr": 101,
+   "jp": "「おお！　もちろんだ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:102",
+   "ptr": 102,
+   "jp": "俺はとにかく強い魔物を求めて、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:103",
+   "ptr": 103,
+   "jp": "武者修行の旅をしてるんだ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:104",
+   "ptr": 104,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:105",
+   "ptr": 105,
+   "jp": "「強い魔物と戦いたい？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:106",
+   "ptr": 106,
+   "jp": "ってことは、グレンさんは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:107",
+   "ptr": 107,
+   "jp": "もしかして……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:108",
+   "ptr": 108,
+   "jp": "グレン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:109",
+   "ptr": 109,
+   "jp": "「そうだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:110",
+   "ptr": 110,
+   "jp": "俺は魔物と戦う戦士、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:111",
+   "ptr": 111,
+   "jp": "ストライカーだ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:112",
+   "ptr": 112,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:113",
+   "ptr": 113,
+   "jp": "「やっぱり」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:114",
+   "ptr": 114,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:115",
+   "ptr": 115,
+   "jp": "「それで、あなたはどこへ行こう",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:116",
+   "ptr": 116,
+   "jp": "としてたんです？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:117",
+   "ptr": 117,
+   "jp": "グレン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:118",
+   "ptr": 118,
+   "jp": "「あてなどないっっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:119",
+   "ptr": 119,
+   "jp": "ただ俺より強いモンスターを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:120",
+   "ptr": 120,
+   "jp": "求めてさすらってただけだっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:121",
+   "ptr": 121,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:122",
+   "ptr": 122,
+   "jp": "「……どうでもいいけど、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:123",
+   "ptr": 123,
+   "jp": "今食べた分のお金はちゃんと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:124",
+   "ptr": 124,
+   "jp": "払いなさいよね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:125",
+   "ptr": 125,
+   "jp": "グレン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:126",
+   "ptr": 126,
+   "jp": "「金などないっ！！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:127",
+   "ptr": 127,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:128",
+   "ptr": 128,
+   "jp": "「……何でこんなに態度でかいの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:129",
+   "ptr": 129,
+   "jp": "かしら。文無しのくせに」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:130",
+   "ptr": 130,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:131",
+   "ptr": 131,
+   "jp": "「姉さん、困ったときは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:132",
+   "ptr": 132,
+   "jp": "お互い様ですよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:133",
+   "ptr": 133,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:134",
+   "ptr": 134,
+   "jp": "「まあ、そんなところですね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:135",
+   "ptr": 135,
+   "jp": "グレン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:136",
+   "ptr": 136,
+   "jp": "「俺は恩義を忘れない！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:137",
+   "ptr": 137,
+   "jp": "もし何か困ったことがあれば",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:138",
+   "ptr": 138,
+   "jp": "いつでも声を掛けてくれ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:139",
+   "ptr": 139,
+   "jp": "グレンが仲間になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:140",
+   "ptr": 140,
+   "jp": "槍術士への転職が可能になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/106~11/001:141",
+   "ptr": 141,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

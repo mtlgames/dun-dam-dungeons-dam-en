@@ -1,0 +1,879 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/184~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:0",
+   "ptr": 0,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:1",
+   "ptr": 1,
+   "jp": "「ゴーチさん……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:2",
+   "ptr": 2,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:3",
+   "ptr": 3,
+   "jp": "「おう、マクサ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:4",
+   "ptr": 4,
+   "jp": "久しぶりだな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:5",
+   "ptr": 5,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:6",
+   "ptr": 6,
+   "jp": "「ああ……この声。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:7",
+   "ptr": 7,
+   "jp": "間違いない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:8",
+   "ptr": 8,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:9",
+   "ptr": 9,
+   "jp": "ゴーチさん！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:10",
+   "ptr": 10,
+   "jp": "生きていたんですね！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:11",
+   "ptr": 11,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:12",
+   "ptr": 12,
+   "jp": "「ああ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:13",
+   "ptr": 13,
+   "jp": "こんな情けない姿に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:14",
+   "ptr": 14,
+   "jp": "なっちまったが……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:15",
+   "ptr": 15,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:16",
+   "ptr": 16,
+   "jp": "「体を無くしたんですね……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:17",
+   "ptr": 17,
+   "jp": "坊ちゃんから聞きました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:18",
+   "ptr": 18,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:19",
+   "ptr": 19,
+   "jp": "すいません、私も一緒に行けば、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:20",
+   "ptr": 20,
+   "jp": "こんなことには――」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:21",
+   "ptr": 21,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:22",
+   "ptr": 22,
+   "jp": "「おいおい。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:23",
+   "ptr": 23,
+   "jp": "お前、そりゃ言い過ぎだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:24",
+   "ptr": 24,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:25",
+   "ptr": 25,
+   "jp": "オレが全力でかなわなかった",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:26",
+   "ptr": 26,
+   "jp": "相手だぜ？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:27",
+   "ptr": 27,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:28",
+   "ptr": 28,
+   "jp": "お前が居たところで犠牲が一人",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:29",
+   "ptr": 29,
+   "jp": "増えておしまいだよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:30",
+   "ptr": 30,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:31",
+   "ptr": 31,
+   "jp": "「でも、ゴーチさんは助かったか",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:32",
+   "ptr": 32,
+   "jp": "もしれない……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:33",
+   "ptr": 33,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:34",
+   "ptr": 34,
+   "jp": "「お前な……弟子を犠牲にして",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:35",
+   "ptr": 35,
+   "jp": "生き残るなんてそんな恥ずかしい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:36",
+   "ptr": 36,
+   "jp": "真似はゴメンだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:37",
+   "ptr": 37,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:38",
+   "ptr": 38,
+   "jp": "それにまあ、こうして今話せるん",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:39",
+   "ptr": 39,
+   "jp": "だからあの時のことなんてもう",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:40",
+   "ptr": 40,
+   "jp": "どうでもいいだろ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:41",
+   "ptr": 41,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:42",
+   "ptr": 42,
+   "jp": "……オレはお前に感謝しているん",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:43",
+   "ptr": 43,
+   "jp": "だぜ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:44",
+   "ptr": 44,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:45",
+   "ptr": 45,
+   "jp": "「え？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:46",
+   "ptr": 46,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:47",
+   "ptr": 47,
+   "jp": "「{var:04}とフィアの事だよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:48",
+   "ptr": 48,
+   "jp": "オレはこんな姿になるし、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:49",
+   "ptr": 49,
+   "jp": "再会できるとは思わなかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:50",
+   "ptr": 50,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:51",
+   "ptr": 51,
+   "jp": "しばらく見ない内に、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:52",
+   "ptr": 52,
+   "jp": "二人とも立派になってやがった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:53",
+   "ptr": 53,
+   "jp": "見違えるくらいにな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:54",
+   "ptr": 54,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:55",
+   "ptr": 55,
+   "jp": "お前のおかげだよ、マクサ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:56",
+   "ptr": 56,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:57",
+   "ptr": 57,
+   "jp": "「そんな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:58",
+   "ptr": 58,
+   "jp": "私は何もしていませんよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:59",
+   "ptr": 59,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:60",
+   "ptr": 60,
+   "jp": "世話を焼くどころか、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:61",
+   "ptr": 61,
+   "jp": "坊ちゃんが居なかったら",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:62",
+   "ptr": 62,
+   "jp": "どうなっていたか……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:63",
+   "ptr": 63,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:64",
+   "ptr": 64,
+   "jp": "「んなことねえよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:65",
+   "ptr": 65,
+   "jp": "お前がいつでも二人の味方で",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:66",
+   "ptr": 66,
+   "jp": "いてくれたから、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:67",
+   "ptr": 67,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:68",
+   "ptr": 68,
+   "jp": "オレの代わりに見守っててくれた",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:69",
+   "ptr": 69,
+   "jp": "から、あれだけ成長できたんだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:70",
+   "ptr": 70,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:71",
+   "ptr": 71,
+   "jp": "あいつらの親父として感謝する。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:72",
+   "ptr": 72,
+   "jp": "ありがとう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:73",
+   "ptr": 73,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:74",
+   "ptr": 74,
+   "jp": "「ゴーチさん……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:75",
+   "ptr": 75,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:76",
+   "ptr": 76,
+   "jp": "「だが、まだ終わっちゃいねえ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:77",
+   "ptr": 77,
+   "jp": "あのテレードとか言うとんでもな",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:78",
+   "ptr": 78,
+   "jp": "いのが残ってやがる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:79",
+   "ptr": 79,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:80",
+   "ptr": 80,
+   "jp": "オレも戦いたいが、体すら無いん",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:81",
+   "ptr": 81,
+   "jp": "じゃ何もできねえ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:82",
+   "ptr": 82,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:83",
+   "ptr": 83,
+   "jp": "だからあと少しの間だけでもいい。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:84",
+   "ptr": 84,
+   "jp": "あいつらの味方をしてやってくれ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:85",
+   "ptr": 85,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:86",
+   "ptr": 86,
+   "jp": "「……そんなこと当然です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:87",
+   "ptr": 87,
+   "jp": "私は坊ちゃんとお嬢の味方で",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:88",
+   "ptr": 88,
+   "jp": "あり続けます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:89",
+   "ptr": 89,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:90",
+   "ptr": 90,
+   "jp": "それこそゴーチさんにダメだと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:91",
+   "ptr": 91,
+   "jp": "言われても、味方しますよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:92",
+   "ptr": 92,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:93",
+   "ptr": 93,
+   "jp": "「そうか……頼んだぞ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:94",
+   "ptr": 94,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:95",
+   "ptr": 95,
+   "jp": "「はい！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/184~11/001:96",
+   "ptr": 96,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

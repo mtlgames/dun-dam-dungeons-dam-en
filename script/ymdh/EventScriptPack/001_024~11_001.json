@@ -1,0 +1,1383 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/024~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:1",
+   "ptr": 1,
+   "jp": "「姉さん、具合はどうですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:2",
+   "ptr": 2,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:3",
+   "ptr": 3,
+   "jp": "「おーっす！　フィア。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:4",
+   "ptr": 4,
+   "jp": "ボクもきてやったぞ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:5",
+   "ptr": 5,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:6",
+   "ptr": 6,
+   "jp": "「…………そう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:7",
+   "ptr": 7,
+   "jp": "病室のドアを開け、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:8",
+   "ptr": 8,
+   "jp": "入ってきた２人に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:9",
+   "ptr": 9,
+   "jp": "フィアはそっけなく答えた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:10",
+   "ptr": 10,
+   "jp": "そんなフィアに、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:11",
+   "ptr": 11,
+   "jp": "エルアは戸惑った顔を見せる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:12",
+   "ptr": 12,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:13",
+   "ptr": 13,
+   "jp": "「……え？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:14",
+   "ptr": 14,
+   "jp": "それだけ？　いつもだったら",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:15",
+   "ptr": 15,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:16",
+   "ptr": 16,
+   "jp": "『どうしてあんたが",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:17",
+   "ptr": 17,
+   "jp": "{var:04}と一緒なのよ～！』",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:18",
+   "ptr": 18,
+   "jp": "とか、ガミガミ言うのに」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:19",
+   "ptr": 19,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:20",
+   "ptr": 20,
+   "jp": "「…………",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:21",
+   "ptr": 21,
+   "jp": "どうして一緒なの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:22",
+   "ptr": 22,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:23",
+   "ptr": 23,
+   "jp": "「むぅ……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:24",
+   "ptr": 24,
+   "jp": "言った後でそう聞かれても……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:25",
+   "ptr": 25,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:26",
+   "ptr": 26,
+   "jp": "「養生所の前で、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:27",
+   "ptr": 27,
+   "jp": "たまたま会ったんです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:28",
+   "ptr": 28,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:29",
+   "ptr": 29,
+   "jp": "それと、昼食を持って",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:30",
+   "ptr": 30,
+   "jp": "来たんですけど……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:31",
+   "ptr": 31,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:32",
+   "ptr": 32,
+   "jp": "「……いらない」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:33",
+   "ptr": 33,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:34",
+   "ptr": 34,
+   "jp": "「え？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:35",
+   "ptr": 35,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:36",
+   "ptr": 36,
+   "jp": "「食欲、ないの……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:37",
+   "ptr": 37,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:38",
+   "ptr": 38,
+   "jp": "「うーん……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:39",
+   "ptr": 39,
+   "jp": "Ａ.フィアに食べさせる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:40",
+   "ptr": 40,
+   "jp": "Ｂ.持って帰る",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:41",
+   "ptr": 41,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:42",
+   "ptr": 42,
+   "jp": "「ダメですよ、食べなきゃ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:43",
+   "ptr": 43,
+   "jp": "良くなるものも良くなりません」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:44",
+   "ptr": 44,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:45",
+   "ptr": 45,
+   "jp": "「そうだそうだっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:46",
+   "ptr": 46,
+   "jp": "{var:04}が作ったご飯なんだぞ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:47",
+   "ptr": 47,
+   "jp": "ボクが食べたいくらいだよっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:48",
+   "ptr": 48,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:49",
+   "ptr": 49,
+   "jp": "「……だったら、あげる」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:50",
+   "ptr": 50,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:51",
+   "ptr": 51,
+   "jp": "「そうですか……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:52",
+   "ptr": 52,
+   "jp": "じゃあ、これは持って帰ります」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:53",
+   "ptr": 53,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:54",
+   "ptr": 54,
+   "jp": "「うん……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:55",
+   "ptr": 55,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:56",
+   "ptr": 56,
+   "jp": "「ええええっ！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:57",
+   "ptr": 57,
+   "jp": "{var:04}のご飯を食べないなん",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:58",
+   "ptr": 58,
+   "jp": "て、ボクが食べたいくらいだよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:59",
+   "ptr": 59,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:60",
+   "ptr": 60,
+   "jp": "「……だったら、あげる」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:61",
+   "ptr": 61,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:62",
+   "ptr": 62,
+   "jp": "「え！？　いいの？　やったぁ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:63",
+   "ptr": 63,
+   "jp": "もう返さないからねっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:64",
+   "ptr": 64,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:65",
+   "ptr": 65,
+   "jp": "「…………」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:66",
+   "ptr": 66,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:67",
+   "ptr": 67,
+   "jp": "「それじゃあ、ついでに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:68",
+   "ptr": 68,
+   "jp": "{var:04}も",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:69",
+   "ptr": 69,
+   "jp": "お持ち帰りしたいなぁ～」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:70",
+   "ptr": 70,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:71",
+   "ptr": 71,
+   "jp": "「ちょっと、エルア。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:72",
+   "ptr": 72,
+   "jp": "こんな時に冗談なんて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:73",
+   "ptr": 73,
+   "jp": "言ってる場合じゃないでしょ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:74",
+   "ptr": 74,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:75",
+   "ptr": 75,
+   "jp": "「えええ～？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:76",
+   "ptr": 76,
+   "jp": "冗談じゃないよぉ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:77",
+   "ptr": 77,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:78",
+   "ptr": 78,
+   "jp": "ボクはいつだって",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:79",
+   "ptr": 79,
+   "jp": "{var:04}の事――」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:80",
+   "ptr": 80,
+   "jp": "そう言いながら、エルアは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:81",
+   "ptr": 81,
+   "jp": "ちらっとフィアの様子をうかがう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:82",
+   "ptr": 82,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:83",
+   "ptr": 83,
+   "jp": "「…………」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:84",
+   "ptr": 84,
+   "jp": "しかしフィアは疲れたような表情",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:85",
+   "ptr": 85,
+   "jp": "のまま、何の反応も示さなかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:86",
+   "ptr": 86,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:87",
+   "ptr": 87,
+   "jp": "「ちぇっ……。つまんないや。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:88",
+   "ptr": 88,
+   "jp": "今日のフィア、ノリ悪すぎ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:89",
+   "ptr": 89,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:90",
+   "ptr": 90,
+   "jp": "「……ごめん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:91",
+   "ptr": 91,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:92",
+   "ptr": 92,
+   "jp": "「{var:04}も忙しそうだし、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:93",
+   "ptr": 93,
+   "jp": "今日のところはボク帰るよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:94",
+   "ptr": 94,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:95",
+   "ptr": 95,
+   "jp": "「え？　もう？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:96",
+   "ptr": 96,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:97",
+   "ptr": 97,
+   "jp": "「うん！　この後姉さんの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:98",
+   "ptr": 98,
+   "jp": "手伝いしなくちゃいけないし。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:99",
+   "ptr": 99,
+   "jp": "それじゃ、そーゆーことでっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:100",
+   "ptr": 100,
+   "jp": "エルアはフィア達にくるっと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:101",
+   "ptr": 101,
+   "jp": "背を向け病室を出ようとして―― ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:102",
+   "ptr": 102,
+   "jp": "ふと何かを思い出したように、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:103",
+   "ptr": 103,
+   "jp": "こちらに向き直った。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:104",
+   "ptr": 104,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:105",
+   "ptr": 105,
+   "jp": "「あー！　そうだ！　忘れてた！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:106",
+   "ptr": 106,
+   "jp": "はい、これ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:107",
+   "ptr": 107,
+   "jp": "エルアは、どこかに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:108",
+   "ptr": 108,
+   "jp": "隠し持っていた赤い果物を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:109",
+   "ptr": 109,
+   "jp": "{var:04}に投げてよこした。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:110",
+   "ptr": 110,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:111",
+   "ptr": 111,
+   "jp": "「これは？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:112",
+   "ptr": 112,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:113",
+   "ptr": 113,
+   "jp": "「これ、とっても",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:114",
+   "ptr": 114,
+   "jp": "甘くておいしいんだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:115",
+   "ptr": 115,
+   "jp": "{var:04}にあげる！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:116",
+   "ptr": 116,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:117",
+   "ptr": 117,
+   "jp": "食欲無い時にはぴったりだよっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:118",
+   "ptr": 118,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:119",
+   "ptr": 119,
+   "jp": "「え？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:120",
+   "ptr": 120,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:121",
+   "ptr": 121,
+   "jp": "「だから食欲無い時にぴったり！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:122",
+   "ptr": 122,
+   "jp": "病人とかにも良いと思うよっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:123",
+   "ptr": 123,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:124",
+   "ptr": 124,
+   "jp": "ボクは{var:04}にあげたんだ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:125",
+   "ptr": 125,
+   "jp": "から、それはもう{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:126",
+   "ptr": 126,
+   "jp": "のもの。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:127",
+   "ptr": 127,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:128",
+   "ptr": 128,
+   "jp": "食べても食べなくても人にあげて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:129",
+   "ptr": 129,
+   "jp": "もいいから好きにしてねっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:130",
+   "ptr": 130,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:131",
+   "ptr": 131,
+   "jp": "「エルア……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:132",
+   "ptr": 132,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:133",
+   "ptr": 133,
+   "jp": "「それじゃあね！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:134",
+   "ptr": 134,
+   "jp": "エルアは、今度こそ病室から",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:135",
+   "ptr": 135,
+   "jp": "去っていった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:136",
+   "ptr": 136,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:137",
+   "ptr": 137,
+   "jp": "「エルア……。ありがとう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:138",
+   "ptr": 138,
+   "jp": "フィアも、じっとエルアを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:139",
+   "ptr": 139,
+   "jp": "見つめていたが、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:140",
+   "ptr": 140,
+   "jp": "やがてぽつりと言った。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:141",
+   "ptr": 141,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:142",
+   "ptr": 142,
+   "jp": "「ねえ、{var:04}……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:143",
+   "ptr": 143,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:144",
+   "ptr": 144,
+   "jp": "「はい？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:145",
+   "ptr": 145,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:146",
+   "ptr": 146,
+   "jp": "「それ、食べたいな……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:147",
+   "ptr": 147,
+   "jp": "わたしにくれる？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:148",
+   "ptr": 148,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:149",
+   "ptr": 149,
+   "jp": "「はい！　すぐ切りますから！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:150",
+   "ptr": 150,
+   "jp": "フィアの言葉に、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:151",
+   "ptr": 151,
+   "jp": "{var:04}は笑顔で答えた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/024~11/001:152",
+   "ptr": 152,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

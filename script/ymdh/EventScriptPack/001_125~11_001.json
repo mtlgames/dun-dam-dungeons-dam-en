@@ -1,0 +1,1689 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/125~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:0",
+   "ptr": 0,
+   "jp": "オブリは{var:04}の手にある",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:1",
+   "ptr": 1,
+   "jp": "オニキスのネックレスを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:2",
+   "ptr": 2,
+   "jp": "じっと見つめていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:3",
+   "ptr": 3,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:4",
+   "ptr": 4,
+   "jp": "「これが……オニキス……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:5",
+   "ptr": 5,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:6",
+   "ptr": 6,
+   "jp": "「……ええ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:7",
+   "ptr": 7,
+   "jp": "迷宮の奥で落ちていたようです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:8",
+   "ptr": 8,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:9",
+   "ptr": 9,
+   "jp": "……父のものに間違いないです」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:10",
+   "ptr": 10,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:11",
+   "ptr": 11,
+   "jp": "「そうか……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:12",
+   "ptr": 12,
+   "jp": "するとこの品は、父君の手がかり",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:13",
+   "ptr": 13,
+   "jp": "になるのか……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:14",
+   "ptr": 14,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:15",
+   "ptr": 15,
+   "jp": "「はい……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:16",
+   "ptr": 16,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:17",
+   "ptr": 17,
+   "jp": "「しかし、できれば譲って",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:18",
+   "ptr": 18,
+   "jp": "いただきたい」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:19",
+   "ptr": 19,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:20",
+   "ptr": 20,
+   "jp": "「……理由を聞いてもいいです",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:21",
+   "ptr": 21,
+   "jp": "か？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:22",
+   "ptr": 22,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:23",
+   "ptr": 23,
+   "jp": "「……ワシは以前、東方のサブ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:24",
+   "ptr": 24,
+   "jp": "サーム王国で将軍職にあってな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:25",
+   "ptr": 25,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:26",
+   "ptr": 26,
+   "jp": "国内で起きた事故や事件、魔物の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:27",
+   "ptr": 27,
+   "jp": "討伐など、様々なことを解決する",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:28",
+   "ptr": 28,
+   "jp": "ために、軍を率いていたのじゃ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:29",
+   "ptr": 29,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:30",
+   "ptr": 30,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:31",
+   "ptr": 31,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:32",
+   "ptr": 32,
+   "jp": "「そんなときのことじゃ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:33",
+   "ptr": 33,
+   "jp": "バジリスクという魔物が出たと、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:34",
+   "ptr": 34,
+   "jp": "とある街から救援要請があってな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:35",
+   "ptr": 35,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:36",
+   "ptr": 36,
+   "jp": "その街はワシの故郷だった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:37",
+   "ptr": 37,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:38",
+   "ptr": 38,
+   "jp": "ワシはすぐさま軍を率いて街へと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:39",
+   "ptr": 39,
+   "jp": "急行し、バジリスクを倒した。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:40",
+   "ptr": 40,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:41",
+   "ptr": 41,
+   "jp": "しかし、その倒したことが問題だっ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:42",
+   "ptr": 42,
+   "jp": "たのじゃ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:43",
+   "ptr": 43,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:44",
+   "ptr": 44,
+   "jp": "「どういうことです？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:45",
+   "ptr": 45,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:46",
+   "ptr": 46,
+   "jp": "「バジリスクはそれ相応の準備を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:47",
+   "ptr": 47,
+   "jp": "して、その呪いが広がらないよう",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:48",
+   "ptr": 48,
+   "jp": "に倒さなくてはならなかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:49",
+   "ptr": 49,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:50",
+   "ptr": 50,
+   "jp": "しかし、元々ほとんど見られない",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:51",
+   "ptr": 51,
+   "jp": "珍しい魔物ということもあり、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:52",
+   "ptr": 52,
+   "jp": "誰もそんなことは知らなかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:53",
+   "ptr": 53,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:54",
+   "ptr": 54,
+   "jp": "もちろんワシも知らなかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:55",
+   "ptr": 55,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:56",
+   "ptr": 56,
+   "jp": "しかし、その無知の結果、土地は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:57",
+   "ptr": 57,
+   "jp": "呪われ、どんな生物も入れない、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:58",
+   "ptr": 58,
+   "jp": "死の大地となってしまった」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:59",
+   "ptr": 59,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:60",
+   "ptr": 60,
+   "jp": "「そんなことが……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:61",
+   "ptr": 61,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:62",
+   "ptr": 62,
+   "jp": "「街の者たちはワシにバジリスク",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:63",
+   "ptr": 63,
+   "jp": "を倒した感謝を言い、呪いは仕方",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:64",
+   "ptr": 64,
+   "jp": "の無いこととも言ってくれたが、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:65",
+   "ptr": 65,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:66",
+   "ptr": 66,
+   "jp": "ずっと育ってきた故郷を、自らの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:67",
+   "ptr": 67,
+   "jp": "家を捨てる姿はとても見ていられ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:68",
+   "ptr": 68,
+   "jp": "なかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:69",
+   "ptr": 69,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:70",
+   "ptr": 70,
+   "jp": "だから、ワシは誓った。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:71",
+   "ptr": 71,
+   "jp": "この場所を元に戻すと。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:72",
+   "ptr": 72,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:73",
+   "ptr": 73,
+   "jp": "自らが招いたこの結果の責任を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:74",
+   "ptr": 74,
+   "jp": "必ずや果たすと」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:75",
+   "ptr": 75,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:76",
+   "ptr": 76,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:77",
+   "ptr": 77,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:78",
+   "ptr": 78,
+   "jp": "「オニキスには破魔の力が……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:79",
+   "ptr": 79,
+   "jp": "呪いを解く力が宿っている",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:80",
+   "ptr": 80,
+   "jp": "という。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:81",
+   "ptr": 81,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:82",
+   "ptr": 82,
+   "jp": "これさえあれば、土地の呪いを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:83",
+   "ptr": 83,
+   "jp": "解くことができる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:84",
+   "ptr": 84,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:85",
+   "ptr": 85,
+   "jp": "……渡してくれんか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:86",
+   "ptr": 86,
+   "jp": "Ａ.オニキスを渡す",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:87",
+   "ptr": 87,
+   "jp": "Ｂ.渡さない",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:88",
+   "ptr": 88,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:89",
+   "ptr": 89,
+   "jp": "「……わかりました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:90",
+   "ptr": 90,
+   "jp": "お渡しします」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:91",
+   "ptr": 91,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:92",
+   "ptr": 92,
+   "jp": "「……感謝する。{var:04}殿」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:93",
+   "ptr": 93,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:94",
+   "ptr": 94,
+   "jp": "「いえ……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:95",
+   "ptr": 95,
+   "jp": "きっと父も、ここにいたら",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:96",
+   "ptr": 96,
+   "jp": "同じ事をしたと思います」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:97",
+   "ptr": 97,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:98",
+   "ptr": 98,
+   "jp": "「……ワシは決めた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:99",
+   "ptr": 99,
+   "jp": "この礼にこの地が落ち着くまで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:100",
+   "ptr": 100,
+   "jp": "微力ながら力を貸そう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:101",
+   "ptr": 101,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:102",
+   "ptr": 102,
+   "jp": "「よろしくお願いします」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:103",
+   "ptr": 103,
+   "jp": "オブリは、うむと肯いた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:104",
+   "ptr": 104,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:105",
+   "ptr": 105,
+   "jp": "「……すみません。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:106",
+   "ptr": 106,
+   "jp": "それでも僕は……父の……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:107",
+   "ptr": 107,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:108",
+   "ptr": 108,
+   "jp": "「……いや。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:109",
+   "ptr": 109,
+   "jp": "酷なお願いをしてしまった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:110",
+   "ptr": 110,
+   "jp": "申し訳ない、{var:04}殿」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:111",
+   "ptr": 111,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:112",
+   "ptr": 112,
+   "jp": "「そんな！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:113",
+   "ptr": 113,
+   "jp": "頭を上げてください」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:114",
+   "ptr": 114,
+   "jp": "オブリは深々と垂れた頭を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:115",
+   "ptr": 115,
+   "jp": "静かに上げた。だがその顔には",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:116",
+   "ptr": 116,
+   "jp": "晴れ晴れとしたものがある。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:117",
+   "ptr": 117,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:118",
+   "ptr": 118,
+   "jp": "「{var:04}殿。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:119",
+   "ptr": 119,
+   "jp": "急な話だが、ワシは次の街へと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:120",
+   "ptr": 120,
+   "jp": "向かおうと思う」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:121",
+   "ptr": 121,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:122",
+   "ptr": 122,
+   "jp": "「え……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:123",
+   "ptr": 123,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:124",
+   "ptr": 124,
+   "jp": "「ワシは故郷の呪いを解くのを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:125",
+   "ptr": 125,
+   "jp": "諦めたくない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:126",
+   "ptr": 126,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:127",
+   "ptr": 127,
+   "jp": "だから、他のオニキスかそれ以外",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:128",
+   "ptr": 128,
+   "jp": "の呪いを解く方法を探そうと思う」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:129",
+   "ptr": 129,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:130",
+   "ptr": 130,
+   "jp": "「……そうですか」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:131",
+   "ptr": 131,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:132",
+   "ptr": 132,
+   "jp": "「そんな顔をなさるな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:133",
+   "ptr": 133,
+   "jp": "{var:04}殿や街の者たちに良く",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:134",
+   "ptr": 134,
+   "jp": "してもらったことは決して忘れぬ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:135",
+   "ptr": 135,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:136",
+   "ptr": 136,
+   "jp": "……ワシはもう出立するが、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:137",
+   "ptr": 137,
+   "jp": "知己の者たちに連絡しておこう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:138",
+   "ptr": 138,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:139",
+   "ptr": 139,
+   "jp": "この街を守る、心強い戦力になる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:140",
+   "ptr": 140,
+   "jp": "はずじゃ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:141",
+   "ptr": 141,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:142",
+   "ptr": 142,
+   "jp": "「……ありがとうございます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:143",
+   "ptr": 143,
+   "jp": "本当に……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:144",
+   "ptr": 144,
+   "jp": "オブリが離脱した。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:145",
+   "ptr": 145,
+   "jp": "サムライ、クノイチへの転職が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:146",
+   "ptr": 146,
+   "jp": "出来なくなった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:147",
+   "ptr": 147,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:148",
+   "ptr": 148,
+   "jp": "「{var:04}殿！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:149",
+   "ptr": 149,
+   "jp": "オニキスを人に譲ったというのは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:150",
+   "ptr": 150,
+   "jp": "真なのか！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:151",
+   "ptr": 151,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:152",
+   "ptr": 152,
+   "jp": "「オブリさん……すいません」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:153",
+   "ptr": 153,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:154",
+   "ptr": 154,
+   "jp": "「真であったか……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:155",
+   "ptr": 155,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:156",
+   "ptr": 156,
+   "jp": "「……ええ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:157",
+   "ptr": 157,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:158",
+   "ptr": 158,
+   "jp": "「了解した。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:159",
+   "ptr": 159,
+   "jp": "ワシは次の街へと向かうとしよう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:160",
+   "ptr": 160,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:161",
+   "ptr": 161,
+   "jp": "「え……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:162",
+   "ptr": 162,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:163",
+   "ptr": 163,
+   "jp": "「ワシは故郷の呪いを解くのを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:164",
+   "ptr": 164,
+   "jp": "諦めたくない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:165",
+   "ptr": 165,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:166",
+   "ptr": 166,
+   "jp": "だから、他のオニキスかそれ以外",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:167",
+   "ptr": 167,
+   "jp": "の呪いを解く方法を探そうと思う」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:168",
+   "ptr": 168,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:169",
+   "ptr": 169,
+   "jp": "「……そうですか」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:170",
+   "ptr": 170,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:171",
+   "ptr": 171,
+   "jp": "「そんな顔をなさるな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:172",
+   "ptr": 172,
+   "jp": "{var:04}殿や街の者たちに良く",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:173",
+   "ptr": 173,
+   "jp": "してもらったことは決して忘れぬ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:174",
+   "ptr": 174,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:175",
+   "ptr": 175,
+   "jp": "……ワシはもう出立するが、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:176",
+   "ptr": 176,
+   "jp": "知己の者たちに連絡しておこう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:177",
+   "ptr": 177,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:178",
+   "ptr": 178,
+   "jp": "この街を守る、心強い戦力になる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:179",
+   "ptr": 179,
+   "jp": "はずじゃ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:180",
+   "ptr": 180,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:181",
+   "ptr": 181,
+   "jp": "「……ありがとうございます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:182",
+   "ptr": 182,
+   "jp": "本当に……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:183",
+   "ptr": 183,
+   "jp": "オブリが離脱した。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:184",
+   "ptr": 184,
+   "jp": "サムライ、クノイチへの転職が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:185",
+   "ptr": 185,
+   "jp": "出来なくなった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/125~11/001:186",
+   "ptr": 186,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

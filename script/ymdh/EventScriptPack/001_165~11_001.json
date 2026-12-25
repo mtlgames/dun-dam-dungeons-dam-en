@@ -1,0 +1,402 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/165~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:1",
+   "ptr": 1,
+   "jp": "「こんにちはー」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:3",
+   "ptr": 3,
+   "jp": "「……いないのかな？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:4",
+   "ptr": 4,
+   "jp": "どこかにでかけてるとか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:5",
+   "ptr": 5,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:6",
+   "ptr": 6,
+   "jp": "「うわっ、なんだ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:7",
+   "ptr": 7,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:8",
+   "ptr": 8,
+   "jp": "「わわっ、えっ！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:9",
+   "ptr": 9,
+   "jp": "音の鳴る場所を見ると、なにやら",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:10",
+   "ptr": 10,
+   "jp": "本や研究器具の山がごそごそ動い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:11",
+   "ptr": 11,
+   "jp": "ていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:12",
+   "ptr": 12,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:13",
+   "ptr": 13,
+   "jp": "「もしかして……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:14",
+   "ptr": 14,
+   "jp": "マリア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:15",
+   "ptr": 15,
+   "jp": "「助かりました～」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:16",
+   "ptr": 16,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:17",
+   "ptr": 17,
+   "jp": "「マリアさん……何やってたんで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:18",
+   "ptr": 18,
+   "jp": "す？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:19",
+   "ptr": 19,
+   "jp": "マリア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:20",
+   "ptr": 20,
+   "jp": "「研究に決まってるじゃない",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:21",
+   "ptr": 21,
+   "jp": "ですか～」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:22",
+   "ptr": 22,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:23",
+   "ptr": 23,
+   "jp": "「研究をしてたらどうして",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:24",
+   "ptr": 24,
+   "jp": "ガラクタの山に埋もれるんです？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:25",
+   "ptr": 25,
+   "jp": "マリア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:26",
+   "ptr": 26,
+   "jp": "「ガラクタじゃないですよ～。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:27",
+   "ptr": 27,
+   "jp": "資料とか器具ですから～。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:28",
+   "ptr": 28,
+   "jp": "マリア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:29",
+   "ptr": 29,
+   "jp": "いつの間にか、周りが器具と資料",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:30",
+   "ptr": 30,
+   "jp": "の壁になってて、それが崩れてこ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:31",
+   "ptr": 31,
+   "jp": "うなっただけです～」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:32",
+   "ptr": 32,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:33",
+   "ptr": 33,
+   "jp": "「……まあ事情はわかりました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:34",
+   "ptr": 34,
+   "jp": "とにかくこれからもたまに様子を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:35",
+   "ptr": 35,
+   "jp": "見に来ますから。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:36",
+   "ptr": 36,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:37",
+   "ptr": 37,
+   "jp": "もう生き埋めになったりしないで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:38",
+   "ptr": 38,
+   "jp": "くださいね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:39",
+   "ptr": 39,
+   "jp": "マリア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:40",
+   "ptr": 40,
+   "jp": "「それは保証できないです～」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:41",
+   "ptr": 41,
+   "jp": "マリアのその返答に、{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:42",
+   "ptr": 42,
+   "jp": "は深くため息をつくのだった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/165~11/001:43",
+   "ptr": 43,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

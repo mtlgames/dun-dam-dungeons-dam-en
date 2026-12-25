@@ -1,0 +1,951 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/178~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:0",
+   "ptr": 0,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:1",
+   "ptr": 1,
+   "jp": "「坊ちゃん、ちょっと。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:2",
+   "ptr": 2,
+   "jp": "ああ、留守でしたか……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:3",
+   "ptr": 3,
+   "jp": "……先に行ったかな？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:4",
+   "ptr": 4,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:5",
+   "ptr": 5,
+   "jp": "ん！　これは！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:6",
+   "ptr": 6,
+   "jp": "マクサは床をつつっと指でなぞり、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:7",
+   "ptr": 7,
+   "jp": "周囲に鋭い視線を向ける。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:8",
+   "ptr": 8,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:9",
+   "ptr": 9,
+   "jp": "「これは……見逃すわけには",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:10",
+   "ptr": 10,
+   "jp": "行きませんね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:11",
+   "ptr": 11,
+   "jp": "神殿には主だった面々が集まって",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:12",
+   "ptr": 12,
+   "jp": "いた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:13",
+   "ptr": 13,
+   "jp": "魔物対策を相談するために、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:14",
+   "ptr": 14,
+   "jp": "マクサが招集をかけたのだった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:15",
+   "ptr": 15,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:16",
+   "ptr": 16,
+   "jp": "「マクサさん、来ないですね……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:17",
+   "ptr": 17,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:18",
+   "ptr": 18,
+   "jp": "「何してるのかしら……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:19",
+   "ptr": 19,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:20",
+   "ptr": 20,
+   "jp": "「さっき僕を呼びに来たから、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:21",
+   "ptr": 21,
+   "jp": "忘れてるはずは無いと思うん",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:22",
+   "ptr": 22,
+   "jp": "だけど」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:23",
+   "ptr": 23,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:24",
+   "ptr": 24,
+   "jp": "「……仕方ない、僕が見てきます",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:25",
+   "ptr": 25,
+   "jp": "よ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:26",
+   "ptr": 26,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:27",
+   "ptr": 27,
+   "jp": "「じゃあボクも一緒に――」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:28",
+   "ptr": 28,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:29",
+   "ptr": 29,
+   "jp": "「あんたは却下」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:30",
+   "ptr": 30,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:31",
+   "ptr": 31,
+   "jp": "「なんでだよっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:32",
+   "ptr": 32,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:33",
+   "ptr": 33,
+   "jp": "「マクサさーん？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:34",
+   "ptr": 34,
+   "jp": "呼びかけても返事はない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:35",
+   "ptr": 35,
+   "jp": "しかし、二階からガタガタと音が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:36",
+   "ptr": 36,
+   "jp": "していた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:37",
+   "ptr": 37,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:38",
+   "ptr": 38,
+   "jp": "「二階……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:39",
+   "ptr": 39,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:40",
+   "ptr": 40,
+   "jp": "「ま、マクサさん！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:41",
+   "ptr": 41,
+   "jp": "一体何を……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:42",
+   "ptr": 42,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:43",
+   "ptr": 43,
+   "jp": "「ああ、坊ちゃん！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:44",
+   "ptr": 44,
+   "jp": "何でこんなに本が散らかってるん",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:45",
+   "ptr": 45,
+   "jp": "ですか！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:46",
+   "ptr": 46,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:47",
+   "ptr": 47,
+   "jp": "しかも掃除も足りないし……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:48",
+   "ptr": 48,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:49",
+   "ptr": 49,
+   "jp": "「あの、それより会議……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:50",
+   "ptr": 50,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:51",
+   "ptr": 51,
+   "jp": "「いいから！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:52",
+   "ptr": 52,
+   "jp": "坊ちゃんの部屋なんですから、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:53",
+   "ptr": 53,
+   "jp": "坊ちゃんも手伝ってください！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:54",
+   "ptr": 54,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:55",
+   "ptr": 55,
+   "jp": "「この雑巾で床を向こうから",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:56",
+   "ptr": 56,
+   "jp": "拭いていってくださいね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:57",
+   "ptr": 57,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:58",
+   "ptr": 58,
+   "jp": "「え？　でも会議が……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:59",
+   "ptr": 59,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:60",
+   "ptr": 60,
+   "jp": "「坊ちゃん！　早く始めて！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:61",
+   "ptr": 61,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:62",
+   "ptr": 62,
+   "jp": "……全く、坊ちゃんもお嬢も",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:63",
+   "ptr": 63,
+   "jp": "掃除も片付けもなってないんです",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:64",
+   "ptr": 64,
+   "jp": "から」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:65",
+   "ptr": 65,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:66",
+   "ptr": 66,
+   "jp": "「は、はいっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:67",
+   "ptr": 67,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:68",
+   "ptr": 68,
+   "jp": "「{var:04}！　マクサ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:69",
+   "ptr": 69,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:70",
+   "ptr": 70,
+   "jp": "「あんたたち何やってるのよ！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:71",
+   "ptr": 71,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:72",
+   "ptr": 72,
+   "jp": "「えっと、その……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:73",
+   "ptr": 73,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:74",
+   "ptr": 74,
+   "jp": "「言い訳あるならいいなさい！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:75",
+   "ptr": 75,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:76",
+   "ptr": 76,
+   "jp": "「お嬢、あなたもです」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:77",
+   "ptr": 77,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:78",
+   "ptr": 78,
+   "jp": "「え？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:79",
+   "ptr": 79,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:80",
+   "ptr": 80,
+   "jp": "「これで窓を拭いて下さい。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:81",
+   "ptr": 81,
+   "jp": "そしたら次はお嬢の部屋を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:82",
+   "ptr": 82,
+   "jp": "掃除します」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:83",
+   "ptr": 83,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:84",
+   "ptr": 84,
+   "jp": "「ええっ！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:85",
+   "ptr": 85,
+   "jp": "な、なに言ってるのよ！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:86",
+   "ptr": 86,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:87",
+   "ptr": 87,
+   "jp": "「まさかこれほど整理整頓されて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:88",
+   "ptr": 88,
+   "jp": "ないとは思いませんでした……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:89",
+   "ptr": 89,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:90",
+   "ptr": 90,
+   "jp": "自分の部屋くらい、自分で掃除す",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:91",
+   "ptr": 91,
+   "jp": "るのは常識です」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:92",
+   "ptr": 92,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:93",
+   "ptr": 93,
+   "jp": "「え？　え？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:94",
+   "ptr": 94,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:95",
+   "ptr": 95,
+   "jp": "「お嬢！　さっさと動く！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:96",
+   "ptr": 96,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:97",
+   "ptr": 97,
+   "jp": "「は、はいっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:98",
+   "ptr": 98,
+   "jp": "この後、次から次へとやってくる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:99",
+   "ptr": 99,
+   "jp": "者たちの部屋もまとめて大掃除と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:100",
+   "ptr": 100,
+   "jp": "なり、会議は行えなかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:101",
+   "ptr": 101,
+   "jp": "全てが終わった後、誰もが疲れ果",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:102",
+   "ptr": 102,
+   "jp": "てる中、マクサだけは満足げに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:103",
+   "ptr": 103,
+   "jp": "うなずいていたのだった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/178~11/001:104",
+   "ptr": 104,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

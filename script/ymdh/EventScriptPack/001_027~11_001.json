@@ -1,0 +1,105 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/027~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:0",
+   "ptr": 0,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:1",
+   "ptr": 1,
+   "jp": "「やったね、{var:04}！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:2",
+   "ptr": 2,
+   "jp": "放水ってすごいんだねっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:3",
+   "ptr": 3,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:4",
+   "ptr": 4,
+   "jp": "「……僕も驚いたよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:5",
+   "ptr": 5,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:6",
+   "ptr": 6,
+   "jp": "「……大勝利？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:7",
+   "ptr": 7,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:8",
+   "ptr": 8,
+   "jp": "「うん。これで作戦を立てるのが、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:9",
+   "ptr": 9,
+   "jp": "少し楽になりそうだよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/027~11/001:10",
+   "ptr": 10,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

@@ -1,0 +1,618 @@
+{
+ "format": "myu0_pool",
+ "source": "TuriTest.fbe/037",
+ "record_size": 48,
+ "record_count": 6,
+ "fields": [
+  0,
+  1,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "pool_prefix_hex": "",
+ "entries": [
+  {
+   "id": "TuriTest.fbe/037@0x120",
+   "ptr": "0x120",
+   "slots": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "jp": "NONE",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "data"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x125",
+   "ptr": "0x125",
+   "slots": [
+    [
+     0,
+     5
+    ]
+   ],
+   "jp": "つぎは　がんばろう・・・[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x141",
+   "ptr": "0x141",
+   "slots": [
+    [
+     0,
+     6
+    ]
+   ],
+   "jp": "さかなが　ひいている　ときは　リールを　まかず、やすんで　いるときに　グイっと　ひきよせよう！[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x1a3",
+   "ptr": "0x1a3",
+   "slots": [
+    [
+     0,
+     7
+    ]
+   ],
+   "jp": "よくをださずに Near Fish からねらっていこう！[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x1d4",
+   "ptr": "0x1d4",
+   "slots": [
+    [
+     0,
+     8
+    ]
+   ],
+   "jp": "ながい　じんせい　やまも　あれば　くも　あるさ[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x206",
+   "ptr": "0x206",
+   "slots": [
+    [
+     0,
+     9
+    ]
+   ],
+   "jp": "つぎは　きっと　つ・れ・る！！[R]しんじる　こころが　ちからの　みなもと！[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x253",
+   "ptr": "0x253",
+   "slots": [
+    [
+     0,
+     10
+    ]
+   ],
+   "jp": "つれなくたって　いいじゃない・・・ほかに　もっと　たのしいこと　あるよ？[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x29f",
+   "ptr": "0x29f",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "NaGaGuTsu",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x2a9",
+   "ptr": "0x2a9",
+   "slots": [
+    [
+     1,
+     1
+    ]
+   ],
+   "jp": "長靴",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x2ae",
+   "ptr": "0x2ae",
+   "slots": [
+    [
+     1,
+     5
+    ]
+   ],
+   "jp": "ボロボロの　ながぐつ。[r]これが　つれると　つりが　はじまった　という　きが　してくるから　フシギ。[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x315",
+   "ptr": "0x315",
+   "slots": [
+    [
+     1,
+     6
+    ]
+   ],
+   "jp": "ふたつ　そろったので　はいてみようと　おもったら　・・・・・・[r]りょうほうとも　みぎあし　よう　だった。[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x382",
+   "ptr": "0x382",
+   "slots": [
+    [
+     1,
+     7
+    ]
+   ],
+   "jp": "つりを　しているんじゃない。[r]ぼくは　うみの　ゴミひろい　を　しているんだ！[r]・・・なんてえころじーなおとこ・・・[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x3fa",
+   "ptr": "0x3fa",
+   "slots": [
+    [
+     1,
+     8
+    ]
+   ],
+   "jp": "がらくた　しか　つれないと　おなげきの　あなた！[r]リールは　ちゃんと　ねらってなげよう！！[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x459",
+   "ptr": "0x459",
+   "slots": [
+    [
+     1,
+     9
+    ],
+    [
+     1,
+     10
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     5,
+     10
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "data"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x45a",
+   "ptr": "0x45a",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "KaISoU",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x461",
+   "ptr": "0x461",
+   "slots": [
+    [
+     2,
+     1
+    ]
+   ],
+   "jp": "海草",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x466",
+   "ptr": "0x466",
+   "slots": [
+    [
+     2,
+     5
+    ]
+   ],
+   "jp": "たかが　かいそう　されど　かいそう。[r]おみおつけに　いれたら　おいしそうだ・・・・・・べつに　つよがりじゃ　ないよ？[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x4df",
+   "ptr": "0x4df",
+   "slots": [
+    [
+     2,
+     6
+    ]
+   ],
+   "jp": "かいそう　を　あたまに　のせたら　レゲエの　おっさん　みたいで　おもしろい！！[r]しつこい　ようだけど　つよがりじゃ　ないよ？[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x560",
+   "ptr": "0x560",
+   "slots": [
+    [
+     2,
+     7
+    ]
+   ],
+   "jp": "あまった　かいそうを　ひも　がわりにして　にもつを　しばってみた！！[l]ヌルヌルして　きもちが　わるい・・・・・・[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x5d5",
+   "ptr": "0x5d5",
+   "slots": [
+    [
+     2,
+     8
+    ]
+   ],
+   "jp": "ちりも　つもれば　やまとなる。かいそうも　つもれば　やまとなる。[r]やまと　なった　かいそうは　どうすれば　よいだろうか・・・・・・[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x65c",
+   "ptr": "0x65c",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "SaNMa",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x662",
+   "ptr": "0x662",
+   "slots": [
+    [
+     3,
+     1
+    ]
+   ],
+   "jp": "ダツ目サンマ科の海水魚 。秋のサンマは安くて美味い。言うことなし。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x6a4",
+   "ptr": "0x6a4",
+   "slots": [
+    [
+     3,
+     5
+    ]
+   ],
+   "jp": "アブラが　のっていて　とても　おいしそうだ！！[r]さっそく　7リン　でやいて　みよう。[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x6fc",
+   "ptr": "0x6fc",
+   "slots": [
+    [
+     3,
+     6
+    ]
+   ],
+   "jp": "ダツめか　サンマか　のかいすいぎょ。[r]きらめく　ぎょたいが　かたなを　れんそう　させる　ことから　かんじで 'アキタチウオ'とかくよ。[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x784",
+   "ptr": "0x784",
+   "slots": [
+    [
+     3,
+     7
+    ]
+   ],
+   "jp": "ヤッパリ　サンマ　ハ　メグロ　ニ　カギル！！[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x7b4",
+   "ptr": "0x7b4",
+   "slots": [
+    [
+     3,
+     8
+    ]
+   ],
+   "jp": "しんせん　だから　ないぞうも　まったく　にがみが　ない！[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x7f0",
+   "ptr": "0x7f0",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "AJI",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x7f4",
+   "ptr": "0x7f4",
+   "slots": [
+    [
+     4,
+     1
+    ]
+   ],
+   "jp": "鯵",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x7f7",
+   "ptr": "0x7f7",
+   "slots": [
+    [
+     4,
+     5
+    ]
+   ],
+   "jp": "おいしそうな　アジ。[r]ひものも　いいけど　このまま　さしみも　いけそうだ！！[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x848",
+   "ptr": "0x848",
+   "slots": [
+    [
+     4,
+     6
+    ]
+   ],
+   "jp": "アジの　なまえの　ゆらいは　あじが　よいこと　からだと　いわれている[r]・・・・・・ゴクリ（つばをのみこむおと）[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x8bb",
+   "ptr": "0x8bb",
+   "slots": [
+    [
+     4,
+     7
+    ]
+   ],
+   "jp": "あじは　かんじで　'さかなへｎ　に　まいる'と　かく。[r]それは　'おいしすぎて　まいってしまう'から　だともいわれている。[p][cm]・・・・・・ゴクリ（つばをのみこむおと）[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x965",
+   "ptr": "0x965",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "TaI",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x969",
+   "ptr": "0x969",
+   "slots": [
+    [
+     5,
+     1
+    ]
+   ],
+   "jp": "鯛",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x96c",
+   "ptr": "0x96c",
+   "slots": [
+    [
+     5,
+     5
+    ]
+   ],
+   "jp": "こうきゅうな　さかなが　つれると　おもわず　かおが　にやけてしまう・・・。[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0x9ba",
+   "ptr": "0x9ba",
+   "slots": [
+    [
+     5,
+     6
+    ]
+   ],
+   "jp": "こうきゅうな　さかなが　つれると　おもわず　こおどり　してしまう・・・・・・[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0xa0a",
+   "ptr": "0xa0a",
+   "slots": [
+    [
+     5,
+     7
+    ]
+   ],
+   "jp": "こうきゅうな　さかなが　つれると　おもわず　となりの　しらない　オジサンに　はなしかけてしまう・・・・・・[p]..",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/037@0xa7a",
+   "ptr": "0xa7a",
+   "slots": [
+    [
+     5,
+     8
+    ]
+   ],
+   "jp": "こうきゅうな　さかなが　つれると　ようもないのに　ビクを　なんども　みてしまう・・・・・・[p]",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_037",
+   "status": "todo"
+  }
+ ]
+}

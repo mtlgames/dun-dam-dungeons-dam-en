@@ -1,0 +1,1105 @@
+{
+ "format": "code",
+ "source": "overlay12",
+ "ram_base": "0x020aedc0",
+ "ranges": [
+  [
+   "0xe100",
+   "0xefc0"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "overlay12@0x020bcfa4",
+   "ptr": "0x020bcfa4",
+   "slots": [
+    [
+     "overlay12",
+     "0xe100"
+    ]
+   ],
+   "jp": "確定",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcfac",
+   "ptr": "0x020bcfac",
+   "slots": [
+    [
+     "overlay12",
+     "0xe0ec"
+    ]
+   ],
+   "jp": "中止",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcfb4",
+   "ptr": "0x020bcfb4",
+   "slots": [
+    [
+     "overlay12",
+     "0xe10c"
+    ]
+   ],
+   "jp": "確定",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bcfa4"
+  },
+  {
+   "id": "overlay12@0x020bcfbc",
+   "ptr": "0x020bcfbc",
+   "slots": [
+    [
+     "overlay12",
+     "0x1fe8"
+    ]
+   ],
+   "jp": "JOB順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcfc4",
+   "ptr": "0x020bcfc4",
+   "slots": [
+    [
+     "overlay12",
+     "0xe104"
+    ]
+   ],
+   "jp": "一覧 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcfcc",
+   "ptr": "0x020bcfcc",
+   "slots": [
+    [
+     "overlay12",
+     "0xe108"
+    ]
+   ],
+   "jp": "中止 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcfd4",
+   "ptr": "0x020bcfd4",
+   "slots": [
+    [
+     "overlay12",
+     "0xe0f0"
+    ]
+   ],
+   "jp": "はい ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcfdc",
+   "ptr": "0x020bcfdc",
+   "slots": [
+    [
+     "overlay12",
+     "0xe114"
+    ]
+   ],
+   "jp": "戻る ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcfe4",
+   "ptr": "0x020bcfe4",
+   "slots": [
+    [
+     "overlay12",
+     "0xe118"
+    ]
+   ],
+   "jp": "選択 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcfec",
+   "ptr": "0x020bcfec",
+   "slots": [
+    [
+     "overlay12",
+     "0x1fd8"
+    ]
+   ],
+   "jp": "ATK順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcff4",
+   "ptr": "0x020bcff4",
+   "slots": [
+    [
+     "overlay12",
+     "0x1fe0"
+    ]
+   ],
+   "jp": "DEF順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bcffc",
+   "ptr": "0x020bcffc",
+   "slots": [
+    [
+     "overlay12",
+     "0xe0f8"
+    ]
+   ],
+   "jp": "一覧 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bcfc4"
+  },
+  {
+   "id": "overlay12@0x020bd004",
+   "ptr": "0x020bd004",
+   "slots": [
+    [
+     "overlay12",
+     "0xe0fc"
+    ]
+   ],
+   "jp": "中止 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bcfcc"
+  },
+  {
+   "id": "overlay12@0x020bd00c",
+   "ptr": "0x020bd00c",
+   "slots": [
+    [
+     "overlay12",
+     "0x2000"
+    ]
+   ],
+   "jp": "部隊順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd014",
+   "ptr": "0x020bd014",
+   "slots": [
+    [
+     "overlay12",
+     "0x1ff8"
+    ]
+   ],
+   "jp": "名前順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd01c",
+   "ptr": "0x020bd01c",
+   "slots": [
+    [
+     "overlay12",
+     "0xe110"
+    ]
+   ],
+   "jp": "ソート",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd024",
+   "ptr": "0x020bd024",
+   "slots": [
+    [
+     "overlay12",
+     "0xe0f4"
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd02c",
+   "ptr": "0x020bd02c",
+   "slots": [
+    [
+     "overlay12",
+     "0x1ff0"
+    ]
+   ],
+   "jp": "Level順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd0c4",
+   "ptr": "0x020bd0c4",
+   "slots": [
+    [
+     "overlay12",
+     "0x1098"
+    ]
+   ],
+   "jp": "通信相手を選択して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd0e0",
+   "ptr": "0x020bd0e0",
+   "slots": [
+    [
+     "overlay12",
+     "0x109c"
+    ]
+   ],
+   "jp": "通信相手を選択して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bd0c4"
+  },
+  {
+   "id": "overlay12@0x020bd10c",
+   "ptr": "0x020bd10c",
+   "slots": [
+    [
+     "overlay12",
+     "0x1c60"
+    ]
+   ],
+   "jp": "どちらかが最低一人はキャラクタを選択する必要があります。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd158",
+   "ptr": "0x020bd158",
+   "slots": [
+    [
+     "overlay12",
+     "0x1ed8"
+    ]
+   ],
+   "jp": "捜索願いを交換します。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd170",
+   "ptr": "0x020bd170",
+   "slots": [
+    [
+     "overlay12",
+     "0x1edc"
+    ]
+   ],
+   "jp": "捜索願いを交換します。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bd158"
+  },
+  {
+   "id": "overlay12@0x020bd188",
+   "ptr": "0x020bd188",
+   "slots": [
+    [
+     "overlay12",
+     "0x2bf4"
+    ]
+   ],
+   "jp": "決定をキャンセルしました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd1a4",
+   "ptr": "0x020bd1a4",
+   "slots": [
+    [
+     "overlay12",
+     "0x2cb4"
+    ]
+   ],
+   "jp": "交換キャラを決定しました。「中止」して選択しなおす場合はBボタンを押して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd1f4",
+   "ptr": "0x020bd1f4",
+   "slots": [
+    [
+     "overlay12",
+     "0x3550"
+    ]
+   ],
+   "jp": "交換相手がいないと選択できません。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd218",
+   "ptr": "0x020bd218",
+   "slots": [
+    [
+     "overlay12",
+     "0x3554"
+    ]
+   ],
+   "jp": "現在行方不明のキャラのみ交換可能です。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd240",
+   "ptr": "0x020bd240",
+   "slots": [
+    [
+     "overlay12",
+     "0x3558"
+    ]
+   ],
+   "jp": "このキャラクターは交換できません。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd264",
+   "ptr": "0x020bd264",
+   "slots": [
+    [
+     "overlay12",
+     "0x355c"
+    ]
+   ],
+   "jp": "交換キャラは最大３人までです。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd284",
+   "ptr": "0x020bd284",
+   "slots": [
+    [
+     "overlay12",
+     "0x3560"
+    ]
+   ],
+   "jp": "先方の雇用者数が限界です。これ以上キャラクタを送ることは出来ません。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd2cc",
+   "ptr": "0x020bd2cc",
+   "slots": [
+    [
+     "overlay12",
+     "0x3564"
+    ]
+   ],
+   "jp": "先方の倉庫が限界です。これ以上キャラクタを送ることは出来ません。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd310",
+   "ptr": "0x020bd310",
+   "slots": [
+    [
+     "overlay12",
+     "0x3568"
+    ]
+   ],
+   "jp": "先方に同名のキャラクターが存在します。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd338",
+   "ptr": "0x020bd338",
+   "slots": [
+    [
+     "overlay12",
+     "0x356c"
+    ]
+   ],
+   "jp": "%d人目のキャラクタを選択しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd35c",
+   "ptr": "0x020bd35c",
+   "slots": [
+    [
+     "overlay12",
+     "0x3570"
+    ]
+   ],
+   "jp": "%d人目のキャラクタをキャンセルしました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd388",
+   "ptr": "0x020bd388",
+   "slots": [
+    [
+     "overlay12",
+     "0x3de8"
+    ]
+   ],
+   "jp": "先方：",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd390",
+   "ptr": "0x020bd390",
+   "slots": [
+    [
+     "overlay12",
+     "0x3dec"
+    ]
+   ],
+   "jp": "当方：",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd398",
+   "ptr": "0x020bd398",
+   "slots": [
+    [
+     "overlay12",
+     "0x4198"
+    ]
+   ],
+   "jp": "選択中",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd3a0",
+   "ptr": "0x020bd3a0",
+   "slots": [
+    [
+     "overlay12",
+     "0x419c"
+    ]
+   ],
+   "jp": "行方不明",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd3ac",
+   "ptr": "0x020bd3ac",
+   "slots": [
+    [
+     "overlay12",
+     "0x41a0"
+    ]
+   ],
+   "jp": "無所属",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd3c0",
+   "ptr": "0x020bd3c0",
+   "slots": [
+    [
+     "overlay12",
+     "0x4434"
+    ]
+   ],
+   "jp": "キャラクタを交換しています。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd3e0",
+   "ptr": "0x020bd3e0",
+   "slots": [
+    [
+     "overlay12",
+     "0x4438"
+    ]
+   ],
+   "jp": "キャラクタを交換しています。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bd3c0"
+  },
+  {
+   "id": "overlay12@0x020bd400",
+   "ptr": "0x020bd400",
+   "slots": [
+    [
+     "overlay12",
+     "0x48f4"
+    ]
+   ],
+   "jp": "通信中",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd408",
+   "ptr": "0x020bd408",
+   "slots": [
+    [
+     "overlay12",
+     "0x48fc"
+    ]
+   ],
+   "jp": "情報を交換中です。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd41c",
+   "ptr": "0x020bd41c",
+   "slots": [
+    [
+     "overlay12",
+     "0x4904"
+    ]
+   ],
+   "jp": "セーブ中",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd428",
+   "ptr": "0x020bd428",
+   "slots": [
+    [
+     "overlay12",
+     "0x4908"
+    ]
+   ],
+   "jp": "セーブ中です。\nカードを抜いたり、電源を切ったり\nしないで下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd46c",
+   "ptr": "0x020bd46c",
+   "slots": [
+    [
+     "overlay12",
+     "0x490c"
+    ]
+   ],
+   "jp": "交換が正常に行なわれました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd48c",
+   "ptr": "0x020bd48c",
+   "slots": [
+    [
+     "overlay12",
+     "0x4914"
+    ]
+   ],
+   "jp": "セーブ完了！",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd49c",
+   "ptr": "0x020bd49c",
+   "slots": [
+    [
+     "overlay12",
+     "0x491c"
+    ]
+   ],
+   "jp": "情報交換を完了しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd4cc",
+   "ptr": "0x020bd4cc",
+   "slots": [
+    [
+     "overlay12",
+     "0x5bb8"
+    ]
+   ],
+   "jp": "通信を終了してタイトルへ戻ります。\nよろしいですか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd500",
+   "ptr": "0x020bd500",
+   "slots": [
+    [
+     "overlay12",
+     "0x5bbc"
+    ]
+   ],
+   "jp": "はい ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bcfd4"
+  },
+  {
+   "id": "overlay12@0x020bd508",
+   "ptr": "0x020bd508",
+   "slots": [
+    [
+     "overlay12",
+     "0x5bc0"
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bd024"
+  },
+  {
+   "id": "overlay12@0x020bd510",
+   "ptr": "0x020bd510",
+   "slots": [
+    [
+     "overlay12",
+     "0x5bc4"
+    ]
+   ],
+   "jp": "通信の開始に失敗しました。\nタイトルへ戻ります。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd540",
+   "ptr": "0x020bd540",
+   "slots": [
+    [
+     "overlay12",
+     "0x5bdc"
+    ]
+   ],
+   "jp": "通信相手との通信に失敗しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd564",
+   "ptr": "0x020bd564",
+   "slots": [
+    [
+     "overlay12",
+     "0x5be4"
+    ]
+   ],
+   "jp": "親との接続に失敗しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd580",
+   "ptr": "0x020bd580",
+   "slots": [
+    [
+     "overlay12",
+     "0x5bec"
+    ]
+   ],
+   "jp": "通信相手との通信に失敗しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bd540"
+  },
+  {
+   "id": "overlay12@0x020bd5a4",
+   "ptr": "0x020bd5a4",
+   "slots": [
+    [
+     "overlay12",
+     "0x5bf4"
+    ]
+   ],
+   "jp": "親との接続に失敗しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bd564"
+  },
+  {
+   "id": "overlay12@0x020bd5c0",
+   "ptr": "0x020bd5c0",
+   "slots": [
+    [
+     "overlay12",
+     "0x5bfc"
+    ]
+   ],
+   "jp": "データの送信に失敗しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd5e0",
+   "ptr": "0x020bd5e0",
+   "slots": [
+    [
+     "overlay12",
+     "0x5c04"
+    ]
+   ],
+   "jp": "データの送信に失敗しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bd5c0"
+  },
+  {
+   "id": "overlay12@0x020bd600",
+   "ptr": "0x020bd600",
+   "slots": [
+    [
+     "overlay12",
+     "0x5c0c"
+    ]
+   ],
+   "jp": "データの受信に失敗しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd620",
+   "ptr": "0x020bd620",
+   "slots": [
+    [
+     "overlay12",
+     "0x5c14"
+    ]
+   ],
+   "jp": "データの受信に失敗しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo",
+   "notes": "same JP as overlay12@0x020bd600"
+  },
+  {
+   "id": "overlay12@0x020bd640",
+   "ptr": "0x020bd640",
+   "slots": [
+    [
+     "overlay12",
+     "0x5c18"
+    ]
+   ],
+   "jp": "再開 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd648",
+   "ptr": "0x020bd648",
+   "slots": [
+    [
+     "overlay12",
+     "0x5c1c"
+    ]
+   ],
+   "jp": "終了 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd650",
+   "ptr": "0x020bd650",
+   "slots": [
+    [
+     "overlay12",
+     "0x5c20"
+    ]
+   ],
+   "jp": "通信が切断されました。\nDSワイヤレス通信を再開しますか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd688",
+   "ptr": "0x020bd688",
+   "slots": [
+    [
+     "overlay12",
+     "0x6020"
+    ]
+   ],
+   "jp": "確認",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd6ac",
+   "ptr": "0x020bd6ac",
+   "slots": [
+    [
+     "overlay12",
+     "0x67d0"
+    ]
+   ],
+   "jp": "%sさんは受付を\n終了しています。\n",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd6d0",
+   "ptr": "0x020bd6d0",
+   "slots": [
+    [
+     "overlay12",
+     "0x67d4"
+    ]
+   ],
+   "jp": "%sさんが見つかりません\nでした。\n",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd6f4",
+   "ptr": "0x020bd6f4",
+   "slots": [
+    [
+     "overlay12",
+     "0x67d8"
+    ]
+   ],
+   "jp": "%sさんがいなくなりました。\n",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd710",
+   "ptr": "0x020bd710",
+   "slots": [
+    [
+     "overlay12",
+     "0x67dc"
+    ]
+   ],
+   "jp": "さん",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd71c",
+   "ptr": "0x020bd71c",
+   "slots": [
+    [
+     "overlay12",
+     "0x67e4"
+    ]
+   ],
+   "jp": "通信相手",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd728",
+   "ptr": "0x020bd728",
+   "slots": [
+    [
+     "overlay12",
+     "0x67e8"
+    ]
+   ],
+   "jp": "%s%sが退室しました。\n",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd740",
+   "ptr": "0x020bd740",
+   "slots": [
+    [
+     "overlay12",
+     "0x67ec"
+    ]
+   ],
+   "jp": "通信エラーが発生しました。\nタイトルへ戻ります。\n",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  },
+  {
+   "id": "overlay12@0x020bd7b4",
+   "ptr": "0x020bd7b4",
+   "slots": [
+    [
+     "overlay12",
+     "0x7040"
+    ]
+   ],
+   "jp": "テキスト流し",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay12",
+   "status": "todo"
+  }
+ ]
+}

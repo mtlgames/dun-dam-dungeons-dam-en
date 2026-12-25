@@ -1,0 +1,1964 @@
+{
+ "format": "myu0_pool",
+ "source": "ExplanationData.fbe/005",
+ "record_size": 24,
+ "record_count": 33,
+ "fields": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "pool_prefix_hex": "0000000000000000",
+ "entries": [
+  {
+   "id": "ExplanationData.fbe/005@0x320",
+   "ptr": "0x320",
+   "slots": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "jp": "装備してない",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x32d",
+   "ptr": "0x32d",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "木でできた女人像。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x340",
+   "ptr": "0x340",
+   "slots": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     20,
+     1
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     22,
+     1
+    ],
+    [
+     23,
+     1
+    ],
+    [
+     24,
+     1
+    ],
+    [
+     25,
+     1
+    ],
+    [
+     26,
+     1
+    ],
+    [
+     27,
+     1
+    ],
+    [
+     28,
+     0
+    ],
+    [
+     28,
+     1
+    ],
+    [
+     28,
+     2
+    ],
+    [
+     28,
+     3
+    ],
+    [
+     28,
+     4
+    ],
+    [
+     28,
+     5
+    ],
+    [
+     29,
+     1
+    ],
+    [
+     29,
+     2
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     29,
+     4
+    ],
+    [
+     29,
+     5
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     30,
+     2
+    ],
+    [
+     30,
+     3
+    ],
+    [
+     30,
+     4
+    ],
+    [
+     30,
+     5
+    ],
+    [
+     31,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     31,
+     3
+    ],
+    [
+     31,
+     4
+    ],
+    [
+     31,
+     5
+    ],
+    [
+     32,
+     1
+    ],
+    [
+     32,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     32,
+     4
+    ],
+    [
+     32,
+     5
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "data"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x341",
+   "ptr": "0x341",
+   "slots": [
+    [
+     1,
+     2
+    ]
+   ],
+   "jp": "千年以上の昔に作られたもので、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x360",
+   "ptr": "0x360",
+   "slots": [
+    [
+     1,
+     3
+    ]
+   ],
+   "jp": "当時の女性神をかたどっている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x37f",
+   "ptr": "0x37f",
+   "slots": [
+    [
+     1,
+     4
+    ]
+   ],
+   "jp": "土地神崇拝に利用していたと考え",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x39e",
+   "ptr": "0x39e",
+   "slots": [
+    [
+     1,
+     5
+    ]
+   ],
+   "jp": "られるが、数が多く価値は低い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x3bd",
+   "ptr": "0x3bd",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "粘土でできた旅人の像。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x3d4",
+   "ptr": "0x3d4",
+   "slots": [
+    [
+     2,
+     2
+    ]
+   ],
+   "jp": "百年程度の昔に作られたもので、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x3f3",
+   "ptr": "0x3f3",
+   "slots": [
+    [
+     2,
+     3
+    ]
+   ],
+   "jp": "故郷を失った人をあらわす。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x40e",
+   "ptr": "0x40e",
+   "slots": [
+    [
+     2,
+     4
+    ]
+   ],
+   "jp": "当時、多くの民が住居を失ったと",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x42d",
+   "ptr": "0x42d",
+   "slots": [
+    [
+     2,
+     5
+    ]
+   ],
+   "jp": "考えられる。価値は低い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x446",
+   "ptr": "0x446",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "石でできた神像。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x457",
+   "ptr": "0x457",
+   "slots": [
+    [
+     3,
+     2
+    ]
+   ],
+   "jp": "近代に作られた精霊神をあらわ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x474",
+   "ptr": "0x474",
+   "slots": [
+    [
+     3,
+     3
+    ]
+   ],
+   "jp": "している。精霊信仰の名残り。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x491",
+   "ptr": "0x491",
+   "slots": [
+    [
+     3,
+     4
+    ]
+   ],
+   "jp": "近年の流行であるため、数が多く",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x4b0",
+   "ptr": "0x4b0",
+   "slots": [
+    [
+     3,
+     5
+    ]
+   ],
+   "jp": "価値は低い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x4bd",
+   "ptr": "0x4bd",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "赤い色をした水晶球。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x4d2",
+   "ptr": "0x4d2",
+   "slots": [
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "jp": "丸くなめらかに削りだした、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x4ed",
+   "ptr": "0x4ed",
+   "slots": [
+    [
+     4,
+     3
+    ]
+   ],
+   "jp": "赤色の鉱物結晶。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x4fe",
+   "ptr": "0x4fe",
+   "slots": [
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "jp": "純度があまり高くないので、透明",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x51d",
+   "ptr": "0x51d",
+   "slots": [
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "jp": "度が低い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x528",
+   "ptr": "0x528",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "緑色をした水晶球。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x53b",
+   "ptr": "0x53b",
+   "slots": [
+    [
+     5,
+     3
+    ]
+   ],
+   "jp": "緑色の鉱物結晶。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x54c",
+   "ptr": "0x54c",
+   "slots": [
+    [
+     6,
+     0
+    ]
+   ],
+   "jp": "青い色をした水晶球。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x561",
+   "ptr": "0x561",
+   "slots": [
+    [
+     6,
+     3
+    ]
+   ],
+   "jp": "青色の鉱物結晶。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x572",
+   "ptr": "0x572",
+   "slots": [
+    [
+     7,
+     0
+    ]
+   ],
+   "jp": "貝殻でできた髪飾り。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x587",
+   "ptr": "0x587",
+   "slots": [
+    [
+     7,
+     2
+    ]
+   ],
+   "jp": "薄く光沢のある貝殻を髪飾りに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x5a4",
+   "ptr": "0x5a4",
+   "slots": [
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "jp": "加工したもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x5b3",
+   "ptr": "0x5b3",
+   "slots": [
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     9,
+     4
+    ]
+   ],
+   "jp": "昔の人々が身につけた装飾品の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x5d0",
+   "ptr": "0x5d0",
+   "slots": [
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "jp": "一種と思われる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x5e1",
+   "ptr": "0x5e1",
+   "slots": [
+    [
+     8,
+     0
+    ]
+   ],
+   "jp": "なめらかな軽石でできた髪飾り。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x600",
+   "ptr": "0x600",
+   "slots": [
+    [
+     8,
+     2
+    ]
+   ],
+   "jp": "表面を磨き上げた軽石を髪飾りに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x61f",
+   "ptr": "0x61f",
+   "slots": [
+    [
+     9,
+     0
+    ]
+   ],
+   "jp": "割れにくいガラスでできた髪飾り。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x640",
+   "ptr": "0x640",
+   "slots": [
+    [
+     9,
+     2
+    ]
+   ],
+   "jp": "透明感のあるガラスを髪飾りに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x65d",
+   "ptr": "0x65d",
+   "slots": [
+    [
+     10,
+     0
+    ]
+   ],
+   "jp": "珊瑚でできたブローチ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x674",
+   "ptr": "0x674",
+   "slots": [
+    [
+     10,
+     2
+    ]
+   ],
+   "jp": "硬く結晶化した珊瑚を装飾品に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x691",
+   "ptr": "0x691",
+   "slots": [
+    [
+     10,
+     3
+    ]
+   ],
+   "jp": "加工しなおしたもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x6a6",
+   "ptr": "0x6a6",
+   "slots": [
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     12,
+     4
+    ]
+   ],
+   "jp": "服の胸の部分に付ける装身具で、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x6c5",
+   "ptr": "0x6c5",
+   "slots": [
+    [
+     10,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     12,
+     5
+    ]
+   ],
+   "jp": "価値は高くないが良く好まれる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x6e4",
+   "ptr": "0x6e4",
+   "slots": [
+    [
+     11,
+     0
+    ]
+   ],
+   "jp": "石英でできたブローチ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x6fb",
+   "ptr": "0x6fb",
+   "slots": [
+    [
+     11,
+     2
+    ]
+   ],
+   "jp": "六角柱状に結晶化した石英を装飾",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x71a",
+   "ptr": "0x71a",
+   "slots": [
+    [
+     11,
+     3
+    ]
+   ],
+   "jp": "品に加工したもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x72d",
+   "ptr": "0x72d",
+   "slots": [
+    [
+     12,
+     0
+    ]
+   ],
+   "jp": "水晶でできたブローチ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x744",
+   "ptr": "0x744",
+   "slots": [
+    [
+     12,
+     2
+    ]
+   ],
+   "jp": "無色透明で透明感の高い水晶を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x761",
+   "ptr": "0x761",
+   "slots": [
+    [
+     12,
+     3
+    ]
+   ],
+   "jp": "装飾品に加工したもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x778",
+   "ptr": "0x778",
+   "slots": [
+    [
+     13,
+     0
+    ]
+   ],
+   "jp": "猫目石が埋め込まれた腕輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x793",
+   "ptr": "0x793",
+   "slots": [
+    [
+     13,
+     2
+    ]
+   ],
+   "jp": "光の効果で猫の目のような模様が",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x7b2",
+   "ptr": "0x7b2",
+   "slots": [
+    [
+     13,
+     3
+    ]
+   ],
+   "jp": "現れる猫目石を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x7cd",
+   "ptr": "0x7cd",
+   "slots": [
+    [
+     13,
+     4
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     15,
+     4
+    ]
+   ],
+   "jp": "価値もそこそこあり、見栄えも",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x7ea",
+   "ptr": "0x7ea",
+   "slots": [
+    [
+     13,
+     5
+    ],
+    [
+     14,
+     5
+    ],
+    [
+     15,
+     5
+    ]
+   ],
+   "jp": "する装身具。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x7f7",
+   "ptr": "0x7f7",
+   "slots": [
+    [
+     14,
+     0
+    ]
+   ],
+   "jp": "血玉石の埋め込まれた腕輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x812",
+   "ptr": "0x812",
+   "slots": [
+    [
+     14,
+     2
+    ]
+   ],
+   "jp": "赤色や赤褐色の斑点が血のように",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x831",
+   "ptr": "0x831",
+   "slots": [
+    [
+     14,
+     3
+    ]
+   ],
+   "jp": "見える血玉石を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x84c",
+   "ptr": "0x84c",
+   "slots": [
+    [
+     15,
+     0
+    ]
+   ],
+   "jp": "月長石の埋め込まれた腕輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x867",
+   "ptr": "0x867",
+   "slots": [
+    [
+     15,
+     2
+    ]
+   ],
+   "jp": "月光のような青や白の光沢を放つ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x886",
+   "ptr": "0x886",
+   "slots": [
+    [
+     15,
+     3
+    ]
+   ],
+   "jp": "月長石を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x89b",
+   "ptr": "0x89b",
+   "slots": [
+    [
+     16,
+     0
+    ]
+   ],
+   "jp": "蛍石でできたピアス。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x8b0",
+   "ptr": "0x8b0",
+   "slots": [
+    [
+     16,
+     2
+    ]
+   ],
+   "jp": "光を受けると蛍光を発する蛍石を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x8cf",
+   "ptr": "0x8cf",
+   "slots": [
+    [
+     16,
+     3
+    ]
+   ],
+   "jp": "使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x8dc",
+   "ptr": "0x8dc",
+   "slots": [
+    [
+     16,
+     4
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     18,
+     4
+    ]
+   ],
+   "jp": "装身具として、また魔除けの一つ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x8fb",
+   "ptr": "0x8fb",
+   "slots": [
+    [
+     16,
+     5
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "jp": "として古くから使用されてきた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x91a",
+   "ptr": "0x91a",
+   "slots": [
+    [
+     17,
+     0
+    ]
+   ],
+   "jp": "瑠璃でできたピアス。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x92f",
+   "ptr": "0x92f",
+   "slots": [
+    [
+     17,
+     2
+    ]
+   ],
+   "jp": "夜空のような輝きを放つ、深い青",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x94e",
+   "ptr": "0x94e",
+   "slots": [
+    [
+     17,
+     3
+    ]
+   ],
+   "jp": "色の瑠璃を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x965",
+   "ptr": "0x965",
+   "slots": [
+    [
+     18,
+     0
+    ]
+   ],
+   "jp": "真珠でできたピアス。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x97a",
+   "ptr": "0x97a",
+   "slots": [
+    [
+     18,
+     2
+    ]
+   ],
+   "jp": "貝の中で生成され、虹色の光沢を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x999",
+   "ptr": "0x999",
+   "slots": [
+    [
+     18,
+     3
+    ]
+   ],
+   "jp": "持つ、真珠を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x9b2",
+   "ptr": "0x9b2",
+   "slots": [
+    [
+     19,
+     0
+    ]
+   ],
+   "jp": "藍玉がちりばめられたティアラ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x9d1",
+   "ptr": "0x9d1",
+   "slots": [
+    [
+     19,
+     2
+    ]
+   ],
+   "jp": "透明でスカイブルーの色調をした",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0x9f0",
+   "ptr": "0x9f0",
+   "slots": [
+    [
+     19,
+     3
+    ]
+   ],
+   "jp": "藍玉を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xa03",
+   "ptr": "0xa03",
+   "slots": [
+    [
+     19,
+     4
+    ],
+    [
+     20,
+     4
+    ],
+    [
+     21,
+     4
+    ]
+   ],
+   "jp": "主に女性が着用する、価値の高い",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xa22",
+   "ptr": "0xa22",
+   "slots": [
+    [
+     19,
+     5
+    ],
+    [
+     20,
+     5
+    ],
+    [
+     21,
+     5
+    ]
+   ],
+   "jp": "装身具。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xa2b",
+   "ptr": "0xa2b",
+   "slots": [
+    [
+     20,
+     0
+    ]
+   ],
+   "jp": "青玉がちりばめられたティアラ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xa4a",
+   "ptr": "0xa4a",
+   "slots": [
+    [
+     20,
+     2
+    ]
+   ],
+   "jp": "濃紺、または青紫色をした鉱物結",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xa69",
+   "ptr": "0xa69",
+   "slots": [
+    [
+     20,
+     3
+    ]
+   ],
+   "jp": "晶である青玉を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xa84",
+   "ptr": "0xa84",
+   "slots": [
+    [
+     21,
+     0
+    ]
+   ],
+   "jp": "紅玉がちりばめられたティアラ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xaa3",
+   "ptr": "0xaa3",
+   "slots": [
+    [
+     21,
+     2
+    ]
+   ],
+   "jp": "どんな光の中でも赤い光を発する、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xac4",
+   "ptr": "0xac4",
+   "slots": [
+    [
+     21,
+     3
+    ]
+   ],
+   "jp": "紅玉を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xad7",
+   "ptr": "0xad7",
+   "slots": [
+    [
+     22,
+     0
+    ]
+   ],
+   "jp": "翠玉が連なった首飾り。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xaee",
+   "ptr": "0xaee",
+   "slots": [
+    [
+     22,
+     2
+    ]
+   ],
+   "jp": "内部に特有の傷があり、明るく濃",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xb0d",
+   "ptr": "0xb0d",
+   "slots": [
+    [
+     22,
+     3
+    ]
+   ],
+   "jp": "い緑色をした翠玉を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xb2c",
+   "ptr": "0xb2c",
+   "slots": [
+    [
+     22,
+     4
+    ],
+    [
+     23,
+     4
+    ],
+    [
+     24,
+     4
+    ]
+   ],
+   "jp": "高い価値があり装飾品として、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xb49",
+   "ptr": "0xb49",
+   "slots": [
+    [
+     22,
+     5
+    ],
+    [
+     23,
+     5
+    ],
+    [
+     24,
+     5
+    ]
+   ],
+   "jp": "また、護符として重宝されてきた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xb6a",
+   "ptr": "0xb6a",
+   "slots": [
+    [
+     23,
+     0
+    ]
+   ],
+   "jp": "紅水晶が付いた首飾り。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xb81",
+   "ptr": "0xb81",
+   "slots": [
+    [
+     23,
+     2
+    ]
+   ],
+   "jp": "薄紅色をした、光に敏感な紅水晶",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xba0",
+   "ptr": "0xba0",
+   "slots": [
+    [
+     23,
+     3
+    ]
+   ],
+   "jp": "を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xbaf",
+   "ptr": "0xbaf",
+   "slots": [
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "紫水晶が付いた首飾り。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xbc6",
+   "ptr": "0xbc6",
+   "slots": [
+    [
+     24,
+     2
+    ]
+   ],
+   "jp": "照射する光によって見た目の色が",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xbe5",
+   "ptr": "0xbe5",
+   "slots": [
+    [
+     24,
+     3
+    ]
+   ],
+   "jp": "変化する紫水晶を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xc02",
+   "ptr": "0xc02",
+   "slots": [
+    [
+     25,
+     0
+    ]
+   ],
+   "jp": "孔雀石のついた指輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xc17",
+   "ptr": "0xc17",
+   "slots": [
+    [
+     25,
+     2
+    ]
+   ],
+   "jp": "孔雀の羽に似た模様の、緑色の柔",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xc36",
+   "ptr": "0xc36",
+   "slots": [
+    [
+     25,
+     3
+    ]
+   ],
+   "jp": "らかい孔雀石を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xc51",
+   "ptr": "0xc51",
+   "slots": [
+    [
+     25,
+     4
+    ],
+    [
+     26,
+     4
+    ],
+    [
+     27,
+     4
+    ]
+   ],
+   "jp": "最高クラスの価値があり、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xc6a",
+   "ptr": "0xc6a",
+   "slots": [
+    [
+     25,
+     5
+    ],
+    [
+     26,
+     5
+    ],
+    [
+     27,
+     5
+    ]
+   ],
+   "jp": "かなりの高値で取引される。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xc85",
+   "ptr": "0xc85",
+   "slots": [
+    [
+     26,
+     0
+    ]
+   ],
+   "jp": "黒曜石のついた指輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xc9a",
+   "ptr": "0xc9a",
+   "slots": [
+    [
+     26,
+     2
+    ]
+   ],
+   "jp": "深い黒色の中に、他の色が混ざり",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xcb9",
+   "ptr": "0xcb9",
+   "slots": [
+    [
+     26,
+     3
+    ]
+   ],
+   "jp": "合った黒曜石を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xcd4",
+   "ptr": "0xcd4",
+   "slots": [
+    [
+     27,
+     0
+    ]
+   ],
+   "jp": "金剛石のついた指輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xce9",
+   "ptr": "0xce9",
+   "slots": [
+    [
+     27,
+     2
+    ]
+   ],
+   "jp": "天然で最も硬く、無色透明の金剛",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xd08",
+   "ptr": "0xd08",
+   "slots": [
+    [
+     27,
+     3
+    ]
+   ],
+   "jp": "石を使ったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xd19",
+   "ptr": "0xd19",
+   "slots": [
+    [
+     29,
+     0
+    ]
+   ],
+   "jp": "ガードナイトの証。治癒の護符。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xd38",
+   "ptr": "0xd38",
+   "slots": [
+    [
+     30,
+     0
+    ]
+   ],
+   "jp": "精霊と契約に失敗した際の遺産。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xd57",
+   "ptr": "0xd57",
+   "slots": [
+    [
+     31,
+     0
+    ]
+   ],
+   "jp": "『帝国』皇室縁者の証。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/005@0xd6e",
+   "ptr": "0xd6e",
+   "slots": [
+    [
+     32,
+     0
+    ]
+   ],
+   "jp": "人狼の勇者に師事した者の証。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_005",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "format": "myu0_pool",
+ "source": "TuriTest.fbe/038",
+ "record_size": 16,
+ "record_count": 4,
+ "fields": [
+  0,
+  1
+ ],
+ "pool_prefix_hex": "",
+ "entries": [
+  {
+   "id": "TuriTest.fbe/038@0x40",
+   "ptr": "0x40",
+   "slots": [
+    [
+     0,
+     0
+    ]
+   ],
+   "jp": "AoIsoMe",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_038",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/038@0x48",
+   "ptr": "0x48",
+   "slots": [
+    [
+     0,
+     1
+    ]
+   ],
+   "jp": "最もポピュラーな餌。安くて丈夫で喰い付きも良い。\\n水中でも動いて魚に存在をアピールしてくれる頼もしいやつ。ちょっと臭い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_038",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/038@0xc1",
+   "ptr": "0xc1",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "Kohn",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_038",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/038@0xc6",
+   "ptr": "0xc6",
+   "slots": [
+    [
+     1,
+     1
+    ]
+   ],
+   "jp": "コーン。お腹が空いたら自分も食べられないこともない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_038",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/038@0xfb",
+   "ptr": "0xfb",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "ShiRaSaEbi",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_038",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/038@0x106",
+   "ptr": "0x106",
+   "slots": [
+    [
+     2,
+     1
+    ]
+   ],
+   "jp": "皆大好き甲殻類。良く釣れる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_038",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/038@0x123",
+   "ptr": "0x123",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "IwaShi",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_038",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/038@0x12a",
+   "ptr": "0x12a",
+   "slots": [
+    [
+     3,
+     1
+    ]
+   ],
+   "jp": "肉食性の魚に有効。\\n美味しそうだけど、食べたい気持ちをグッとこらえて餌に使うのが釣り。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_038",
+   "status": "todo"
+  }
+ ]
+}

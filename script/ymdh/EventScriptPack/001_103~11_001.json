@@ -1,0 +1,177 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/103~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:0",
+   "ptr": 0,
+   "jp": "ナセル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:1",
+   "ptr": 1,
+   "jp": "「こちらの準備は整ったよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:3",
+   "ptr": 3,
+   "jp": "「……ええ、わかりました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:4",
+   "ptr": 4,
+   "jp": "こちらも大丈夫です」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:5",
+   "ptr": 5,
+   "jp": "ナセルに答え、{var:04}は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:6",
+   "ptr": 6,
+   "jp": "深呼吸をすると、全軍に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:7",
+   "ptr": 7,
+   "jp": "向かって声をかけた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:8",
+   "ptr": 8,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:9",
+   "ptr": 9,
+   "jp": "「これが最後の戦いです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:10",
+   "ptr": 10,
+   "jp": "テレードさえ倒せば、平和な",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:11",
+   "ptr": 11,
+   "jp": "明日が待っています。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:12",
+   "ptr": 12,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:13",
+   "ptr": 13,
+   "jp": "……戦いましょう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:14",
+   "ptr": 14,
+   "jp": "持てる力を振り絞って！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:15",
+   "ptr": 15,
+   "jp": "明日を笑って迎えるために！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:16",
+   "ptr": 16,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:17",
+   "ptr": 17,
+   "jp": "「全軍、突撃！！！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/103~11/001:18",
+   "ptr": 18,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

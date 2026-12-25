@@ -1,0 +1,411 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/124~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:0",
+   "ptr": 0,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:1",
+   "ptr": 1,
+   "jp": "「坊ちゃん！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:2",
+   "ptr": 2,
+   "jp": "あそこに砂煙が！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:3",
+   "ptr": 3,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:4",
+   "ptr": 4,
+   "jp": "「まさか！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:5",
+   "ptr": 5,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:6",
+   "ptr": 6,
+   "jp": "「魔物じゃ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:7",
+   "ptr": 7,
+   "jp": "魔物が隊商を襲っているんじゃ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:8",
+   "ptr": 8,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:9",
+   "ptr": 9,
+   "jp": "……お先にごめん！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:10",
+   "ptr": 10,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:11",
+   "ptr": 11,
+   "jp": "「オブリさん！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:12",
+   "ptr": 12,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:13",
+   "ptr": 13,
+   "jp": "「私も行きます！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:14",
+   "ptr": 14,
+   "jp": "坊ちゃんはここに居てください！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:15",
+   "ptr": 15,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:16",
+   "ptr": 16,
+   "jp": "「お願いします！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:17",
+   "ptr": 17,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:18",
+   "ptr": 18,
+   "jp": "「どぉおおおりゃぁああ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:19",
+   "ptr": 19,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:20",
+   "ptr": 20,
+   "jp": "「……あきれた力ですね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:21",
+   "ptr": 21,
+   "jp": "マクサは流れるような動きで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:22",
+   "ptr": 22,
+   "jp": "魔物の攻撃をかわし、斬りつける。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:23",
+   "ptr": 23,
+   "jp": "二人の剣士はほどなく魔物を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:24",
+   "ptr": 24,
+   "jp": "撃退するのだった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:25",
+   "ptr": 25,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:26",
+   "ptr": 26,
+   "jp": "「……すごいですね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:27",
+   "ptr": 27,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:28",
+   "ptr": 28,
+   "jp": "「ええ。凄い力です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:29",
+   "ptr": 29,
+   "jp": "凄まじく鍛えられてますね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:30",
+   "ptr": 30,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:31",
+   "ptr": 31,
+   "jp": "「なんの。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:32",
+   "ptr": 32,
+   "jp": "マクサ殿こそ、あんな華麗な剣は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:33",
+   "ptr": 33,
+   "jp": "ワシも見たことがないわ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:34",
+   "ptr": 34,
+   "jp": "商人Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:35",
+   "ptr": 35,
+   "jp": "「オブリ様……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:36",
+   "ptr": 36,
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:37",
+   "ptr": 37,
+   "jp": "「む……お主等。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:38",
+   "ptr": 38,
+   "jp": "サブサームの者だったか」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:39",
+   "ptr": 39,
+   "jp": "助けた隊商はサブサームからの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:40",
+   "ptr": 40,
+   "jp": "伝書とオブリの武具を携えていた",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:41",
+   "ptr": 41,
+   "jp": "のだった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:42",
+   "ptr": 42,
+   "jp": "サムライ、クノイチへの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:43",
+   "ptr": 43,
+   "jp": "転職が可能になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/124~11/001:44",
+   "ptr": 44,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

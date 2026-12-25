@@ -1,0 +1,982 @@
+{
+ "format": "myu0_fixed",
+ "source": "DataBase.fbe/013",
+ "record_size": 52,
+ "record_count": 108,
+ "str_offset": 0,
+ "max_bytes": 31,
+ "entries": [
+  {
+   "id": "DataBase.fbe/013:0",
+   "ptr": 0,
+   "jp": "ブランクジョブ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:1",
+   "ptr": 1,
+   "jp": "ウォリアー",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:2",
+   "ptr": 2,
+   "jp": "ヘビーナイト",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:3",
+   "ptr": 3,
+   "jp": "サムライ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:4",
+   "ptr": 4,
+   "jp": "ストライカー",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:5",
+   "ptr": 5,
+   "jp": "槍術士",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:6",
+   "ptr": 6,
+   "jp": "ウィザード",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:7",
+   "ptr": 7,
+   "jp": "ボムマジシャン",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:8",
+   "ptr": 8,
+   "jp": "エンチャンター",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:9",
+   "ptr": 9,
+   "jp": "ヒーラー",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:10",
+   "ptr": 10,
+   "jp": "ガードナイト",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:11",
+   "ptr": 11,
+   "jp": "ブースター",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:12",
+   "ptr": 12,
+   "jp": "シーフ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:13",
+   "ptr": 13,
+   "jp": "クノイチ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:14",
+   "ptr": 14,
+   "jp": "アーチャー",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:15",
+   "ptr": 15,
+   "jp": "ガンナー",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:16",
+   "ptr": 16,
+   "jp": "ポーター",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:17",
+   "ptr": 17,
+   "jp": "トレーダー",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:18",
+   "ptr": 18,
+   "jp": "探検家",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:19",
+   "ptr": 19,
+   "jp": "職人",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:20",
+   "ptr": 20,
+   "jp": "大工",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:21",
+   "ptr": 21,
+   "jp": "鉱山士",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:22",
+   "ptr": 22,
+   "jp": "シェフ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:23",
+   "ptr": 23,
+   "jp": "学者",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:24",
+   "ptr": 24,
+   "jp": "大砲使い",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:25",
+   "ptr": 25,
+   "jp": "剣士",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:26",
+   "ptr": 26,
+   "jp": "鎧の魔術士",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:27",
+   "ptr": 27,
+   "jp": "アークメイジ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:28",
+   "ptr": 28,
+   "jp": "学者見習い",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:29",
+   "ptr": 29,
+   "jp": "格闘王",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:30",
+   "ptr": 30,
+   "jp": "将軍 ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:31",
+   "ptr": 31,
+   "jp": "銃士",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:32",
+   "ptr": 32,
+   "jp": "ガードマスター",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:33",
+   "ptr": 33,
+   "jp": "ファベル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:34",
+   "ptr": 34,
+   "jp": "バイウルス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:35",
+   "ptr": 35,
+   "jp": "アキエス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:36",
+   "ptr": 36,
+   "jp": "エリキウス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:37",
+   "ptr": 37,
+   "jp": "クラブロ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:38",
+   "ptr": 38,
+   "jp": "ベルトール",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:39",
+   "ptr": 39,
+   "jp": "エクエス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:40",
+   "ptr": 40,
+   "jp": "マグス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:41",
+   "ptr": 41,
+   "jp": "グラディアトール",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:42",
+   "ptr": 42,
+   "jp": "サジタリウス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:43",
+   "ptr": 43,
+   "jp": "インペラトル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:44",
+   "ptr": 44,
+   "jp": "テレード",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:45",
+   "ptr": 45,
+   "jp": "マクロファージ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:46",
+   "ptr": 46,
+   "jp": "ニュートロフィル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:47",
+   "ptr": 47,
+   "jp": "ヘテロフィル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:48",
+   "ptr": 48,
+   "jp": "ポータル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:49",
+   "ptr": 49,
+   "jp": "魔封巨石",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:50",
+   "ptr": 50,
+   "jp": "抜け穴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:51",
+   "ptr": 51,
+   "jp": "ラストバイター",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:52",
+   "ptr": 52,
+   "jp": "ケルベロス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:53",
+   "ptr": 53,
+   "jp": "リッチ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:54",
+   "ptr": 54,
+   "jp": "ピクマン",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:55",
+   "ptr": 55,
+   "jp": "ナセル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:56",
+   "ptr": 56,
+   "jp": "ナシュト",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:57",
+   "ptr": 57,
+   "jp": "カマンタ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:58",
+   "ptr": 58,
+   "jp": "ファフニル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:59",
+   "ptr": 59,
+   "jp": "ジェネレイトワン",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:60",
+   "ptr": 60,
+   "jp": "魔封巨石",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:61",
+   "ptr": 61,
+   "jp": "真魔封巨石",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:62",
+   "ptr": 62,
+   "jp": "シニガミ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:63",
+   "ptr": 63,
+   "jp": "ゴールドスライム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:64",
+   "ptr": 64,
+   "jp": "ファベル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:65",
+   "ptr": 65,
+   "jp": "バイウルス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:66",
+   "ptr": 66,
+   "jp": "アキエス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:67",
+   "ptr": 67,
+   "jp": "エリキウス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:68",
+   "ptr": 68,
+   "jp": "クラブロ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:69",
+   "ptr": 69,
+   "jp": "ベルトール",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:70",
+   "ptr": 70,
+   "jp": "エクエス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:71",
+   "ptr": 71,
+   "jp": "マグス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:72",
+   "ptr": 72,
+   "jp": "グラディアトール",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:73",
+   "ptr": 73,
+   "jp": "サジタリウス",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:74",
+   "ptr": 74,
+   "jp": "インペラトル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:75",
+   "ptr": 75,
+   "jp": "テレード",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:76",
+   "ptr": 76,
+   "jp": "マクロファージ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:77",
+   "ptr": 77,
+   "jp": "ニュートロフィル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:78",
+   "ptr": 78,
+   "jp": "ヘテロフィル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:79",
+   "ptr": 79,
+   "jp": "ピクマン",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:80",
+   "ptr": 80,
+   "jp": "ナセル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:81",
+   "ptr": 81,
+   "jp": "ナシュト",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:82",
+   "ptr": 82,
+   "jp": "カマンタ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:83",
+   "ptr": 83,
+   "jp": "シオン",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:84",
+   "ptr": 84,
+   "jp": "フィア",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:85",
+   "ptr": 85,
+   "jp": "ゴーチ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:86",
+   "ptr": 86,
+   "jp": "エルカ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:87",
+   "ptr": 87,
+   "jp": "エルア",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:88",
+   "ptr": 88,
+   "jp": "アリサ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:89",
+   "ptr": 89,
+   "jp": "マリア",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:90",
+   "ptr": 90,
+   "jp": "ダイド",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:91",
+   "ptr": 91,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:92",
+   "ptr": 92,
+   "jp": "カーマット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:93",
+   "ptr": 93,
+   "jp": "ナセル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:94",
+   "ptr": 94,
+   "jp": "男",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:95",
+   "ptr": 95,
+   "jp": "女",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:96",
+   "ptr": 96,
+   "jp": "男",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:97",
+   "ptr": 97,
+   "jp": "女",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:98",
+   "ptr": 98,
+   "jp": "一般市民",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:99",
+   "ptr": 99,
+   "jp": "一般市民",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:100",
+   "ptr": 100,
+   "jp": "フィア（ダメージ）",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:101",
+   "ptr": 101,
+   "jp": "メイド",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:102",
+   "ptr": 102,
+   "jp": "家畜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:103",
+   "ptr": 103,
+   "jp": "犬",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:104",
+   "ptr": 104,
+   "jp": "ナマズ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:105",
+   "ptr": 105,
+   "jp": "ウーラ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:106",
+   "ptr": 106,
+   "jp": "ウーラ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/013:107",
+   "ptr": 107,
+   "jp": "ストライカー",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_013",
+   "status": "todo"
+  }
+ ]
+}

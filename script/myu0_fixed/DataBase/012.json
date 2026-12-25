@@ -1,0 +1,118 @@
+{
+ "format": "myu0_fixed",
+ "source": "DataBase.fbe/012",
+ "record_size": 36,
+ "record_count": 12,
+ "str_offset": 0,
+ "max_bytes": 23,
+ "entries": [
+  {
+   "id": "DataBase.fbe/012:0",
+   "ptr": 0,
+   "jp": "NONE",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/012:1",
+   "ptr": 1,
+   "jp": "ライフポーションＳ",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:2",
+   "ptr": 2,
+   "jp": "ライフポーションＭ",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:3",
+   "ptr": 3,
+   "jp": "ライフポーションＬ",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:4",
+   "ptr": 4,
+   "jp": "マナポーションＳ",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:5",
+   "ptr": 5,
+   "jp": "マナポーションＭ",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:6",
+   "ptr": 6,
+   "jp": "マナポーションＬ",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:7",
+   "ptr": 7,
+   "jp": "ヤヤナオール",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:8",
+   "ptr": 8,
+   "jp": "ヨクナオール",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:9",
+   "ptr": 9,
+   "jp": "ゲドック",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:10",
+   "ptr": 10,
+   "jp": "ノンノロイ",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/012:11",
+   "ptr": 11,
+   "jp": "タスカール",
+   "en": "",
+   "max": 23,
+   "box": "myu0_fixed_db_012",
+   "status": "todo"
+  }
+ ]
+}

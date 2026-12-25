@@ -1,0 +1,170 @@
+{
+ "format": "myu0_pool",
+ "source": "CharaScriptPack.fbe/000/013",
+ "record_size": 32,
+ "record_count": 12,
+ "fields": [
+  0
+ ],
+ "pool_prefix_hex": "",
+ "entries": [
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x180",
+   "ptr": "0x180",
+   "slots": [
+    [
+     0,
+     0
+    ]
+   ],
+   "jp": "神殿　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x187",
+   "ptr": "0x187",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "ダム　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x18e",
+   "ptr": "0x18e",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "酒場　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x195",
+   "ptr": "0x195",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "鍛冶屋",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x19c",
+   "ptr": "0x19c",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "研究所",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x1a3",
+   "ptr": "0x1a3",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "養生所",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x1aa",
+   "ptr": "0x1aa",
+   "slots": [
+    [
+     6,
+     0
+    ]
+   ],
+   "jp": "倉庫　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x1b1",
+   "ptr": "0x1b1",
+   "slots": [
+    [
+     7,
+     0
+    ]
+   ],
+   "jp": "郊外　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x1b8",
+   "ptr": "0x1b8",
+   "slots": [
+    [
+     8,
+     0
+    ]
+   ],
+   "jp": "岩男",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/013@0x1bd",
+   "ptr": "0x1bd",
+   "slots": [
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "data"
+  }
+ ]
+}

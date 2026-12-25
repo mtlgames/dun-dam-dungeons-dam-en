@@ -1,0 +1,582 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/099~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:1",
+   "ptr": 1,
+   "jp": "「よし、破壊した！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:2",
+   "ptr": 2,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:3",
+   "ptr": 3,
+   "jp": "「やったぁ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:4",
+   "ptr": 4,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:5",
+   "ptr": 5,
+   "jp": "「……ん？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:6",
+   "ptr": 6,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:7",
+   "ptr": 7,
+   "jp": "「……何も起きないよ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:8",
+   "ptr": 8,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:9",
+   "ptr": 9,
+   "jp": "「……まだ気配がある」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:10",
+   "ptr": 10,
+   "jp": "そう言ってエルカが水晶玉を操る",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:11",
+   "ptr": 11,
+   "jp": "と、テレードの体内のあちこちに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:12",
+   "ptr": 12,
+   "jp": "同じようなコアが見えた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:13",
+   "ptr": 13,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:14",
+   "ptr": 14,
+   "jp": "「！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:15",
+   "ptr": 15,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:16",
+   "ptr": 16,
+   "jp": "「……コア、たくさん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:17",
+   "ptr": 17,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:18",
+   "ptr": 18,
+   "jp": "「うええっ！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:19",
+   "ptr": 19,
+   "jp": "何でこんなにあるのさ！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:20",
+   "ptr": 20,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:21",
+   "ptr": 21,
+   "jp": "「どれかが本物なのか……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:22",
+   "ptr": 22,
+   "jp": "それとも全部本物なのか……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:23",
+   "ptr": 23,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:24",
+   "ptr": 24,
+   "jp": "「{var:04}、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:25",
+   "ptr": 25,
+   "jp": "味方が囲まれてる！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:26",
+   "ptr": 26,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:27",
+   "ptr": 27,
+   "jp": "「え！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:28",
+   "ptr": 28,
+   "jp": "{var:04}が顔を上げ、改めて視",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:29",
+   "ptr": 29,
+   "jp": "線を移すと、わき出た魔物たちに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:30",
+   "ptr": 30,
+   "jp": "囲まれる味方の姿があった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:31",
+   "ptr": 31,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:32",
+   "ptr": 32,
+   "jp": "「……どうする？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:33",
+   "ptr": 33,
+   "jp": "Ａ.撤退させる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:34",
+   "ptr": 34,
+   "jp": "Ｂ.抗戦させる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:35",
+   "ptr": 35,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:36",
+   "ptr": 36,
+   "jp": "「まずい！　撤退させよう！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:37",
+   "ptr": 37,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:38",
+   "ptr": 38,
+   "jp": "「……うん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:39",
+   "ptr": 39,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:40",
+   "ptr": 40,
+   "jp": "「エルカ！　抗戦の指示を！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:41",
+   "ptr": 41,
+   "jp": "敵部隊を撃破させるんだ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:42",
+   "ptr": 42,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:43",
+   "ptr": 43,
+   "jp": "「……危ない」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:44",
+   "ptr": 44,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:45",
+   "ptr": 45,
+   "jp": "「{var:04}！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:46",
+   "ptr": 46,
+   "jp": "敵が多すぎだよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:47",
+   "ptr": 47,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:48",
+   "ptr": 48,
+   "jp": "「……ごめん、確かに無茶だ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:49",
+   "ptr": 49,
+   "jp": "エルカ、撤退の指示を！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:50",
+   "ptr": 50,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:51",
+   "ptr": 51,
+   "jp": "「……うん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:52",
+   "ptr": 52,
+   "jp": "{var:04}たちの判断により、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:53",
+   "ptr": 53,
+   "jp": "味方の被害は最小限にすんだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:54",
+   "ptr": 54,
+   "jp": "ナセル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:55",
+   "ptr": 55,
+   "jp": "「{var:04}君、すまない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:56",
+   "ptr": 56,
+   "jp": "まさかコアが複数あるとは……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:57",
+   "ptr": 57,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:58",
+   "ptr": 58,
+   "jp": "「ナセルさん、もう一歩なんです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:59",
+   "ptr": 59,
+   "jp": "焦らないで作戦を練りましょう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:60",
+   "ptr": 60,
+   "jp": "ナセル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:61",
+   "ptr": 61,
+   "jp": "「ああ、そうだな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:62",
+   "ptr": 62,
+   "jp": "あと少しなんだ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/099~11/001:63",
+   "ptr": 63,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

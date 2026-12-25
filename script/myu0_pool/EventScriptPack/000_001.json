@@ -1,0 +1,1047 @@
+{
+ "format": "myu0_pool",
+ "source": "EventScriptPack.fbe/000/001",
+ "record_size": 36,
+ "record_count": 69,
+ "fields": [
+  0
+ ],
+ "pool_prefix_hex": "020000000000000000000000",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/000/001@0x9c0",
+   "ptr": "0x9c0",
+   "slots": [
+    [
+     0,
+     0
+    ]
+   ],
+   "jp": "いきだおれ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0x9cb",
+   "ptr": "0x9cb",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "ストライカー",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0x9d8",
+   "ptr": "0x9d8",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "修行",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0x9dd",
+   "ptr": "0x9dd",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "激戦　格闘家",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0x9ea",
+   "ptr": "0x9ea",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "トラブルメイカー",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0x9fb",
+   "ptr": "0x9fb",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "ダムの夜景から",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa0a",
+   "ptr": "0xa0a",
+   "slots": [
+    [
+     6,
+     0
+    ]
+   ],
+   "jp": "学園都市の魔王",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa19",
+   "ptr": "0xa19",
+   "slots": [
+    [
+     7,
+     0
+    ]
+   ],
+   "jp": "魔王の探し物",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa26",
+   "ptr": "0xa26",
+   "slots": [
+    [
+     8,
+     0
+    ]
+   ],
+   "jp": "オニキスと魔王",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa35",
+   "ptr": "0xa35",
+   "slots": [
+    [
+     9,
+     0
+    ]
+   ],
+   "jp": "帰還命令",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa3e",
+   "ptr": "0xa3e",
+   "slots": [
+    [
+     10,
+     0
+    ]
+   ],
+   "jp": "激戦　魔王",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa49",
+   "ptr": "0xa49",
+   "slots": [
+    [
+     11,
+     0
+    ]
+   ],
+   "jp": "隠された魔導書",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa58",
+   "ptr": "0xa58",
+   "slots": [
+    [
+     12,
+     0
+    ]
+   ],
+   "jp": "老将軍",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa5f",
+   "ptr": "0xa5f",
+   "slots": [
+    [
+     13,
+     0
+    ]
+   ],
+   "jp": "将軍の願い",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa6a",
+   "ptr": "0xa6a",
+   "slots": [
+    [
+     14,
+     0
+    ]
+   ],
+   "jp": "伝書",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa6f",
+   "ptr": "0xa6f",
+   "slots": [
+    [
+     15,
+     0
+    ]
+   ],
+   "jp": "オニキスと将軍",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa7e",
+   "ptr": "0xa7e",
+   "slots": [
+    [
+     16,
+     0
+    ]
+   ],
+   "jp": "故郷",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa83",
+   "ptr": "0xa83",
+   "slots": [
+    [
+     17,
+     0
+    ]
+   ],
+   "jp": "激戦　将軍",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa8e",
+   "ptr": "0xa8e",
+   "slots": [
+    [
+     18,
+     0
+    ]
+   ],
+   "jp": "ガンプリンセス",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xa9d",
+   "ptr": "0xa9d",
+   "slots": [
+    [
+     19,
+     0
+    ]
+   ],
+   "jp": "王道",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xaa2",
+   "ptr": "0xaa2",
+   "slots": [
+    [
+     20,
+     0
+    ]
+   ],
+   "jp": "狂王",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xaa7",
+   "ptr": "0xaa7",
+   "slots": [
+    [
+     21,
+     0
+    ]
+   ],
+   "jp": "火薬兵器",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xab0",
+   "ptr": "0xab0",
+   "slots": [
+    [
+     22,
+     0
+    ]
+   ],
+   "jp": "銃姫と銀の秘薬",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xabf",
+   "ptr": "0xabf",
+   "slots": [
+    [
+     23,
+     0
+    ]
+   ],
+   "jp": "激戦　銃姫",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xaca",
+   "ptr": "0xaca",
+   "slots": [
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "春眠",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xacf",
+   "ptr": "0xacf",
+   "slots": [
+    [
+     25,
+     0
+    ]
+   ],
+   "jp": "人狼",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xad4",
+   "ptr": "0xad4",
+   "slots": [
+    [
+     26,
+     0
+    ]
+   ],
+   "jp": "治癒魔法",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xadd",
+   "ptr": "0xadd",
+   "slots": [
+    [
+     27,
+     0
+    ]
+   ],
+   "jp": "人狼と銀の秘薬",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xaec",
+   "ptr": "0xaec",
+   "slots": [
+    [
+     28,
+     0
+    ]
+   ],
+   "jp": "人狼の師匠",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xaf7",
+   "ptr": "0xaf7",
+   "slots": [
+    [
+     29,
+     0
+    ]
+   ],
+   "jp": "決断の時",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb00",
+   "ptr": "0xb00",
+   "slots": [
+    [
+     30,
+     0
+    ]
+   ],
+   "jp": "激戦　南方人狼",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb0f",
+   "ptr": "0xb0f",
+   "slots": [
+    [
+     31,
+     0
+    ]
+   ],
+   "jp": "激励",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb14",
+   "ptr": "0xb14",
+   "slots": [
+    [
+     32,
+     0
+    ]
+   ],
+   "jp": "お告げって……？",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb25",
+   "ptr": "0xb25",
+   "slots": [
+    [
+     33,
+     0
+    ]
+   ],
+   "jp": "やりたいこと",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb32",
+   "ptr": "0xb32",
+   "slots": [
+    [
+     34,
+     0
+    ]
+   ],
+   "jp": "何をすれば……",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb41",
+   "ptr": "0xb41",
+   "slots": [
+    [
+     35,
+     0
+    ]
+   ],
+   "jp": "見回りを一緒に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb50",
+   "ptr": "0xb50",
+   "slots": [
+    [
+     36,
+     0
+    ]
+   ],
+   "jp": "好きが始まった日",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb61",
+   "ptr": "0xb61",
+   "slots": [
+    [
+     37,
+     0
+    ]
+   ],
+   "jp": "役に立ちたい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb6e",
+   "ptr": "0xb6e",
+   "slots": [
+    [
+     38,
+     0
+    ]
+   ],
+   "jp": "父の記憶",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb77",
+   "ptr": "0xb77",
+   "slots": [
+    [
+     39,
+     0
+    ]
+   ],
+   "jp": "続、父の記憶",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb84",
+   "ptr": "0xb84",
+   "slots": [
+    [
+     40,
+     0
+    ]
+   ],
+   "jp": "欲しかった言葉",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb93",
+   "ptr": "0xb93",
+   "slots": [
+    [
+     41,
+     0
+    ]
+   ],
+   "jp": "怯える樽",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xb9c",
+   "ptr": "0xb9c",
+   "slots": [
+    [
+     42,
+     0
+    ]
+   ],
+   "jp": "樽型モンスター？",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xbad",
+   "ptr": "0xbad",
+   "slots": [
+    [
+     43,
+     0
+    ]
+   ],
+   "jp": "住めば都",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xbb6",
+   "ptr": "0xbb6",
+   "slots": [
+    [
+     44,
+     0
+    ]
+   ],
+   "jp": "威勢のいいお姉さん",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xbc9",
+   "ptr": "0xbc9",
+   "slots": [
+    [
+     45,
+     0
+    ]
+   ],
+   "jp": "大嫌い",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xbd0",
+   "ptr": "0xbd0",
+   "slots": [
+    [
+     46,
+     0
+    ]
+   ],
+   "jp": "落ち込む店主",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xbdd",
+   "ptr": "0xbdd",
+   "slots": [
+    [
+     47,
+     0
+    ]
+   ],
+   "jp": "仲直り作戦",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xbe8",
+   "ptr": "0xbe8",
+   "slots": [
+    [
+     48,
+     0
+    ]
+   ],
+   "jp": "仲直り成功",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xbf3",
+   "ptr": "0xbf3",
+   "slots": [
+    [
+     49,
+     0
+    ]
+   ],
+   "jp": "変人",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xbf8",
+   "ptr": "0xbf8",
+   "slots": [
+    [
+     50,
+     0
+    ]
+   ],
+   "jp": "腐れ縁",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xbff",
+   "ptr": "0xbff",
+   "slots": [
+    [
+     51,
+     0
+    ]
+   ],
+   "jp": "研究助手",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc08",
+   "ptr": "0xc08",
+   "slots": [
+    [
+     52,
+     0
+    ]
+   ],
+   "jp": "おつかい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc11",
+   "ptr": "0xc11",
+   "slots": [
+    [
+     53,
+     0
+    ]
+   ],
+   "jp": "完成したのは……",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc22",
+   "ptr": "0xc22",
+   "slots": [
+    [
+     54,
+     0
+    ]
+   ],
+   "jp": "街の医者",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc2b",
+   "ptr": "0xc2b",
+   "slots": [
+    [
+     55,
+     0
+    ]
+   ],
+   "jp": "助手派遣",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc34",
+   "ptr": "0xc34",
+   "slots": [
+    [
+     56,
+     0
+    ]
+   ],
+   "jp": "医師の心",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc3d",
+   "ptr": "0xc3d",
+   "slots": [
+    [
+     57,
+     0
+    ]
+   ],
+   "jp": "見守る者",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc46",
+   "ptr": "0xc46",
+   "slots": [
+    [
+     58,
+     0
+    ]
+   ],
+   "jp": "からみ酒",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc4f",
+   "ptr": "0xc4f",
+   "slots": [
+    [
+     59,
+     0
+    ]
+   ],
+   "jp": "熱波の代償",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc5a",
+   "ptr": "0xc5a",
+   "slots": [
+    [
+     60,
+     0
+    ]
+   ],
+   "jp": "管理する者",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc65",
+   "ptr": "0xc65",
+   "slots": [
+    [
+     61,
+     0
+    ]
+   ],
+   "jp": "頼りになる？",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc72",
+   "ptr": "0xc72",
+   "slots": [
+    [
+     62,
+     0
+    ]
+   ],
+   "jp": "整頓の鬼",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc7b",
+   "ptr": "0xc7b",
+   "slots": [
+    [
+     63,
+     0
+    ]
+   ],
+   "jp": "ありがとう",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc86",
+   "ptr": "0xc86",
+   "slots": [
+    [
+     64,
+     0
+    ]
+   ],
+   "jp": "役目",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc8b",
+   "ptr": "0xc8b",
+   "slots": [
+    [
+     65,
+     0
+    ]
+   ],
+   "jp": "鎧の真実",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xc94",
+   "ptr": "0xc94",
+   "slots": [
+    [
+     66,
+     0
+    ]
+   ],
+   "jp": "振り向いて欲しい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xca5",
+   "ptr": "0xca5",
+   "slots": [
+    [
+     67,
+     0
+    ]
+   ],
+   "jp": "告白",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/001@0xcaa",
+   "ptr": "0xcaa",
+   "slots": [
+    [
+     68,
+     0
+    ]
+   ],
+   "jp": "もう一つの再会",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  }
+ ]
+}

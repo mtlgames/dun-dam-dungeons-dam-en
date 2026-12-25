@@ -36,8 +36,7 @@ DeSmuME's JIT misses exec hooks: every warp runs with `--debugger` (about 1.5x t
 
 ## Save (verified: edited saves load)
 8 KB EEPROM. `DDSH` header, then an `RCWB` block: u32 checksum at `0x24` = XOR of the u32 words of its
-`0x1700` bytes from `0x28`. A wrong checksum shows "バックアップメモリが破損していました" (graphics or ARM9 text,
-to find in phase 4). The first member's name is 8 u16 Shift-JIS codes at `0x28`, padded with 1; money is a u32 at
+`0x1700` bytes from `0x28`. A wrong checksum shows "バックアップメモリが破損していたので…" (ARM9 `0x0209a3dc` and `0x0209c178`). The first member's name is 8 u16 Shift-JIS codes at `0x28`, padded with 1; money is a u32 at
 `0x1510`. The game writes a save from the temple menu's フィア (record).
 
 ## String viewer

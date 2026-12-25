@@ -1,0 +1,681 @@
+{
+ "format": "ymdh",
+ "source": "DataBase.fbe/037",
+ "entries": [
+  {
+   "id": "DataBase.fbe/037:0",
+   "ptr": 0,
+   "jp": "なし",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:1",
+   "ptr": 1,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:2",
+   "ptr": 2,
+   "jp": "命中率、威力はやや下がる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:3",
+   "ptr": 3,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:4",
+   "ptr": 4,
+   "jp": "飛行系の魔物には威力が高い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:5",
+   "ptr": 5,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:6",
+   "ptr": 6,
+   "jp": "威力はやや下がる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:7",
+   "ptr": 7,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:8",
+   "ptr": 8,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:9",
+   "ptr": 9,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:10",
+   "ptr": 10,
+   "jp": "威力を下げない",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:11",
+   "ptr": 11,
+   "jp": "装備武器に対応した魔法を放つ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:12",
+   "ptr": 12,
+   "jp": "装備武器に対応した魔法を放つ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:13",
+   "ptr": 13,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:14",
+   "ptr": 14,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:15",
+   "ptr": 15,
+   "jp": "火薬、ＭＰがないとそれぞれ威力半減",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:16",
+   "ptr": 16,
+   "jp": "爆発させる横範囲攻撃",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:17",
+   "ptr": 17,
+   "jp": "ＭＰ不足時は殴りのみ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:18",
+   "ptr": 18,
+   "jp": "を放つ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:19",
+   "ptr": 19,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:20",
+   "ptr": 20,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:21",
+   "ptr": 21,
+   "jp": "薬品があれば使用し、回復する。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:22",
+   "ptr": 22,
+   "jp": "薬品の力を引き出し、高回復する。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:23",
+   "ptr": 23,
+   "jp": "象とし、敵を殴り、ダメージの１割、味方",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:24",
+   "ptr": 24,
+   "jp": "し、自分の最大ＨＰの５％まで対象のダ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:25",
+   "ptr": 25,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:26",
+   "ptr": 26,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:27",
+   "ptr": 27,
+   "jp": "御力を上昇する。ＭＰ不足時は効果なし",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:28",
+   "ptr": 28,
+   "jp": "とする。対象を薬品があれば使用し、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:29",
+   "ptr": 29,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:30",
+   "ptr": 30,
+   "jp": "命中率の高い攻撃",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:31",
+   "ptr": 31,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:32",
+   "ptr": 32,
+   "jp": "高クリティカル攻撃　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:33",
+   "ptr": 33,
+   "jp": "命中率がやや下がる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:34",
+   "ptr": 34,
+   "jp": "狙うことで、やや回避ダウン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:35",
+   "ptr": 35,
+   "jp": "命中率が低いがクリティカル率が高い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:36",
+   "ptr": 36,
+   "jp": "命中率が高い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:37",
+   "ptr": 37,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:38",
+   "ptr": 38,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:39",
+   "ptr": 39,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:40",
+   "ptr": 40,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:41",
+   "ptr": 41,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:42",
+   "ptr": 42,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:43",
+   "ptr": 43,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:44",
+   "ptr": 44,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:45",
+   "ptr": 45,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:46",
+   "ptr": 46,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:47",
+   "ptr": 47,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:48",
+   "ptr": 48,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:49",
+   "ptr": 49,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:50",
+   "ptr": 50,
+   "jp": "食により味方全体のＨＰＭＰをやや回復",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:51",
+   "ptr": 51,
+   "jp": "以降ダメージＵＰ１０％",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:52",
+   "ptr": 52,
+   "jp": "以降ダメージＵＰ１０％",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:53",
+   "ptr": 53,
+   "jp": "縦列範囲攻撃",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:54",
+   "ptr": 54,
+   "jp": "全体攻撃",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:55",
+   "ptr": 55,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:56",
+   "ptr": 56,
+   "jp": "命中率、威力はやや下がる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:57",
+   "ptr": 57,
+   "jp": "無属性魔法攻撃",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:58",
+   "ptr": 58,
+   "jp": "放つ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:59",
+   "ptr": 59,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:60",
+   "ptr": 60,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:61",
+   "ptr": 61,
+   "jp": "殴る。　ＭＰ不足時は殴りのみ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:62",
+   "ptr": 62,
+   "jp": "放つ。　ＭＰ不足時は効果低",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:63",
+   "ptr": 63,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:64",
+   "ptr": 64,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:65",
+   "ptr": 65,
+   "jp": "以降ダメージＵＰ１０％",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:66",
+   "ptr": 66,
+   "jp": "（薬品があれば使用し）回復する。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:67",
+   "ptr": 67,
+   "jp": "浸透させる打撃。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:68",
+   "ptr": 68,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:69",
+   "ptr": 69,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:70",
+   "ptr": 70,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/037:71",
+   "ptr": 71,
+   "jp": "命中率が低いがクリティカル率が高い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:72",
+   "ptr": 72,
+   "jp": "命中率、クリティカル率が高い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:73",
+   "ptr": 73,
+   "jp": "象とし、敵を殴り、ダメージの１割、味方",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/037:74",
+   "ptr": 74,
+   "jp": "し、自分の最大ＨＰの８％まで対象のダ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_037",
+   "status": "todo"
+  }
+ ]
+}

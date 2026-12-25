@@ -1,0 +1,627 @@
+{
+ "format": "ymdh",
+ "source": "ShopScriptPack.fbe/001/012~11/001",
+ "entries": [
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:0",
+   "ptr": 0,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:1",
+   "ptr": 1,
+   "jp": "「探索に部隊を送ってみよう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:2",
+   "ptr": 2,
+   "jp": "探索作戦について",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:3",
+   "ptr": 3,
+   "jp": "探索作戦が解放されました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:4",
+   "ptr": 4,
+   "jp": "これ以降、『任務』より、部隊に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:5",
+   "ptr": 5,
+   "jp": "探索作戦を割り振る事が可能です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:6",
+   "ptr": 6,
+   "jp": "探索が表示された状態で、十字ボ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:7",
+   "ptr": 7,
+   "jp": "タン上下またはタッチで作戦目標",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:8",
+   "ptr": 8,
+   "jp": "を切り替えます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:9",
+   "ptr": 9,
+   "jp": "探索の作戦目標には、戦闘訓練、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:10",
+   "ptr": 10,
+   "jp": "採掘、宝探しの３種が存在します。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:11",
+   "ptr": 11,
+   "jp": "戦闘訓練は部隊のレベルアップを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:12",
+   "ptr": 12,
+   "jp": "目的とした作戦です。死霊化した",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:13",
+   "ptr": 13,
+   "jp": "敵を倒し戦力を底上げします。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:14",
+   "ptr": 14,
+   "jp": "採掘は鉱石の入手を目的とした作",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:15",
+   "ptr": 15,
+   "jp": "戦です。鉱脈を探すため、部隊に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:16",
+   "ptr": 16,
+   "jp": "１人は鉱山士か職人が必要です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:17",
+   "ptr": 17,
+   "jp": "宝探しは魔物の残した道具や装備",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:18",
+   "ptr": 18,
+   "jp": "などを探すための作戦です。罠に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:19",
+   "ptr": 19,
+   "jp": "遭遇しやすいので注意が必要です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:20",
+   "ptr": 20,
+   "jp": "なお、遊撃部隊である『侵攻』と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:21",
+   "ptr": 21,
+   "jp": "『探索』は合わせて３部隊までと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:22",
+   "ptr": 22,
+   "jp": "なっています。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:23",
+   "ptr": 23,
+   "jp": "部隊数の制限には注意してくださ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:24",
+   "ptr": 24,
+   "jp": "い。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:25",
+   "ptr": 25,
+   "jp": "内容を確認してＡボタンか、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:26",
+   "ptr": 26,
+   "jp": "作戦目標をタッチすることで、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:27",
+   "ptr": 27,
+   "jp": "任務を変更します。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:28",
+   "ptr": 28,
+   "jp": "任務の指示が終わったら、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:29",
+   "ptr": 29,
+   "jp": "Ｂボタンか戻るボタンをタッチし",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:30",
+   "ptr": 30,
+   "jp": "て編成メニューへ戻ります。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:31",
+   "ptr": 31,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:32",
+   "ptr": 32,
+   "jp": "「……もう一度確認する？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:33",
+   "ptr": 33,
+   "jp": "お願い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:34",
+   "ptr": 34,
+   "jp": "もう大丈夫",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:35",
+   "ptr": 35,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:36",
+   "ptr": 36,
+   "jp": "「……やってみよう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:37",
+   "ptr": 37,
+   "jp": "１部隊に１３坑道の宝探しを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:38",
+   "ptr": 38,
+   "jp": "指示してみて」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:39",
+   "ptr": 39,
+   "jp": "探索作戦について",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:40",
+   "ptr": 40,
+   "jp": "探索作戦が解放されました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:41",
+   "ptr": 41,
+   "jp": "これ以降、『任務』より、部隊に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:42",
+   "ptr": 42,
+   "jp": "探索作戦を割り振る事が可能です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:43",
+   "ptr": 43,
+   "jp": "探索が表示された状態で、十字ボ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:44",
+   "ptr": 44,
+   "jp": "タン上下またはタッチで作戦目標",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:45",
+   "ptr": 45,
+   "jp": "を切り替えます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:46",
+   "ptr": 46,
+   "jp": "探索の作戦目標には、戦闘訓練、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:47",
+   "ptr": 47,
+   "jp": "採掘、宝探しの３種が存在します。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:48",
+   "ptr": 48,
+   "jp": "戦闘訓練は部隊のレベルアップを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:49",
+   "ptr": 49,
+   "jp": "目的とした作戦です。死霊化した",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:50",
+   "ptr": 50,
+   "jp": "敵を倒し戦力を底上げします。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:51",
+   "ptr": 51,
+   "jp": "採掘は鉱石の入手を目的とした作",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:52",
+   "ptr": 52,
+   "jp": "戦です。鉱脈を探すため、部隊に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:53",
+   "ptr": 53,
+   "jp": "１人は鉱山士か職人が必要です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:54",
+   "ptr": 54,
+   "jp": "宝探しは魔物の残した道具や装備",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:55",
+   "ptr": 55,
+   "jp": "などを探すための作戦です。罠に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:56",
+   "ptr": 56,
+   "jp": "遭遇しやすいので注意が必要です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:57",
+   "ptr": 57,
+   "jp": "なお、遊撃部隊である『侵攻』と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:58",
+   "ptr": 58,
+   "jp": "『探索』は合わせて３部隊までと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:59",
+   "ptr": 59,
+   "jp": "なっています。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:60",
+   "ptr": 60,
+   "jp": "部隊数の制限には注意してくださ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:61",
+   "ptr": 61,
+   "jp": "い。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:62",
+   "ptr": 62,
+   "jp": "内容を確認してＡボタンか、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:63",
+   "ptr": 63,
+   "jp": "作戦目標をタッチすることで、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:64",
+   "ptr": 64,
+   "jp": "任務を変更します。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:65",
+   "ptr": 65,
+   "jp": "任務の指示が終わったら、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:66",
+   "ptr": 66,
+   "jp": "Ｂボタンか戻るボタンをタッチし",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:67",
+   "ptr": 67,
+   "jp": "て編成メニューへ戻ります。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/012~11/001:68",
+   "ptr": 68,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "keep"
+  }
+ ]
+}

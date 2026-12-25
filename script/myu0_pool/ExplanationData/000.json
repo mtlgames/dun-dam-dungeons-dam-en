@@ -1,0 +1,12570 @@
+{
+ "format": "myu0_pool",
+ "source": "ExplanationData.fbe/000",
+ "record_size": 24,
+ "record_count": 177,
+ "fields": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "pool_prefix_hex": "0000110000010c00",
+ "entries": [
+  {
+   "id": "ExplanationData.fbe/000@0x10a0",
+   "ptr": "0x10a0",
+   "slots": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "jp": "装備なし",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x10a9",
+   "ptr": "0x10a9",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "初期に制作された銃。弓に劣る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x10c8",
+   "ptr": "0x10c8",
+   "slots": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     20,
+     1
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     22,
+     1
+    ],
+    [
+     23,
+     1
+    ],
+    [
+     24,
+     1
+    ],
+    [
+     25,
+     1
+    ],
+    [
+     26,
+     1
+    ],
+    [
+     27,
+     1
+    ],
+    [
+     28,
+     1
+    ],
+    [
+     29,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     1
+    ],
+    [
+     32,
+     1
+    ],
+    [
+     33,
+     1
+    ],
+    [
+     34,
+     1
+    ],
+    [
+     35,
+     1
+    ],
+    [
+     36,
+     1
+    ],
+    [
+     37,
+     1
+    ],
+    [
+     38,
+     1
+    ],
+    [
+     39,
+     1
+    ],
+    [
+     40,
+     1
+    ],
+    [
+     41,
+     1
+    ],
+    [
+     42,
+     1
+    ],
+    [
+     43,
+     1
+    ],
+    [
+     44,
+     1
+    ],
+    [
+     45,
+     1
+    ],
+    [
+     46,
+     1
+    ],
+    [
+     46,
+     5
+    ],
+    [
+     47,
+     1
+    ],
+    [
+     48,
+     1
+    ],
+    [
+     49,
+     1
+    ],
+    [
+     50,
+     1
+    ],
+    [
+     51,
+     1
+    ],
+    [
+     52,
+     1
+    ],
+    [
+     53,
+     1
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     55,
+     1
+    ],
+    [
+     56,
+     1
+    ],
+    [
+     57,
+     1
+    ],
+    [
+     58,
+     1
+    ],
+    [
+     59,
+     1
+    ],
+    [
+     60,
+     1
+    ],
+    [
+     61,
+     1
+    ],
+    [
+     62,
+     1
+    ],
+    [
+     63,
+     1
+    ],
+    [
+     64,
+     1
+    ],
+    [
+     65,
+     1
+    ],
+    [
+     66,
+     1
+    ],
+    [
+     67,
+     1
+    ],
+    [
+     68,
+     1
+    ],
+    [
+     69,
+     1
+    ],
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     1
+    ],
+    [
+     71,
+     1
+    ],
+    [
+     72,
+     1
+    ],
+    [
+     73,
+     1
+    ],
+    [
+     73,
+     3
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     74,
+     1
+    ],
+    [
+     74,
+     5
+    ],
+    [
+     75,
+     1
+    ],
+    [
+     75,
+     5
+    ],
+    [
+     76,
+     1
+    ],
+    [
+     76,
+     5
+    ],
+    [
+     77,
+     1
+    ],
+    [
+     77,
+     5
+    ],
+    [
+     78,
+     1
+    ],
+    [
+     79,
+     1
+    ],
+    [
+     80,
+     1
+    ],
+    [
+     81,
+     1
+    ],
+    [
+     82,
+     1
+    ],
+    [
+     82,
+     5
+    ],
+    [
+     83,
+     1
+    ],
+    [
+     84,
+     1
+    ],
+    [
+     85,
+     1
+    ],
+    [
+     86,
+     1
+    ],
+    [
+     87,
+     1
+    ],
+    [
+     88,
+     1
+    ],
+    [
+     89,
+     1
+    ],
+    [
+     89,
+     3
+    ],
+    [
+     90,
+     1
+    ],
+    [
+     90,
+     3
+    ],
+    [
+     90,
+     5
+    ],
+    [
+     91,
+     1
+    ],
+    [
+     92,
+     1
+    ],
+    [
+     93,
+     1
+    ],
+    [
+     94,
+     1
+    ],
+    [
+     95,
+     1
+    ],
+    [
+     96,
+     1
+    ],
+    [
+     97,
+     1
+    ],
+    [
+     98,
+     1
+    ],
+    [
+     99,
+     1
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     101,
+     1
+    ],
+    [
+     102,
+     1
+    ],
+    [
+     103,
+     1
+    ],
+    [
+     104,
+     1
+    ],
+    [
+     105,
+     1
+    ],
+    [
+     106,
+     1
+    ],
+    [
+     107,
+     1
+    ],
+    [
+     108,
+     1
+    ],
+    [
+     109,
+     1
+    ],
+    [
+     110,
+     1
+    ],
+    [
+     111,
+     1
+    ],
+    [
+     112,
+     1
+    ],
+    [
+     113,
+     1
+    ],
+    [
+     114,
+     1
+    ],
+    [
+     115,
+     1
+    ],
+    [
+     116,
+     1
+    ],
+    [
+     117,
+     1
+    ],
+    [
+     118,
+     1
+    ],
+    [
+     119,
+     1
+    ],
+    [
+     120,
+     1
+    ],
+    [
+     121,
+     1
+    ],
+    [
+     122,
+     1
+    ],
+    [
+     123,
+     1
+    ],
+    [
+     124,
+     1
+    ],
+    [
+     125,
+     1
+    ],
+    [
+     126,
+     1
+    ],
+    [
+     127,
+     1
+    ],
+    [
+     128,
+     1
+    ],
+    [
+     129,
+     1
+    ],
+    [
+     130,
+     1
+    ],
+    [
+     131,
+     1
+    ],
+    [
+     132,
+     1
+    ],
+    [
+     133,
+     1
+    ],
+    [
+     134,
+     1
+    ],
+    [
+     135,
+     1
+    ],
+    [
+     136,
+     1
+    ],
+    [
+     137,
+     1
+    ],
+    [
+     138,
+     1
+    ],
+    [
+     139,
+     1
+    ],
+    [
+     140,
+     1
+    ],
+    [
+     141,
+     1
+    ],
+    [
+     142,
+     1
+    ],
+    [
+     143,
+     1
+    ],
+    [
+     144,
+     1
+    ],
+    [
+     145,
+     1
+    ],
+    [
+     146,
+     1
+    ],
+    [
+     147,
+     1
+    ],
+    [
+     148,
+     1
+    ],
+    [
+     149,
+     1
+    ],
+    [
+     150,
+     1
+    ],
+    [
+     151,
+     1
+    ],
+    [
+     152,
+     1
+    ],
+    [
+     153,
+     0
+    ],
+    [
+     153,
+     1
+    ],
+    [
+     153,
+     2
+    ],
+    [
+     153,
+     3
+    ],
+    [
+     153,
+     4
+    ],
+    [
+     153,
+     5
+    ],
+    [
+     154,
+     1
+    ],
+    [
+     155,
+     1
+    ],
+    [
+     156,
+     1
+    ],
+    [
+     157,
+     1
+    ],
+    [
+     158,
+     1
+    ],
+    [
+     158,
+     2
+    ],
+    [
+     158,
+     3
+    ],
+    [
+     158,
+     4
+    ],
+    [
+     158,
+     5
+    ],
+    [
+     159,
+     1
+    ],
+    [
+     159,
+     2
+    ],
+    [
+     159,
+     3
+    ],
+    [
+     159,
+     4
+    ],
+    [
+     159,
+     5
+    ],
+    [
+     160,
+     1
+    ],
+    [
+     160,
+     2
+    ],
+    [
+     160,
+     3
+    ],
+    [
+     160,
+     4
+    ],
+    [
+     160,
+     5
+    ],
+    [
+     161,
+     1
+    ],
+    [
+     161,
+     2
+    ],
+    [
+     161,
+     3
+    ],
+    [
+     161,
+     4
+    ],
+    [
+     161,
+     5
+    ],
+    [
+     162,
+     1
+    ],
+    [
+     162,
+     2
+    ],
+    [
+     162,
+     3
+    ],
+    [
+     162,
+     4
+    ],
+    [
+     162,
+     5
+    ],
+    [
+     163,
+     1
+    ],
+    [
+     163,
+     2
+    ],
+    [
+     163,
+     3
+    ],
+    [
+     163,
+     4
+    ],
+    [
+     163,
+     5
+    ],
+    [
+     164,
+     1
+    ],
+    [
+     164,
+     2
+    ],
+    [
+     164,
+     3
+    ],
+    [
+     164,
+     4
+    ],
+    [
+     164,
+     5
+    ],
+    [
+     165,
+     1
+    ],
+    [
+     165,
+     2
+    ],
+    [
+     165,
+     3
+    ],
+    [
+     165,
+     4
+    ],
+    [
+     165,
+     5
+    ],
+    [
+     166,
+     1
+    ],
+    [
+     166,
+     2
+    ],
+    [
+     166,
+     3
+    ],
+    [
+     166,
+     4
+    ],
+    [
+     166,
+     5
+    ],
+    [
+     167,
+     1
+    ],
+    [
+     167,
+     2
+    ],
+    [
+     167,
+     3
+    ],
+    [
+     167,
+     4
+    ],
+    [
+     167,
+     5
+    ],
+    [
+     168,
+     1
+    ],
+    [
+     168,
+     2
+    ],
+    [
+     168,
+     3
+    ],
+    [
+     168,
+     4
+    ],
+    [
+     168,
+     5
+    ],
+    [
+     169,
+     1
+    ],
+    [
+     169,
+     2
+    ],
+    [
+     169,
+     3
+    ],
+    [
+     169,
+     4
+    ],
+    [
+     169,
+     5
+    ],
+    [
+     170,
+     1
+    ],
+    [
+     170,
+     2
+    ],
+    [
+     170,
+     3
+    ],
+    [
+     170,
+     4
+    ],
+    [
+     170,
+     5
+    ],
+    [
+     171,
+     1
+    ],
+    [
+     171,
+     2
+    ],
+    [
+     171,
+     3
+    ],
+    [
+     171,
+     4
+    ],
+    [
+     171,
+     5
+    ],
+    [
+     172,
+     1
+    ],
+    [
+     172,
+     2
+    ],
+    [
+     172,
+     3
+    ],
+    [
+     172,
+     4
+    ],
+    [
+     172,
+     5
+    ],
+    [
+     173,
+     1
+    ],
+    [
+     173,
+     2
+    ],
+    [
+     173,
+     3
+    ],
+    [
+     173,
+     4
+    ],
+    [
+     173,
+     5
+    ],
+    [
+     174,
+     1
+    ],
+    [
+     174,
+     2
+    ],
+    [
+     174,
+     3
+    ],
+    [
+     174,
+     4
+    ],
+    [
+     174,
+     5
+    ],
+    [
+     175,
+     1
+    ],
+    [
+     175,
+     2
+    ],
+    [
+     175,
+     3
+    ],
+    [
+     175,
+     4
+    ],
+    [
+     175,
+     5
+    ],
+    [
+     176,
+     1
+    ],
+    [
+     176,
+     2
+    ],
+    [
+     176,
+     3
+    ],
+    [
+     176,
+     4
+    ],
+    [
+     176,
+     5
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "data"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x10c9",
+   "ptr": "0x10c9",
+   "slots": [
+    [
+     1,
+     2
+    ]
+   ],
+   "jp": "後に火薬と名付けられる爆発物が",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x10e8",
+   "ptr": "0x10e8",
+   "slots": [
+    [
+     1,
+     3
+    ]
+   ],
+   "jp": "発見され、利用法が模索されたが",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1107",
+   "ptr": "0x1107",
+   "slots": [
+    [
+     1,
+     4
+    ]
+   ],
+   "jp": "魔法が幅を効かせたこの世界で、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1126",
+   "ptr": "0x1126",
+   "slots": [
+    [
+     1,
+     5
+    ]
+   ],
+   "jp": "威力の低い銃技術は一度捨てられた",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1147",
+   "ptr": "0x1147",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "銃身を伸ばし射程を上昇させた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1166",
+   "ptr": "0x1166",
+   "slots": [
+    [
+     2,
+     2
+    ]
+   ],
+   "jp": "非魔法技術によって実用性を上げ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1185",
+   "ptr": "0x1185",
+   "slots": [
+    [
+     2,
+     3
+    ]
+   ],
+   "jp": "ようと試作されたが焼け石に水。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x11a4",
+   "ptr": "0x11a4",
+   "slots": [
+    [
+     2,
+     4
+    ]
+   ],
+   "jp": "技術者は投げ槍だった。ちなみに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x11c3",
+   "ptr": "0x11c3",
+   "slots": [
+    [
+     2,
+     5
+    ]
+   ],
+   "jp": "これの威力は子供の投石と同程度",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x11e2",
+   "ptr": "0x11e2",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "着火システム変更。故障しやすい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1203",
+   "ptr": "0x1203",
+   "slots": [
+    [
+     3,
+     2
+    ]
+   ],
+   "jp": "稼働部品が増えたことによりメン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1222",
+   "ptr": "0x1222",
+   "slots": [
+    [
+     3,
+     3
+    ]
+   ],
+   "jp": "テ性が悪化した試行錯誤時代の品。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1243",
+   "ptr": "0x1243",
+   "slots": [
+    [
+     3,
+     4
+    ]
+   ],
+   "jp": "暴発性も高く、銃の悪名を高くし",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1262",
+   "ptr": "0x1262",
+   "slots": [
+    [
+     3,
+     5
+    ]
+   ],
+   "jp": "た原因とも言われる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1277",
+   "ptr": "0x1277",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "操作性と速射性に注力した実験作。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1298",
+   "ptr": "0x1298",
+   "slots": [
+    [
+     4,
+     2
+    ]
+   ],
+   "jp": "より遠くへ、より強くという概念",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x12b7",
+   "ptr": "0x12b7",
+   "slots": [
+    [
+     4,
+     3
+    ]
+   ],
+   "jp": "を捨てようやく実用的になった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x12d6",
+   "ptr": "0x12d6",
+   "slots": [
+    [
+     4,
+     4
+    ]
+   ],
+   "jp": "嫌がらせのための武器、支援兵器",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x12f5",
+   "ptr": "0x12f5",
+   "slots": [
+    [
+     4,
+     5
+    ]
+   ],
+   "jp": "として確立された新しい銃である",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1314",
+   "ptr": "0x1314",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "魔力を用い、命中が上昇した傑作。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1335",
+   "ptr": "0x1335",
+   "slots": [
+    [
+     5,
+     2
+    ]
+   ],
+   "jp": "では、魔法使いのための銃とは、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1354",
+   "ptr": "0x1354",
+   "slots": [
+    [
+     5,
+     3
+    ]
+   ],
+   "jp": "と開発されたこの銃は革命となる",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1373",
+   "ptr": "0x1373",
+   "slots": [
+    [
+     5,
+     4
+    ]
+   ],
+   "jp": "火薬は魔法との併用で威力を発揮",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1392",
+   "ptr": "0x1392",
+   "slots": [
+    [
+     5,
+     5
+    ]
+   ],
+   "jp": "し始めた。新しい夜明けだった",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x13af",
+   "ptr": "0x13af",
+   "slots": [
+    [
+     6,
+     0
+    ]
+   ],
+   "jp": "貫通性を上昇させた帝国制式銃。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x13ce",
+   "ptr": "0x13ce",
+   "slots": [
+    [
+     6,
+     2
+    ]
+   ],
+   "jp": "対ウィザード計画、彼らの魔法障",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x13ed",
+   "ptr": "0x13ed",
+   "slots": [
+    [
+     6,
+     3
+    ]
+   ],
+   "jp": "壁を破壊するため練られた技術。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x140c",
+   "ptr": "0x140c",
+   "slots": [
+    [
+     6,
+     4
+    ]
+   ],
+   "jp": "魔法付加により”回転”の呪いを",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x142b",
+   "ptr": "0x142b",
+   "slots": [
+    [
+     6,
+     5
+    ]
+   ],
+   "jp": "得た弾丸は障壁を容易に貫いた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x144a",
+   "ptr": "0x144a",
+   "slots": [
+    [
+     7,
+     0
+    ]
+   ],
+   "jp": "威力を追求した大口径銃。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1463",
+   "ptr": "0x1463",
+   "slots": [
+    [
+     7,
+     2
+    ]
+   ],
+   "jp": "対重装兵計画、彼らの鎧と盾を破",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1482",
+   "ptr": "0x1482",
+   "slots": [
+    [
+     7,
+     3
+    ]
+   ],
+   "jp": "壊するために練られた技術。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x149d",
+   "ptr": "0x149d",
+   "slots": [
+    [
+     7,
+     4
+    ]
+   ],
+   "jp": "巨大な弾頭は衝突と同時に弾け、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x14bc",
+   "ptr": "0x14bc",
+   "slots": [
+    [
+     7,
+     5
+    ]
+   ],
+   "jp": "盾や鎧を切り裂くのだった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x14d7",
+   "ptr": "0x14d7",
+   "slots": [
+    [
+     8,
+     0
+    ]
+   ],
+   "jp": "古代遺物、闇のような色をした銃。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x14f8",
+   "ptr": "0x14f8",
+   "slots": [
+    [
+     8,
+     2
+    ]
+   ],
+   "jp": "今でこそ銃として使用しているが",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1517",
+   "ptr": "0x1517",
+   "slots": [
+    [
+     8,
+     3
+    ]
+   ],
+   "jp": "かつて、銃だった保証はない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1534",
+   "ptr": "0x1534",
+   "slots": [
+    [
+     8,
+     4
+    ]
+   ],
+   "jp": "”魔の寝所”同タイプの発掘され",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1553",
+   "ptr": "0x1553",
+   "slots": [
+    [
+     8,
+     5
+    ]
+   ],
+   "jp": "た遺跡にはこうあった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x156a",
+   "ptr": "0x156a",
+   "slots": [
+    [
+     9,
+     0
+    ]
+   ],
+   "jp": "自走する大砲。着弾予想は匠の技。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x158b",
+   "ptr": "0x158b",
+   "slots": [
+    [
+     9,
+     2
+    ]
+   ],
+   "jp": "ある学者により、多人数で動かし",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x15aa",
+   "ptr": "0x15aa",
+   "slots": [
+    [
+     9,
+     3
+    ]
+   ],
+   "jp": "ていた砲に自走機能が発明された",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x15c9",
+   "ptr": "0x15c9",
+   "slots": [
+    [
+     9,
+     4
+    ]
+   ],
+   "jp": "魔法と火薬で石を飛ばす投石大砲",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x15e8",
+   "ptr": "0x15e8",
+   "slots": [
+    [
+     9,
+     5
+    ]
+   ],
+   "jp": "の基礎となった兵器",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x15fb",
+   "ptr": "0x15fb",
+   "slots": [
+    [
+     10,
+     0
+    ]
+   ],
+   "jp": "岩を飛ばす大砲。弾が安定しない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x161c",
+   "ptr": "0x161c",
+   "slots": [
+    [
+     10,
+     2
+    ]
+   ],
+   "jp": "弾の入手が容易な投石大砲の普及",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x163b",
+   "ptr": "0x163b",
+   "slots": [
+    [
+     10,
+     3
+    ]
+   ],
+   "jp": "品。まだ威力は低く投石機に劣る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x165c",
+   "ptr": "0x165c",
+   "slots": [
+    [
+     10,
+     4
+    ]
+   ],
+   "jp": "砲は効果範囲が広いので、命中精",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x167b",
+   "ptr": "0x167b",
+   "slots": [
+    [
+     10,
+     5
+    ]
+   ],
+   "jp": "度は重要視されていなかった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1698",
+   "ptr": "0x1698",
+   "slots": [
+    [
+     11,
+     0
+    ]
+   ],
+   "jp": "炸裂性の高い弾を飛ばす大砲。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x16b5",
+   "ptr": "0x16b5",
+   "slots": [
+    [
+     11,
+     2
+    ]
+   ],
+   "jp": "より効果範囲を広げようと中空の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x16d4",
+   "ptr": "0x16d4",
+   "slots": [
+    [
+     11,
+     3
+    ]
+   ],
+   "jp": "弾に色々なものをつめて発射する",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x16f3",
+   "ptr": "0x16f3",
+   "slots": [
+    [
+     11,
+     4
+    ]
+   ],
+   "jp": "軽量化と同時に自走機能が強化さ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1712",
+   "ptr": "0x1712",
+   "slots": [
+    [
+     11,
+     5
+    ]
+   ],
+   "jp": "れ、超信地旋回が可能となった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1731",
+   "ptr": "0x1731",
+   "slots": [
+    [
+     12,
+     0
+    ]
+   ],
+   "jp": "魔法着火機構を重視した大砲。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x174e",
+   "ptr": "0x174e",
+   "slots": [
+    [
+     12,
+     2
+    ]
+   ],
+   "jp": "その真の力は追随を許さぬ悪路走",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x176d",
+   "ptr": "0x176d",
+   "slots": [
+    [
+     12,
+     3
+    ]
+   ],
+   "jp": "破性能、自走機能に現れていた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x178c",
+   "ptr": "0x178c",
+   "slots": [
+    [
+     12,
+     4
+    ]
+   ],
+   "jp": "川を、砂漠を、崖を、あらゆる難",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x17ab",
+   "ptr": "0x17ab",
+   "slots": [
+    [
+     12,
+     5
+    ]
+   ],
+   "jp": "所を超え、それは常に主と共に。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x17ca",
+   "ptr": "0x17ca",
+   "slots": [
+    [
+     13,
+     0
+    ]
+   ],
+   "jp": "魔法着火機構を備えた強力な大砲。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x17eb",
+   "ptr": "0x17eb",
+   "slots": [
+    [
+     13,
+     2
+    ]
+   ],
+   "jp": "自走機能を廃したものは帝国の多",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x180a",
+   "ptr": "0x180a",
+   "slots": [
+    [
+     13,
+     3
+    ]
+   ],
+   "jp": "くの拠点で利用されている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1825",
+   "ptr": "0x1825",
+   "slots": [
+    [
+     13,
+     4
+    ]
+   ],
+   "jp": "外観通りに無骨な機構で作られ、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1844",
+   "ptr": "0x1844",
+   "slots": [
+    [
+     13,
+     5
+    ]
+   ],
+   "jp": "部品数も少ない安定した兵器",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x185f",
+   "ptr": "0x185f",
+   "slots": [
+    [
+     14,
+     0
+    ]
+   ],
+   "jp": "大口径に魔強化されたカノン砲。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x187e",
+   "ptr": "0x187e",
+   "slots": [
+    [
+     14,
+     2
+    ]
+   ],
+   "jp": "自走化には１００人のウィザード",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x189d",
+   "ptr": "0x189d",
+   "slots": [
+    [
+     14,
+     3
+    ]
+   ],
+   "jp": "の７日分の魔力が必要だった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x18ba",
+   "ptr": "0x18ba",
+   "slots": [
+    [
+     14,
+     4
+    ]
+   ],
+   "jp": "砲に車輪を付けた奴は死ねば良い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x18db",
+   "ptr": "0x18db",
+   "slots": [
+    [
+     14,
+     5
+    ]
+   ],
+   "jp": "疲労した魔術士らは後に語った。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x18fa",
+   "ptr": "0x18fa",
+   "slots": [
+    [
+     15,
+     0
+    ]
+   ],
+   "jp": "威力のみを追求した超重砲。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1915",
+   "ptr": "0x1915",
+   "slots": [
+    [
+     15,
+     2
+    ]
+   ],
+   "jp": "古代帝国同士の戦争で使われ、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1932",
+   "ptr": "0x1932",
+   "slots": [
+    [
+     15,
+     3
+    ]
+   ],
+   "jp": "史上最大の大きさを誇る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x194b",
+   "ptr": "0x194b",
+   "slots": [
+    [
+     15,
+     4
+    ]
+   ],
+   "jp": "その重量と破壊力は、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1960",
+   "ptr": "0x1960",
+   "slots": [
+    [
+     15,
+     5
+    ]
+   ],
+   "jp": "現代においても並ぶものはない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x197f",
+   "ptr": "0x197f",
+   "slots": [
+    [
+     16,
+     0
+    ]
+   ],
+   "jp": "古代遺物から再構成された巨砲。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x199e",
+   "ptr": "0x199e",
+   "slots": [
+    [
+     16,
+     2
+    ]
+   ],
+   "jp": "元となった遺跡『破壊された砲』",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x19bd",
+   "ptr": "0x19bd",
+   "slots": [
+    [
+     16,
+     3
+    ]
+   ],
+   "jp": "は城並みの巨大さを誇る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x19d6",
+   "ptr": "0x19d6",
+   "slots": [
+    [
+     16,
+     4
+    ]
+   ],
+   "jp": "伝説によると元となる砲の弾は",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x19f3",
+   "ptr": "0x19f3",
+   "slots": [
+    [
+     16,
+     5
+    ]
+   ],
+   "jp": "天の星々にまで届いたと言う。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1a10",
+   "ptr": "0x1a10",
+   "slots": [
+    [
+     17,
+     0
+    ]
+   ],
+   "jp": "刀身が短い主武装の予備の小刀。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1a2f",
+   "ptr": "0x1a2f",
+   "slots": [
+    [
+     17,
+     2
+    ]
+   ],
+   "jp": "刃渡り３０ｃｍ以上、６０ｃｍ未",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1a4e",
+   "ptr": "0x1a4e",
+   "slots": [
+    [
+     17,
+     3
+    ]
+   ],
+   "jp": "満の刃物を指す。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1a5f",
+   "ptr": "0x1a5f",
+   "slots": [
+    [
+     17,
+     4
+    ]
+   ],
+   "jp": "比較的入手は容易。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1a72",
+   "ptr": "0x1a72",
+   "slots": [
+    [
+     18,
+     0
+    ]
+   ],
+   "jp": "短く、狭い場所でも扱いやすい刀。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1a93",
+   "ptr": "0x1a93",
+   "slots": [
+    [
+     18,
+     2
+    ]
+   ],
+   "jp": "小太刀術という、柔術的な技法を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1ab2",
+   "ptr": "0x1ab2",
+   "slots": [
+    [
+     18,
+     3
+    ]
+   ],
+   "jp": "用いる剣術に使われる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1ac9",
+   "ptr": "0x1ac9",
+   "slots": [
+    [
+     18,
+     4
+    ]
+   ],
+   "jp": "脇差のうち、特に長めの物を指す",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1ae8",
+   "ptr": "0x1ae8",
+   "slots": [
+    [
+     18,
+     5
+    ]
+   ],
+   "jp": "とされている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1af7",
+   "ptr": "0x1af7",
+   "slots": [
+    [
+     19,
+     0
+    ]
+   ],
+   "jp": "最も一般的な長さ、強度の刀。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1b14",
+   "ptr": "0x1b14",
+   "slots": [
+    [
+     19,
+     2
+    ]
+   ],
+   "jp": "７０ｃｍ～９０ｃｍ程度の長さが",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1b33",
+   "ptr": "0x1b33",
+   "slots": [
+    [
+     19,
+     3
+    ]
+   ],
+   "jp": "ある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1b3a",
+   "ptr": "0x1b3a",
+   "slots": [
+    [
+     19,
+     4
+    ]
+   ],
+   "jp": "腰に帯びた際に抜刀しやすいよう",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1b59",
+   "ptr": "0x1b59",
+   "slots": [
+    [
+     19,
+     5
+    ]
+   ],
+   "jp": "に工夫されている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1b6c",
+   "ptr": "0x1b6c",
+   "slots": [
+    [
+     20,
+     0
+    ]
+   ],
+   "jp": "獣が化けて打ったとされる鋭い刀。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1b8d",
+   "ptr": "0x1b8d",
+   "slots": [
+    [
+     20,
+     2
+    ]
+   ],
+   "jp": "刀身には三日月を模した特徴的な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1bac",
+   "ptr": "0x1bac",
+   "slots": [
+    [
+     20,
+     3
+    ]
+   ],
+   "jp": "刃文が入っている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1bbf",
+   "ptr": "0x1bbf",
+   "slots": [
+    [
+     20,
+     4
+    ]
+   ],
+   "jp": "時の執政者に献上され、宝刀と",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1bdc",
+   "ptr": "0x1bdc",
+   "slots": [
+    [
+     20,
+     5
+    ]
+   ],
+   "jp": "された。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1be5",
+   "ptr": "0x1be5",
+   "slots": [
+    [
+     21,
+     0
+    ]
+   ],
+   "jp": "刀身の半分以上が両刃の刀。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1c00",
+   "ptr": "0x1c00",
+   "slots": [
+    [
+     21,
+     2
+    ]
+   ],
+   "jp": "緩やかな反りを持ち、斬撃よりも",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1c1f",
+   "ptr": "0x1c1f",
+   "slots": [
+    [
+     21,
+     3
+    ]
+   ],
+   "jp": "刺突に適した造りになっている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1c3e",
+   "ptr": "0x1c3e",
+   "slots": [
+    [
+     21,
+     4
+    ]
+   ],
+   "jp": "大鴉の羽から出てきたという、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1c5b",
+   "ptr": "0x1c5b",
+   "slots": [
+    [
+     21,
+     5
+    ],
+    [
+     40,
+     5
+    ]
+   ],
+   "jp": "伝承がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1c68",
+   "ptr": "0x1c68",
+   "slots": [
+    [
+     22,
+     0
+    ]
+   ],
+   "jp": "凄まじい切れ味と強度を誇る刀。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1c87",
+   "ptr": "0x1c87",
+   "slots": [
+    [
+     22,
+     2
+    ]
+   ],
+   "jp": "天下に名高い、名匠の手によって",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1ca6",
+   "ptr": "0x1ca6",
+   "slots": [
+    [
+     22,
+     3
+    ]
+   ],
+   "jp": "作刀された最上大業物。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1cbd",
+   "ptr": "0x1cbd",
+   "slots": [
+    [
+     22,
+     4
+    ]
+   ],
+   "jp": "その刀身は、折れず曲がらず良く",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1cdc",
+   "ptr": "0x1cdc",
+   "slots": [
+    [
+     22,
+     5
+    ]
+   ],
+   "jp": "斬れると言われている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1cf3",
+   "ptr": "0x1cf3",
+   "slots": [
+    [
+     23,
+     0
+    ]
+   ],
+   "jp": "神話にも登場する伝説の刀。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1d0e",
+   "ptr": "0x1d0e",
+   "slots": [
+    [
+     23,
+     2
+    ]
+   ],
+   "jp": "様々な名があり、たびたび神話に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1d2d",
+   "ptr": "0x1d2d",
+   "slots": [
+    [
+     23,
+     3
+    ]
+   ],
+   "jp": "登場する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1d38",
+   "ptr": "0x1d38",
+   "slots": [
+    [
+     23,
+     4
+    ]
+   ],
+   "jp": "火の神を斬った血から、神を生み",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1d57",
+   "ptr": "0x1d57",
+   "slots": [
+    [
+     23,
+     5
+    ]
+   ],
+   "jp": "出したという伝承がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1d70",
+   "ptr": "0x1d70",
+   "slots": [
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "不幸を呼ぶとされる妖刀。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1d89",
+   "ptr": "0x1d89",
+   "slots": [
+    [
+     24,
+     2
+    ]
+   ],
+   "jp": "意志があるとされ、切れ味がその",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1da8",
+   "ptr": "0x1da8",
+   "slots": [
+    [
+     24,
+     3
+    ]
+   ],
+   "jp": "時々によって変化する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1dbf",
+   "ptr": "0x1dbf",
+   "slots": [
+    [
+     24,
+     4
+    ]
+   ],
+   "jp": "過去の持ち主には非業の死を遂げ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1dde",
+   "ptr": "0x1dde",
+   "slots": [
+    [
+     24,
+     5
+    ]
+   ],
+   "jp": "ている者が多数存在する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1df7",
+   "ptr": "0x1df7",
+   "slots": [
+    [
+     25,
+     0
+    ]
+   ],
+   "jp": "輪の外側に刃の付いた投擲武器。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1e16",
+   "ptr": "0x1e16",
+   "slots": [
+    [
+     25,
+     2
+    ]
+   ],
+   "jp": "円盤を指で挟むようにして投擲す",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1e35",
+   "ptr": "0x1e35",
+   "slots": [
+    [
+     25,
+     3
+    ],
+    [
+     25,
+     5
+    ],
+    [
+     37,
+     5
+    ],
+    [
+     41,
+     3
+    ],
+    [
+     98,
+     3
+    ],
+    [
+     119,
+     5
+    ]
+   ],
+   "jp": "る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1e3a",
+   "ptr": "0x1e3a",
+   "slots": [
+    [
+     25,
+     4
+    ]
+   ],
+   "jp": "極薄の鉄製のため、切れ味に優れ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1e59",
+   "ptr": "0x1e59",
+   "slots": [
+    [
+     26,
+     0
+    ]
+   ],
+   "jp": "円に近く、切れ味を増した戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1e78",
+   "ptr": "0x1e78",
+   "slots": [
+    [
+     26,
+     2
+    ]
+   ],
+   "jp": "満月を模した、真円の形に加工さ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1e97",
+   "ptr": "0x1e97",
+   "slots": [
+    [
+     26,
+     3
+    ],
+    [
+     87,
+     3
+    ],
+    [
+     120,
+     3
+    ],
+    [
+     136,
+     5
+    ]
+   ],
+   "jp": "れている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1ea2",
+   "ptr": "0x1ea2",
+   "slots": [
+    [
+     26,
+     4
+    ]
+   ],
+   "jp": "鋼鉄製で飛輪に比べて強度、威力",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1ec1",
+   "ptr": "0x1ec1",
+   "slots": [
+    [
+     26,
+     5
+    ]
+   ],
+   "jp": "共に勝る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1ecc",
+   "ptr": "0x1ecc",
+   "slots": [
+    [
+     27,
+     0
+    ]
+   ],
+   "jp": "刃が分かれ、使いやすい戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1ee9",
+   "ptr": "0x1ee9",
+   "slots": [
+    [
+     27,
+     2
+    ]
+   ],
+   "jp": "その形状から、握りこんで扱うこ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1f08",
+   "ptr": "0x1f08",
+   "slots": [
+    [
+     27,
+     3
+    ]
+   ],
+   "jp": "とが出来る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1f15",
+   "ptr": "0x1f15",
+   "slots": [
+    [
+     27,
+     4
+    ]
+   ],
+   "jp": "他に比べて重量があるが、その分",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1f34",
+   "ptr": "0x1f34",
+   "slots": [
+    [
+     27,
+     5
+    ]
+   ],
+   "jp": "強度と威力も高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1f47",
+   "ptr": "0x1f47",
+   "slots": [
+    [
+     28,
+     0
+    ]
+   ],
+   "jp": "炎を模した戦輪。殺傷力が高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1f66",
+   "ptr": "0x1f66",
+   "slots": [
+    [
+     28,
+     2
+    ]
+   ],
+   "jp": "拝火教の暗殺者が使用したと言わ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1f85",
+   "ptr": "0x1f85",
+   "slots": [
+    [
+     28,
+     3
+    ]
+   ],
+   "jp": "れるが、儀式用という説もある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1fa4",
+   "ptr": "0x1fa4",
+   "slots": [
+    [
+     28,
+     4
+    ]
+   ],
+   "jp": "傷が治りにくいことは、最近まで",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1fc3",
+   "ptr": "0x1fc3",
+   "slots": [
+    [
+     28,
+     5
+    ]
+   ],
+   "jp": "呪いだとされていた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1fd8",
+   "ptr": "0x1fd8",
+   "slots": [
+    [
+     29,
+     0
+    ]
+   ],
+   "jp": "刃が回転するように作られた戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x1ff9",
+   "ptr": "0x1ff9",
+   "slots": [
+    [
+     29,
+     2
+    ]
+   ],
+   "jp": "回転する刃は空気を切り裂き、遠",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2018",
+   "ptr": "0x2018",
+   "slots": [
+    [
+     29,
+     3
+    ]
+   ],
+   "jp": "くまで投げることが可能。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2031",
+   "ptr": "0x2031",
+   "slots": [
+    [
+     29,
+     4
+    ]
+   ],
+   "jp": "一説によると武器ではなく、競技",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2050",
+   "ptr": "0x2050",
+   "slots": [
+    [
+     29,
+     5
+    ]
+   ],
+   "jp": "用の道具だったとされる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2069",
+   "ptr": "0x2069",
+   "slots": [
+    [
+     30,
+     0
+    ]
+   ],
+   "jp": "薄く加工された三日月型の戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2088",
+   "ptr": "0x2088",
+   "slots": [
+    [
+     30,
+     2
+    ]
+   ],
+   "jp": "風を掴みやすい加工がなされてお",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x20a7",
+   "ptr": "0x20a7",
+   "slots": [
+    [
+     30,
+     3
+    ]
+   ],
+   "jp": "り、安定感のある飛び方をする。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x20c6",
+   "ptr": "0x20c6",
+   "slots": [
+    [
+     30,
+     4
+    ]
+   ],
+   "jp": "特殊な獣の骨を利用していて、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x20e3",
+   "ptr": "0x20e3",
+   "slots": [
+    [
+     30,
+     5
+    ]
+   ],
+   "jp": "軽量だが硬度が高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x20f8",
+   "ptr": "0x20f8",
+   "slots": [
+    [
+     31,
+     0
+    ]
+   ],
+   "jp": "限界まで薄く作られた戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2113",
+   "ptr": "0x2113",
+   "slots": [
+    [
+     31,
+     2
+    ]
+   ],
+   "jp": "本来、戦輪は投射され楕円軌道で",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2132",
+   "ptr": "0x2132",
+   "slots": [
+    [
+     31,
+     3
+    ]
+   ],
+   "jp": "飛ぶのだが、室内は空間不足。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x214f",
+   "ptr": "0x214f",
+   "slots": [
+    [
+     31,
+     4
+    ]
+   ],
+   "jp": "殴るように剣のように使われてい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x216e",
+   "ptr": "0x216e",
+   "slots": [
+    [
+     31,
+     5
+    ]
+   ],
+   "jp": "るが、結構具合がいいらしい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x218b",
+   "ptr": "0x218b",
+   "slots": [
+    [
+     32,
+     0
+    ]
+   ],
+   "jp": "命を吸い、刃が赤く染まった戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x21ac",
+   "ptr": "0x21ac",
+   "slots": [
+    [
+     32,
+     2
+    ]
+   ],
+   "jp": "暗殺者の一族に伝わる一族の当主",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x21cb",
+   "ptr": "0x21cb",
+   "slots": [
+    [
+     32,
+     3
+    ]
+   ],
+   "jp": "の証。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x21d2",
+   "ptr": "0x21d2",
+   "slots": [
+    [
+     32,
+     4
+    ]
+   ],
+   "jp": "使用者の心に合わせて鋭さが変化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x21f1",
+   "ptr": "0x21f1",
+   "slots": [
+    [
+     32,
+     5
+    ]
+   ],
+   "jp": "すると言われている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2206",
+   "ptr": "0x2206",
+   "slots": [
+    [
+     33,
+     0
+    ]
+   ],
+   "jp": "刺突に向いた、小型の短剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2221",
+   "ptr": "0x2221",
+   "slots": [
+    [
+     33,
+     2
+    ]
+   ],
+   "jp": "１０ｃｍ～３０ｃｍ程度の長さが",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2240",
+   "ptr": "0x2240",
+   "slots": [
+    [
+     33,
+     3
+    ]
+   ],
+   "jp": "あり、両刃。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x224d",
+   "ptr": "0x224d",
+   "slots": [
+    [
+     33,
+     4
+    ]
+   ],
+   "jp": "威力は低く、的確に急所を狙う",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x226a",
+   "ptr": "0x226a",
+   "slots": [
+    [
+     33,
+     5
+    ]
+   ],
+   "jp": "必要がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2277",
+   "ptr": "0x2277",
+   "slots": [
+    [
+     34,
+     0
+    ]
+   ],
+   "jp": "一般的にも広く利用される短剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2296",
+   "ptr": "0x2296",
+   "slots": [
+    [
+     34,
+     2
+    ]
+   ],
+   "jp": "凹状に湾曲した刀身を持ち、汎用",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x22b5",
+   "ptr": "0x22b5",
+   "slots": [
+    [
+     34,
+     3
+    ]
+   ],
+   "jp": "性の高い大型の刃物。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x22ca",
+   "ptr": "0x22ca",
+   "slots": [
+    [
+     34,
+     4
+    ]
+   ],
+   "jp": "刃の重みが刃先にくるように計算",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x22e9",
+   "ptr": "0x22e9",
+   "slots": [
+    [
+     34,
+     5
+    ]
+   ],
+   "jp": "されている為、殺傷力が高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2306",
+   "ptr": "0x2306",
+   "slots": [
+    [
+     35,
+     0
+    ]
+   ],
+   "jp": "刺すことに特化した短剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x231f",
+   "ptr": "0x231f",
+   "slots": [
+    [
+     35,
+     2
+    ]
+   ],
+   "jp": "握りが鍔と平行になっていて、拳",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x233e",
+   "ptr": "0x233e",
+   "slots": [
+    [
+     35,
+     3
+    ]
+   ],
+   "jp": "で殴りつけるように使用する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x235b",
+   "ptr": "0x235b",
+   "slots": [
+    [
+     35,
+     4
+    ]
+   ],
+   "jp": "その握り形から、鎧を貫通しやす",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x237a",
+   "ptr": "0x237a",
+   "slots": [
+    [
+     35,
+     5
+    ]
+   ],
+   "jp": "くなっている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2389",
+   "ptr": "0x2389",
+   "slots": [
+    [
+     36,
+     0
+    ]
+   ],
+   "jp": "十字架の様な形状をした短剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x23a6",
+   "ptr": "0x23a6",
+   "slots": [
+    [
+     36,
+     2
+    ]
+   ],
+   "jp": "３０ｃｍ程度の長さがあり、鎧の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x23c5",
+   "ptr": "0x23c5",
+   "slots": [
+    [
+     36,
+     3
+    ]
+   ],
+   "jp": "隙間を狙う為の武器。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x23da",
+   "ptr": "0x23da",
+   "slots": [
+    [
+     36,
+     4
+    ]
+   ],
+   "jp": "リーチが短いため、主にとどめ用",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x23f9",
+   "ptr": "0x23f9",
+   "slots": [
+    [
+     36,
+     5
+    ]
+   ],
+   "jp": "の武器とされる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x240a",
+   "ptr": "0x240a",
+   "slots": [
+    [
+     37,
+     0
+    ]
+   ],
+   "jp": "ガードが湾曲している短剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2425",
+   "ptr": "0x2425",
+   "slots": [
+    [
+     37,
+     2
+    ]
+   ],
+   "jp": "３０ｃｍ～５０ｃｍ程度の長さを",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2444",
+   "ptr": "0x2444",
+   "slots": [
+    [
+     37,
+     3
+    ]
+   ],
+   "jp": "持つ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x244b",
+   "ptr": "0x244b",
+   "slots": [
+    [
+     37,
+     4
+    ]
+   ],
+   "jp": "使い勝手が良く、広く普及してい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x246a",
+   "ptr": "0x246a",
+   "slots": [
+    [
+     38,
+     0
+    ]
+   ],
+   "jp": "過酷な状況でも耐える硬さの短剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x248b",
+   "ptr": "0x248b",
+   "slots": [
+    [
+     38,
+     2
+    ]
+   ],
+   "jp": "３０ｃｍ～４０ｃｍ程度の長さを",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x24aa",
+   "ptr": "0x24aa",
+   "slots": [
+    [
+     38,
+     3
+    ]
+   ],
+   "jp": "持つ武器。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x24b5",
+   "ptr": "0x24b5",
+   "slots": [
+    [
+     38,
+     4
+    ]
+   ],
+   "jp": "相手の攻撃を受けやすく、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x24ce",
+   "ptr": "0x24ce",
+   "slots": [
+    [
+     38,
+     5
+    ]
+   ],
+   "jp": "攻撃よりも防御に向いている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x24eb",
+   "ptr": "0x24eb",
+   "slots": [
+    [
+     39,
+     0
+    ]
+   ],
+   "jp": "『突き刺すもの』と呼ばれる短剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x250c",
+   "ptr": "0x250c",
+   "slots": [
+    [
+     39,
+     2
+    ]
+   ],
+   "jp": "神話で竜が所持していたと言われ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x252b",
+   "ptr": "0x252b",
+   "slots": [
+    [
+     39,
+     3
+    ],
+    [
+     48,
+     3
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     71,
+     5
+    ],
+    [
+     86,
+     5
+    ]
+   ],
+   "jp": "ている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2534",
+   "ptr": "0x2534",
+   "slots": [
+    [
+     39,
+     4
+    ]
+   ],
+   "jp": "どんなものも突き刺すことができ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2553",
+   "ptr": "0x2553",
+   "slots": [
+    [
+     39,
+     5
+    ]
+   ],
+   "jp": "るという伝承がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2568",
+   "ptr": "0x2568",
+   "slots": [
+    [
+     40,
+     0
+    ]
+   ],
+   "jp": "神話にも登場する謎多き短剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2585",
+   "ptr": "0x2585",
+   "slots": [
+    [
+     40,
+     2
+    ]
+   ],
+   "jp": "野生の鹿を一撃で刺し貫いたとい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x25a4",
+   "ptr": "0x25a4",
+   "slots": [
+    [
+     40,
+     3
+    ]
+   ],
+   "jp": "う短剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x25ad",
+   "ptr": "0x25ad",
+   "slots": [
+    [
+     40,
+     4
+    ]
+   ],
+   "jp": "古代のとある英雄が用いたという",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x25cc",
+   "ptr": "0x25cc",
+   "slots": [
+    [
+     41,
+     0
+    ]
+   ],
+   "jp": "拳を保護する帯状の布。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x25e3",
+   "ptr": "0x25e3",
+   "slots": [
+    [
+     41,
+     2
+    ]
+   ],
+   "jp": "伸縮性の高い布素材で作られてい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2602",
+   "ptr": "0x2602",
+   "slots": [
+    [
+     41,
+     4
+    ]
+   ],
+   "jp": "主に自らの攻撃による負傷を防ぐ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2621",
+   "ptr": "0x2621",
+   "slots": [
+    [
+     41,
+     5
+    ]
+   ],
+   "jp": "目的で使用される。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2634",
+   "ptr": "0x2634",
+   "slots": [
+    [
+     42,
+     0
+    ]
+   ],
+   "jp": "拳に巻き付ける堅い帯状の革紐。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2653",
+   "ptr": "0x2653",
+   "slots": [
+    [
+     42,
+     2
+    ]
+   ],
+   "jp": "堅い革により相手にダメージを与",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2672",
+   "ptr": "0x2672",
+   "slots": [
+    [
+     42,
+     3
+    ]
+   ],
+   "jp": "える目的で使用される。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2689",
+   "ptr": "0x2689",
+   "slots": [
+    [
+     42,
+     4
+    ]
+   ],
+   "jp": "古代の戦士たちが好んで使用した",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x26a8",
+   "ptr": "0x26a8",
+   "slots": [
+    [
+     42,
+     5
+    ]
+   ],
+   "jp": "という。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x26b1",
+   "ptr": "0x26b1",
+   "slots": [
+    [
+     43,
+     0
+    ]
+   ],
+   "jp": "連なった輪に指を通し使用する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x26d0",
+   "ptr": "0x26d0",
+   "slots": [
+    [
+     43,
+     2
+    ]
+   ],
+   "jp": "金属の輪により、拳の強化と保護",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x26ef",
+   "ptr": "0x26ef",
+   "slots": [
+    [
+     43,
+     3
+    ]
+   ],
+   "jp": "の両方を目的として使用される。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x270e",
+   "ptr": "0x270e",
+   "slots": [
+    [
+     43,
+     4
+    ]
+   ],
+   "jp": "硬い目標などを殴る際にも利用さ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x272d",
+   "ptr": "0x272d",
+   "slots": [
+    [
+     43,
+     5
+    ],
+    [
+     125,
+     5
+    ]
+   ],
+   "jp": "れる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2734",
+   "ptr": "0x2734",
+   "slots": [
+    [
+     44,
+     0
+    ]
+   ],
+   "jp": "手で握り持つ、鉄の輪状の武器。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2753",
+   "ptr": "0x2753",
+   "slots": [
+    [
+     44,
+     2
+    ]
+   ],
+   "jp": "刃物のような突起が外側に付いて",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2772",
+   "ptr": "0x2772",
+   "slots": [
+    [
+     44,
+     3
+    ],
+    [
+     72,
+     3
+    ],
+    [
+     93,
+     5
+    ],
+    [
+     113,
+     3
+    ]
+   ],
+   "jp": "いる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2779",
+   "ptr": "0x2779",
+   "slots": [
+    [
+     44,
+     4
+    ]
+   ],
+   "jp": "古来より、武芸者が好んで使用し",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2798",
+   "ptr": "0x2798",
+   "slots": [
+    [
+     44,
+     5
+    ]
+   ],
+   "jp": "ている武器。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x27a5",
+   "ptr": "0x27a5",
+   "slots": [
+    [
+     45,
+     0
+    ]
+   ],
+   "jp": "腕から指先までを鉄で覆った装備。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x27c6",
+   "ptr": "0x27c6",
+   "slots": [
+    [
+     45,
+     2
+    ]
+   ],
+   "jp": "拳部分に相手を殴るためのスパイ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x27e5",
+   "ptr": "0x27e5",
+   "slots": [
+    [
+     45,
+     3
+    ]
+   ],
+   "jp": "クが付けられている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x27fa",
+   "ptr": "0x27fa",
+   "slots": [
+    [
+     45,
+     4
+    ]
+   ],
+   "jp": "丈夫である分、かなり重い為、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2817",
+   "ptr": "0x2817",
+   "slots": [
+    [
+     45,
+     5
+    ]
+   ],
+   "jp": "かなり動きが制限される。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2830",
+   "ptr": "0x2830",
+   "slots": [
+    [
+     46,
+     0
+    ]
+   ],
+   "jp": "魔物の皮で作ったバンテージ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x284d",
+   "ptr": "0x284d",
+   "slots": [
+    [
+     46,
+     2
+    ]
+   ],
+   "jp": "厚く強靱な魔物の皮を原料とし、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x286c",
+   "ptr": "0x286c",
+   "slots": [
+    [
+     46,
+     3
+    ]
+   ],
+   "jp": "軽量でありながら威力が高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2889",
+   "ptr": "0x2889",
+   "slots": [
+    [
+     46,
+     4
+    ]
+   ],
+   "jp": "元が毛皮の為、かなり暖かい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x28a6",
+   "ptr": "0x28a6",
+   "slots": [
+    [
+     47,
+     0
+    ]
+   ],
+   "jp": "獰猛な獣の爪と同様の傷を与える。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x28c7",
+   "ptr": "0x28c7",
+   "slots": [
+    [
+     47,
+     2
+    ]
+   ],
+   "jp": "実際に獰猛な獣の爪や牙を素材に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x28e6",
+   "ptr": "0x28e6",
+   "slots": [
+    [
+     47,
+     3
+    ]
+   ],
+   "jp": "作られている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x28f5",
+   "ptr": "0x28f5",
+   "slots": [
+    [
+     47,
+     4
+    ]
+   ],
+   "jp": "この爪の傷は治ることがなく、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2912",
+   "ptr": "0x2912",
+   "slots": [
+    [
+     47,
+     5
+    ]
+   ],
+   "jp": "血が流れ続けるといわれている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2931",
+   "ptr": "0x2931",
+   "slots": [
+    [
+     48,
+     0
+    ]
+   ],
+   "jp": "金属で拳の周りを固めた武器。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x294e",
+   "ptr": "0x294e",
+   "slots": [
+    [
+     48,
+     2
+    ]
+   ],
+   "jp": "失われた古代の魔法金属で作られ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x296d",
+   "ptr": "0x296d",
+   "slots": [
+    [
+     48,
+     4
+    ]
+   ],
+   "jp": "凄まじい硬度を誇り、殴ったもの",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x298c",
+   "ptr": "0x298c",
+   "slots": [
+    [
+     48,
+     5
+    ]
+   ],
+   "jp": "を確実に砕くとされている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x29a7",
+   "ptr": "0x29a7",
+   "slots": [
+    [
+     49,
+     0
+    ]
+   ],
+   "jp": "小旅行用のカバン。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x29ba",
+   "ptr": "0x29ba",
+   "slots": [
+    [
+     49,
+     2
+    ]
+   ],
+   "jp": "ポーターの基礎と呼ばれる詰め込",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x29d9",
+   "ptr": "0x29d9",
+   "slots": [
+    [
+     49,
+     3
+    ]
+   ],
+   "jp": "み技術は不便から生まれた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x29f4",
+   "ptr": "0x29f4",
+   "slots": [
+    [
+     49,
+     4
+    ]
+   ],
+   "jp": "詰め込みと重荷移送の技術は",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2a0f",
+   "ptr": "0x2a0f",
+   "slots": [
+    [
+     49,
+     5
+    ]
+   ],
+   "jp": "全てここから始まる",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2a22",
+   "ptr": "0x2a22",
+   "slots": [
+    [
+     50,
+     0
+    ]
+   ],
+   "jp": "台車クルクル大荷物用カート。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2a3f",
+   "ptr": "0x2a3f",
+   "slots": [
+    [
+     50,
+     2
+    ]
+   ],
+   "jp": "台車は重厚な鋼と木により作られ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2a5e",
+   "ptr": "0x2a5e",
+   "slots": [
+    [
+     50,
+     4
+    ]
+   ],
+   "jp": "台車がついたことでより軽くなる",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2a7d",
+   "ptr": "0x2a7d",
+   "slots": [
+    [
+     50,
+     5
+    ]
+   ],
+   "jp": "のか、否。より多く持てるのだ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2a9c",
+   "ptr": "0x2a9c",
+   "slots": [
+    [
+     51,
+     0
+    ]
+   ],
+   "jp": "軽量化された大荷物用カート。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2ab9",
+   "ptr": "0x2ab9",
+   "slots": [
+    [
+     51,
+     2
+    ]
+   ],
+   "jp": "カーゴの素材を削り、軽量化した",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2ad8",
+   "ptr": "0x2ad8",
+   "slots": [
+    [
+     51,
+     3
+    ]
+   ],
+   "jp": "結果、強度がやや落ちている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2af5",
+   "ptr": "0x2af5",
+   "slots": [
+    [
+     51,
+     4
+    ]
+   ],
+   "jp": "軽量化に伴い、カート以上の荷物",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2b14",
+   "ptr": "0x2b14",
+   "slots": [
+    [
+     51,
+     5
+    ]
+   ],
+   "jp": "は詰めなくなってしまった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2b2f",
+   "ptr": "0x2b2f",
+   "slots": [
+    [
+     52,
+     0
+    ]
+   ],
+   "jp": "重荷物用骨組み強化型カート。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2b4c",
+   "ptr": "0x2b4c",
+   "slots": [
+    [
+     52,
+     2
+    ]
+   ],
+   "jp": "方向はより多くへ。枠組みを新素",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2b6b",
+   "ptr": "0x2b6b",
+   "slots": [
+    [
+     52,
+     3
+    ]
+   ],
+   "jp": "材を利用し強化。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2b7c",
+   "ptr": "0x2b7c",
+   "slots": [
+    [
+     52,
+     4
+    ]
+   ],
+   "jp": "重くはなったが、より多くの荷物",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2b9b",
+   "ptr": "0x2b9b",
+   "slots": [
+    [
+     52,
+     5
+    ]
+   ],
+   "jp": "を安全に運べるようになった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2bb8",
+   "ptr": "0x2bb8",
+   "slots": [
+    [
+     53,
+     0
+    ]
+   ],
+   "jp": "大容量の強大な強化型カート",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2bd3",
+   "ptr": "0x2bd3",
+   "slots": [
+    [
+     53,
+     2
+    ]
+   ],
+   "jp": "遺失金属により各部を補われた重",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2bf2",
+   "ptr": "0x2bf2",
+   "slots": [
+    [
+     53,
+     3
+    ]
+   ],
+   "jp": "厚なカート。強度も最強",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2c09",
+   "ptr": "0x2c09",
+   "slots": [
+    [
+     53,
+     4
+    ]
+   ],
+   "jp": "人の持ちうる量を超えていると思",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2c28",
+   "ptr": "0x2c28",
+   "slots": [
+    [
+     53,
+     5
+    ]
+   ],
+   "jp": "われるが、ポーターは易々と運ぶ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2c49",
+   "ptr": "0x2c49",
+   "slots": [
+    [
+     54,
+     0
+    ]
+   ],
+   "jp": "空気を抜き、容量を減らすカバン。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2c6a",
+   "ptr": "0x2c6a",
+   "slots": [
+    [
+     54,
+     2
+    ]
+   ],
+   "jp": "旧世界の魔法であり、詰め込み技",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2c89",
+   "ptr": "0x2c89",
+   "slots": [
+    [
+     54,
+     3
+    ]
+   ],
+   "jp": "術をさらに生かせる逸品",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2ca0",
+   "ptr": "0x2ca0",
+   "slots": [
+    [
+     54,
+     4
+    ]
+   ],
+   "jp": "作動の際の音がうるさい事と、詰",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2cbf",
+   "ptr": "0x2cbf",
+   "slots": [
+    [
+     54,
+     5
+    ]
+   ],
+   "jp": "め込みすぎると破綻するのに注意。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2ce0",
+   "ptr": "0x2ce0",
+   "slots": [
+    [
+     55,
+     0
+    ]
+   ],
+   "jp": "希少な浮遊石を使用した輸送装備。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2d01",
+   "ptr": "0x2d01",
+   "slots": [
+    [
+     55,
+     2
+    ]
+   ],
+   "jp": "強力な軽量化の魔法とも言えるが、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2d22",
+   "ptr": "0x2d22",
+   "slots": [
+    [
+     55,
+     3
+    ]
+   ],
+   "jp": "重荷を乗せるとさすがに落ちる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2d41",
+   "ptr": "0x2d41",
+   "slots": [
+    [
+     55,
+     4
+    ]
+   ],
+   "jp": "浮遊石は周囲に空気障壁を張って",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2d60",
+   "ptr": "0x2d60",
+   "slots": [
+    [
+     55,
+     5
+    ]
+   ],
+   "jp": "おり、衝撃吸収性も高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2d79",
+   "ptr": "0x2d79",
+   "slots": [
+    [
+     56,
+     0
+    ]
+   ],
+   "jp": "異界に物を入れる、超容量カバン。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2d9a",
+   "ptr": "0x2d9a",
+   "slots": [
+    [
+     56,
+     2
+    ]
+   ],
+   "jp": "異界が広すぎ、どこに入れたか分",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2db9",
+   "ptr": "0x2db9",
+   "slots": [
+    [
+     56,
+     3
+    ]
+   ],
+   "jp": "からなくなるので、限界量はある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2dda",
+   "ptr": "0x2dda",
+   "slots": [
+    [
+     56,
+     4
+    ]
+   ],
+   "jp": "異界には王がおり、時折道具を奪",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2df9",
+   "ptr": "0x2df9",
+   "slots": [
+    [
+     56,
+     5
+    ]
+   ],
+   "jp": "われることがあるという。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2e12",
+   "ptr": "0x2e12",
+   "slots": [
+    [
+     57,
+     0
+    ]
+   ],
+   "jp": "学者を目指す者に、人気のノート。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2e33",
+   "ptr": "0x2e33",
+   "slots": [
+    [
+     57,
+     2
+    ]
+   ],
+   "jp": "これを一杯に埋め尽くしてようや",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2e52",
+   "ptr": "0x2e52",
+   "slots": [
+    [
+     57,
+     3
+    ]
+   ],
+   "jp": "く半人前、と言ったところ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2e6d",
+   "ptr": "0x2e6d",
+   "slots": [
+    [
+     57,
+     4
+    ]
+   ],
+   "jp": "一角の学者は年に１００冊を超え",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2e8c",
+   "ptr": "0x2e8c",
+   "slots": [
+    [
+     57,
+     5
+    ]
+   ],
+   "jp": "るほど書き尽くすという。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2ea5",
+   "ptr": "0x2ea5",
+   "slots": [
+    [
+     58,
+     0
+    ]
+   ],
+   "jp": "まとめ直された歴戦の学者の手記。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2ec6",
+   "ptr": "0x2ec6",
+   "slots": [
+    [
+     58,
+     2
+    ]
+   ],
+   "jp": "情報の悪用を防ぐため、意図的に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2ee5",
+   "ptr": "0x2ee5",
+   "slots": [
+    [
+     58,
+     3
+    ]
+   ],
+   "jp": "難解に書かれており、読み辛い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2f04",
+   "ptr": "0x2f04",
+   "slots": [
+    [
+     58,
+     4
+    ]
+   ],
+   "jp": "学者は主にこれらの書の出版によ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2f23",
+   "ptr": "0x2f23",
+   "slots": [
+    [
+     58,
+     5
+    ]
+   ],
+   "jp": "り得られる利益で生活をする。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2f40",
+   "ptr": "0x2f40",
+   "slots": [
+    [
+     59,
+     0
+    ]
+   ],
+   "jp": "魔物に対する諸注意の書かれた書。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2f61",
+   "ptr": "0x2f61",
+   "slots": [
+    [
+     59,
+     2
+    ]
+   ],
+   "jp": "元は魔物根絶を教義に掲げた異教",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2f80",
+   "ptr": "0x2f80",
+   "slots": [
+    [
+     59,
+     3
+    ]
+   ],
+   "jp": "の教典。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2f89",
+   "ptr": "0x2f89",
+   "slots": [
+    [
+     59,
+     4
+    ]
+   ],
+   "jp": "教徒は魔物との徹底した戦争によ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2fa8",
+   "ptr": "0x2fa8",
+   "slots": [
+    [
+     59,
+     5
+    ]
+   ],
+   "jp": "り完全に滅び、教典のみが残った。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2fc9",
+   "ptr": "0x2fc9",
+   "slots": [
+    [
+     60,
+     0
+    ]
+   ],
+   "jp": "魔法構築物の製法が書かれた書物。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x2fea",
+   "ptr": "0x2fea",
+   "slots": [
+    [
+     60,
+     2
+    ]
+   ],
+   "jp": "魔術を学ぶことの出来る書の中で",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3009",
+   "ptr": "0x3009",
+   "slots": [
+    [
+     60,
+     3
+    ]
+   ],
+   "jp": "唯一世界レベルで流通している。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3028",
+   "ptr": "0x3028",
+   "slots": [
+    [
+     60,
+     4
+    ]
+   ],
+   "jp": "書の収益により、著者の魔術士は",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3047",
+   "ptr": "0x3047",
+   "slots": [
+    [
+     60,
+     5
+    ]
+   ],
+   "jp": "魔術士ギルドを作った。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x305e",
+   "ptr": "0x305e",
+   "slots": [
+    [
+     61,
+     0
+    ]
+   ],
+   "jp": "異国の魔道士が書いた魔物図説。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x307d",
+   "ptr": "0x307d",
+   "slots": [
+    [
+     61,
+     2
+    ]
+   ],
+   "jp": "あらゆる魔物が極彩色で描かれて",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x309c",
+   "ptr": "0x309c",
+   "slots": [
+    [
+     61,
+     3
+    ]
+   ],
+   "jp": "おり、美術品としても取引される。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x30bd",
+   "ptr": "0x30bd",
+   "slots": [
+    [
+     61,
+     4
+    ]
+   ],
+   "jp": "図説ながら物語形式で綴られてお",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x30dc",
+   "ptr": "0x30dc",
+   "slots": [
+    [
+     61,
+     5
+    ]
+   ],
+   "jp": "り、それは天使の成長物語である。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x30fd",
+   "ptr": "0x30fd",
+   "slots": [
+    [
+     62,
+     0
+    ]
+   ],
+   "jp": "異界の魔物について記された書物。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x311e",
+   "ptr": "0x311e",
+   "slots": [
+    [
+     62,
+     2
+    ]
+   ],
+   "jp": "自らを魔と同義に置いて得られる",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x313d",
+   "ptr": "0x313d",
+   "slots": [
+    [
+     62,
+     3
+    ]
+   ],
+   "jp": "知識はあらゆる魔物を従えるが、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x315c",
+   "ptr": "0x315c",
+   "slots": [
+    [
+     62,
+     4
+    ]
+   ],
+   "jp": "それはそもそも自身の魔物化であ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x317b",
+   "ptr": "0x317b",
+   "slots": [
+    [
+     62,
+     5
+    ]
+   ],
+   "jp": "り、正気のまま成すことは不可能",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x319a",
+   "ptr": "0x319a",
+   "slots": [
+    [
+     63,
+     0
+    ]
+   ],
+   "jp": "主に死霊魔術が書かれた書物。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x31b7",
+   "ptr": "0x31b7",
+   "slots": [
+    [
+     63,
+     2
+    ]
+   ],
+   "jp": "死霊術は禁じられており、対処の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x31d6",
+   "ptr": "0x31d6",
+   "slots": [
+    [
+     63,
+     3
+    ]
+   ],
+   "jp": "ための研究のみが許されている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x31f5",
+   "ptr": "0x31f5",
+   "slots": [
+    [
+     63,
+     4
+    ]
+   ],
+   "jp": "死霊術士たちも非公式に協会があ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3214",
+   "ptr": "0x3214",
+   "slots": [
+    [
+     63,
+     5
+    ]
+   ],
+   "jp": "り、摘発も難しいのが現状である。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3235",
+   "ptr": "0x3235",
+   "slots": [
+    [
+     64,
+     0
+    ]
+   ],
+   "jp": "水棲生物について書かれた書物。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3254",
+   "ptr": "0x3254",
+   "slots": [
+    [
+     64,
+     2
+    ]
+   ],
+   "jp": "『蒼の王』つまり水の魔物を従え",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3273",
+   "ptr": "0x3273",
+   "slots": [
+    [
+     64,
+     3
+    ]
+   ],
+   "jp": "る存在について書かれており、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3290",
+   "ptr": "0x3290",
+   "slots": [
+    [
+     64,
+     4
+    ]
+   ],
+   "jp": "太古に信仰された旧海神教の教典",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x32af",
+   "ptr": "0x32af",
+   "slots": [
+    [
+     64,
+     5
+    ]
+   ],
+   "jp": "と思われる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x32bc",
+   "ptr": "0x32bc",
+   "slots": [
+    [
+     65,
+     0
+    ]
+   ],
+   "jp": "短く軽い、一般的な弓。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x32d3",
+   "ptr": "0x32d3",
+   "slots": [
+    [
+     65,
+     2
+    ]
+   ],
+   "jp": "長さは１００ｃｍ以下とされ、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x32f0",
+   "ptr": "0x32f0",
+   "slots": [
+    [
+     65,
+     3
+    ]
+   ],
+   "jp": "元々狩猟に使われていた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3309",
+   "ptr": "0x3309",
+   "slots": [
+    [
+     65,
+     4
+    ]
+   ],
+   "jp": "射程、威力共に低いが、使いやす",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3328",
+   "ptr": "0x3328",
+   "slots": [
+    [
+     65,
+     5
+    ]
+   ],
+   "jp": "い弓。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x332f",
+   "ptr": "0x332f",
+   "slots": [
+    [
+     66,
+     0
+    ]
+   ],
+   "jp": "狩りに用いられる、長尺の弓。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x334c",
+   "ptr": "0x334c",
+   "slots": [
+    [
+     66,
+     2
+    ]
+   ],
+   "jp": "長さは最低でも１２０ｃｍ以上と",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x336b",
+   "ptr": "0x336b",
+   "slots": [
+    [
+     66,
+     3
+    ],
+    [
+     129,
+     3
+    ]
+   ],
+   "jp": "されている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3378",
+   "ptr": "0x3378",
+   "slots": [
+    [
+     66,
+     4
+    ]
+   ],
+   "jp": "射程、威力共にショートボウを凌",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3397",
+   "ptr": "0x3397",
+   "slots": [
+    [
+     66,
+     5
+    ]
+   ],
+   "jp": "駕するが、習熟は難しい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x33b0",
+   "ptr": "0x33b0",
+   "slots": [
+    [
+     67,
+     0
+    ]
+   ],
+   "jp": "伸縮する鉄を利用し、矢を放つ弓。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x33d1",
+   "ptr": "0x33d1",
+   "slots": [
+    [
+     67,
+     2
+    ]
+   ],
+   "jp": "金属がベースでできている為、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x33ee",
+   "ptr": "0x33ee",
+   "slots": [
+    [
+     67,
+     3
+    ]
+   ],
+   "jp": "かなりの重量がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3403",
+   "ptr": "0x3403",
+   "slots": [
+    [
+     67,
+     4
+    ]
+   ],
+   "jp": "鉄の伸縮を利用しているため、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3420",
+   "ptr": "0x3420",
+   "slots": [
+    [
+     67,
+     5
+    ]
+   ],
+   "jp": "高威力な矢を放つことが出来る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x343f",
+   "ptr": "0x343f",
+   "slots": [
+    [
+     68,
+     0
+    ]
+   ],
+   "jp": "ロングボウより長い、超長尺の弓。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3460",
+   "ptr": "0x3460",
+   "slots": [
+    [
+     68,
+     2
+    ]
+   ],
+   "jp": "全長が２２１ｃｍ近くもあり、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x347d",
+   "ptr": "0x347d",
+   "slots": [
+    [
+     68,
+     3
+    ]
+   ],
+   "jp": "緩やかな曲線の形状をしている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x349c",
+   "ptr": "0x349c",
+   "slots": [
+    [
+     68,
+     4
+    ]
+   ],
+   "jp": "かなりの威力を誇るが、長尺な為",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x34bb",
+   "ptr": "0x34bb",
+   "slots": [
+    [
+     68,
+     5
+    ]
+   ],
+   "jp": "扱いが極端に難しい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x34d0",
+   "ptr": "0x34d0",
+   "slots": [
+    [
+     69,
+     0
+    ]
+   ],
+   "jp": "熟練のハンターが好む弓。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x34e9",
+   "ptr": "0x34e9",
+   "slots": [
+    [
+     69,
+     2
+    ]
+   ],
+   "jp": "扱いやすさが最大の特徴で、軽い",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3508",
+   "ptr": "0x3508",
+   "slots": [
+    [
+     69,
+     3
+    ]
+   ],
+   "jp": "素材で作られている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x351d",
+   "ptr": "0x351d",
+   "slots": [
+    [
+     69,
+     4
+    ]
+   ],
+   "jp": "重量の割に威力は高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3534",
+   "ptr": "0x3534",
+   "slots": [
+    [
+     70,
+     0
+    ]
+   ],
+   "jp": "古木を使い特殊な力を持った和弓。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3555",
+   "ptr": "0x3555",
+   "slots": [
+    [
+     70,
+     2
+    ]
+   ],
+   "jp": "魔力を帯びた古木から削りだして",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3574",
+   "ptr": "0x3574",
+   "slots": [
+    [
+     70,
+     3
+    ]
+   ],
+   "jp": "作られる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x357f",
+   "ptr": "0x357f",
+   "slots": [
+    [
+     70,
+     4
+    ]
+   ],
+   "jp": "放たれる矢には魔力が宿り、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x359a",
+   "ptr": "0x359a",
+   "slots": [
+    [
+     70,
+     5
+    ]
+   ],
+   "jp": "通常よりも威力が増すとされる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x35b9",
+   "ptr": "0x35b9",
+   "slots": [
+    [
+     71,
+     0
+    ]
+   ],
+   "jp": "射られた者には死が訪れる魔弓。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x35d8",
+   "ptr": "0x35d8",
+   "slots": [
+    [
+     71,
+     2
+    ]
+   ],
+   "jp": "古代種族に伝わる、英雄譚に登場",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x35f7",
+   "ptr": "0x35f7",
+   "slots": [
+    [
+     71,
+     3
+    ]
+   ],
+   "jp": "する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x35fe",
+   "ptr": "0x35fe",
+   "slots": [
+    [
+     71,
+     4
+    ]
+   ],
+   "jp": "射られたものに死を与えるとされ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x361d",
+   "ptr": "0x361d",
+   "slots": [
+    [
+     72,
+     0
+    ]
+   ],
+   "jp": "妖物を討つために作られた神弓。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x363c",
+   "ptr": "0x363c",
+   "slots": [
+    [
+     72,
+     2
+    ]
+   ],
+   "jp": "人ならざるものが作ったとされて",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x365b",
+   "ptr": "0x365b",
+   "slots": [
+    [
+     72,
+     4
+    ]
+   ],
+   "jp": "放たれた矢は雷のごとき速度で",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3678",
+   "ptr": "0x3678",
+   "slots": [
+    [
+     72,
+     5
+    ]
+   ],
+   "jp": "相手に向かって突き進む。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3691",
+   "ptr": "0x3691",
+   "slots": [
+    [
+     73,
+     0
+    ]
+   ],
+   "jp": "一般的なツルハシ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x36a4",
+   "ptr": "0x36a4",
+   "slots": [
+    [
+     73,
+     2
+    ]
+   ],
+   "jp": "先端のみに鉄が使われている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x36c1",
+   "ptr": "0x36c1",
+   "slots": [
+    [
+     73,
+     4
+    ]
+   ],
+   "jp": "対物攻撃力はかなり高い",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x36d8",
+   "ptr": "0x36d8",
+   "slots": [
+    [
+     74,
+     0
+    ]
+   ],
+   "jp": "鋼鉄で、強度を上げたツルハシ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x36f7",
+   "ptr": "0x36f7",
+   "slots": [
+    [
+     74,
+     2
+    ]
+   ],
+   "jp": "強度が上昇したことにより、より",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3716",
+   "ptr": "0x3716",
+   "slots": [
+    [
+     74,
+     3
+    ]
+   ],
+   "jp": "硬い部分でも容易に採掘が可能",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3733",
+   "ptr": "0x3733",
+   "slots": [
+    [
+     74,
+     4
+    ]
+   ],
+   "jp": "鉱山では１年目クラスの持ち物。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3752",
+   "ptr": "0x3752",
+   "slots": [
+    [
+     75,
+     0
+    ]
+   ],
+   "jp": "重さで破壊力を上げたツルハシ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3771",
+   "ptr": "0x3771",
+   "slots": [
+    [
+     75,
+     2
+    ]
+   ],
+   "jp": "鋼鉄の先端強度はそのままに、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x378e",
+   "ptr": "0x378e",
+   "slots": [
+    [
+     75,
+     3
+    ]
+   ],
+   "jp": "戦闘も主眼に置かれた品",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x37a5",
+   "ptr": "0x37a5",
+   "slots": [
+    [
+     75,
+     4
+    ]
+   ],
+   "jp": "鉱山では２年目クラスの持ち物",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x37c2",
+   "ptr": "0x37c2",
+   "slots": [
+    [
+     76,
+     0
+    ]
+   ],
+   "jp": "美しさを追求した装飾ツルハシ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x37e1",
+   "ptr": "0x37e1",
+   "slots": [
+    [
+     76,
+     2
+    ]
+   ],
+   "jp": "装飾性を上げたことで、使い易さ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3800",
+   "ptr": "0x3800",
+   "slots": [
+    [
+     76,
+     3
+    ]
+   ],
+   "jp": "が落ちないよう注意された",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3819",
+   "ptr": "0x3819",
+   "slots": [
+    [
+     76,
+     4
+    ]
+   ],
+   "jp": "鉱山では実際に使われなかった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3838",
+   "ptr": "0x3838",
+   "slots": [
+    [
+     77,
+     0
+    ]
+   ],
+   "jp": "高価な合金製のツルハシ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3851",
+   "ptr": "0x3851",
+   "slots": [
+    [
+     77,
+     2
+    ]
+   ],
+   "jp": "銀を含む合金で作られ、地金の美",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3870",
+   "ptr": "0x3870",
+   "slots": [
+    [
+     77,
+     3
+    ]
+   ],
+   "jp": "しさが見て取れる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3883",
+   "ptr": "0x3883",
+   "slots": [
+    [
+     77,
+     4
+    ]
+   ],
+   "jp": "鉱山では部長クラスの持ち物。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x38a0",
+   "ptr": "0x38a0",
+   "slots": [
+    [
+     78,
+     0
+    ]
+   ],
+   "jp": "ミスリルを使用したツルハシ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x38bd",
+   "ptr": "0x38bd",
+   "slots": [
+    [
+     78,
+     2
+    ]
+   ],
+   "jp": "ミスリルは軽く、魔法以外では壊",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x38dc",
+   "ptr": "0x38dc",
+   "slots": [
+    [
+     78,
+     3
+    ]
+   ],
+   "jp": "れない、希少な金属である。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x38f7",
+   "ptr": "0x38f7",
+   "slots": [
+    [
+     78,
+     4
+    ]
+   ],
+   "jp": "研究により魔法以外で壊れにくい、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3918",
+   "ptr": "0x3918",
+   "slots": [
+    [
+     78,
+     5
+    ]
+   ],
+   "jp": "までの再現ができた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x392d",
+   "ptr": "0x392d",
+   "slots": [
+    [
+     79,
+     0
+    ]
+   ],
+   "jp": "先端部が回転する削岩ツルハシ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x394c",
+   "ptr": "0x394c",
+   "slots": [
+    [
+     79,
+     2
+    ]
+   ],
+   "jp": "掘削性能に特化した魔法技術だが",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x396b",
+   "ptr": "0x396b",
+   "slots": [
+    [
+     79,
+     3
+    ]
+   ],
+   "jp": "ある技術者に目を付けられた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3988",
+   "ptr": "0x3988",
+   "slots": [
+    [
+     79,
+     4
+    ]
+   ],
+   "jp": "やがて、この技術は応用されてい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x39a7",
+   "ptr": "0x39a7",
+   "slots": [
+    [
+     79,
+     5
+    ]
+   ],
+   "jp": "く、槍に、矢に、銃弾に。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x39c0",
+   "ptr": "0x39c0",
+   "slots": [
+    [
+     80,
+     0
+    ]
+   ],
+   "jp": "伝説の金属を掘り当てたツルハシ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x39e1",
+   "ptr": "0x39e1",
+   "slots": [
+    [
+     80,
+     2
+    ]
+   ],
+   "jp": "オーソドックスな形状のツルハシ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3a00",
+   "ptr": "0x3a00",
+   "slots": [
+    [
+     80,
+     3
+    ]
+   ],
+   "jp": "だが、改造っぷりは狂気",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3a17",
+   "ptr": "0x3a17",
+   "slots": [
+    [
+     80,
+     4
+    ]
+   ],
+   "jp": "鋼鉄の板をまるで木のように穿つ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3a36",
+   "ptr": "0x3a36",
+   "slots": [
+    [
+     80,
+     5
+    ]
+   ],
+   "jp": "性能を持っている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3a49",
+   "ptr": "0x3a49",
+   "slots": [
+    [
+     81,
+     0
+    ]
+   ],
+   "jp": "地の加護がある鉄製の杖。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3a62",
+   "ptr": "0x3a62",
+   "slots": [
+    [
+     81,
+     2
+    ]
+   ],
+   "jp": "魔術士の魔力を高めるために作ら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3a81",
+   "ptr": "0x3a81",
+   "slots": [
+    [
+     81,
+     3
+    ]
+   ],
+   "jp": "れた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3a88",
+   "ptr": "0x3a88",
+   "slots": [
+    [
+     81,
+     4
+    ]
+   ],
+   "jp": "かなりの重量があり、魔術士用だ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3aa7",
+   "ptr": "0x3aa7",
+   "slots": [
+    [
+     81,
+     5
+    ]
+   ],
+   "jp": "が魔術士には重過ぎる装備。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3ac2",
+   "ptr": "0x3ac2",
+   "slots": [
+    [
+     82,
+     0
+    ]
+   ],
+   "jp": "地の加護がある硬い木製の杖。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3adf",
+   "ptr": "0x3adf",
+   "slots": [
+    [
+     82,
+     2
+    ]
+   ],
+   "jp": "木製の為、鉄杖よりは軽いが、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3afc",
+   "ptr": "0x3afc",
+   "slots": [
+    [
+     82,
+     3
+    ]
+   ],
+   "jp": "それでもそこそこの重さがある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3b1b",
+   "ptr": "0x3b1b",
+   "slots": [
+    [
+     82,
+     4
+    ]
+   ],
+   "jp": "装備者の魔力が少し上昇する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3b38",
+   "ptr": "0x3b38",
+   "slots": [
+    [
+     83,
+     0
+    ]
+   ],
+   "jp": "水の加護がある魔法に適した杖。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3b57",
+   "ptr": "0x3b57",
+   "slots": [
+    [
+     83,
+     2
+    ]
+   ],
+   "jp": "軽い素材に魔物素材を合わせ、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3b74",
+   "ptr": "0x3b74",
+   "slots": [
+    [
+     83,
+     3
+    ]
+   ],
+   "jp": "魔力上昇効果を高めている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3b8f",
+   "ptr": "0x3b8f",
+   "slots": [
+    [
+     83,
+     4
+    ]
+   ],
+   "jp": "重量が軽く、どんな魔術士にも",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3bac",
+   "ptr": "0x3bac",
+   "slots": [
+    [
+     83,
+     5
+    ]
+   ],
+   "jp": "扱いやすく作られている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3bc5",
+   "ptr": "0x3bc5",
+   "slots": [
+    [
+     84,
+     0
+    ]
+   ],
+   "jp": "火の獣の爪が埋まった杖。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3bde",
+   "ptr": "0x3bde",
+   "slots": [
+    [
+     84,
+     2
+    ]
+   ],
+   "jp": "埋め込まれた魔獣の爪により、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3bfb",
+   "ptr": "0x3bfb",
+   "slots": [
+    [
+     84,
+     3
+    ]
+   ],
+   "jp": "防御にも使えるようになっている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3c1c",
+   "ptr": "0x3c1c",
+   "slots": [
+    [
+     84,
+     4
+    ]
+   ],
+   "jp": "装備者の魔力をそこそこ上昇させ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3c3b",
+   "ptr": "0x3c3b",
+   "slots": [
+    [
+     84,
+     5
+    ]
+   ],
+   "jp": "る効果がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3c4a",
+   "ptr": "0x3c4a",
+   "slots": [
+    [
+     85,
+     0
+    ]
+   ],
+   "jp": "水の精霊と契約がなされている杖。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3c6b",
+   "ptr": "0x3c6b",
+   "slots": [
+    [
+     85,
+     2
+    ]
+   ],
+   "jp": "杖に洗礼の儀式を施すことで、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3c88",
+   "ptr": "0x3c88",
+   "slots": [
+    [
+     85,
+     3
+    ]
+   ],
+   "jp": "精霊の加護を付けたもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3ca1",
+   "ptr": "0x3ca1",
+   "slots": [
+    [
+     85,
+     4
+    ]
+   ],
+   "jp": "洗礼の効果により、魔力を高める",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3cc0",
+   "ptr": "0x3cc0",
+   "slots": [
+    [
+     85,
+     5
+    ]
+   ],
+   "jp": "強い効果がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3cd1",
+   "ptr": "0x3cd1",
+   "slots": [
+    [
+     86,
+     0
+    ]
+   ],
+   "jp": "風の古代文字が彫り込まれた杖。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3cf0",
+   "ptr": "0x3cf0",
+   "slots": [
+    [
+     86,
+     2
+    ]
+   ],
+   "jp": "古代文字により、高い魔力上昇",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3d0d",
+   "ptr": "0x3d0d",
+   "slots": [
+    [
+     86,
+     3
+    ]
+   ],
+   "jp": "効果が付与されている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3d24",
+   "ptr": "0x3d24",
+   "slots": [
+    [
+     86,
+     4
+    ]
+   ],
+   "jp": "高位の魔術士たちが好んで使用し",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3d43",
+   "ptr": "0x3d43",
+   "slots": [
+    [
+     87,
+     0
+    ]
+   ],
+   "jp": "風の加護がある古代種族の杖。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3d60",
+   "ptr": "0x3d60",
+   "slots": [
+    [
+     87,
+     2
+    ]
+   ],
+   "jp": "太古から生き続ける霊木から作ら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3d7f",
+   "ptr": "0x3d7f",
+   "slots": [
+    [
+     87,
+     4
+    ]
+   ],
+   "jp": "持つものの魔力を最大まで引き出",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3d9e",
+   "ptr": "0x3d9e",
+   "slots": [
+    [
+     87,
+     5
+    ]
+   ],
+   "jp": "す効果がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3dad",
+   "ptr": "0x3dad",
+   "slots": [
+    [
+     88,
+     0
+    ]
+   ],
+   "jp": "火の力を秘めた『傷つける魔杖』",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3dcc",
+   "ptr": "0x3dcc",
+   "slots": [
+    [
+     88,
+     2
+    ]
+   ],
+   "jp": "神話に登場し、先に刃がある為、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3deb",
+   "ptr": "0x3deb",
+   "slots": [
+    [
+     88,
+     3
+    ]
+   ],
+   "jp": "槍のようにも扱われる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3e02",
+   "ptr": "0x3e02",
+   "slots": [
+    [
+     88,
+     4
+    ]
+   ],
+   "jp": "この杖を通して魔法を唱えると、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3e21",
+   "ptr": "0x3e21",
+   "slots": [
+    [
+     88,
+     5
+    ]
+   ],
+   "jp": "その威力が飛躍的に上昇する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3e3e",
+   "ptr": "0x3e3e",
+   "slots": [
+    [
+     89,
+     0
+    ]
+   ],
+   "jp": "骨の塊を先端に使用したハンマー。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3e5f",
+   "ptr": "0x3e5f",
+   "slots": [
+    [
+     89,
+     2
+    ]
+   ],
+   "jp": "骨で作られるため一点ものである。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3e80",
+   "ptr": "0x3e80",
+   "slots": [
+    [
+     89,
+     4
+    ]
+   ],
+   "jp": "戦闘用特化型のハンマーであり、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3e9f",
+   "ptr": "0x3e9f",
+   "slots": [
+    [
+     89,
+     5
+    ]
+   ],
+   "jp": "大工仕事にはあまり適さない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3ebc",
+   "ptr": "0x3ebc",
+   "slots": [
+    [
+     90,
+     0
+    ]
+   ],
+   "jp": "一般的に使用される鉄のハンマー。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3edd",
+   "ptr": "0x3edd",
+   "slots": [
+    [
+     90,
+     2
+    ]
+   ],
+   "jp": "職人はこれで釘を打つ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3ef2",
+   "ptr": "0x3ef2",
+   "slots": [
+    [
+     90,
+     4
+    ]
+   ],
+   "jp": "達人になると釘は一打ちである。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3f11",
+   "ptr": "0x3f11",
+   "slots": [
+    [
+     91,
+     0
+    ]
+   ],
+   "jp": "戦闘用よりに強化されたハンマー。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3f32",
+   "ptr": "0x3f32",
+   "slots": [
+    [
+     91,
+     2
+    ]
+   ],
+   "jp": "対象を打ち伏せるためや",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3f49",
+   "ptr": "0x3f49",
+   "slots": [
+    [
+     91,
+     3
+    ]
+   ],
+   "jp": "地ならしをするために用いられる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3f6a",
+   "ptr": "0x3f6a",
+   "slots": [
+    [
+     91,
+     4
+    ]
+   ],
+   "jp": "使用には先端部の重さに振り回さ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3f89",
+   "ptr": "0x3f89",
+   "slots": [
+    [
+     91,
+     5
+    ]
+   ],
+   "jp": "ない強靱な足腰が必要。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3fa0",
+   "ptr": "0x3fa0",
+   "slots": [
+    [
+     92,
+     0
+    ]
+   ],
+   "jp": "殺傷力を追い求めたハンマー。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3fbd",
+   "ptr": "0x3fbd",
+   "slots": [
+    [
+     92,
+     2
+    ]
+   ],
+   "jp": "振り回し易いよう設計されており、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3fde",
+   "ptr": "0x3fde",
+   "slots": [
+    [
+     92,
+     3
+    ]
+   ],
+   "jp": "打撃は軽いが充分な威力を持つ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x3ffd",
+   "ptr": "0x3ffd",
+   "slots": [
+    [
+     92,
+     4
+    ]
+   ],
+   "jp": "簡素な造りに強い威力といかに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x401a",
+   "ptr": "0x401a",
+   "slots": [
+    [
+     92,
+     5
+    ]
+   ],
+   "jp": "武器に適しているかが分かる",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4035",
+   "ptr": "0x4035",
+   "slots": [
+    [
+     93,
+     0
+    ]
+   ],
+   "jp": "高価な合金製のハンマー。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x404e",
+   "ptr": "0x404e",
+   "slots": [
+    [
+     93,
+     2
+    ]
+   ],
+   "jp": "先端部の合金は鋼鉄を超える強度",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x406d",
+   "ptr": "0x406d",
+   "slots": [
+    [
+     93,
+     3
+    ]
+   ],
+   "jp": "を持つ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4076",
+   "ptr": "0x4076",
+   "slots": [
+    [
+     93,
+     4
+    ]
+   ],
+   "jp": "扱いやすさから世界的に普及して",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4095",
+   "ptr": "0x4095",
+   "slots": [
+    [
+     94,
+     0
+    ]
+   ],
+   "jp": "ミスリルを使用したハンマー。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x40b2",
+   "ptr": "0x40b2",
+   "slots": [
+    [
+     94,
+     2
+    ]
+   ],
+   "jp": "ミスリルの特質、魔法以外で破壊",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x40d1",
+   "ptr": "0x40d1",
+   "slots": [
+    [
+     94,
+     3
+    ]
+   ],
+   "jp": "不能により、強力な硬度を持つ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x40f0",
+   "ptr": "0x40f0",
+   "slots": [
+    [
+     94,
+     4
+    ]
+   ],
+   "jp": "逆に軽いという特性が威力を下げ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x410f",
+   "ptr": "0x410f",
+   "slots": [
+    [
+     94,
+     5
+    ]
+   ],
+   "jp": "るため、使用は先端のみである。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x412e",
+   "ptr": "0x412e",
+   "slots": [
+    [
+     95,
+     0
+    ]
+   ],
+   "jp": "雷を呼ぶと言われる、伝説の槌。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x414d",
+   "ptr": "0x414d",
+   "slots": [
+    [
+     95,
+     2
+    ]
+   ],
+   "jp": "古代種族が作り上げ、比類無き魔",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x416c",
+   "ptr": "0x416c",
+   "slots": [
+    [
+     95,
+     3
+    ]
+   ],
+   "jp": "力が宿っている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x417d",
+   "ptr": "0x417d",
+   "slots": [
+    [
+     95,
+     4
+    ]
+   ],
+   "jp": "古代語で「打ち砕くもの」という",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x419c",
+   "ptr": "0x419c",
+   "slots": [
+    [
+     95,
+     5
+    ]
+   ],
+   "jp": "意味を持っている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x41af",
+   "ptr": "0x41af",
+   "slots": [
+    [
+     96,
+     0
+    ]
+   ],
+   "jp": "魔法で先端を加速させる戦槌。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x41cc",
+   "ptr": "0x41cc",
+   "slots": [
+    [
+     96,
+     2
+    ]
+   ],
+   "jp": "先端部には超重金属オリハルコン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x41eb",
+   "ptr": "0x41eb",
+   "slots": [
+    [
+     96,
+     3
+    ]
+   ],
+   "jp": "が使用されており、非常に強力。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x420a",
+   "ptr": "0x420a",
+   "slots": [
+    [
+     96,
+     4
+    ]
+   ],
+   "jp": "魔法効果のため、力のない者でも",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4229",
+   "ptr": "0x4229",
+   "slots": [
+    [
+     96,
+     5
+    ]
+   ],
+   "jp": "強力な打撃が可能となっている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4248",
+   "ptr": "0x4248",
+   "slots": [
+    [
+     97,
+     0
+    ]
+   ],
+   "jp": "鉄で出来た鍋。鉄分補給に最適。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4267",
+   "ptr": "0x4267",
+   "slots": [
+    [
+     97,
+     2
+    ]
+   ],
+   "jp": "丈夫で熱に強く、油のなじみが良",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4286",
+   "ptr": "0x4286",
+   "slots": [
+    [
+     97,
+     3
+    ]
+   ],
+   "jp": "い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x428b",
+   "ptr": "0x428b",
+   "slots": [
+    [
+     97,
+     4
+    ]
+   ],
+   "jp": "ただし、錆びやすく重いことが",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x42a8",
+   "ptr": "0x42a8",
+   "slots": [
+    [
+     97,
+     5
+    ]
+   ],
+   "jp": "欠点。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x42af",
+   "ptr": "0x42af",
+   "slots": [
+    [
+     98,
+     0
+    ]
+   ],
+   "jp": "戦闘に持ち歩くための鋼鉄鍋。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x42cc",
+   "ptr": "0x42cc",
+   "slots": [
+    [
+     98,
+     2
+    ]
+   ],
+   "jp": "鉄鍋よりもさらに丈夫にできてい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x42eb",
+   "ptr": "0x42eb",
+   "slots": [
+    [
+     98,
+     4
+    ]
+   ],
+   "jp": "しかし熱が伝わりにくく、かなり",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x430a",
+   "ptr": "0x430a",
+   "slots": [
+    [
+     98,
+     5
+    ]
+   ],
+   "jp": "の重量がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4319",
+   "ptr": "0x4319",
+   "slots": [
+    [
+     99,
+     0
+    ]
+   ],
+   "jp": "銅で出来た鍋。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4328",
+   "ptr": "0x4328",
+   "slots": [
+    [
+     99,
+     2
+    ]
+   ],
+   "jp": "材質的には柔らかいが、熱伝導率",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4347",
+   "ptr": "0x4347",
+   "slots": [
+    [
+     99,
+     3
+    ]
+   ],
+   "jp": "が高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4350",
+   "ptr": "0x4350",
+   "slots": [
+    [
+     99,
+     4
+    ]
+   ],
+   "jp": "傷つきやすく、錆びやすいのが",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x436d",
+   "ptr": "0x436d",
+   "slots": [
+    [
+     99,
+     5
+    ]
+   ],
+   "jp": "難点で、手入れが大変。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4384",
+   "ptr": "0x4384",
+   "slots": [
+    [
+     100,
+     0
+    ]
+   ],
+   "jp": "ミルクを暖めるのに最適の鍋。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x43a1",
+   "ptr": "0x43a1",
+   "slots": [
+    [
+     100,
+     2
+    ]
+   ],
+   "jp": "銅の利点を生かしつつ、それに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x43be",
+   "ptr": "0x43be",
+   "slots": [
+    [
+     100,
+     3
+    ]
+   ],
+   "jp": "コーティングすることで長所強化。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x43df",
+   "ptr": "0x43df",
+   "slots": [
+    [
+     100,
+     4
+    ]
+   ],
+   "jp": "銅よりも硬く、錆びにくいので",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x43fc",
+   "ptr": "0x43fc",
+   "slots": [
+    [
+     100,
+     5
+    ]
+   ],
+   "jp": "使いやすい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4409",
+   "ptr": "0x4409",
+   "slots": [
+    [
+     101,
+     0
+    ]
+   ],
+   "jp": "銀で出来た鍋。高価。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x441e",
+   "ptr": "0x441e",
+   "slots": [
+    [
+     101,
+     2
+    ]
+   ],
+   "jp": "硬い材質で熱伝導率、抗菌性に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x443b",
+   "ptr": "0x443b",
+   "slots": [
+    [
+     101,
+     3
+    ]
+   ],
+   "jp": "優れている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4448",
+   "ptr": "0x4448",
+   "slots": [
+    [
+     101,
+     4
+    ]
+   ],
+   "jp": "かなりの重さがあり、扱うには力",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4467",
+   "ptr": "0x4467",
+   "slots": [
+    [
+     101,
+     5
+    ]
+   ],
+   "jp": "が必要。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4470",
+   "ptr": "0x4470",
+   "slots": [
+    [
+     102,
+     0
+    ]
+   ],
+   "jp": "ミスリルを惜しげなく使用した鍋。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4491",
+   "ptr": "0x4491",
+   "slots": [
+    [
+     102,
+     2
+    ]
+   ],
+   "jp": "抗菌性、高い熱伝導率、そして",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x44ae",
+   "ptr": "0x44ae",
+   "slots": [
+    [
+     102,
+     3
+    ]
+   ],
+   "jp": "脅威の軽さと良いことずくめ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x44cb",
+   "ptr": "0x44cb",
+   "slots": [
+    [
+     102,
+     4
+    ]
+   ],
+   "jp": "超軽金属ミスリルは研究用金属で",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x44ea",
+   "ptr": "0x44ea",
+   "slots": [
+    [
+     102,
+     5
+    ]
+   ],
+   "jp": "あり、転用には政府の許可が必要",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4509",
+   "ptr": "0x4509",
+   "slots": [
+    [
+     103,
+     0
+    ]
+   ],
+   "jp": "超金属オリハルコンを使用した鍋。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x452a",
+   "ptr": "0x452a",
+   "slots": [
+    [
+     103,
+     2
+    ]
+   ],
+   "jp": "古代世界にあった魔力を帯びた",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4547",
+   "ptr": "0x4547",
+   "slots": [
+    [
+     103,
+     3
+    ]
+   ],
+   "jp": "遺失金属を現代技術で再現",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4560",
+   "ptr": "0x4560",
+   "slots": [
+    [
+     103,
+     4
+    ]
+   ],
+   "jp": "最強の硬度、高い熱量維持を特徴",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x457f",
+   "ptr": "0x457f",
+   "slots": [
+    [
+     103,
+     5
+    ]
+   ],
+   "jp": "とするが、見た目以上に重い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x459c",
+   "ptr": "0x459c",
+   "slots": [
+    [
+     104,
+     0
+    ]
+   ],
+   "jp": "全ての調理をこなす伝説の鍋。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x45b9",
+   "ptr": "0x45b9",
+   "slots": [
+    [
+     104,
+     2
+    ]
+   ],
+   "jp": "伝説にはこうある。”万能”",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x45d4",
+   "ptr": "0x45d4",
+   "slots": [
+    [
+     104,
+     3
+    ]
+   ],
+   "jp": "まさしく幅広く使われた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x45ed",
+   "ptr": "0x45ed",
+   "slots": [
+    [
+     104,
+     4
+    ]
+   ],
+   "jp": "ナベによる戦闘法の記録まで存在",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x460c",
+   "ptr": "0x460c",
+   "slots": [
+    [
+     104,
+     5
+    ]
+   ],
+   "jp": "していたのだった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x461f",
+   "ptr": "0x461f",
+   "slots": [
+    [
+     105,
+     0
+    ]
+   ],
+   "jp": "鉄の穂先を持つ槍。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4632",
+   "ptr": "0x4632",
+   "slots": [
+    [
+     105,
+     2
+    ]
+   ],
+   "jp": "柄は木製、穂先が鉄製で、リーチ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4651",
+   "ptr": "0x4651",
+   "slots": [
+    [
+     105,
+     3
+    ]
+   ],
+   "jp": "の長さが特徴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4660",
+   "ptr": "0x4660",
+   "slots": [
+    [
+     105,
+     4
+    ]
+   ],
+   "jp": "長さがある為、取り回しが難しく、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4681",
+   "ptr": "0x4681",
+   "slots": [
+    [
+     105,
+     5
+    ]
+   ],
+   "jp": "また重い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x468c",
+   "ptr": "0x468c",
+   "slots": [
+    [
+     106,
+     0
+    ]
+   ],
+   "jp": "鋼鉄の穂先を持つ槍。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x46a1",
+   "ptr": "0x46a1",
+   "slots": [
+    [
+     106,
+     2
+    ]
+   ],
+   "jp": "穂先が鋼鉄でできており、強度と",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x46c0",
+   "ptr": "0x46c0",
+   "slots": [
+    [
+     106,
+     3
+    ]
+   ],
+   "jp": "鋭さに優れる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x46cf",
+   "ptr": "0x46cf",
+   "slots": [
+    [
+     106,
+     4
+    ]
+   ],
+   "jp": "しかし鉄槍よりも重く、扱うには",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x46ee",
+   "ptr": "0x46ee",
+   "slots": [
+    [
+     106,
+     5
+    ]
+   ],
+   "jp": "かなりの力が必要。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4701",
+   "ptr": "0x4701",
+   "slots": [
+    [
+     107,
+     0
+    ]
+   ],
+   "jp": "凶暴性を引き出すという槍。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x471c",
+   "ptr": "0x471c",
+   "slots": [
+    [
+     107,
+     2
+    ]
+   ],
+   "jp": "南方の亜人たちの巫女によって、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x473b",
+   "ptr": "0x473b",
+   "slots": [
+    [
+     107,
+     3
+    ]
+   ],
+   "jp": "呪術的な加護を得ている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4754",
+   "ptr": "0x4754",
+   "slots": [
+    [
+     107,
+     4
+    ]
+   ],
+   "jp": "月齢によってその効果は変わる",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4771",
+   "ptr": "0x4771",
+   "slots": [
+    [
+     107,
+     5
+    ]
+   ],
+   "jp": "と言われている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4782",
+   "ptr": "0x4782",
+   "slots": [
+    [
+     108,
+     0
+    ]
+   ],
+   "jp": "貫くことのみに特化した槍。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x479d",
+   "ptr": "0x479d",
+   "slots": [
+    [
+     108,
+     2
+    ]
+   ],
+   "jp": "刺突に特化しているため、斬るこ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x47bc",
+   "ptr": "0x47bc",
+   "slots": [
+    [
+     108,
+     3
+    ]
+   ],
+   "jp": "とには向いていない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x47d1",
+   "ptr": "0x47d1",
+   "slots": [
+    [
+     108,
+     4
+    ]
+   ],
+   "jp": "穂先の頂点を極限まで細く強く",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x47ee",
+   "ptr": "0x47ee",
+   "slots": [
+    [
+     108,
+     5
+    ]
+   ],
+   "jp": "加工し、刺さりやすくしている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x480d",
+   "ptr": "0x480d",
+   "slots": [
+    [
+     109,
+     0
+    ]
+   ],
+   "jp": "長尺の柄と切れ味を誇る名槍。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x482a",
+   "ptr": "0x482a",
+   "slots": [
+    [
+     109,
+     2
+    ]
+   ],
+   "jp": "穂先に止まった蜻蛉が真っ二つに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4849",
+   "ptr": "0x4849",
+   "slots": [
+    [
+     109,
+     3
+    ]
+   ],
+   "jp": "なったという逸話がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4862",
+   "ptr": "0x4862",
+   "slots": [
+    [
+     109,
+     4
+    ]
+   ],
+   "jp": "通常の槍と比べてかなり長尺で、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4881",
+   "ptr": "0x4881",
+   "slots": [
+    [
+     109,
+     5
+    ]
+   ],
+   "jp": "重量もある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x488e",
+   "ptr": "0x488e",
+   "slots": [
+    [
+     110,
+     0
+    ]
+   ],
+   "jp": "比類無き大きさを誇る剛槍。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x48a9",
+   "ptr": "0x48a9",
+   "slots": [
+    [
+     110,
+     2
+    ]
+   ],
+   "jp": "巨槍でありながら、その大きさに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x48c8",
+   "ptr": "0x48c8",
+   "slots": [
+    [
+     110,
+     3
+    ]
+   ],
+   "jp": "見合わない軽さを誇る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x48df",
+   "ptr": "0x48df",
+   "slots": [
+    [
+     110,
+     4
+    ]
+   ],
+   "jp": "過去の伝聞にも登場し、切れ味、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x48fe",
+   "ptr": "0x48fe",
+   "slots": [
+    [
+     110,
+     5
+    ]
+   ],
+   "jp": "鋭さ共に最高クラス。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4913",
+   "ptr": "0x4913",
+   "slots": [
+    [
+     111,
+     0
+    ]
+   ],
+   "jp": "伝説の魔槍。稲妻を模している。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4932",
+   "ptr": "0x4932",
+   "slots": [
+    [
+     111,
+     2
+    ]
+   ],
+   "jp": "古代種族の秘宝であり、神話にも",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4951",
+   "ptr": "0x4951",
+   "slots": [
+    [
+     111,
+     3
+    ]
+   ],
+   "jp": "登場する魔法の槍。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4964",
+   "ptr": "0x4964",
+   "slots": [
+    [
+     111,
+     4
+    ]
+   ],
+   "jp": "古代語で「貫くもの」という意味",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4983",
+   "ptr": "0x4983",
+   "slots": [
+    [
+     111,
+     5
+    ]
+   ],
+   "jp": "がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x498c",
+   "ptr": "0x498c",
+   "slots": [
+    [
+     112,
+     0
+    ]
+   ],
+   "jp": "嵐を切り開く、竜殺しの魔槍。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x49a9",
+   "ptr": "0x49a9",
+   "slots": [
+    [
+     112,
+     2
+    ]
+   ],
+   "jp": "海と雷の神により加護を受けたと",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x49c8",
+   "ptr": "0x49c8",
+   "slots": [
+    [
+     112,
+     3
+    ]
+   ],
+   "jp": "される。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x49d1",
+   "ptr": "0x49d1",
+   "slots": [
+    [
+     112,
+     4
+    ]
+   ],
+   "jp": "真の力を発揮するときには、輝く",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x49f0",
+   "ptr": "0x49f0",
+   "slots": [
+    [
+     112,
+     5
+    ]
+   ],
+   "jp": "光の槍となる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x49ff",
+   "ptr": "0x49ff",
+   "slots": [
+    [
+     113,
+     0
+    ]
+   ],
+   "jp": "鉄製の一般的な剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4a12",
+   "ptr": "0x4a12",
+   "slots": [
+    [
+     113,
+     2
+    ]
+   ],
+   "jp": "細身で斬るよりも突く方に向いて",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4a31",
+   "ptr": "0x4a31",
+   "slots": [
+    [
+     113,
+     4
+    ]
+   ],
+   "jp": "広く一般にも普及している、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4a4c",
+   "ptr": "0x4a4c",
+   "slots": [
+    [
+     113,
+     5
+    ]
+   ],
+   "jp": "刀身の長い剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4a5b",
+   "ptr": "0x4a5b",
+   "slots": [
+    [
+     114,
+     0
+    ]
+   ],
+   "jp": "鋼鉄製の剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4a68",
+   "ptr": "0x4a68",
+   "slots": [
+    [
+     114,
+     2
+    ]
+   ],
+   "jp": "ロングソードよりも刀身が長く、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4a87",
+   "ptr": "0x4a87",
+   "slots": [
+    [
+     114,
+     3
+    ]
+   ],
+   "jp": "剣の中でも特に大きい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4a9e",
+   "ptr": "0x4a9e",
+   "slots": [
+    [
+     114,
+     4
+    ]
+   ],
+   "jp": "戦闘よりも儀礼用や処刑などに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4abb",
+   "ptr": "0x4abb",
+   "slots": [
+    [
+     114,
+     5
+    ]
+   ],
+   "jp": "使われることが多い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4ad0",
+   "ptr": "0x4ad0",
+   "slots": [
+    [
+     115,
+     0
+    ]
+   ],
+   "jp": "肉厚・幅広なやや短い剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4ae9",
+   "ptr": "0x4ae9",
+   "slots": [
+    [
+     115,
+     2
+    ]
+   ],
+   "jp": "刃渡り７０ｃｍほどで、他の剣に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4b08",
+   "ptr": "0x4b08",
+   "slots": [
+    [
+     115,
+     3
+    ]
+   ],
+   "jp": "比べて短い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4b15",
+   "ptr": "0x4b15",
+   "slots": [
+    [
+     115,
+     4
+    ]
+   ],
+   "jp": "先端が鋭角な為、刺すにも斬るに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4b34",
+   "ptr": "0x4b34",
+   "slots": [
+    [
+     115,
+     5
+    ]
+   ],
+   "jp": "も向いている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4b43",
+   "ptr": "0x4b43",
+   "slots": [
+    [
+     116,
+     0
+    ]
+   ],
+   "jp": "刀身が波打ち、炎を模した剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4b60",
+   "ptr": "0x4b60",
+   "slots": [
+    [
+     116,
+     2
+    ]
+   ],
+   "jp": "波打つ刀身が相手に止血しにくい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4b7f",
+   "ptr": "0x4b7f",
+   "slots": [
+    [
+     116,
+     3
+    ]
+   ],
+   "jp": "傷を与える。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4b8c",
+   "ptr": "0x4b8c",
+   "slots": [
+    [
+     116,
+     4
+    ]
+   ],
+   "jp": "「死よりも苦痛を与える剣」とも",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4bab",
+   "ptr": "0x4bab",
+   "slots": [
+    [
+     116,
+     5
+    ]
+   ],
+   "jp": "言われている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4bba",
+   "ptr": "0x4bba",
+   "slots": [
+    [
+     117,
+     0
+    ]
+   ],
+   "jp": "大きさと強度にこだわった剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4bd7",
+   "ptr": "0x4bd7",
+   "slots": [
+    [
+     117,
+     2
+    ]
+   ],
+   "jp": "１メートルを超える刀身を持ち、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4bf6",
+   "ptr": "0x4bf6",
+   "slots": [
+    [
+     117,
+     3
+    ]
+   ],
+   "jp": "かなりの強度がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4c0b",
+   "ptr": "0x4c0b",
+   "slots": [
+    [
+     117,
+     4
+    ]
+   ],
+   "jp": "「大きな剣」という意味のある",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4c28",
+   "ptr": "0x4c28",
+   "slots": [
+    [
+     117,
+     5
+    ]
+   ],
+   "jp": "古代語が語源。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4c37",
+   "ptr": "0x4c37",
+   "slots": [
+    [
+     118,
+     0
+    ]
+   ],
+   "jp": "刃こぼれしないと言われる名剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4c56",
+   "ptr": "0x4c56",
+   "slots": [
+    [
+     118,
+     2
+    ]
+   ],
+   "jp": "他の剣とは比べられないほどの",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4c73",
+   "ptr": "0x4c73",
+   "slots": [
+    [
+     118,
+     3
+    ]
+   ],
+   "jp": "凄まじい強度と硬度を誇る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4c8e",
+   "ptr": "0x4c8e",
+   "slots": [
+    [
+     118,
+     4
+    ]
+   ],
+   "jp": "古代の有名な騎士が携えていたと",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4cad",
+   "ptr": "0x4cad",
+   "slots": [
+    [
+     118,
+     5
+    ]
+   ],
+   "jp": "言われる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4cb8",
+   "ptr": "0x4cb8",
+   "slots": [
+    [
+     119,
+     0
+    ]
+   ],
+   "jp": "伝説の宝剣。柄に宝玉が埋まる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4cd7",
+   "ptr": "0x4cd7",
+   "slots": [
+    [
+     119,
+     2
+    ]
+   ],
+   "jp": "巨大な長剣だが、宝玉の力により",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4cf6",
+   "ptr": "0x4cf6",
+   "slots": [
+    [
+     119,
+     3
+    ]
+   ],
+   "jp": "使い手に重さを感じさせない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4d13",
+   "ptr": "0x4d13",
+   "slots": [
+    [
+     119,
+     4
+    ]
+   ],
+   "jp": "「勝利を呼ぶ剣」という異名があ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4d32",
+   "ptr": "0x4d32",
+   "slots": [
+    [
+     120,
+     0
+    ]
+   ],
+   "jp": "持ち主を破滅させるという魔剣。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4d51",
+   "ptr": "0x4d51",
+   "slots": [
+    [
+     120,
+     2
+    ]
+   ],
+   "jp": "伝説の古代種族の名匠が作ったさ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4d70",
+   "ptr": "0x4d70",
+   "slots": [
+    [
+     120,
+     4
+    ]
+   ],
+   "jp": "錆びず斬れぬものはなく、狙った",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4d8f",
+   "ptr": "0x4d8f",
+   "slots": [
+    [
+     120,
+     5
+    ]
+   ],
+   "jp": "ものは外さないと言われている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4dae",
+   "ptr": "0x4dae",
+   "slots": [
+    [
+     121,
+     0
+    ]
+   ],
+   "jp": "銅で出来た金属鏡。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4dc1",
+   "ptr": "0x4dc1",
+   "slots": [
+    [
+     121,
+     2
+    ]
+   ],
+   "jp": "鋳型で鋳造したのち、研磨して作",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4de0",
+   "ptr": "0x4de0",
+   "slots": [
+    [
+     121,
+     3
+    ]
+   ],
+   "jp": "り上げたもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4def",
+   "ptr": "0x4def",
+   "slots": [
+    [
+     121,
+     4
+    ]
+   ],
+   "jp": "物を映し出す以外にも、祭祀や呪",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4e0e",
+   "ptr": "0x4e0e",
+   "slots": [
+    [
+     121,
+     5
+    ]
+   ],
+   "jp": "術にも使われている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4e23",
+   "ptr": "0x4e23",
+   "slots": [
+    [
+     122,
+     0
+    ]
+   ],
+   "jp": "持ち運びに適した鏡。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4e38",
+   "ptr": "0x4e38",
+   "slots": [
+    [
+     122,
+     2
+    ]
+   ],
+   "jp": "一般にも広く普及している鏡で、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4e57",
+   "ptr": "0x4e57",
+   "slots": [
+    [
+     122,
+     3
+    ]
+   ],
+   "jp": "携帯性が高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4e66",
+   "ptr": "0x4e66",
+   "slots": [
+    [
+     122,
+     4
+    ]
+   ],
+   "jp": "これが割れると不吉と古くから",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4e83",
+   "ptr": "0x4e83",
+   "slots": [
+    [
+     122,
+     5
+    ]
+   ],
+   "jp": "伝えられている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4e94",
+   "ptr": "0x4e94",
+   "slots": [
+    [
+     123,
+     0
+    ]
+   ],
+   "jp": "鏡面が水面のように透き通った鏡。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4eb5",
+   "ptr": "0x4eb5",
+   "slots": [
+    [
+     123,
+     2
+    ]
+   ],
+   "jp": "表面の反射率が高く、澄んだ湖面",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4ed4",
+   "ptr": "0x4ed4",
+   "slots": [
+    [
+     123,
+     3
+    ]
+   ],
+   "jp": "のように透き通っている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4eed",
+   "ptr": "0x4eed",
+   "slots": [
+    [
+     123,
+     4
+    ]
+   ],
+   "jp": "目に見えない、魔力までもを映し",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4f0c",
+   "ptr": "0x4f0c",
+   "slots": [
+    [
+     123,
+     5
+    ]
+   ],
+   "jp": "出すと言われている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4f21",
+   "ptr": "0x4f21",
+   "slots": [
+    [
+     124,
+     0
+    ]
+   ],
+   "jp": "鏡面が水晶で出来た鏡。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4f38",
+   "ptr": "0x4f38",
+   "slots": [
+    [
+     124,
+     2
+    ]
+   ],
+   "jp": "反射率の高い、光沢のある水晶を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4f57",
+   "ptr": "0x4f57",
+   "slots": [
+    [
+     124,
+     3
+    ]
+   ],
+   "jp": "重ねて作られた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4f68",
+   "ptr": "0x4f68",
+   "slots": [
+    [
+     124,
+     4
+    ]
+   ],
+   "jp": "魔力に反応して、表面の水晶の色",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4f87",
+   "ptr": "0x4f87",
+   "slots": [
+    [
+     124,
+     5
+    ]
+   ],
+   "jp": "が変化する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4f94",
+   "ptr": "0x4f94",
+   "slots": [
+    [
+     125,
+     0
+    ]
+   ],
+   "jp": "目に見えないものを映し出す魔鏡。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4fb5",
+   "ptr": "0x4fb5",
+   "slots": [
+    [
+     125,
+     2
+    ]
+   ],
+   "jp": "魔法だけでなく、精霊なども映し",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4fd4",
+   "ptr": "0x4fd4",
+   "slots": [
+    [
+     125,
+     3
+    ]
+   ],
+   "jp": "出すとされている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x4fe7",
+   "ptr": "0x4fe7",
+   "slots": [
+    [
+     125,
+     4
+    ]
+   ],
+   "jp": "魔除けや魔力増幅などにも用いら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5006",
+   "ptr": "0x5006",
+   "slots": [
+    [
+     126,
+     0
+    ]
+   ],
+   "jp": "暗黒を映し狂気を呼ぶ古代の魔鏡。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5027",
+   "ptr": "0x5027",
+   "slots": [
+    [
+     126,
+     2
+    ]
+   ],
+   "jp": "自分の内の狂気と対峙し、正気を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5046",
+   "ptr": "0x5046",
+   "slots": [
+    [
+     126,
+     3
+    ]
+   ],
+   "jp": "保った者のみが所有を認められる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5067",
+   "ptr": "0x5067",
+   "slots": [
+    [
+     126,
+     4
+    ]
+   ],
+   "jp": "かつての所有者は対象を狂わせ、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5086",
+   "ptr": "0x5086",
+   "slots": [
+    [
+     126,
+     5
+    ]
+   ],
+   "jp": "狂気の支配により、国を築いた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x50a5",
+   "ptr": "0x50a5",
+   "slots": [
+    [
+     127,
+     0
+    ]
+   ],
+   "jp": "漆黒を照らすという、伝説の魔鏡。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x50c6",
+   "ptr": "0x50c6",
+   "slots": [
+    [
+     127,
+     2
+    ]
+   ],
+   "jp": "光を強く反射し、元よりも強い光",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x50e5",
+   "ptr": "0x50e5",
+   "slots": [
+    [
+     127,
+     3
+    ]
+   ],
+   "jp": "に変える力がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x50f8",
+   "ptr": "0x50f8",
+   "slots": [
+    [
+     127,
+     4
+    ]
+   ],
+   "jp": "またこの鏡自体も発光しており、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5117",
+   "ptr": "0x5117",
+   "slots": [
+    [
+     127,
+     5
+    ]
+   ],
+   "jp": "常に光を生み出している。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5130",
+   "ptr": "0x5130",
+   "slots": [
+    [
+     128,
+     0
+    ]
+   ],
+   "jp": "映った者の罪を暴く、常世の魔鏡。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5151",
+   "ptr": "0x5151",
+   "slots": [
+    [
+     128,
+     2
+    ]
+   ],
+   "jp": "強い魔力があり、常に真の姿を映",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5170",
+   "ptr": "0x5170",
+   "slots": [
+    [
+     128,
+     3
+    ]
+   ],
+   "jp": "し出すとされている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5185",
+   "ptr": "0x5185",
+   "slots": [
+    [
+     128,
+     4
+    ]
+   ],
+   "jp": "死後の世界で罪を暴き出す時に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x51a2",
+   "ptr": "0x51a2",
+   "slots": [
+    [
+     128,
+     5
+    ]
+   ],
+   "jp": "使われているという逸話もある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x51c1",
+   "ptr": "0x51c1",
+   "slots": [
+    [
+     129,
+     0
+    ]
+   ],
+   "jp": "携帯用のルーペ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x51d2",
+   "ptr": "0x51d2",
+   "slots": [
+    [
+     129,
+     2
+    ]
+   ],
+   "jp": "小型で持ちやすく、全世界で利用",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x51f1",
+   "ptr": "0x51f1",
+   "slots": [
+    [
+     129,
+     4
+    ]
+   ],
+   "jp": "衝撃には弱いので持ち歩きには",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x520e",
+   "ptr": "0x520e",
+   "slots": [
+    [
+     129,
+     5
+    ]
+   ],
+   "jp": "注意。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5215",
+   "ptr": "0x5215",
+   "slots": [
+    [
+     130,
+     0
+    ]
+   ],
+   "jp": "宝石の傷を見る高倍率のスコープ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5236",
+   "ptr": "0x5236",
+   "slots": [
+    [
+     130,
+     2
+    ]
+   ],
+   "jp": "緻密な図形や傷跡を確認するため",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5255",
+   "ptr": "0x5255",
+   "slots": [
+    [
+     130,
+     3
+    ]
+   ],
+   "jp": "高倍率だが対物距離が近い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5270",
+   "ptr": "0x5270",
+   "slots": [
+    [
+     130,
+     4
+    ]
+   ],
+   "jp": "高精度なガラス加工技術が必要",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x528d",
+   "ptr": "0x528d",
+   "slots": [
+    [
+     130,
+     5
+    ]
+   ],
+   "jp": "で高価な品である。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x52a0",
+   "ptr": "0x52a0",
+   "slots": [
+    [
+     131,
+     0
+    ]
+   ],
+   "jp": "最新技術で作られた板型のルーペ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x52c1",
+   "ptr": "0x52c1",
+   "slots": [
+    [
+     131,
+     2
+    ]
+   ],
+   "jp": "ガラスではなく、魔法加工された",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x52e0",
+   "ptr": "0x52e0",
+   "slots": [
+    [
+     131,
+     3
+    ]
+   ],
+   "jp": "水、氷でできている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x52f5",
+   "ptr": "0x52f5",
+   "slots": [
+    [
+     131,
+     4
+    ]
+   ],
+   "jp": "魔法加工のため、壊れにくいが、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5314",
+   "ptr": "0x5314",
+   "slots": [
+    [
+     131,
+     5
+    ]
+   ],
+   "jp": "魔法でしか修理ができない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x532f",
+   "ptr": "0x532f",
+   "slots": [
+    [
+     132,
+     0
+    ]
+   ],
+   "jp": "白く縁取られた大型のルーペ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x534c",
+   "ptr": "0x534c",
+   "slots": [
+    [
+     132,
+     2
+    ]
+   ],
+   "jp": "普及技術であるガラス加工で造ら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x536b",
+   "ptr": "0x536b",
+   "slots": [
+    [
+     132,
+     3
+    ]
+   ],
+   "jp": "れたルーペ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5376",
+   "ptr": "0x5376",
+   "slots": [
+    [
+     132,
+     4
+    ]
+   ],
+   "jp": "大きめのものは需要が少なく、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5393",
+   "ptr": "0x5393",
+   "slots": [
+    [
+     132,
+     5
+    ]
+   ],
+   "jp": "品自体が少ない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x53a4",
+   "ptr": "0x53a4",
+   "slots": [
+    [
+     133,
+     0
+    ]
+   ],
+   "jp": "ミスリルが使用されたルーペ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x53c1",
+   "ptr": "0x53c1",
+   "slots": [
+    [
+     133,
+     2
+    ]
+   ],
+   "jp": "フレームにミスリルを使ったこと",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x53e0",
+   "ptr": "0x53e0",
+   "slots": [
+    [
+     133,
+     3
+    ]
+   ],
+   "jp": "で、レンズ部も魔法のかかった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x53ff",
+   "ptr": "0x53ff",
+   "slots": [
+    [
+     133,
+     4
+    ]
+   ],
+   "jp": "軽く、壊れにくいと冒険用には",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x541c",
+   "ptr": "0x541c",
+   "slots": [
+    [
+     133,
+     5
+    ]
+   ],
+   "jp": "最適である。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5429",
+   "ptr": "0x5429",
+   "slots": [
+    [
+     134,
+     0
+    ]
+   ],
+   "jp": "魔法により映像補正を行うルーペ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x544a",
+   "ptr": "0x544a",
+   "slots": [
+    [
+     134,
+     2
+    ]
+   ],
+   "jp": "遠距離のもの、近距離のもの、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5467",
+   "ptr": "0x5467",
+   "slots": [
+    [
+     134,
+     3
+    ]
+   ],
+   "jp": "全てを拡大しノイズを除去する",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5484",
+   "ptr": "0x5484",
+   "slots": [
+    [
+     134,
+     4
+    ]
+   ],
+   "jp": "写像が映像のため、太陽光で火を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x54a3",
+   "ptr": "0x54a3",
+   "slots": [
+    [
+     134,
+     5
+    ]
+   ],
+   "jp": "つけるような利用は不可能",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x54bc",
+   "ptr": "0x54bc",
+   "slots": [
+    [
+     135,
+     0
+    ]
+   ],
+   "jp": "拡大率が自由自在な古代のルーペ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x54dd",
+   "ptr": "0x54dd",
+   "slots": [
+    [
+     135,
+     2
+    ]
+   ],
+   "jp": "古代遺跡で発掘された拡大率を手",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x54fc",
+   "ptr": "0x54fc",
+   "slots": [
+    [
+     135,
+     3
+    ]
+   ],
+   "jp": "元で変えられるマジックアイテム",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x551b",
+   "ptr": "0x551b",
+   "slots": [
+    [
+     135,
+     4
+    ]
+   ],
+   "jp": "暗視機能もついており、非常に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5538",
+   "ptr": "0x5538",
+   "slots": [
+    [
+     135,
+     5
+    ]
+   ],
+   "jp": "高値で取引される。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x554b",
+   "ptr": "0x554b",
+   "slots": [
+    [
+     136,
+     0
+    ]
+   ],
+   "jp": "なんでも見通せる、伝説のルーペ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x556c",
+   "ptr": "0x556c",
+   "slots": [
+    [
+     136,
+     2
+    ]
+   ],
+   "jp": "その場に居ながら、遠くの事象",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5589",
+   "ptr": "0x5589",
+   "slots": [
+    [
+     136,
+     3
+    ]
+   ],
+   "jp": "まで見通すことが出来るという。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x55a8",
+   "ptr": "0x55a8",
+   "slots": [
+    [
+     136,
+     4
+    ]
+   ],
+   "jp": "古の神の眼を模して作られたとさ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x55c7",
+   "ptr": "0x55c7",
+   "slots": [
+    [
+     137,
+     0
+    ]
+   ],
+   "jp": "火薬と金属粉の爆弾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x55dc",
+   "ptr": "0x55dc",
+   "slots": [
+    [
+     137,
+     2
+    ]
+   ],
+   "jp": "魔法により気体操作した空間内で",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x55fb",
+   "ptr": "0x55fb",
+   "slots": [
+    [
+     137,
+     3
+    ]
+   ],
+   "jp": "のみ強力な爆発力を得る。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5614",
+   "ptr": "0x5614",
+   "slots": [
+    [
+     137,
+     4
+    ]
+   ],
+   "jp": "爆発後は制限範囲内に火花を降ら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5633",
+   "ptr": "0x5633",
+   "slots": [
+    [
+     137,
+     5
+    ]
+   ],
+   "jp": "せる効果がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5644",
+   "ptr": "0x5644",
+   "slots": [
+    [
+     138,
+     0
+    ]
+   ],
+   "jp": "１号爆弾を束ねた爆弾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x565b",
+   "ptr": "0x565b",
+   "slots": [
+    [
+     138,
+     2
+    ]
+   ],
+   "jp": "単純に束ねた分だけ威力は上がる",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x567a",
+   "ptr": "0x567a",
+   "slots": [
+    [
+     138,
+     3
+    ]
+   ],
+   "jp": "が、気体の操作難度が上昇する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5699",
+   "ptr": "0x5699",
+   "slots": [
+    [
+     138,
+     4
+    ]
+   ],
+   "jp": "気体操作では範囲内の不燃粒子を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x56b8",
+   "ptr": "0x56b8",
+   "slots": [
+    [
+     138,
+     5
+    ]
+   ],
+   "jp": "除外し、酸素濃度を上げている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x56d7",
+   "ptr": "0x56d7",
+   "slots": [
+    [
+     139,
+     0
+    ]
+   ],
+   "jp": "中型の爆弾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x56e4",
+   "ptr": "0x56e4",
+   "slots": [
+    [
+     139,
+     2
+    ]
+   ],
+   "jp": "中型化した爆弾は中の火薬自体の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5703",
+   "ptr": "0x5703",
+   "slots": [
+    [
+     139,
+     3
+    ]
+   ],
+   "jp": "構成に不燃性が上がっている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5720",
+   "ptr": "0x5720",
+   "slots": [
+    [
+     139,
+     4
+    ]
+   ],
+   "jp": "燃えにくい分、爆発力は高く、気",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x573f",
+   "ptr": "0x573f",
+   "slots": [
+    [
+     139,
+     5
+    ]
+   ],
+   "jp": "体操作が完璧なら威力は絶大。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x575c",
+   "ptr": "0x575c",
+   "slots": [
+    [
+     140,
+     0
+    ]
+   ],
+   "jp": "中型の爆弾を束ねた強力な爆弾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x577b",
+   "ptr": "0x577b",
+   "slots": [
+    [
+     140,
+     2
+    ]
+   ],
+   "jp": "威力がここまで上がると効果範囲",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x579a",
+   "ptr": "0x579a",
+   "slots": [
+    [
+     140,
+     3
+    ]
+   ],
+   "jp": "を制限する必要が出てくる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x57b5",
+   "ptr": "0x57b5",
+   "slots": [
+    [
+     140,
+     4
+    ]
+   ],
+   "jp": "無範囲で気体操作を行うと自分ま",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x57d4",
+   "ptr": "0x57d4",
+   "slots": [
+    [
+     140,
+     5
+    ]
+   ],
+   "jp": "で爆破される恐れがある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x57ed",
+   "ptr": "0x57ed",
+   "slots": [
+    [
+     141,
+     0
+    ]
+   ],
+   "jp": "広範囲に火薬玉を散らせる爆弾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x580c",
+   "ptr": "0x580c",
+   "slots": [
+    [
+     141,
+     2
+    ]
+   ],
+   "jp": "より広範囲に火薬の塊をばらまき",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x582b",
+   "ptr": "0x582b",
+   "slots": [
+    [
+     141,
+     3
+    ]
+   ],
+   "jp": "つつ爆破する",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5838",
+   "ptr": "0x5838",
+   "slots": [
+    [
+     141,
+     4
+    ]
+   ],
+   "jp": "火薬を散らす爆発、火薬玉の爆発",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5857",
+   "ptr": "0x5857",
+   "slots": [
+    [
+     141,
+     5
+    ]
+   ],
+   "jp": "と２段階で対象を破壊する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5872",
+   "ptr": "0x5872",
+   "slots": [
+    [
+     142,
+     0
+    ]
+   ],
+   "jp": "限定範囲の爆発力を増強した爆弾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5893",
+   "ptr": "0x5893",
+   "slots": [
+    [
+     142,
+     2
+    ]
+   ],
+   "jp": "気体操作の難度が上がるが、油分",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x58b2",
+   "ptr": "0x58b2",
+   "slots": [
+    [
+     142,
+     3
+    ]
+   ],
+   "jp": "を操作し、より強力に爆破する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x58d1",
+   "ptr": "0x58d1",
+   "slots": [
+    [
+     142,
+     4
+    ]
+   ],
+   "jp": "完璧に操作できた際は鋼鉄をも溶",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x58f0",
+   "ptr": "0x58f0",
+   "slots": [
+    [
+     142,
+     5
+    ]
+   ],
+   "jp": "解させるという。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5901",
+   "ptr": "0x5901",
+   "slots": [
+    [
+     143,
+     0
+    ]
+   ],
+   "jp": "限界まで巨大化した爆弾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x591a",
+   "ptr": "0x591a",
+   "slots": [
+    [
+     143,
+     2
+    ]
+   ],
+   "jp": "自分の火傷を恐れることはできな",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5939",
+   "ptr": "0x5939",
+   "slots": [
+    [
+     143,
+     3
+    ]
+   ],
+   "jp": "い。なぜなら巻き込まれるから。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5958",
+   "ptr": "0x5958",
+   "slots": [
+    [
+     143,
+     4
+    ]
+   ],
+   "jp": "強力すぎる爆発力に、気体操作の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5977",
+   "ptr": "0x5977",
+   "slots": [
+    [
+     143,
+     5
+    ]
+   ],
+   "jp": "難度は高く、味方に恐怖を与える。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5998",
+   "ptr": "0x5998",
+   "slots": [
+    [
+     144,
+     0
+    ]
+   ],
+   "jp": "火薬玉を組み合わせた、複合爆弾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x59b9",
+   "ptr": "0x59b9",
+   "slots": [
+    [
+     144,
+     2
+    ]
+   ],
+   "jp": "様々な火薬玉が連鎖爆発する為、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x59d8",
+   "ptr": "0x59d8",
+   "slots": [
+    [
+     144,
+     3
+    ]
+   ],
+   "jp": "広い範囲に効果を発揮する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x59f3",
+   "ptr": "0x59f3",
+   "slots": [
+    [
+     144,
+     4
+    ]
+   ],
+   "jp": "爆破タイミングが個々にズレるた",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5a12",
+   "ptr": "0x5a12",
+   "slots": [
+    [
+     144,
+     5
+    ]
+   ],
+   "jp": "め、星が瞬くように見える。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5a2d",
+   "ptr": "0x5a2d",
+   "slots": [
+    [
+     145,
+     0
+    ]
+   ],
+   "jp": "羽毛が付いた大型の一対の大盾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5a4c",
+   "ptr": "0x5a4c",
+   "slots": [
+    [
+     145,
+     2
+    ]
+   ],
+   "jp": "攻撃を受け止めることを主眼に置",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5a6b",
+   "ptr": "0x5a6b",
+   "slots": [
+    [
+     145,
+     3
+    ]
+   ],
+   "jp": "かれ、作られた盾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5a7e",
+   "ptr": "0x5a7e",
+   "slots": [
+    [
+     145,
+     4
+    ]
+   ],
+   "jp": "衝撃を吸収する素材で作られ、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5a9b",
+   "ptr": "0x5a9b",
+   "slots": [
+    [
+     145,
+     5
+    ]
+   ],
+   "jp": "軽量を維持してある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5ab0",
+   "ptr": "0x5ab0",
+   "slots": [
+    [
+     146,
+     0
+    ]
+   ],
+   "jp": "鋼鉄で出来た一対の盾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5ac7",
+   "ptr": "0x5ac7",
+   "slots": [
+    [
+     146,
+     2
+    ]
+   ],
+   "jp": "一つ一つ重さが微妙に異なる盾を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5ae6",
+   "ptr": "0x5ae6",
+   "slots": [
+    [
+     146,
+     3
+    ]
+   ],
+   "jp": "熟練工が重さを合わせた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5aff",
+   "ptr": "0x5aff",
+   "slots": [
+    [
+     146,
+     4
+    ]
+   ],
+   "jp": "硬度を維持し薄くすることもでき",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5b1e",
+   "ptr": "0x5b1e",
+   "slots": [
+    [
+     146,
+     5
+    ]
+   ],
+   "jp": "たが、信頼感から厚く重くなった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5b3f",
+   "ptr": "0x5b3f",
+   "slots": [
+    [
+     147,
+     0
+    ]
+   ],
+   "jp": "ギザギザに加工した一対の大盾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5b5e",
+   "ptr": "0x5b5e",
+   "slots": [
+    [
+     147,
+     2
+    ]
+   ],
+   "jp": "表面を棘状に加工することにより",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5b7d",
+   "ptr": "0x5b7d",
+   "slots": [
+    [
+     147,
+     3
+    ]
+   ],
+   "jp": "弾くより受け止める想定の盾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5b9a",
+   "ptr": "0x5b9a",
+   "slots": [
+    [
+     147,
+     4
+    ]
+   ],
+   "jp": "殴ることで相手を削り、守ること",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5bb9",
+   "ptr": "0x5bb9",
+   "slots": [
+    [
+     147,
+     5
+    ]
+   ],
+   "jp": "で武器を削る。攻防一体である。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5bd8",
+   "ptr": "0x5bd8",
+   "slots": [
+    [
+     148,
+     0
+    ]
+   ],
+   "jp": "強度の高い骨で作った一対の大盾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5bf9",
+   "ptr": "0x5bf9",
+   "slots": [
+    [
+     148,
+     2
+    ]
+   ],
+   "jp": "硬質の骨は大型の魔獣のものが多",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5c18",
+   "ptr": "0x5c18",
+   "slots": [
+    [
+     148,
+     3
+    ]
+   ],
+   "jp": "く、比較的高価な盾である。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5c33",
+   "ptr": "0x5c33",
+   "slots": [
+    [
+     148,
+     4
+    ]
+   ],
+   "jp": "骨には呪いでもかかっていそうと",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5c52",
+   "ptr": "0x5c52",
+   "slots": [
+    [
+     148,
+     5
+    ]
+   ],
+   "jp": "使用を嫌がる迷信深い者もいる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5c71",
+   "ptr": "0x5c71",
+   "slots": [
+    [
+     149,
+     0
+    ]
+   ],
+   "jp": "硬い魔獣の殻を使った一対の大盾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5c92",
+   "ptr": "0x5c92",
+   "slots": [
+    [
+     149,
+     2
+    ]
+   ],
+   "jp": "硬質の殻を厳選して作られたが、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5cb1",
+   "ptr": "0x5cb1",
+   "slots": [
+    [
+     149,
+     3
+    ]
+   ],
+   "jp": "自然素材のため、硬度が安定しない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5cd4",
+   "ptr": "0x5cd4",
+   "slots": [
+    [
+     149,
+     4
+    ]
+   ],
+   "jp": "不均質の殻が思わぬ攻撃力を得、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5cf3",
+   "ptr": "0x5cf3",
+   "slots": [
+    [
+     149,
+     5
+    ]
+   ],
+   "jp": "武器職人を唖然とさせた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5d0c",
+   "ptr": "0x5d0c",
+   "slots": [
+    [
+     150,
+     0
+    ]
+   ],
+   "jp": "退魔の力を内に封じた一対の大盾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5d2d",
+   "ptr": "0x5d2d",
+   "slots": [
+    [
+     150,
+     2
+    ]
+   ],
+   "jp": "退魔法は神官や巫女に伝わる呪法",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5d4c",
+   "ptr": "0x5d4c",
+   "slots": [
+    [
+     150,
+     3
+    ]
+   ],
+   "jp": "で、彼らの強力により生まれた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5d6b",
+   "ptr": "0x5d6b",
+   "slots": [
+    [
+     150,
+     4
+    ]
+   ],
+   "jp": "大量生産向きではないので、いず",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5d8a",
+   "ptr": "0x5d8a",
+   "slots": [
+    [
+     150,
+     5
+    ]
+   ],
+   "jp": "れは希少製品となるだろう",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5da3",
+   "ptr": "0x5da3",
+   "slots": [
+    [
+     151,
+     0
+    ]
+   ],
+   "jp": "古代獣の牙を使用した一対の大盾。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5dc4",
+   "ptr": "0x5dc4",
+   "slots": [
+    [
+     151,
+     2
+    ]
+   ],
+   "jp": "牙を前面に押し出したことにより",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5de3",
+   "ptr": "0x5de3",
+   "slots": [
+    [
+     151,
+     3
+    ]
+   ],
+   "jp": "威圧感を生んでいる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5df8",
+   "ptr": "0x5df8",
+   "slots": [
+    [
+     151,
+     4
+    ]
+   ],
+   "jp": "盾を武器に使う部族にとっては",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5e15",
+   "ptr": "0x5e15",
+   "slots": [
+    [
+     151,
+     5
+    ]
+   ],
+   "jp": "戦闘的な盾として重宝されてきた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5e36",
+   "ptr": "0x5e36",
+   "slots": [
+    [
+     152,
+     0
+    ]
+   ],
+   "jp": "邪悪を払う伝説の盾のレプリカ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5e55",
+   "ptr": "0x5e55",
+   "slots": [
+    [
+     152,
+     2
+    ]
+   ],
+   "jp": "硬質化の魔法を常時維持するとい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5e74",
+   "ptr": "0x5e74",
+   "slots": [
+    [
+     152,
+     3
+    ]
+   ],
+   "jp": "う概念から生まれた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5e89",
+   "ptr": "0x5e89",
+   "slots": [
+    [
+     152,
+     4
+    ]
+   ],
+   "jp": "結果的に、完全な維持はできず、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5ea8",
+   "ptr": "0x5ea8",
+   "slots": [
+    [
+     152,
+     5
+    ]
+   ],
+   "jp": "定期的な重ねがけが必要となった。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5ec9",
+   "ptr": "0x5ec9",
+   "slots": [
+    [
+     154,
+     0
+    ],
+    [
+     155,
+     0
+    ],
+    [
+     156,
+     0
+    ],
+    [
+     157,
+     0
+    ]
+   ],
+   "jp": "薬や道具が詰まった医療セット。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5ee8",
+   "ptr": "0x5ee8",
+   "slots": [
+    [
+     154,
+     2
+    ],
+    [
+     155,
+     2
+    ],
+    [
+     156,
+     2
+    ],
+    [
+     157,
+     2
+    ]
+   ],
+   "jp": "包帯や塗り薬などの簡易的な治療",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5f07",
+   "ptr": "0x5f07",
+   "slots": [
+    [
+     154,
+     3
+    ],
+    [
+     155,
+     3
+    ],
+    [
+     156,
+     3
+    ],
+    [
+     157,
+     3
+    ]
+   ],
+   "jp": "道具が入っている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5f1a",
+   "ptr": "0x5f1a",
+   "slots": [
+    [
+     154,
+     4
+    ],
+    [
+     155,
+     4
+    ],
+    [
+     156,
+     4
+    ],
+    [
+     157,
+     4
+    ]
+   ],
+   "jp": "薬草などをその場で加工する為の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5f39",
+   "ptr": "0x5f39",
+   "slots": [
+    [
+     154,
+     5
+    ],
+    [
+     155,
+     5
+    ],
+    [
+     156,
+     5
+    ],
+    [
+     157,
+     5
+    ]
+   ],
+   "jp": "道具なども含まれる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5f4e",
+   "ptr": "0x5f4e",
+   "slots": [
+    [
+     158,
+     0
+    ]
+   ],
+   "jp": "とりあえずの銃",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5f5d",
+   "ptr": "0x5f5d",
+   "slots": [
+    [
+     159,
+     0
+    ]
+   ],
+   "jp": "とりあえずの大砲",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5f6e",
+   "ptr": "0x5f6e",
+   "slots": [
+    [
+     160,
+     0
+    ]
+   ],
+   "jp": "とりあえずの刀",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5f7d",
+   "ptr": "0x5f7d",
+   "slots": [
+    [
+     161,
+     0
+    ]
+   ],
+   "jp": "とりあえずの戦輪",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5f8e",
+   "ptr": "0x5f8e",
+   "slots": [
+    [
+     162,
+     0
+    ]
+   ],
+   "jp": "とりあえずの短剣",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5f9f",
+   "ptr": "0x5f9f",
+   "slots": [
+    [
+     163,
+     0
+    ]
+   ],
+   "jp": "とりあえずのナックル",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5fb4",
+   "ptr": "0x5fb4",
+   "slots": [
+    [
+     164,
+     0
+    ]
+   ],
+   "jp": "とりあえずのカバン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5fc7",
+   "ptr": "0x5fc7",
+   "slots": [
+    [
+     165,
+     0
+    ]
+   ],
+   "jp": "とりあえずのノート",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5fda",
+   "ptr": "0x5fda",
+   "slots": [
+    [
+     166,
+     0
+    ]
+   ],
+   "jp": "とりあえずの弓",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5fe9",
+   "ptr": "0x5fe9",
+   "slots": [
+    [
+     167,
+     0
+    ]
+   ],
+   "jp": "とりあえずのツルハシ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x5ffe",
+   "ptr": "0x5ffe",
+   "slots": [
+    [
+     168,
+     0
+    ]
+   ],
+   "jp": "とりあえずの杖",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x600d",
+   "ptr": "0x600d",
+   "slots": [
+    [
+     169,
+     0
+    ]
+   ],
+   "jp": "とりあえずのハンマー",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x6022",
+   "ptr": "0x6022",
+   "slots": [
+    [
+     170,
+     0
+    ]
+   ],
+   "jp": "とりあえずのナベ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x6033",
+   "ptr": "0x6033",
+   "slots": [
+    [
+     171,
+     0
+    ]
+   ],
+   "jp": "とりあえずの槍",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x6042",
+   "ptr": "0x6042",
+   "slots": [
+    [
+     172,
+     0
+    ]
+   ],
+   "jp": "とりあえずの長剣",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x6053",
+   "ptr": "0x6053",
+   "slots": [
+    [
+     173,
+     0
+    ]
+   ],
+   "jp": "とりあえずの鏡",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x6062",
+   "ptr": "0x6062",
+   "slots": [
+    [
+     174,
+     0
+    ]
+   ],
+   "jp": "とりあえずのルーペ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x6075",
+   "ptr": "0x6075",
+   "slots": [
+    [
+     175,
+     0
+    ]
+   ],
+   "jp": "とりあえずの爆弾",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/000@0x6086",
+   "ptr": "0x6086",
+   "slots": [
+    [
+     176,
+     0
+    ]
+   ],
+   "jp": "とりあえずの盾",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_000",
+   "status": "todo"
+  }
+ ]
+}

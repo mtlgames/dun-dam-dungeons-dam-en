@@ -1,0 +1,996 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/061~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:0",
+   "ptr": 0,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:1",
+   "ptr": 1,
+   "jp": "「では、そろそろ私も向かいます」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:3",
+   "ptr": 3,
+   "jp": "「ええ。頼りにしてます」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:4",
+   "ptr": 4,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:5",
+   "ptr": 5,
+   "jp": "「任せてください。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:6",
+   "ptr": 6,
+   "jp": "良い報告を持ってきますよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:7",
+   "ptr": 7,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:8",
+   "ptr": 8,
+   "jp": "「{var:04}、フィアは？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:9",
+   "ptr": 9,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:10",
+   "ptr": 10,
+   "jp": "「うん……、家で休んでる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:11",
+   "ptr": 11,
+   "jp": "……人の前に出るのが辛いみたい」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:12",
+   "ptr": 12,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:13",
+   "ptr": 13,
+   "jp": "「……そっか。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:14",
+   "ptr": 14,
+   "jp": "それじゃフィアに伝言！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:15",
+   "ptr": 15,
+   "jp": "僕はフィアの為に戦ってくるよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:16",
+   "ptr": 16,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:17",
+   "ptr": 17,
+   "jp": "魔物がいなくなれば、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:18",
+   "ptr": 18,
+   "jp": "フィアを白い目で見る人も",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:19",
+   "ptr": 19,
+   "jp": "いなくなるだろうしね！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:20",
+   "ptr": 20,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:21",
+   "ptr": 21,
+   "jp": "「カージィ……ありがとう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:22",
+   "ptr": 22,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:23",
+   "ptr": 23,
+   "jp": "「いいって！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:24",
+   "ptr": 24,
+   "jp": "それじゃ、行ってくるよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:25",
+   "ptr": 25,
+   "jp": "迷宮の近くまで進軍し、突入の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:26",
+   "ptr": 26,
+   "jp": "タイミングを計っている時だった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:27",
+   "ptr": 27,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:28",
+   "ptr": 28,
+   "jp": "「敵が出てきたな……ん！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:29",
+   "ptr": 29,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:30",
+   "ptr": 30,
+   "jp": "「ちょ、ちょっと、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:31",
+   "ptr": 31,
+   "jp": "これ何！？　どういうこと！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:32",
+   "ptr": 32,
+   "jp": "迷宮からはぞろぞろとここ数日の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:33",
+   "ptr": 33,
+   "jp": "魔物の数とは比べられない程、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:34",
+   "ptr": 34,
+   "jp": "多くの数が現れていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:35",
+   "ptr": 35,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:36",
+   "ptr": 36,
+   "jp": "「わわっ！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:37",
+   "ptr": 37,
+   "jp": "どんどん出てくるよっ！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:38",
+   "ptr": 38,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:39",
+   "ptr": 39,
+   "jp": "「……くっ！　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:40",
+   "ptr": 40,
+   "jp": "こんなに数がいたなんて……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:41",
+   "ptr": 41,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:42",
+   "ptr": 42,
+   "jp": "「……どうする？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:43",
+   "ptr": 43,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:44",
+   "ptr": 44,
+   "jp": "「……作戦を中止して、何とか",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:45",
+   "ptr": 45,
+   "jp": "逃げるように指示を――」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:46",
+   "ptr": 46,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:47",
+   "ptr": 47,
+   "jp": "「ダメだよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:48",
+   "ptr": 48,
+   "jp": "もう囲まれちゃってる！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:49",
+   "ptr": 49,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:50",
+   "ptr": 50,
+   "jp": "「そんな……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:51",
+   "ptr": 51,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:52",
+   "ptr": 52,
+   "jp": "「これは……マズいですね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:53",
+   "ptr": 53,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:54",
+   "ptr": 54,
+   "jp": "「どどどどどうしよう！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:55",
+   "ptr": 55,
+   "jp": "周り全部魔物しかいないよ！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:56",
+   "ptr": 56,
+   "jp": "マクサとカージィは何とか味方を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:57",
+   "ptr": 57,
+   "jp": "逃がしたが、その代わりに完全に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:58",
+   "ptr": 58,
+   "jp": "魔物に周囲を囲まれていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:59",
+   "ptr": 59,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:60",
+   "ptr": 60,
+   "jp": "「……突撃して囲みを破るしか",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:61",
+   "ptr": 61,
+   "jp": "なさそうですね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:62",
+   "ptr": 62,
+   "jp": "覚悟を決めたマクサが、愛用の剣",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:63",
+   "ptr": 63,
+   "jp": "を握る手に力を込める。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:64",
+   "ptr": 64,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:65",
+   "ptr": 65,
+   "jp": "「私が先に斬り込みますから、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:66",
+   "ptr": 66,
+   "jp": "援護をお願いできますか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:67",
+   "ptr": 67,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:68",
+   "ptr": 68,
+   "jp": "「ええっ！　無茶だよ！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:69",
+   "ptr": 69,
+   "jp": "死んじゃうって！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:70",
+   "ptr": 70,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:71",
+   "ptr": 71,
+   "jp": "「このままだと同じ事です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:72",
+   "ptr": 72,
+   "jp": "それに、どうせ死ぬならカッコ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:73",
+   "ptr": 73,
+   "jp": "いい方がいいでしょう？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:74",
+   "ptr": 74,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:75",
+   "ptr": 75,
+   "jp": "「……そっか。そうだね！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:76",
+   "ptr": 76,
+   "jp": "それじゃ僕も一緒にカッコつけ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:77",
+   "ptr": 77,
+   "jp": "させてよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:78",
+   "ptr": 78,
+   "jp": "カージィも吹っ切れた様子で、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:79",
+   "ptr": 79,
+   "jp": "杖に魔力を集中させていく。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:80",
+   "ptr": 80,
+   "jp": "全身に気迫をみなぎらせ、今まさ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:81",
+   "ptr": 81,
+   "jp": "に二人が突撃をかけようとした時、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:82",
+   "ptr": 82,
+   "jp": "魔物たちが動いた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:83",
+   "ptr": 83,
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:84",
+   "ptr": 84,
+   "jp": "「……え！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:85",
+   "ptr": 85,
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:86",
+   "ptr": 86,
+   "jp": "「一体……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:87",
+   "ptr": 87,
+   "jp": "肩すかしをくらった気分で去って",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:88",
+   "ptr": 88,
+   "jp": "いく魔物を見ていると、やがて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:89",
+   "ptr": 89,
+   "jp": "迷宮へと姿を消した。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:90",
+   "ptr": 90,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:91",
+   "ptr": 91,
+   "jp": "「……どういうことだ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:92",
+   "ptr": 92,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:93",
+   "ptr": 93,
+   "jp": "「……わからない」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:94",
+   "ptr": 94,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:95",
+   "ptr": 95,
+   "jp": "「とにかく助かったんだから",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:96",
+   "ptr": 96,
+   "jp": "いいじゃん！　みんな無事だよっ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:97",
+   "ptr": 97,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:98",
+   "ptr": 98,
+   "jp": "「……とりあえずマクサさんたち",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:99",
+   "ptr": 99,
+   "jp": "にはいつもの防衛配置で待機する",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:100",
+   "ptr": 100,
+   "jp": "ように伝えて。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:101",
+   "ptr": 101,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:102",
+   "ptr": 102,
+   "jp": "それと迷宮に入る部隊はとにかく",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:103",
+   "ptr": 103,
+   "jp": "慎重に行動するように」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:104",
+   "ptr": 104,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:105",
+   "ptr": 105,
+   "jp": "「わかった」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:106",
+   "ptr": 106,
+   "jp": "{var:04}は、未だに困惑してい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:107",
+   "ptr": 107,
+   "jp": "るマクサたちと、さっきまでいた",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:108",
+   "ptr": 108,
+   "jp": "魔物の姿を思い出していた……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/061~11/001:109",
+   "ptr": 109,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

@@ -1,0 +1,1221 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/152~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:0",
+   "ptr": 0,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:1",
+   "ptr": 1,
+   "jp": "「……さてと！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}はどこかな～？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:3",
+   "ptr": 3,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:4",
+   "ptr": 4,
+   "jp": "「……あっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:5",
+   "ptr": 5,
+   "jp": "エルアが視線を止めた先には、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:6",
+   "ptr": 6,
+   "jp": "女の子が男の子をいじめている",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:7",
+   "ptr": 7,
+   "jp": "光景があった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:8",
+   "ptr": 8,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:9",
+   "ptr": 9,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:10",
+   "ptr": 10,
+   "jp": "それを見ながら、エルアは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:11",
+   "ptr": 11,
+   "jp": "{var:04}に会った頃のことを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:12",
+   "ptr": 12,
+   "jp": "思い出していた……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:13",
+   "ptr": 13,
+   "jp": "エルアは{var:04}が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:14",
+   "ptr": 14,
+   "jp": "大嫌いだった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:15",
+   "ptr": 15,
+   "jp": "大好きな姉に近づく悪い虫。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:16",
+   "ptr": 16,
+   "jp": "絶対ボクが退治してやる、と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:17",
+   "ptr": 17,
+   "jp": "ずっと思っていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:18",
+   "ptr": 18,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:19",
+   "ptr": 19,
+   "jp": "「痛っ……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:20",
+   "ptr": 20,
+   "jp": "どうしたの、エルア？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:21",
+   "ptr": 21,
+   "jp": "いきなり足を蹴られ、{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:22",
+   "ptr": 22,
+   "jp": "はエルアに疑問をぶつける。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:23",
+   "ptr": 23,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:24",
+   "ptr": 24,
+   "jp": "「うるさいっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:25",
+   "ptr": 25,
+   "jp": "ボクの姉さんに近寄るなっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:26",
+   "ptr": 26,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:27",
+   "ptr": 27,
+   "jp": "「いや、その……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:28",
+   "ptr": 28,
+   "jp": "せっかく友達になれたんだし……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:29",
+   "ptr": 29,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:30",
+   "ptr": 30,
+   "jp": "「そんなの知らないよっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:31",
+   "ptr": 31,
+   "jp": "姉さんはボクが守る！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:32",
+   "ptr": 32,
+   "jp": "エルアはまた{var:04}を蹴った。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:33",
+   "ptr": 33,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:34",
+   "ptr": 34,
+   "jp": "「痛っ！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:35",
+   "ptr": 35,
+   "jp": "うわっ、エルアやめてってば」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:36",
+   "ptr": 36,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:37",
+   "ptr": 37,
+   "jp": "「ふんっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:38",
+   "ptr": 38,
+   "jp": "これに懲りたらもう姉さんとは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:39",
+   "ptr": 39,
+   "jp": "会わないでよねっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:40",
+   "ptr": 40,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:41",
+   "ptr": 41,
+   "jp": "「あいつ、あれだけ姉さんに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:42",
+   "ptr": 42,
+   "jp": "近づくなって言ったのに！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:43",
+   "ptr": 43,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:44",
+   "ptr": 44,
+   "jp": "……これなら懲りるかな？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:45",
+   "ptr": 45,
+   "jp": "エルアは姉と{var:04}の目を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:46",
+   "ptr": 46,
+   "jp": "盗み、{var:04}の靴に水を注ぐ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:47",
+   "ptr": 47,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:48",
+   "ptr": 48,
+   "jp": "「うわぁっ！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:49",
+   "ptr": 49,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:50",
+   "ptr": 50,
+   "jp": "「……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:51",
+   "ptr": 51,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:52",
+   "ptr": 52,
+   "jp": "（よしっ！）",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:53",
+   "ptr": 53,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:54",
+   "ptr": 54,
+   "jp": "「……い、いや。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:55",
+   "ptr": 55,
+   "jp": "それじゃあね、エルカ、エルア」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:56",
+   "ptr": 56,
+   "jp": "{var:04}は靴をぐちゃぐちゃ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:57",
+   "ptr": 57,
+   "jp": "いわせたまま、帰って行った……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:58",
+   "ptr": 58,
+   "jp": "エルアがいくらイヤガラセをして",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:59",
+   "ptr": 59,
+   "jp": "も、{var:04}は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:60",
+   "ptr": 60,
+   "jp": "相変わらずだった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:61",
+   "ptr": 61,
+   "jp": "姉と仲良く話し、自分にも気軽に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:62",
+   "ptr": 62,
+   "jp": "話しかける。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:63",
+   "ptr": 63,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:64",
+   "ptr": 64,
+   "jp": "「なんなのさっ！　おまえっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:65",
+   "ptr": 65,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:66",
+   "ptr": 66,
+   "jp": "「えーと、何のこと……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:67",
+   "ptr": 67,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:68",
+   "ptr": 68,
+   "jp": "「ボクが何しても姉さんには",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:69",
+   "ptr": 69,
+   "jp": "近づくし、ずっとヘラヘラしてる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:70",
+   "ptr": 70,
+   "jp": "し、いい加減気持ち悪いよっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:71",
+   "ptr": 71,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:72",
+   "ptr": 72,
+   "jp": "「……ごめんね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:73",
+   "ptr": 73,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:74",
+   "ptr": 74,
+   "jp": "「なんであやまるんだよぉっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:75",
+   "ptr": 75,
+   "jp": "頭おかしいのっ！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:76",
+   "ptr": 76,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:77",
+   "ptr": 77,
+   "jp": "「いや、普通のつもりだけど……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:78",
+   "ptr": 78,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:79",
+   "ptr": 79,
+   "jp": "「おかしいに決まってるよっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:80",
+   "ptr": 80,
+   "jp": "きっと、おまえの家族も",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:81",
+   "ptr": 81,
+   "jp": "変なんだっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:82",
+   "ptr": 82,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:83",
+   "ptr": 83,
+   "jp": "「え……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:84",
+   "ptr": 84,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:85",
+   "ptr": 85,
+   "jp": "「そうに決まってる！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:86",
+   "ptr": 86,
+   "jp": "冒険者なんて盗賊みたいなもの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:87",
+   "ptr": 87,
+   "jp": "じゃないか！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:88",
+   "ptr": 88,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:89",
+   "ptr": 89,
+   "jp": "それにおまえの姉のフィアだって、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:90",
+   "ptr": 90,
+   "jp": "いつもわがままばっかり言って",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:91",
+   "ptr": 91,
+   "jp": "威張ってるし！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:92",
+   "ptr": 92,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:93",
+   "ptr": 93,
+   "jp": "どっちもロクな奴じゃ―― ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:94",
+   "ptr": 94,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:95",
+   "ptr": 95,
+   "jp": "痛っ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:96",
+   "ptr": 96,
+   "jp": "エルアが言い終わらないうちに、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:97",
+   "ptr": 97,
+   "jp": "{var:04}がその頭にゲンコツを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:98",
+   "ptr": 98,
+   "jp": "落とした。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:99",
+   "ptr": 99,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:100",
+   "ptr": 100,
+   "jp": "「……父さんは身寄りのない僕を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:101",
+   "ptr": 101,
+   "jp": "拾ってくれた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:102",
+   "ptr": 102,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:103",
+   "ptr": 103,
+   "jp": "姉さんは血の繋がらない僕を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:104",
+   "ptr": 104,
+   "jp": "本当の弟として扱ってくれてる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:105",
+   "ptr": 105,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:106",
+   "ptr": 106,
+   "jp": "僕のことはともかく、僕の家族を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:107",
+   "ptr": 107,
+   "jp": "悪く言うのは許さない……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:108",
+   "ptr": 108,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:109",
+   "ptr": 109,
+   "jp": "「ごめんなさい……。ボク……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:110",
+   "ptr": 110,
+   "jp": "目に涙を浮かべて謝るエルアに、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:111",
+   "ptr": 111,
+   "jp": "{var:04}は冷静さを取り戻して、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:112",
+   "ptr": 112,
+   "jp": "穏やかに言う。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:113",
+   "ptr": 113,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:114",
+   "ptr": 114,
+   "jp": "「……僕の方こそごめんね。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:115",
+   "ptr": 115,
+   "jp": "手を上げるなんて最低だった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:116",
+   "ptr": 116,
+   "jp": "……大丈夫？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:117",
+   "ptr": 117,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:118",
+   "ptr": 118,
+   "jp": "「大丈夫……あの、今までも",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:119",
+   "ptr": 119,
+   "jp": "ごめんなさい……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:120",
+   "ptr": 120,
+   "jp": "エルアは謝りながら、自分を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:121",
+   "ptr": 121,
+   "jp": "撫でる手を心地よく感じるの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:122",
+   "ptr": 122,
+   "jp": "だった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:123",
+   "ptr": 123,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:124",
+   "ptr": 124,
+   "jp": "「あの時からボク……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:125",
+   "ptr": 125,
+   "jp": "エルアが思い出に赤面していると、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:126",
+   "ptr": 126,
+   "jp": "向こうからフィアと{var:04}の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:127",
+   "ptr": 127,
+   "jp": "話す声が聞こえてきた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:128",
+   "ptr": 128,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:129",
+   "ptr": 129,
+   "jp": "「ああっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:130",
+   "ptr": 130,
+   "jp": "またフィアが{var:04}と一緒に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:131",
+   "ptr": 131,
+   "jp": "いる！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:132",
+   "ptr": 132,
+   "jp": "そう言って、エルアは{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:133",
+   "ptr": 133,
+   "jp": "の声に向かって走るのだった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/152~11/001:134",
+   "ptr": 134,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

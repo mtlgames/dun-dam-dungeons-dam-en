@@ -1,0 +1,1185 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/036~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:0",
+   "ptr": 0,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:1",
+   "ptr": 1,
+   "jp": "「ふぅ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:3",
+   "ptr": 3,
+   "jp": "「先生？　どうしたんですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:4",
+   "ptr": 4,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:5",
+   "ptr": 5,
+   "jp": "「ああ、{var:04}君か。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:6",
+   "ptr": 6,
+   "jp": "いや、ちょっとな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:7",
+   "ptr": 7,
+   "jp": "カバンが……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:8",
+   "ptr": 8,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:9",
+   "ptr": 9,
+   "jp": "「カバンですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:10",
+   "ptr": 10,
+   "jp": "Ａ.「持ちましょうか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:11",
+   "ptr": 11,
+   "jp": "Ｂ.「がんばってくださいね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:12",
+   "ptr": 12,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:13",
+   "ptr": 13,
+   "jp": "「大丈夫ですか？　よければ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:14",
+   "ptr": 14,
+   "jp": "僕が持ちますけど」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:15",
+   "ptr": 15,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:16",
+   "ptr": 16,
+   "jp": "「そうか？　悪いのう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:17",
+   "ptr": 17,
+   "jp": "では、お願いしようかのう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:18",
+   "ptr": 18,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:19",
+   "ptr": 19,
+   "jp": "「ははは……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:20",
+   "ptr": 20,
+   "jp": "それじゃ、持って行きますよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:21",
+   "ptr": 21,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:22",
+   "ptr": 22,
+   "jp": "「そうですか。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:23",
+   "ptr": 23,
+   "jp": "がんばってくださいね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:24",
+   "ptr": 24,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:25",
+   "ptr": 25,
+   "jp": "「…………」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:26",
+   "ptr": 26,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:27",
+   "ptr": 27,
+   "jp": "「どうしました？　先生」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:28",
+   "ptr": 28,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:29",
+   "ptr": 29,
+   "jp": "「いや、その……じゃな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:30",
+   "ptr": 30,
+   "jp": "どうも、このカバンは年寄りには",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:31",
+   "ptr": 31,
+   "jp": "重すぎてなぁ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:32",
+   "ptr": 32,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:33",
+   "ptr": 33,
+   "jp": "「……えーと、それはもしかして」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:34",
+   "ptr": 34,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:35",
+   "ptr": 35,
+   "jp": "「わかってくれたかね？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:36",
+   "ptr": 36,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:37",
+   "ptr": 37,
+   "jp": "「……わかりました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:38",
+   "ptr": 38,
+   "jp": "先生、お手伝いしますよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:39",
+   "ptr": 39,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:40",
+   "ptr": 40,
+   "jp": "「そうかそうか、すまんな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:41",
+   "ptr": 41,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:42",
+   "ptr": 42,
+   "jp": "「いえ……。ははは……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:43",
+   "ptr": 43,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:44",
+   "ptr": 44,
+   "jp": "ところで今日は往診ですか？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:45",
+   "ptr": 45,
+   "jp": "先生も疲れてるのに大変ですね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:46",
+   "ptr": 46,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:47",
+   "ptr": 47,
+   "jp": "「なあに、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:48",
+   "ptr": 48,
+   "jp": "これも医者の仕事だからのう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:49",
+   "ptr": 49,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:50",
+   "ptr": 50,
+   "jp": "「それで、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:51",
+   "ptr": 51,
+   "jp": "どこに行くんですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:52",
+   "ptr": 52,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:53",
+   "ptr": 53,
+   "jp": "「倉庫じゃよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:54",
+   "ptr": 54,
+   "jp": "市長の具合が悪いというのでな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:55",
+   "ptr": 55,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:56",
+   "ptr": 56,
+   "jp": "「市長の……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:57",
+   "ptr": 57,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:58",
+   "ptr": 58,
+   "jp": "「ふむ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:59",
+   "ptr": 59,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:60",
+   "ptr": 60,
+   "jp": "「せ、先生？　どうかな？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:61",
+   "ptr": 61,
+   "jp": "ワシ、大変な病気かのう？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:62",
+   "ptr": 62,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:63",
+   "ptr": 63,
+   "jp": "「と、言われてもなぁ……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:64",
+   "ptr": 64,
+   "jp": "ふうむ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:65",
+   "ptr": 65,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:66",
+   "ptr": 66,
+   "jp": "「な、なんじゃね？　先生！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:67",
+   "ptr": 67,
+   "jp": "そんな困った顔したりして！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:68",
+   "ptr": 68,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:69",
+   "ptr": 69,
+   "jp": "もしかして、珍しい病気なのか？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:70",
+   "ptr": 70,
+   "jp": "不治の病なのかね！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:71",
+   "ptr": 71,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:72",
+   "ptr": 72,
+   "jp": "「いや、そう言うわけでは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:73",
+   "ptr": 73,
+   "jp": "なくてな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:74",
+   "ptr": 74,
+   "jp": "ただ単に、わからんのじゃよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:75",
+   "ptr": 75,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:76",
+   "ptr": 76,
+   "jp": "「わ、わからん！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:77",
+   "ptr": 77,
+   "jp": "わからんだと？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:78",
+   "ptr": 78,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:79",
+   "ptr": 79,
+   "jp": "先生にもわからん",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:80",
+   "ptr": 80,
+   "jp": "病気だというのか！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:81",
+   "ptr": 81,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:82",
+   "ptr": 82,
+   "jp": "それじゃ、ワシ、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:83",
+   "ptr": 83,
+   "jp": "もうすぐ死ぬのか！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:84",
+   "ptr": 84,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:85",
+   "ptr": 85,
+   "jp": "「違う違う！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:86",
+   "ptr": 86,
+   "jp": "ちょっとは落ち着いて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:87",
+   "ptr": 87,
+   "jp": "私の話を聞きなさい。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:88",
+   "ptr": 88,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:89",
+   "ptr": 89,
+   "jp": "私が言いたいのはのぉ……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:90",
+   "ptr": 90,
+   "jp": "樽から出てくれんと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:91",
+   "ptr": 91,
+   "jp": "きちんと診察ができん。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:92",
+   "ptr": 92,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:93",
+   "ptr": 93,
+   "jp": "したがって、病気かどうかも",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:94",
+   "ptr": 94,
+   "jp": "わからないということなんじゃ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:95",
+   "ptr": 95,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:96",
+   "ptr": 96,
+   "jp": "「……樽から？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:97",
+   "ptr": 97,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:98",
+   "ptr": 98,
+   "jp": "「そうじゃ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:99",
+   "ptr": 99,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:100",
+   "ptr": 100,
+   "jp": "「……出ろと？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:101",
+   "ptr": 101,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:102",
+   "ptr": 102,
+   "jp": "「いかにも」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:103",
+   "ptr": 103,
+   "jp": "そのとたん、樽全体が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:104",
+   "ptr": 104,
+   "jp": "激しく震え上がった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:105",
+   "ptr": 105,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:106",
+   "ptr": 106,
+   "jp": "「やじゃ、やじゃ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:107",
+   "ptr": 107,
+   "jp": "ワシ、絶対に出ない！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:108",
+   "ptr": 108,
+   "jp": "だって怖いもん！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:109",
+   "ptr": 109,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:110",
+   "ptr": 110,
+   "jp": "樽の外は魔物だらけ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:111",
+   "ptr": 111,
+   "jp": "ワシ、怖くて怖くてたまらん！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:112",
+   "ptr": 112,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:113",
+   "ptr": 113,
+   "jp": "「やれやれ……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:114",
+   "ptr": 114,
+   "jp": "仕方ないのう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:115",
+   "ptr": 115,
+   "jp": "では、診察はまた今度じゃな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:116",
+   "ptr": 116,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:117",
+   "ptr": 117,
+   "jp": "「そ、そうしてくれえ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:118",
+   "ptr": 118,
+   "jp": "って言うか、治った！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:119",
+   "ptr": 119,
+   "jp": "おなか痛いの、治った！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:120",
+   "ptr": 120,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:121",
+   "ptr": 121,
+   "jp": "だから、大丈夫！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:122",
+   "ptr": 122,
+   "jp": "だから、ワシ、樽から出ない！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:123",
+   "ptr": 123,
+   "jp": "ダイド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:124",
+   "ptr": 124,
+   "jp": "「…………」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:125",
+   "ptr": 125,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:126",
+   "ptr": 126,
+   "jp": "「…………」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:127",
+   "ptr": 127,
+   "jp": "ダイドと{var:04}は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:128",
+   "ptr": 128,
+   "jp": "顔を見合わせ、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:129",
+   "ptr": 129,
+   "jp": "深いため息をついた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/036~11/001:130",
+   "ptr": 130,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

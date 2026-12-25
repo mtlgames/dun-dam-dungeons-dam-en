@@ -1,0 +1,159 @@
+{
+ "format": "myu0_pool",
+ "source": "ResultPhase.fbe/025",
+ "record_size": 28,
+ "record_count": 23,
+ "fields": [
+  3
+ ],
+ "pool_prefix_hex": "880134000200310000010c00",
+ "entries": [
+  {
+   "id": "ResultPhase.fbe/025@0x290",
+   "ptr": "0x290",
+   "slots": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     18,
+     3
+    ],
+    [
+     22,
+     3
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_025",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/025@0x291",
+   "ptr": "0x291",
+   "slots": [
+    [
+     5,
+     3
+    ]
+   ],
+   "jp": "       sp",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_025",
+   "status": "keep"
+  },
+  {
+   "id": "ResultPhase.fbe/025@0x29b",
+   "ptr": "0x29b",
+   "slots": [
+    [
+     19,
+     3
+    ]
+   ],
+   "jp": "隊員の状態を確認して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_025",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/025@0x2b8",
+   "ptr": "0x2b8",
+   "slots": [
+    [
+     20,
+     3
+    ]
+   ],
+   "jp": "0",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_025",
+   "status": "keep"
+  },
+  {
+   "id": "ResultPhase.fbe/025@0x2ba",
+   "ptr": "0x2ba",
+   "slots": [
+    [
+     21,
+     3
+    ]
+   ],
+   "jp": "0:0,2,OBJ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_025",
+   "status": "data"
+  }
+ ]
+}

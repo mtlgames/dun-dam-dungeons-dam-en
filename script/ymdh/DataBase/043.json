@@ -1,0 +1,114 @@
+{
+ "format": "ymdh",
+ "source": "DataBase.fbe/043",
+ "entries": [
+  {
+   "id": "DataBase.fbe/043:0",
+   "ptr": 0,
+   "jp": "なし",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:1",
+   "ptr": 1,
+   "jp": "少しだけライフが回復する薬{var:00}ＨＰ回復　20",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:2",
+   "ptr": 2,
+   "jp": "そこそこライフが回復する薬{var:00}ＨＰ回復　60",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:3",
+   "ptr": 3,
+   "jp": "かなりライフが回復する薬{var:00}ＨＰ回復　300",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:4",
+   "ptr": 4,
+   "jp": "少しだけマナが回復する薬{var:00}ＭＰ回復　10",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:5",
+   "ptr": 5,
+   "jp": "そこそこマナが回復する薬{var:00}ＭＰ回復　30",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:6",
+   "ptr": 6,
+   "jp": "かなりマナが回復する薬{var:00}ＭＰ回復　100",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:7",
+   "ptr": 7,
+   "jp": "ライフとマナが少し回復する薬{var:00}ＨＰ回復20％、ＭＰ回復20％",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:8",
+   "ptr": 8,
+   "jp": "ライフとマナがそこそこ回復する薬{var:00}ＨＰ回復50％、ＭＰ回復50％",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:9",
+   "ptr": 9,
+   "jp": "毒素を無効化する薬{var:00}パラメータ下降効果を回復する。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:10",
+   "ptr": 10,
+   "jp": "呪いを無効化する薬{var:00}属性耐性減少を回復する。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/043:11",
+   "ptr": 11,
+   "jp": "死亡時に一度だけ全快復活する薬",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_043",
+   "status": "todo"
+  }
+ ]
+}

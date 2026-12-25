@@ -1,0 +1,1590 @@
+{
+ "format": "ymdh",
+ "source": "DataBase.fbe/049",
+ "entries": [
+  {
+   "id": "DataBase.fbe/049:0",
+   "ptr": 0,
+   "jp": "装備なし",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:1",
+   "ptr": 1,
+   "jp": "初期に制作された銃。速射性、{var:00}集弾性、射程と全てが弓に劣る。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:2",
+   "ptr": 2,
+   "jp": "ロックガンの銃身を伸ばし、射程{var:00}と集弾性を上昇させた物。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:3",
+   "ptr": 3,
+   "jp": "着火システムを変更、取り回しが{var:00}向上するも故障率が上昇した。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:4",
+   "ptr": 4,
+   "jp": "威力、射程を捨て、取り回しと速{var:00}射性に注力、飛び道具として異端",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:5",
+   "ptr": 5,
+   "jp": "魔力を利用し、可動部品を減少、{var:00}命中性、威力が急上昇した傑作",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:6",
+   "ptr": 6,
+   "jp": "マギロックに魔法処理を加え、貫{var:00}通性を上昇させた帝国最新制式銃",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:7",
+   "ptr": 7,
+   "jp": "マギロック式から威力を追い求め{var:00}た大口径銃、重いが威力は絶大",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:8",
+   "ptr": 8,
+   "jp": "古代遺物、闇のように深い色をし{var:00}た銃。比類なき\"力\"が宿っている。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:9",
+   "ptr": 9,
+   "jp": "自走する大砲。揺れすぎる基礎か{var:00}ら着弾点を予想するのはプロの技",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:10",
+   "ptr": 10,
+   "jp": "岩を飛ばす大砲。{var:00}岩のゴツゴツから弾道安定しない",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:11",
+   "ptr": 11,
+   "jp": "炸裂性の高い弾を飛ばす大砲。{var:00}弾の軽量化から命中性がやや向上",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:12",
+   "ptr": 12,
+   "jp": "魔法着火機構を重視した大砲{var:00}長い砲身を持ち、高威力を誇る",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:13",
+   "ptr": 13,
+   "jp": "魔法着火機構を備えた強力な射石{var:00}砲。ゴツイ外観が威圧感たっぷり",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:14",
+   "ptr": 14,
+   "jp": "より肉厚に、より長砲身に、より{var:00}大口径に魔強化されたカノン砲",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:15",
+   "ptr": 15,
+   "jp": "ただひたすらに威力だけを追求し{var:00}て作り上げた、巨大な大砲。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:16",
+   "ptr": 16,
+   "jp": "古代遺物、巨大砲の破片から再構{var:00}成された滅びの魔力を秘めた大砲",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:17",
+   "ptr": 17,
+   "jp": "刀身が短く、主に主武装の予備と{var:00}して使われる小刀。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:18",
+   "ptr": 18,
+   "jp": "通常の刀よりもやや短く、狭い場{var:00}所でも扱いやすい刀。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:19",
+   "ptr": 19,
+   "jp": "最も一般的な長さ、強度の刀。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:20",
+   "ptr": 20,
+   "jp": "獣が化けて打ったとされる、切れ味鋭い刀。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:21",
+   "ptr": 21,
+   "jp": "刀身の先端から半分以上が両刃に{var:00}なっている刀。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:22",
+   "ptr": 22,
+   "jp": "凄まじい切れ味と強度を誇る、{var:00}最上級品の刀。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:23",
+   "ptr": 23,
+   "jp": "神話にも登場する伝説の刀。{var:00}火の神を斬ったとされる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:24",
+   "ptr": 24,
+   "jp": "不幸を呼ぶとされ、妖刀という異{var:00}名もある刀。不思議な力を持つ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:25",
+   "ptr": 25,
+   "jp": "輪状の金属の外側に刃の付いた投{var:00}擲武器。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:26",
+   "ptr": 26,
+   "jp": "飛輪より円に近く、切れ味を増し{var:00}た戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:27",
+   "ptr": 27,
+   "jp": "刃をわける事で、使いやすく加工{var:00}した戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:28",
+   "ptr": 28,
+   "jp": "炎を模した形状の戦輪。傷の形状{var:00}が一定しないため、殺傷力が高い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:29",
+   "ptr": 29,
+   "jp": "刃が回転するように作られた戦輪。{var:00}扱いには高度な技術が必要",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:30",
+   "ptr": 30,
+   "jp": "薄く加工し、三日月型に刃を付け{var:00}た戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:31",
+   "ptr": 31,
+   "jp": "限界まで薄く作られた戦輪。異常{var:00}な切れ味から味方まで切り裂く",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:32",
+   "ptr": 32,
+   "jp": "数多の命を吸い刀身が赤く染まっ{var:00}た呪いの戦輪。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:33",
+   "ptr": 33,
+   "jp": "刺突に向いた小型の短剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:34",
+   "ptr": 34,
+   "jp": "農作業、家事、狩猟など広く利用{var:00}される短剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:35",
+   "ptr": 35,
+   "jp": "刺すことに特化した、特徴的な形{var:00}状の短剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:36",
+   "ptr": 36,
+   "jp": "十字架の様な形状をした、殺傷能{var:00}力の高い短剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:37",
+   "ptr": 37,
+   "jp": "ガードが切っ先に向けて湾曲している形の、広く普及した短剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:38",
+   "ptr": 38,
+   "jp": "様々な状況を想定して作られた、{var:00}硬い剣身を持つ短剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:39",
+   "ptr": 39,
+   "jp": "古代語で『突き刺すもの』を意味{var:00}する伝説の短剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:40",
+   "ptr": 40,
+   "jp": "神話に登場する謎多き短剣。ある{var:00}古代種族に代々伝わっている。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:41",
+   "ptr": 41,
+   "jp": "拳を保護する帯状の布。拳に巻き{var:00}付けるようにして使用する。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:42",
+   "ptr": 42,
+   "jp": "堅い帯状の革紐。拳に巻き付ける{var:00}ようにして使用する。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:43",
+   "ptr": 43,
+   "jp": "輪の連なった形状をし、指を通す形で使用する近接武器。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:44",
+   "ptr": 44,
+   "jp": "手で掴むようにして持つ、鉄の輪状の近接武器。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:45",
+   "ptr": 45,
+   "jp": "腕から指先までを鉄で覆った近接{var:00}装備。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:46",
+   "ptr": 46,
+   "jp": "強靱な魔物の皮をなめし、手に巻{var:00}き付けて使用する近接装備。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:47",
+   "ptr": 47,
+   "jp": "爪状の突起が、獰猛な獣の爪と同{var:00}様の傷を与える近接武器。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:48",
+   "ptr": 48,
+   "jp": "特殊な金属を使用し、拳の周りを{var:00}固めた近接武器。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:49",
+   "ptr": 49,
+   "jp": "一般的な旅行用カバン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:50",
+   "ptr": 50,
+   "jp": "台車クルクル大荷物用カート",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:51",
+   "ptr": 51,
+   "jp": "軽量化大荷物用カート",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:52",
+   "ptr": 52,
+   "jp": "重荷物用骨組み強化型カート",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:53",
+   "ptr": 53,
+   "jp": "ヘビーカーゴを超える{var:00}強大なるカート",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:54",
+   "ptr": 54,
+   "jp": "空気を魔法で抜くことでより多く{var:00}の荷物が入れられるというカバン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:55",
+   "ptr": 55,
+   "jp": "古代の希少なマジックアイテム{var:00}浮遊石を使用した輸送装備。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:56",
+   "ptr": 56,
+   "jp": "内部が異界に通じており、限界を{var:00}超える容量を誇るカバン。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:57",
+   "ptr": 57,
+   "jp": "学者を目指す者が、最初に持たさ{var:00}れるノート。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:58",
+   "ptr": 58,
+   "jp": "埋め尽くされたノートがまとめ直{var:00}された後、出版された物。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:59",
+   "ptr": 59,
+   "jp": "魔物に対するときの心構えや観察{var:00}の際の諸注意などの書かれた書物",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:60",
+   "ptr": 60,
+   "jp": "魔法構築物の製法が書かれた書物{var:00}逆算することで優位に立てる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:61",
+   "ptr": 61,
+   "jp": "異国の魔道士が天啓により書いた{var:00}と言われる魔物の図説。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:62",
+   "ptr": 62,
+   "jp": "異界の魔物について記された書物{var:00}理解には意識の同調が必要",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:63",
+   "ptr": 63,
+   "jp": "地上の魔物、特に死霊と死霊魔術{var:00}について詳細に書かれた書物",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:64",
+   "ptr": 64,
+   "jp": "あらゆる水棲生物について書かれ{var:00}た書物。水の底には恐怖が潜む",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:65",
+   "ptr": 65,
+   "jp": "短く軽い、一般的な弓。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:66",
+   "ptr": 66,
+   "jp": "狩りに用いられる、長尺の弓。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:67",
+   "ptr": 67,
+   "jp": "伸縮する鉄を利用し、強い矢を放{var:00}てる弓。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:68",
+   "ptr": 68,
+   "jp": "ロングボウよりもさらに長い、超{var:00}長尺の弓。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:69",
+   "ptr": 69,
+   "jp": "熟練のハンターが好んで使用して{var:00}いる弓。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:70",
+   "ptr": 70,
+   "jp": "古木から作られた、特殊な力を持{var:00}つ和弓。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:71",
+   "ptr": 71,
+   "jp": "射られた者には死が訪れると伝え{var:00}られている魔弓。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:72",
+   "ptr": 72,
+   "jp": "神話にて魔物を射ったとされる、{var:00}伝説の神弓。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:73",
+   "ptr": 73,
+   "jp": "一般的なツルハシ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:74",
+   "ptr": 74,
+   "jp": "鋼鉄を使用し、先端強度を上げた{var:00}ツルハシ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:75",
+   "ptr": 75,
+   "jp": "先端部の重量比率を変更し、重さ{var:00}を破壊力に上乗せしたツルハシ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:76",
+   "ptr": 76,
+   "jp": "道具にこそ美しさをと装飾性の高{var:00}いツルハシ。売れ行きはイマイチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:77",
+   "ptr": 77,
+   "jp": "高価な合金製のツルハシ、{var:00}高収入鉱山士の証",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:78",
+   "ptr": 78,
+   "jp": "軽さが売りの遺失金属ミスリルを{var:00}再現、先端部に使用したツルハシ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:79",
+   "ptr": 79,
+   "jp": "先端部を魔法技術により回転させ{var:00}掘削性能を強化したツルハシ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:80",
+   "ptr": 80,
+   "jp": "伝説の金属を掘り当てたツルハシ{var:00}記念に装飾と魔法強化が施された",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:81",
+   "ptr": 81,
+   "jp": "地の加護がある鉄製の杖。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:82",
+   "ptr": 82,
+   "jp": "地の加護がある重く硬い木で作ら{var:00}れた杖。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:83",
+   "ptr": 83,
+   "jp": "水の加護がある魔法使用に適した{var:00}杖。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:84",
+   "ptr": 84,
+   "jp": "火の加護がある先に獣の爪が埋め{var:00}込まれた杖。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:85",
+   "ptr": 85,
+   "jp": "水の加護がある精霊と契約がなさ{var:00}れている杖。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:86",
+   "ptr": 86,
+   "jp": "風の加護がある魔法力を高める{var:00}古代文字が全体に彫り込まれた杖。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:87",
+   "ptr": 87,
+   "jp": "風の加護がある特殊な古木から{var:00}作った、古代種族に伝わる杖。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:88",
+   "ptr": 88,
+   "jp": "火の加護がある『傷つける魔杖』{var:00}という意味を持つ、伝説の杖。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:89",
+   "ptr": 89,
+   "jp": "骨の塊を先端に使用したハンマー{var:00}対象に傷を付けにくい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:90",
+   "ptr": 90,
+   "jp": "一般的に使用される鉄のハンマー",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:91",
+   "ptr": 91,
+   "jp": "戦闘用よりに強化されたハンマー。{var:00}先端がデコボコ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:92",
+   "ptr": 92,
+   "jp": "戦闘に特化し、殺傷力を追い求め{var:00}たハンマー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:93",
+   "ptr": 93,
+   "jp": "高価な合金製のハンマー。{var:00}職人仲間のあこがれ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:94",
+   "ptr": 94,
+   "jp": "遺失金属ミスリルを再現、先端部{var:00}に使用したハンマー。軽く、硬い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:95",
+   "ptr": 95,
+   "jp": "掲げれば雷を呼ぶと言われる、伝{var:00}説の槌。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:96",
+   "ptr": 96,
+   "jp": "先端を魔法加速することにより、{var:00}強力な打撃力を得るハンマー",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:97",
+   "ptr": 97,
+   "jp": "鉄で出来た鍋。鉄分補給に最適",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:98",
+   "ptr": 98,
+   "jp": "戦闘に持ち歩く変人のため、強度{var:00}を上げた鋼鉄の鍋。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:99",
+   "ptr": 99,
+   "jp": "銅で出来た鍋。熱伝導率が高い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:100",
+   "ptr": 100,
+   "jp": "銅製の鍋にコーティングしたもの。{var:00}ミルクを暖めるのに最適。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:101",
+   "ptr": 101,
+   "jp": "銀で出来た鍋。高価",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:102",
+   "ptr": 102,
+   "jp": "遺失金属ミスリルを再現し、惜し{var:00}げもなく使用した鍋。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:103",
+   "ptr": 103,
+   "jp": "超重金属オリハルコンを再現した{var:00}鍋。冷めにくいが腕力が必要",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:104",
+   "ptr": 104,
+   "jp": "煮る、炒める、焼く、揚げる、{var:00}蒸す、全てをこなす伝説の鍋",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:105",
+   "ptr": 105,
+   "jp": "鉄の穂先を持つ槍。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:106",
+   "ptr": 106,
+   "jp": "鋼鉄の穂先を持つ槍。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:107",
+   "ptr": 107,
+   "jp": "凶暴性を引き出すと言う槍。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:108",
+   "ptr": 108,
+   "jp": "貫くことのみに特化した槍。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:109",
+   "ptr": 109,
+   "jp": "長尺の柄と凄まじい切れ味を誇る{var:00}名槍。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:110",
+   "ptr": 110,
+   "jp": "比類無き大きさを誇る剛槍。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:111",
+   "ptr": 111,
+   "jp": "伝説の魔槍。投げれば稲妻となっ{var:00}て敵を討つと言われている。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:112",
+   "ptr": 112,
+   "jp": "竜殺しの魔槍。真の力が解放でき{var:00}れば、嵐を切り開くと言う",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:113",
+   "ptr": 113,
+   "jp": "鉄製の一般的な剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:114",
+   "ptr": 114,
+   "jp": "鋼鉄製の剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:115",
+   "ptr": 115,
+   "jp": "肉厚・幅広なやや短い剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:116",
+   "ptr": 116,
+   "jp": "刀身が波打ち、炎のようにも見え{var:00}る剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:117",
+   "ptr": 117,
+   "jp": "切れ味よりも、大きさと強度にこ{var:00}だわった剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:118",
+   "ptr": 118,
+   "jp": "決して刃こぼれしないと言われる{var:00}名剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:119",
+   "ptr": 119,
+   "jp": "伝説の宝剣。黄金の柄に埋められ{var:00}た宝玉が持つ者に力を与える。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:120",
+   "ptr": 120,
+   "jp": "３度望みを叶えると持ち主を破滅{var:00}させるという伝説の魔剣。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:121",
+   "ptr": 121,
+   "jp": "銅で出来た鏡。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:122",
+   "ptr": 122,
+   "jp": "持ち運びに適した鏡。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:123",
+   "ptr": 123,
+   "jp": "鏡面が水面のように透き通った鏡。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:124",
+   "ptr": 124,
+   "jp": "鏡面が水晶で出来た鏡。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:125",
+   "ptr": 125,
+   "jp": "目に見えないものを映し出すと言{var:00}われている魔鏡。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:126",
+   "ptr": 126,
+   "jp": "暗黒の世界を映し出し、狂気を呼{var:00}び起こすと言われる伝説の魔鏡。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:127",
+   "ptr": 127,
+   "jp": "光無きところを照らすという、{var:00}伝説の魔鏡。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:128",
+   "ptr": 128,
+   "jp": "映った者の罪を暴くと言われてい{var:00}る、常世の魔鏡。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:129",
+   "ptr": 129,
+   "jp": "携帯用のルーペ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:130",
+   "ptr": 130,
+   "jp": "宝石の傷などを見る高倍率の{var:00}スコープ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:131",
+   "ptr": 131,
+   "jp": "携帯性を高めた板型のルーペ{var:00}最新技術で作られており高価",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:132",
+   "ptr": 132,
+   "jp": "白く縁取られた大型のルーペ{var:00}良く見えるが、傷つきやすい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:133",
+   "ptr": 133,
+   "jp": "遺失金属ミスリルが使用された{var:00}ルーペ。強度が高く、非常に軽い。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:134",
+   "ptr": 134,
+   "jp": "魔法により映像補正を行っている{var:00}ルーペ。望遠鏡にもなる便利品。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:135",
+   "ptr": 135,
+   "jp": "拡大率を自由に変えられる魔法の{var:00}ルーペ。現行技術では再現不可能",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:136",
+   "ptr": 136,
+   "jp": "どんなものでも見通せるという、{var:00}伝説のルーペ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:137",
+   "ptr": 137,
+   "jp": "硝石と金属粉末を混ぜて包んだ爆{var:00}弾。気体操作により威力を上げる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:138",
+   "ptr": 138,
+   "jp": "１号爆弾を３つ束ねた爆弾、やや{var:00}強めな破壊力を持つ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:139",
+   "ptr": 139,
+   "jp": "中型の爆弾。衝撃の威力を上げる{var:00}気体操作は難度が高い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:140",
+   "ptr": 140,
+   "jp": "中型の爆弾を束ねた強力な爆弾{var:00}爆発力は高いが重い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:141",
+   "ptr": 141,
+   "jp": "広範囲に細かい硝石玉を散らせる{var:00}爆弾。高度な配合知識が必要",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:142",
+   "ptr": 142,
+   "jp": "少量の油をふりまくことにより、{var:00}限定範囲の爆発力を増強した爆弾",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:143",
+   "ptr": 143,
+   "jp": "持ち歩ける限界まで巨大化した爆{var:00}弾。味方への威圧もなかなか",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:144",
+   "ptr": 144,
+   "jp": "さまざまな硝石玉を組み合わせ、{var:00}複合効果により見目美しい爆弾",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:145",
+   "ptr": 145,
+   "jp": "盾の部分に羽毛が付いた盾を{var:00}大型化し、２個セットにしたもの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:146",
+   "ptr": 146,
+   "jp": "鋼鉄で出来た盾。{var:00}２個セット販売中",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:147",
+   "ptr": 147,
+   "jp": "表面をギザギザに加工した{var:00}一対の大盾",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:148",
+   "ptr": 148,
+   "jp": "強度の高い骨で作った一対の大盾。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:149",
+   "ptr": 149,
+   "jp": "硬い魔獣の殻を使った一対の大盾。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:150",
+   "ptr": 150,
+   "jp": "魔物が苦手とする魔法がかかった{var:00}一対の大盾",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:151",
+   "ptr": 151,
+   "jp": "稀少な古代獣の爪や牙などを使用{var:00}した一対の大盾。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:152",
+   "ptr": 152,
+   "jp": "あらゆる邪悪を払う伝説の盾を{var:00}模した大盾の量産試作品。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:153",
+   "ptr": 153,
+   "jp": "負傷者を簡易治療するための、薬{var:00}や道具などが詰まったセット。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:154",
+   "ptr": 154,
+   "jp": "負傷者を簡易治療するための、薬{var:00}や道具などが詰まったセット。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:155",
+   "ptr": 155,
+   "jp": "負傷者を簡易治療するための、薬{var:00}や道具などが詰まったセット。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:156",
+   "ptr": 156,
+   "jp": "負傷者を簡易治療するための、薬{var:00}や道具などが詰まったセット。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:157",
+   "ptr": 157,
+   "jp": "とりあえずの銃",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:158",
+   "ptr": 158,
+   "jp": "とりあえずの大砲",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:159",
+   "ptr": 159,
+   "jp": "とりあえずの刀",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:160",
+   "ptr": 160,
+   "jp": "とりあえずの戦輪",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:161",
+   "ptr": 161,
+   "jp": "とりあえずの短剣",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:162",
+   "ptr": 162,
+   "jp": "とりあえずのナックル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:163",
+   "ptr": 163,
+   "jp": "とりあえずのカバン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:164",
+   "ptr": 164,
+   "jp": "とりあえずのノート",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:165",
+   "ptr": 165,
+   "jp": "とりあえずの弓",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:166",
+   "ptr": 166,
+   "jp": "とりあえずのツルハシ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:167",
+   "ptr": 167,
+   "jp": "とりあえずの杖",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:168",
+   "ptr": 168,
+   "jp": "とりあえずのハンマー",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:169",
+   "ptr": 169,
+   "jp": "とりあえずのナベ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:170",
+   "ptr": 170,
+   "jp": "とりあえずの槍",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:171",
+   "ptr": 171,
+   "jp": "とりあえずの長剣",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:172",
+   "ptr": 172,
+   "jp": "とりあえずの鏡",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:173",
+   "ptr": 173,
+   "jp": "とりあえずのルーペ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:174",
+   "ptr": 174,
+   "jp": "とりあえずの爆弾",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/049:175",
+   "ptr": 175,
+   "jp": "とりあえずの盾",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_049",
+   "status": "todo"
+  }
+ ]
+}

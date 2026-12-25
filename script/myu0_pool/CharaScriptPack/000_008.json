@@ -1,0 +1,315 @@
+{
+ "format": "myu0_pool",
+ "source": "CharaScriptPack.fbe/000/008",
+ "record_size": 32,
+ "record_count": 51,
+ "fields": [
+  0
+ ],
+ "pool_prefix_hex": "",
+ "entries": [
+  {
+   "id": "CharaScriptPack.fbe/000/008@0x660",
+   "ptr": "0x660",
+   "slots": [
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/008@0x66b",
+   "ptr": "0x66b",
+   "slots": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     44,
+     0
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "data"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/008@0x66c",
+   "ptr": "0x66c",
+   "slots": [
+    [
+     13,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     19,
+     0
+    ],
+    [
+     20,
+     0
+    ]
+   ],
+   "jp": "ナクヮノ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/008@0x675",
+   "ptr": "0x675",
+   "slots": [
+    [
+     21,
+     0
+    ],
+    [
+     22,
+     0
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     25,
+     0
+    ],
+    [
+     26,
+     0
+    ]
+   ],
+   "jp": "ウサコ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/008@0x67c",
+   "ptr": "0x67c",
+   "slots": [
+    [
+     27,
+     0
+    ],
+    [
+     28,
+     0
+    ],
+    [
+     29,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     31,
+     0
+    ],
+    [
+     32,
+     0
+    ],
+    [
+     33,
+     0
+    ],
+    [
+     34,
+     0
+    ]
+   ],
+   "jp": "マコト",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/008@0x683",
+   "ptr": "0x683",
+   "slots": [
+    [
+     35,
+     0
+    ],
+    [
+     36,
+     0
+    ],
+    [
+     37,
+     0
+    ],
+    [
+     38,
+     0
+    ],
+    [
+     39,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     41,
+     0
+    ],
+    [
+     42,
+     0
+    ]
+   ],
+   "jp": "オマツ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/008@0x68a",
+   "ptr": "0x68a",
+   "slots": [
+    [
+     43,
+     0
+    ]
+   ],
+   "jp": "トモヨ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/008@0x691",
+   "ptr": "0x691",
+   "slots": [
+    [
+     45,
+     0
+    ],
+    [
+     46,
+     0
+    ],
+    [
+     47,
+     0
+    ],
+    [
+     48,
+     0
+    ],
+    [
+     49,
+     0
+    ]
+   ],
+   "jp": "セイジュ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  },
+  {
+   "id": "CharaScriptPack.fbe/000/008@0x69a",
+   "ptr": "0x69a",
+   "slots": [
+    [
+     50,
+     0
+    ]
+   ],
+   "jp": "説明",
+   "en": "",
+   "max": 0,
+   "box": "myu0_chara_000",
+   "status": "todo"
+  }
+ ]
+}

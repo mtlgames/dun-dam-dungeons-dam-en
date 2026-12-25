@@ -1,0 +1,528 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/071~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:0",
+   "ptr": 0,
+   "jp": "街の人Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:1",
+   "ptr": 1,
+   "jp": "「おい！　こっちにもだ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:2",
+   "ptr": 2,
+   "jp": "こっちでも死んでるぜ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:3",
+   "ptr": 3,
+   "jp": "街の人Ｂ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:4",
+   "ptr": 4,
+   "jp": "「……ひでえことしやがる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:5",
+   "ptr": 5,
+   "jp": "魔物どもめ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:6",
+   "ptr": 6,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:7",
+   "ptr": 7,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:8",
+   "ptr": 8,
+   "jp": "フィアは、真っ青な顔をして、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:9",
+   "ptr": 9,
+   "jp": "街の人たちが家畜たちの死骸を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:10",
+   "ptr": 10,
+   "jp": "片付けるのを見守っていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:11",
+   "ptr": 11,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:12",
+   "ptr": 12,
+   "jp": "「……姉さん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:13",
+   "ptr": 13,
+   "jp": "街の人Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:14",
+   "ptr": 14,
+   "jp": "「おい！　こいつを見ろ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:15",
+   "ptr": 15,
+   "jp": "街の人Ｂ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:16",
+   "ptr": 16,
+   "jp": "「……檻の鍵が開いてるな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:17",
+   "ptr": 17,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:18",
+   "ptr": 18,
+   "jp": "「あ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:19",
+   "ptr": 19,
+   "jp": "街の人Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:20",
+   "ptr": 20,
+   "jp": "「これのせいか……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:21",
+   "ptr": 21,
+   "jp": "街の人Ｂ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:22",
+   "ptr": 22,
+   "jp": "「どういうことだよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:23",
+   "ptr": 23,
+   "jp": "何で鍵が閉まってねえんだ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:24",
+   "ptr": 24,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:25",
+   "ptr": 25,
+   "jp": "「あ、あの……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:26",
+   "ptr": 26,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:27",
+   "ptr": 27,
+   "jp": "「僕です」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:28",
+   "ptr": 28,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:29",
+   "ptr": 29,
+   "jp": "「！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:30",
+   "ptr": 30,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:31",
+   "ptr": 31,
+   "jp": "「昨日僕がさわってて鍵が壊れた",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:32",
+   "ptr": 32,
+   "jp": "んですよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:33",
+   "ptr": 33,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:34",
+   "ptr": 34,
+   "jp": "それで閉まらなくなってしまった",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:35",
+   "ptr": 35,
+   "jp": "んじゃないかと。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:36",
+   "ptr": 36,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:37",
+   "ptr": 37,
+   "jp": "すいません、本当に……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:38",
+   "ptr": 38,
+   "jp": "街の人Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:39",
+   "ptr": 39,
+   "jp": "「{var:04}……それなら代わり",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:40",
+   "ptr": 40,
+   "jp": "の鍵を用意するとかあっただろう？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:41",
+   "ptr": 41,
+   "jp": "お前さんならすぐ気づくだろうに」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:42",
+   "ptr": 42,
+   "jp": "街の人Ｂ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:43",
+   "ptr": 43,
+   "jp": "「知ってるぞ。お前、フィアを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:44",
+   "ptr": 44,
+   "jp": "かばってるんだろう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:45",
+   "ptr": 45,
+   "jp": "街の人Ｂ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:46",
+   "ptr": 46,
+   "jp": "ここの管理はフィアに任せた",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:47",
+   "ptr": 47,
+   "jp": "はずだからな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:48",
+   "ptr": 48,
+   "jp": "街の人Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:49",
+   "ptr": 49,
+   "jp": "「おっと……、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:50",
+   "ptr": 50,
+   "jp": "こんなチビまでやられてやがる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:51",
+   "ptr": 51,
+   "jp": "まったく、かわいそうになぁ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:52",
+   "ptr": 52,
+   "jp": "フィア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:53",
+   "ptr": 53,
+   "jp": "「ウーラ……！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:54",
+   "ptr": 54,
+   "jp": "フィアは、それ以上",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:55",
+   "ptr": 55,
+   "jp": "いたたまれなくなり",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:56",
+   "ptr": 56,
+   "jp": "その場から駆け出していった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/071~11/001:57",
+   "ptr": 57,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

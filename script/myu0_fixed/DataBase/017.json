@@ -1,0 +1,100 @@
+{
+ "format": "myu0_fixed",
+ "source": "DataBase.fbe/017",
+ "record_size": 28,
+ "record_count": 10,
+ "str_offset": 0,
+ "max_bytes": 15,
+ "entries": [
+  {
+   "id": "DataBase.fbe/017:0",
+   "ptr": 0,
+   "jp": "　",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/017:1",
+   "ptr": 1,
+   "jp": "神殿",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/017:2",
+   "ptr": 2,
+   "jp": "ダム",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/017:3",
+   "ptr": 3,
+   "jp": "広場",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/017:4",
+   "ptr": 4,
+   "jp": "酒場",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/017:5",
+   "ptr": 5,
+   "jp": "鍛冶屋",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/017:6",
+   "ptr": 6,
+   "jp": "研究所",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/017:7",
+   "ptr": 7,
+   "jp": "養生所",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/017:8",
+   "ptr": 8,
+   "jp": "倉庫",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/017:9",
+   "ptr": 9,
+   "jp": "迷宮",
+   "en": "",
+   "max": 15,
+   "box": "myu0_fixed_db_017",
+   "status": "todo"
+  }
+ ]
+}

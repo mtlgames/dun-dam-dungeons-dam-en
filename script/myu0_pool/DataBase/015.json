@@ -1,0 +1,4459 @@
+{
+ "format": "myu0_pool",
+ "source": "DataBase.fbe/015",
+ "record_size": 28,
+ "record_count": 256,
+ "fields": [
+  0,
+  6
+ ],
+ "pool_prefix_hex": "",
+ "entries": [
+  {
+   "id": "DataBase.fbe/015@0x1c00",
+   "ptr": "0x1c00",
+   "slots": [
+    [
+     0,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     96,
+     0
+    ],
+    [
+     176,
+     0
+    ],
+    [
+     192,
+     0
+    ],
+    [
+     216,
+     0
+    ],
+    [
+     232,
+     0
+    ]
+   ],
+   "jp": "攻撃↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c07",
+   "ptr": "0x1c07",
+   "slots": [
+    [
+     0,
+     6
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     96,
+     6
+    ],
+    [
+     176,
+     6
+    ],
+    [
+     192,
+     6
+    ],
+    [
+     216,
+     6
+    ],
+    [
+     232,
+     6
+    ]
+   ],
+   "jp": "部隊全員の攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c1a",
+   "ptr": "0x1c1a",
+   "slots": [
+    [
+     1,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     193,
+     0
+    ]
+   ],
+   "jp": "剣特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c21",
+   "ptr": "0x1c21",
+   "slots": [
+    [
+     1,
+     6
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     193,
+     6
+    ]
+   ],
+   "jp": "剣攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c2c",
+   "ptr": "0x1c2c",
+   "slots": [
+    [
+     2,
+     0
+    ],
+    [
+     42,
+     0
+    ],
+    [
+     74,
+     0
+    ],
+    [
+     82,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     98,
+     0
+    ],
+    [
+     114,
+     0
+    ],
+    [
+     122,
+     0
+    ],
+    [
+     138,
+     0
+    ],
+    [
+     162,
+     0
+    ],
+    [
+     194,
+     0
+    ],
+    [
+     226,
+     0
+    ],
+    [
+     242,
+     0
+    ]
+   ],
+   "jp": "軽装特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c35",
+   "ptr": "0x1c35",
+   "slots": [
+    [
+     2,
+     6
+    ],
+    [
+     42,
+     6
+    ],
+    [
+     74,
+     6
+    ],
+    [
+     82,
+     6
+    ],
+    [
+     90,
+     6
+    ],
+    [
+     98,
+     6
+    ],
+    [
+     114,
+     6
+    ],
+    [
+     122,
+     6
+    ],
+    [
+     138,
+     6
+    ],
+    [
+     162,
+     6
+    ],
+    [
+     194,
+     6
+    ],
+    [
+     226,
+     6
+    ],
+    [
+     242,
+     6
+    ]
+   ],
+   "jp": "軽装系装備時、重量負担↓",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c4e",
+   "ptr": "0x1c4e",
+   "slots": [
+    [
+     3,
+     0
+    ],
+    [
+     19,
+     0
+    ],
+    [
+     43,
+     0
+    ],
+    [
+     76,
+     0
+    ],
+    [
+     91,
+     0
+    ],
+    [
+     100,
+     0
+    ],
+    [
+     195,
+     0
+    ],
+    [
+     227,
+     0
+    ],
+    [
+     235,
+     0
+    ]
+   ],
+   "jp": "腕力アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c59",
+   "ptr": "0x1c59",
+   "slots": [
+    [
+     3,
+     6
+    ],
+    [
+     19,
+     6
+    ],
+    [
+     43,
+     6
+    ],
+    [
+     76,
+     6
+    ],
+    [
+     91,
+     6
+    ],
+    [
+     100,
+     6
+    ],
+    [
+     120,
+     6
+    ],
+    [
+     195,
+     6
+    ],
+    [
+     227,
+     6
+    ],
+    [
+     235,
+     6
+    ]
+   ],
+   "jp": "腕力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c60",
+   "ptr": "0x1c60",
+   "slots": [
+    [
+     4,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     59,
+     0
+    ],
+    [
+     99,
+     0
+    ],
+    [
+     140,
+     0
+    ],
+    [
+     147,
+     0
+    ],
+    [
+     196,
+     0
+    ],
+    [
+     251,
+     0
+    ]
+   ],
+   "jp": "丈夫さアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c6d",
+   "ptr": "0x1c6d",
+   "slots": [
+    [
+     4,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     59,
+     6
+    ],
+    [
+     99,
+     6
+    ],
+    [
+     140,
+     6
+    ],
+    [
+     147,
+     6
+    ],
+    [
+     196,
+     6
+    ],
+    [
+     251,
+     6
+    ]
+   ],
+   "jp": "丈夫さ↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c76",
+   "ptr": "0x1c76",
+   "slots": [
+    [
+     5,
+     0
+    ],
+    [
+     117,
+     0
+    ],
+    [
+     157,
+     0
+    ],
+    [
+     173,
+     0
+    ],
+    [
+     181,
+     0
+    ],
+    [
+     197,
+     0
+    ],
+    [
+     221,
+     0
+    ]
+   ],
+   "jp": "対人",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c7b",
+   "ptr": "0x1c7b",
+   "slots": [
+    [
+     5,
+     6
+    ],
+    [
+     117,
+     6
+    ],
+    [
+     157,
+     6
+    ],
+    [
+     173,
+     6
+    ],
+    [
+     181,
+     6
+    ],
+    [
+     197,
+     6
+    ],
+    [
+     221,
+     6
+    ]
+   ],
+   "jp": "対人時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c8c",
+   "ptr": "0x1c8c",
+   "slots": [
+    [
+     6,
+     0
+    ],
+    [
+     182,
+     0
+    ]
+   ],
+   "jp": "強気",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1c91",
+   "ptr": "0x1c91",
+   "slots": [
+    [
+     6,
+     6
+    ],
+    [
+     182,
+     6
+    ]
+   ],
+   "jp": "ＨＰ減少時、攻撃力↑ ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1ca7",
+   "ptr": "0x1ca7",
+   "slots": [
+    [
+     7,
+     0
+    ]
+   ],
+   "jp": "受け流し",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1cb0",
+   "ptr": "0x1cb0",
+   "slots": [
+    [
+     7,
+     6
+    ]
+   ],
+   "jp": "高確率で近接ダメージ↓",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1cc7",
+   "ptr": "0x1cc7",
+   "slots": [
+    [
+     10,
+     0
+    ],
+    [
+     58,
+     0
+    ],
+    [
+     146,
+     0
+    ],
+    [
+     185,
+     0
+    ],
+    [
+     202,
+     0
+    ],
+    [
+     250,
+     0
+    ]
+   ],
+   "jp": "重装特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1cd0",
+   "ptr": "0x1cd0",
+   "slots": [
+    [
+     10,
+     6
+    ],
+    [
+     58,
+     6
+    ],
+    [
+     146,
+     6
+    ],
+    [
+     185,
+     6
+    ],
+    [
+     202,
+     6
+    ],
+    [
+     250,
+     6
+    ]
+   ],
+   "jp": "重装系装備時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1ce7",
+   "ptr": "0x1ce7",
+   "slots": [
+    [
+     12,
+     0
+    ]
+   ],
+   "jp": "遠距離防御",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1cf2",
+   "ptr": "0x1cf2",
+   "slots": [
+    [
+     12,
+     6
+    ]
+   ],
+   "jp": "遠距離攻撃ダメージ軽減",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d09",
+   "ptr": "0x1d09",
+   "slots": [
+    [
+     13,
+     0
+    ],
+    [
+     199,
+     0
+    ],
+    [
+     231,
+     0
+    ],
+    [
+     239,
+     0
+    ]
+   ],
+   "jp": "敵寄せ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d10",
+   "ptr": "0x1d10",
+   "slots": [
+    [
+     13,
+     6
+    ],
+    [
+     199,
+     6
+    ],
+    [
+     231,
+     6
+    ],
+    [
+     239,
+     6
+    ]
+   ],
+   "jp": "迷宮の敵を引き寄せる",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d25",
+   "ptr": "0x1d25",
+   "slots": [
+    [
+     14,
+     0
+    ]
+   ],
+   "jp": "鋼の意思",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d2e",
+   "ptr": "0x1d2e",
+   "slots": [
+    [
+     14,
+     6
+    ]
+   ],
+   "jp": "防御時、高確率で防御力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d47",
+   "ptr": "0x1d47",
+   "slots": [
+    [
+     15,
+     0
+    ]
+   ],
+   "jp": "鋼鉄の守護神",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d54",
+   "ptr": "0x1d54",
+   "slots": [
+    [
+     15,
+     6
+    ]
+   ],
+   "jp": "前衛時、後衛対象確率ゼロ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d6d",
+   "ptr": "0x1d6d",
+   "slots": [
+    [
+     16,
+     0
+    ],
+    [
+     56,
+     0
+    ],
+    [
+     248,
+     0
+    ]
+   ],
+   "jp": "防御↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d74",
+   "ptr": "0x1d74",
+   "slots": [
+    [
+     16,
+     6
+    ],
+    [
+     56,
+     6
+    ],
+    [
+     248,
+     6
+    ]
+   ],
+   "jp": "部隊全員の防御力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d87",
+   "ptr": "0x1d87",
+   "slots": [
+    [
+     17,
+     0
+    ],
+    [
+     233,
+     0
+    ]
+   ],
+   "jp": "刀特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d8e",
+   "ptr": "0x1d8e",
+   "slots": [
+    [
+     17,
+     6
+    ],
+    [
+     233,
+     6
+    ]
+   ],
+   "jp": "刀攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1d99",
+   "ptr": "0x1d99",
+   "slots": [
+    [
+     18,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     34,
+     0
+    ],
+    [
+     50,
+     0
+    ],
+    [
+     66,
+     0
+    ],
+    [
+     106,
+     0
+    ],
+    [
+     130,
+     0
+    ],
+    [
+     154,
+     0
+    ],
+    [
+     170,
+     0
+    ],
+    [
+     178,
+     0
+    ],
+    [
+     210,
+     0
+    ],
+    [
+     218,
+     0
+    ],
+    [
+     234,
+     0
+    ]
+   ],
+   "jp": "布装特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1da2",
+   "ptr": "0x1da2",
+   "slots": [
+    [
+     18,
+     6
+    ],
+    [
+     26,
+     6
+    ],
+    [
+     34,
+     6
+    ],
+    [
+     50,
+     6
+    ],
+    [
+     66,
+     6
+    ],
+    [
+     106,
+     6
+    ],
+    [
+     130,
+     6
+    ],
+    [
+     154,
+     6
+    ],
+    [
+     170,
+     6
+    ],
+    [
+     178,
+     6
+    ],
+    [
+     210,
+     6
+    ],
+    [
+     218,
+     6
+    ],
+    [
+     234,
+     6
+    ]
+   ],
+   "jp": "布装備時、防御力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1db5",
+   "ptr": "0x1db5",
+   "slots": [
+    [
+     20,
+     0
+    ],
+    [
+     84,
+     0
+    ],
+    [
+     163,
+     0
+    ],
+    [
+     187,
+     0
+    ],
+    [
+     236,
+     0
+    ],
+    [
+     244,
+     0
+    ]
+   ],
+   "jp": "幸運アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1dc0",
+   "ptr": "0x1dc0",
+   "slots": [
+    [
+     20,
+     6
+    ],
+    [
+     84,
+     6
+    ],
+    [
+     112,
+     0
+    ],
+    [
+     136,
+     0
+    ],
+    [
+     161,
+     0
+    ],
+    [
+     163,
+     6
+    ],
+    [
+     187,
+     6
+    ],
+    [
+     236,
+     6
+    ],
+    [
+     244,
+     6
+    ]
+   ],
+   "jp": "幸運↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1dc7",
+   "ptr": "0x1dc7",
+   "slots": [
+    [
+     21,
+     0
+    ]
+   ],
+   "jp": "死線",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1dcc",
+   "ptr": "0x1dcc",
+   "slots": [
+    [
+     21,
+     6
+    ]
+   ],
+   "jp": "低ＨＰ時、攻撃力倍加",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1de1",
+   "ptr": "0x1de1",
+   "slots": [
+    [
+     22,
+     0
+    ],
+    [
+     238,
+     0
+    ]
+   ],
+   "jp": "見切り",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1de8",
+   "ptr": "0x1de8",
+   "slots": [
+    [
+     22,
+     6
+    ],
+    [
+     238,
+     6
+    ]
+   ],
+   "jp": "近接攻撃回避率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1df9",
+   "ptr": "0x1df9",
+   "slots": [
+    [
+     23,
+     0
+    ],
+    [
+     93,
+     0
+    ]
+   ],
+   "jp": "対魔",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1dfe",
+   "ptr": "0x1dfe",
+   "slots": [
+    [
+     23,
+     6
+    ],
+    [
+     93,
+     6
+    ]
+   ],
+   "jp": "対悪魔時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e11",
+   "ptr": "0x1e11",
+   "slots": [
+    [
+     24,
+     0
+    ],
+    [
+     64,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "jp": "ＭＰ↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e18",
+   "ptr": "0x1e18",
+   "slots": [
+    [
+     24,
+     6
+    ],
+    [
+     64,
+     6
+    ],
+    [
+     200,
+     6
+    ]
+   ],
+   "jp": "部隊全員のＭＰ↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e29",
+   "ptr": "0x1e29",
+   "slots": [
+    [
+     25,
+     0
+    ],
+    [
+     33,
+     0
+    ],
+    [
+     201,
+     0
+    ],
+    [
+     209,
+     0
+    ]
+   ],
+   "jp": "杖特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e30",
+   "ptr": "0x1e30",
+   "slots": [
+    [
+     25,
+     6
+    ],
+    [
+     33,
+     6
+    ],
+    [
+     201,
+     6
+    ],
+    [
+     209,
+     6
+    ]
+   ],
+   "jp": "杖攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e3b",
+   "ptr": "0x1e3b",
+   "slots": [
+    [
+     27,
+     0
+    ],
+    [
+     35,
+     0
+    ],
+    [
+     179,
+     0
+    ],
+    [
+     203,
+     0
+    ],
+    [
+     211,
+     0
+    ],
+    [
+     219,
+     0
+    ]
+   ],
+   "jp": "知識アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e46",
+   "ptr": "0x1e46",
+   "slots": [
+    [
+     27,
+     6
+    ],
+    [
+     35,
+     6
+    ],
+    [
+     179,
+     6
+    ],
+    [
+     203,
+     6
+    ],
+    [
+     211,
+     6
+    ],
+    [
+     219,
+     6
+    ]
+   ],
+   "jp": "知識↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e4d",
+   "ptr": "0x1e4d",
+   "slots": [
+    [
+     28,
+     0
+    ],
+    [
+     51,
+     0
+    ],
+    [
+     68,
+     0
+    ],
+    [
+     204,
+     0
+    ]
+   ],
+   "jp": "ＭＰアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e58",
+   "ptr": "0x1e58",
+   "slots": [
+    [
+     28,
+     6
+    ],
+    [
+     51,
+     6
+    ],
+    [
+     68,
+     6
+    ],
+    [
+     204,
+     6
+    ]
+   ],
+   "jp": "ＭＰ最大値↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e65",
+   "ptr": "0x1e65",
+   "slots": [
+    [
+     29,
+     0
+    ],
+    [
+     102,
+     0
+    ],
+    [
+     133,
+     0
+    ],
+    [
+     166,
+     0
+    ],
+    [
+     205,
+     0
+    ]
+   ],
+   "jp": "対獣",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e6a",
+   "ptr": "0x1e6a",
+   "slots": [
+    [
+     29,
+     6
+    ],
+    [
+     102,
+     6
+    ],
+    [
+     133,
+     6
+    ],
+    [
+     166,
+     6
+    ],
+    [
+     205,
+     6
+    ]
+   ],
+   "jp": "対獣時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e7b",
+   "ptr": "0x1e7b",
+   "slots": [
+    [
+     30,
+     0
+    ]
+   ],
+   "jp": "諦観",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e80",
+   "ptr": "0x1e80",
+   "slots": [
+    [
+     30,
+     6
+    ]
+   ],
+   "jp": "ＨＰ減少毎に命中率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1e95",
+   "ptr": "0x1e95",
+   "slots": [
+    [
+     31,
+     0
+    ],
+    [
+     207,
+     0
+    ]
+   ],
+   "jp": "マジックシールド",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1ea6",
+   "ptr": "0x1ea6",
+   "slots": [
+    [
+     31,
+     6
+    ],
+    [
+     207,
+     6
+    ]
+   ],
+   "jp": "高確率でダメージをＭＰ化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1ebf",
+   "ptr": "0x1ebf",
+   "slots": [
+    [
+     32,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     208,
+     0
+    ]
+   ],
+   "jp": "魔攻↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1ec6",
+   "ptr": "0x1ec6",
+   "slots": [
+    [
+     32,
+     6
+    ],
+    [
+     40,
+     6
+    ],
+    [
+     208,
+     6
+    ]
+   ],
+   "jp": "部隊全員の魔攻↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1ed7",
+   "ptr": "0x1ed7",
+   "slots": [
+    [
+     36,
+     0
+    ],
+    [
+     52,
+     0
+    ],
+    [
+     67,
+     0
+    ],
+    [
+     148,
+     0
+    ],
+    [
+     155,
+     0
+    ],
+    [
+     212,
+     0
+    ]
+   ],
+   "jp": "精神力アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1ee4",
+   "ptr": "0x1ee4",
+   "slots": [
+    [
+     36,
+     6
+    ],
+    [
+     52,
+     6
+    ],
+    [
+     67,
+     6
+    ],
+    [
+     148,
+     6
+    ],
+    [
+     155,
+     6
+    ],
+    [
+     212,
+     6
+    ]
+   ],
+   "jp": "精神力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1eed",
+   "ptr": "0x1eed",
+   "slots": [
+    [
+     37,
+     0
+    ],
+    [
+     213,
+     0
+    ]
+   ],
+   "jp": "対粘",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1ef2",
+   "ptr": "0x1ef2",
+   "slots": [
+    [
+     37,
+     6
+    ],
+    [
+     213,
+     6
+    ]
+   ],
+   "jp": "対粘体時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f05",
+   "ptr": "0x1f05",
+   "slots": [
+    [
+     38,
+     0
+    ]
+   ],
+   "jp": "傍観",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f0a",
+   "ptr": "0x1f0a",
+   "slots": [
+    [
+     38,
+     6
+    ]
+   ],
+   "jp": "ＨＰ減少毎に回避率↑ ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f20",
+   "ptr": "0x1f20",
+   "slots": [
+    [
+     39,
+     0
+    ],
+    [
+     215,
+     0
+    ]
+   ],
+   "jp": "強化魔法",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f29",
+   "ptr": "0x1f29",
+   "slots": [
+    [
+     39,
+     6
+    ],
+    [
+     215,
+     6
+    ]
+   ],
+   "jp": "エンチャント時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f42",
+   "ptr": "0x1f42",
+   "slots": [
+    [
+     41,
+     0
+    ]
+   ],
+   "jp": "爆弾特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f4b",
+   "ptr": "0x1f4b",
+   "slots": [
+    [
+     41,
+     6
+    ]
+   ],
+   "jp": "爆弾攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f58",
+   "ptr": "0x1f58",
+   "slots": [
+    [
+     44,
+     0
+    ],
+    [
+     75,
+     0
+    ],
+    [
+     83,
+     0
+    ],
+    [
+     107,
+     0
+    ],
+    [
+     116,
+     0
+    ],
+    [
+     123,
+     0
+    ],
+    [
+     139,
+     0
+    ],
+    [
+     188,
+     0
+    ],
+    [
+     243,
+     0
+    ]
+   ],
+   "jp": "器用さアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f65",
+   "ptr": "0x1f65",
+   "slots": [
+    [
+     44,
+     6
+    ],
+    [
+     75,
+     6
+    ],
+    [
+     83,
+     6
+    ],
+    [
+     107,
+     6
+    ],
+    [
+     116,
+     6
+    ],
+    [
+     123,
+     6
+    ],
+    [
+     139,
+     6
+    ],
+    [
+     188,
+     6
+    ],
+    [
+     243,
+     6
+    ]
+   ],
+   "jp": "器用さ↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f6e",
+   "ptr": "0x1f6e",
+   "slots": [
+    [
+     45,
+     0
+    ]
+   ],
+   "jp": "俯瞰",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f73",
+   "ptr": "0x1f73",
+   "slots": [
+    [
+     45,
+     6
+    ]
+   ],
+   "jp": "後衛時、命中↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f82",
+   "ptr": "0x1f82",
+   "slots": [
+    [
+     46,
+     0
+    ],
+    [
+     126,
+     0
+    ],
+    [
+     142,
+     0
+    ],
+    [
+     150,
+     0
+    ],
+    [
+     190,
+     0
+    ]
+   ],
+   "jp": "対魔法構築物",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1f8f",
+   "ptr": "0x1f8f",
+   "slots": [
+    [
+     46,
+     6
+    ],
+    [
+     126,
+     6
+    ],
+    [
+     142,
+     6
+    ],
+    [
+     150,
+     6
+    ],
+    [
+     190,
+     6
+    ]
+   ],
+   "jp": "対魔法構築物時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1fa8",
+   "ptr": "0x1fa8",
+   "slots": [
+    [
+     47,
+     0
+    ]
+   ],
+   "jp": "震撼",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1fad",
+   "ptr": "0x1fad",
+   "slots": [
+    [
+     47,
+     6
+    ]
+   ],
+   "jp": "クリティカル時、敵スタン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1fc6",
+   "ptr": "0x1fc6",
+   "slots": [
+    [
+     48,
+     0
+    ],
+    [
+     144,
+     0
+    ],
+    [
+     169,
+     0
+    ]
+   ],
+   "jp": "魔防↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1fcd",
+   "ptr": "0x1fcd",
+   "slots": [
+    [
+     48,
+     6
+    ],
+    [
+     144,
+     6
+    ],
+    [
+     169,
+     6
+    ]
+   ],
+   "jp": "部隊全員の魔防↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1fde",
+   "ptr": "0x1fde",
+   "slots": [
+    [
+     49,
+     0
+    ]
+   ],
+   "jp": "回復上昇",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1fe7",
+   "ptr": "0x1fe7",
+   "slots": [
+    [
+     49,
+     6
+    ]
+   ],
+   "jp": "回復行動時、回復量↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x1ffc",
+   "ptr": "0x1ffc",
+   "slots": [
+    [
+     53,
+     0
+    ]
+   ],
+   "jp": "ドジっ子",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2005",
+   "ptr": "0x2005",
+   "slots": [
+    [
+     53,
+     6
+    ]
+   ],
+   "jp": "対象を間違える事がある",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x201c",
+   "ptr": "0x201c",
+   "slots": [
+    [
+     54,
+     0
+    ]
+   ],
+   "jp": "薬の知識",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2025",
+   "ptr": "0x2025",
+   "slots": [
+    [
+     54,
+     6
+    ]
+   ],
+   "jp": "回復薬が減らない事がある",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x203e",
+   "ptr": "0x203e",
+   "slots": [
+    [
+     55,
+     0
+    ]
+   ],
+   "jp": "ＨＰ自動回復",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x204b",
+   "ptr": "0x204b",
+   "slots": [
+    [
+     55,
+     6
+    ]
+   ],
+   "jp": "戦闘勝利時、ＨＰ５％回復",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2064",
+   "ptr": "0x2064",
+   "slots": [
+    [
+     57,
+     0
+    ],
+    [
+     249,
+     0
+    ]
+   ],
+   "jp": "盾特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x206b",
+   "ptr": "0x206b",
+   "slots": [
+    [
+     57,
+     6
+    ],
+    [
+     249,
+     6
+    ]
+   ],
+   "jp": "盾防御力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2076",
+   "ptr": "0x2076",
+   "slots": [
+    [
+     60,
+     0
+    ],
+    [
+     92,
+     0
+    ],
+    [
+     131,
+     0
+    ],
+    [
+     228,
+     0
+    ],
+    [
+     252,
+     0
+    ]
+   ],
+   "jp": "ＨＰアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2081",
+   "ptr": "0x2081",
+   "slots": [
+    [
+     60,
+     6
+    ],
+    [
+     92,
+     6
+    ],
+    [
+     128,
+     0
+    ],
+    [
+     131,
+     6
+    ],
+    [
+     228,
+     6
+    ],
+    [
+     252,
+     6
+    ]
+   ],
+   "jp": "ＨＰ↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2088",
+   "ptr": "0x2088",
+   "slots": [
+    [
+     61,
+     0
+    ],
+    [
+     253,
+     0
+    ]
+   ],
+   "jp": "挑発",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x208d",
+   "ptr": "0x208d",
+   "slots": [
+    [
+     61,
+     6
+    ],
+    [
+     253,
+     6
+    ]
+   ],
+   "jp": "戦闘時、被対象確率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x20a2",
+   "ptr": "0x20a2",
+   "slots": [
+    [
+     62,
+     0
+    ]
+   ],
+   "jp": "威圧",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x20a7",
+   "ptr": "0x20a7",
+   "slots": [
+    [
+     62,
+     6
+    ]
+   ],
+   "jp": "ＨＰ最大時、敵攻撃力↓",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x20be",
+   "ptr": "0x20be",
+   "slots": [
+    [
+     63,
+     0
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "jp": "絶対の盾",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x20c7",
+   "ptr": "0x20c7",
+   "slots": [
+    [
+     63,
+     6
+    ],
+    [
+     255,
+     6
+    ]
+   ],
+   "jp": "打属性攻撃を高確率で遮断",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x20e0",
+   "ptr": "0x20e0",
+   "slots": [
+    [
+     65,
+     0
+    ]
+   ],
+   "jp": "鏡特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x20e7",
+   "ptr": "0x20e7",
+   "slots": [
+    [
+     65,
+     6
+    ]
+   ],
+   "jp": "後衛時、回復効果上昇",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x20fc",
+   "ptr": "0x20fc",
+   "slots": [
+    [
+     69,
+     0
+    ]
+   ],
+   "jp": "反射広域化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2107",
+   "ptr": "0x2107",
+   "slots": [
+    [
+     69,
+     6
+    ]
+   ],
+   "jp": "単体魔法を広域化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2118",
+   "ptr": "0x2118",
+   "slots": [
+    [
+     70,
+     0
+    ]
+   ],
+   "jp": "魔法吸収",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2121",
+   "ptr": "0x2121",
+   "slots": [
+    [
+     70,
+     6
+    ]
+   ],
+   "jp": "魔法攻撃の１割をＭＰ変換",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x213a",
+   "ptr": "0x213a",
+   "slots": [
+    [
+     71,
+     0
+    ]
+   ],
+   "jp": "マジックカウンタ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x214b",
+   "ptr": "0x214b",
+   "slots": [
+    [
+     71,
+     6
+    ]
+   ],
+   "jp": "魔法ダメージ高確率で反射",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2164",
+   "ptr": "0x2164",
+   "slots": [
+    [
+     72,
+     0
+    ],
+    [
+     88,
+     0
+    ],
+    [
+     177,
+     0
+    ],
+    [
+     184,
+     0
+    ],
+    [
+     217,
+     0
+    ],
+    [
+     224,
+     0
+    ]
+   ],
+   "jp": "命中↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x216b",
+   "ptr": "0x216b",
+   "slots": [
+    [
+     72,
+     6
+    ],
+    [
+     88,
+     6
+    ],
+    [
+     177,
+     6
+    ],
+    [
+     184,
+     6
+    ],
+    [
+     217,
+     6
+    ],
+    [
+     224,
+     6
+    ]
+   ],
+   "jp": "部隊全員の命中↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x217c",
+   "ptr": "0x217c",
+   "slots": [
+    [
+     73,
+     0
+    ]
+   ],
+   "jp": "弓特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2183",
+   "ptr": "0x2183",
+   "slots": [
+    [
+     73,
+     6
+    ]
+   ],
+   "jp": "弓攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x218e",
+   "ptr": "0x218e",
+   "slots": [
+    [
+     77,
+     0
+    ],
+    [
+     86,
+     0
+    ],
+    [
+     246,
+     0
+    ]
+   ],
+   "jp": "対飛行",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2195",
+   "ptr": "0x2195",
+   "slots": [
+    [
+     77,
+     6
+    ],
+    [
+     86,
+     6
+    ],
+    [
+     246,
+     6
+    ]
+   ],
+   "jp": "対飛行物時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x21aa",
+   "ptr": "0x21aa",
+   "slots": [
+    [
+     78,
+     0
+    ]
+   ],
+   "jp": "豪胆",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x21af",
+   "ptr": "0x21af",
+   "slots": [
+    [
+     78,
+     6
+    ]
+   ],
+   "jp": "ＨＰ最大時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x21c4",
+   "ptr": "0x21c4",
+   "slots": [
+    [
+     79,
+     0
+    ]
+   ],
+   "jp": "ロックスナイプ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x21d3",
+   "ptr": "0x21d3",
+   "slots": [
+    [
+     79,
+     6
+    ]
+   ],
+   "jp": "突耐性無効攻撃",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x21e2",
+   "ptr": "0x21e2",
+   "slots": [
+    [
+     80,
+     0
+    ],
+    [
+     104,
+     0
+    ],
+    [
+     115,
+     6
+    ],
+    [
+     152,
+     0
+    ],
+    [
+     160,
+     0
+    ],
+    [
+     168,
+     0
+    ],
+    [
+     171,
+     6
+    ],
+    [
+     240,
+     0
+    ]
+   ],
+   "jp": "敏捷↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x21e9",
+   "ptr": "0x21e9",
+   "slots": [
+    [
+     80,
+     6
+    ],
+    [
+     104,
+     6
+    ],
+    [
+     152,
+     6
+    ],
+    [
+     160,
+     6
+    ],
+    [
+     168,
+     6
+    ],
+    [
+     240,
+     6
+    ]
+   ],
+   "jp": "部隊全員の敏捷↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x21fa",
+   "ptr": "0x21fa",
+   "slots": [
+    [
+     81,
+     0
+    ],
+    [
+     241,
+     0
+    ]
+   ],
+   "jp": "銃特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2201",
+   "ptr": "0x2201",
+   "slots": [
+    [
+     81,
+     6
+    ],
+    [
+     241,
+     6
+    ]
+   ],
+   "jp": "銃攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x220c",
+   "ptr": "0x220c",
+   "slots": [
+    [
+     85,
+     0
+    ]
+   ],
+   "jp": "鷹の目",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2213",
+   "ptr": "0x2213",
+   "slots": [
+    [
+     85,
+     6
+    ]
+   ],
+   "jp": "ＨＰ最大時、命中↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2226",
+   "ptr": "0x2226",
+   "slots": [
+    [
+     87,
+     0
+    ],
+    [
+     247,
+     0
+    ]
+   ],
+   "jp": "ブラストダンス",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2235",
+   "ptr": "0x2235",
+   "slots": [
+    [
+     87,
+     6
+    ],
+    [
+     247,
+     6
+    ]
+   ],
+   "jp": "クリティカル効果↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2248",
+   "ptr": "0x2248",
+   "slots": [
+    [
+     89,
+     0
+    ],
+    [
+     225,
+     0
+    ]
+   ],
+   "jp": "格闘特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2251",
+   "ptr": "0x2251",
+   "slots": [
+    [
+     89,
+     6
+    ],
+    [
+     225,
+     6
+    ]
+   ],
+   "jp": "格闘武器攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2262",
+   "ptr": "0x2262",
+   "slots": [
+    [
+     94,
+     0
+    ]
+   ],
+   "jp": "カウンター",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x226d",
+   "ptr": "0x226d",
+   "slots": [
+    [
+     94,
+     6
+    ]
+   ],
+   "jp": "近接攻撃を低確率で反射",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2284",
+   "ptr": "0x2284",
+   "slots": [
+    [
+     95,
+     0
+    ]
+   ],
+   "jp": "心眼",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2289",
+   "ptr": "0x2289",
+   "slots": [
+    [
+     95,
+     6
+    ]
+   ],
+   "jp": "クリティカル無効",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x229a",
+   "ptr": "0x229a",
+   "slots": [
+    [
+     97,
+     0
+    ]
+   ],
+   "jp": "槍特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x22a1",
+   "ptr": "0x22a1",
+   "slots": [
+    [
+     97,
+     6
+    ]
+   ],
+   "jp": "槍攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x22ac",
+   "ptr": "0x22ac",
+   "slots": [
+    [
+     101,
+     0
+    ]
+   ],
+   "jp": "弱点突き",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x22b5",
+   "ptr": "0x22b5",
+   "slots": [
+    [
+     101,
+     6
+    ]
+   ],
+   "jp": "クリティカル時の威力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x22cc",
+   "ptr": "0x22cc",
+   "slots": [
+    [
+     103,
+     0
+    ]
+   ],
+   "jp": "神槍の見切り",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x22d9",
+   "ptr": "0x22d9",
+   "slots": [
+    [
+     103,
+     6
+    ]
+   ],
+   "jp": "突属性攻撃を高確率で遮断",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x22f2",
+   "ptr": "0x22f2",
+   "slots": [
+    [
+     105,
+     0
+    ]
+   ],
+   "jp": "短剣特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x22fb",
+   "ptr": "0x22fb",
+   "slots": [
+    [
+     105,
+     6
+    ]
+   ],
+   "jp": "短剣攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2308",
+   "ptr": "0x2308",
+   "slots": [
+    [
+     108,
+     0
+    ]
+   ],
+   "jp": "罠回避",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x230f",
+   "ptr": "0x230f",
+   "slots": [
+    [
+     108,
+     6
+    ]
+   ],
+   "jp": "罠回避確率１００％",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2322",
+   "ptr": "0x2322",
+   "slots": [
+    [
+     109,
+     0
+    ],
+    [
+     164,
+     0
+    ]
+   ],
+   "jp": "罠解除",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2329",
+   "ptr": "0x2329",
+   "slots": [
+    [
+     109,
+     6
+    ],
+    [
+     164,
+     6
+    ]
+   ],
+   "jp": "罠解除確率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2336",
+   "ptr": "0x2336",
+   "slots": [
+    [
+     110,
+     0
+    ],
+    [
+     174,
+     0
+    ]
+   ],
+   "jp": "沈着",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x233b",
+   "ptr": "0x233b",
+   "slots": [
+    [
+     110,
+     6
+    ],
+    [
+     174,
+     6
+    ]
+   ],
+   "jp": "ＨＰ最大時、敏捷、腕力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2354",
+   "ptr": "0x2354",
+   "slots": [
+    [
+     111,
+     0
+    ]
+   ],
+   "jp": "刹那の見切り",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2361",
+   "ptr": "0x2361",
+   "slots": [
+    [
+     111,
+     6
+    ]
+   ],
+   "jp": "斬属性攻撃を高確率で遮断",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x237a",
+   "ptr": "0x237a",
+   "slots": [
+    [
+     112,
+     6
+    ],
+    [
+     136,
+     6
+    ],
+    [
+     161,
+     6
+    ]
+   ],
+   "jp": "部隊全員の幸運↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x238b",
+   "ptr": "0x238b",
+   "slots": [
+    [
+     113,
+     0
+    ]
+   ],
+   "jp": "戦輪特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2394",
+   "ptr": "0x2394",
+   "slots": [
+    [
+     113,
+     6
+    ]
+   ],
+   "jp": "戦輪攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x23a1",
+   "ptr": "0x23a1",
+   "slots": [
+    [
+     115,
+     0
+    ],
+    [
+     171,
+     0
+    ]
+   ],
+   "jp": "敏捷性アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x23ae",
+   "ptr": "0x23ae",
+   "slots": [
+    [
+     118,
+     0
+    ],
+    [
+     158,
+     0
+    ]
+   ],
+   "jp": "冷酷",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x23b3",
+   "ptr": "0x23b3",
+   "slots": [
+    [
+     118,
+     6
+    ],
+    [
+     158,
+     6
+    ]
+   ],
+   "jp": "ＨＰ最大時、回避、攻撃↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x23cc",
+   "ptr": "0x23cc",
+   "slots": [
+    [
+     119,
+     0
+    ]
+   ],
+   "jp": "隠密",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x23d1",
+   "ptr": "0x23d1",
+   "slots": [
+    [
+     119,
+     6
+    ]
+   ],
+   "jp": "ターゲットされにくくなる",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x23ea",
+   "ptr": "0x23ea",
+   "slots": [
+    [
+     120,
+     0
+    ]
+   ],
+   "jp": "腕力アップハイ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x23f9",
+   "ptr": "0x23f9",
+   "slots": [
+    [
+     121,
+     0
+    ],
+    [
+     129,
+     0
+    ],
+    [
+     137,
+     0
+    ],
+    [
+     145,
+     0
+    ]
+   ],
+   "jp": "経験↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2400",
+   "ptr": "0x2400",
+   "slots": [
+    [
+     121,
+     6
+    ],
+    [
+     129,
+     6
+    ],
+    [
+     137,
+     6
+    ],
+    [
+     145,
+     6
+    ]
+   ],
+   "jp": "敵撃破時、入手経験値↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2417",
+   "ptr": "0x2417",
+   "slots": [
+    [
+     124,
+     0
+    ]
+   ],
+   "jp": "劣化減少",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2420",
+   "ptr": "0x2420",
+   "slots": [
+    [
+     124,
+     6
+    ]
+   ],
+   "jp": "低確率で装備劣化無効",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2435",
+   "ptr": "0x2435",
+   "slots": [
+    [
+     125,
+     0
+    ]
+   ],
+   "jp": "職人芸",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x243c",
+   "ptr": "0x243c",
+   "slots": [
+    [
+     125,
+     6
+    ]
+   ],
+   "jp": "ＨＰ最大時、戦闘力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2451",
+   "ptr": "0x2451",
+   "slots": [
+    [
+     127,
+     0
+    ]
+   ],
+   "jp": "装備ドロップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x245e",
+   "ptr": "0x245e",
+   "slots": [
+    [
+     127,
+     6
+    ]
+   ],
+   "jp": "装備品ドロップ率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2471",
+   "ptr": "0x2471",
+   "slots": [
+    [
+     128,
+     6
+    ]
+   ],
+   "jp": "部隊全員のＨＰ↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2482",
+   "ptr": "0x2482",
+   "slots": [
+    [
+     132,
+     0
+    ]
+   ],
+   "jp": "解体",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2487",
+   "ptr": "0x2487",
+   "slots": [
+    [
+     132,
+     6
+    ]
+   ],
+   "jp": "素材ドロップ率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2498",
+   "ptr": "0x2498",
+   "slots": [
+    [
+     134,
+     0
+    ]
+   ],
+   "jp": "料理",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x249d",
+   "ptr": "0x249d",
+   "slots": [
+    [
+     134,
+     6
+    ]
+   ],
+   "jp": "勝利時、部隊全員を回復",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x24b4",
+   "ptr": "0x24b4",
+   "slots": [
+    [
+     135,
+     0
+    ]
+   ],
+   "jp": "至高の料理",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x24bf",
+   "ptr": "0x24bf",
+   "slots": [
+    [
+     135,
+     6
+    ]
+   ],
+   "jp": "戦闘後、全快する事がある",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x24d8",
+   "ptr": "0x24d8",
+   "slots": [
+    [
+     141,
+     0
+    ]
+   ],
+   "jp": "安全第一",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x24e1",
+   "ptr": "0x24e1",
+   "slots": [
+    [
+     141,
+     6
+    ]
+   ],
+   "jp": "ＨＰ最大時、防御、回避↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x24fa",
+   "ptr": "0x24fa",
+   "slots": [
+    [
+     143,
+     0
+    ]
+   ],
+   "jp": "最後の意地",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2505",
+   "ptr": "0x2505",
+   "slots": [
+    [
+     143,
+     6
+    ]
+   ],
+   "jp": "低ＨＰ時、幸運↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2516",
+   "ptr": "0x2516",
+   "slots": [
+    [
+     149,
+     0
+    ]
+   ],
+   "jp": "ガス無効",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x251f",
+   "ptr": "0x251f",
+   "slots": [
+    [
+     149,
+     6
+    ]
+   ],
+   "jp": "罠の一種、ガス無効",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2532",
+   "ptr": "0x2532",
+   "slots": [
+    [
+     151,
+     0
+    ]
+   ],
+   "jp": "レア採掘",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x253b",
+   "ptr": "0x253b",
+   "slots": [
+    [
+     151,
+     6
+    ]
+   ],
+   "jp": "レア鉱物取得確率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x254e",
+   "ptr": "0x254e",
+   "slots": [
+    [
+     153,
+     0
+    ]
+   ],
+   "jp": "丈夫さアップハイ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x255f",
+   "ptr": "0x255f",
+   "slots": [
+    [
+     153,
+     6
+    ]
+   ],
+   "jp": "丈夫さ↑↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x256a",
+   "ptr": "0x256a",
+   "slots": [
+    [
+     156,
+     0
+    ]
+   ],
+   "jp": "蔑み",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x256f",
+   "ptr": "0x256f",
+   "slots": [
+    [
+     156,
+     6
+    ]
+   ],
+   "jp": "敵次第で攻撃力、防御力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2588",
+   "ptr": "0x2588",
+   "slots": [
+    [
+     159,
+     0
+    ]
+   ],
+   "jp": "収納の達人",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2593",
+   "ptr": "0x2593",
+   "slots": [
+    [
+     159,
+     6
+    ]
+   ],
+   "jp": "持ち帰りアイテム　＋１",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x25aa",
+   "ptr": "0x25aa",
+   "slots": [
+    [
+     165,
+     0
+    ]
+   ],
+   "jp": "アイテムドロップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x25bb",
+   "ptr": "0x25bb",
+   "slots": [
+    [
+     165,
+     6
+    ]
+   ],
+   "jp": "アイテムドロップ率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x25d0",
+   "ptr": "0x25d0",
+   "slots": [
+    [
+     167,
+     0
+    ]
+   ],
+   "jp": "レアドロップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x25dd",
+   "ptr": "0x25dd",
+   "slots": [
+    [
+     167,
+     6
+    ]
+   ],
+   "jp": "レアアイテムドロップ率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x25f6",
+   "ptr": "0x25f6",
+   "slots": [
+    [
+     172,
+     0
+    ]
+   ],
+   "jp": "セレブ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x25fd",
+   "ptr": "0x25fd",
+   "slots": [
+    [
+     172,
+     6
+    ]
+   ],
+   "jp": "アクセサリドロップ率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2614",
+   "ptr": "0x2614",
+   "slots": [
+    [
+     175,
+     0
+    ]
+   ],
+   "jp": "商人の慧眼",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x261f",
+   "ptr": "0x261f",
+   "slots": [
+    [
+     175,
+     6
+    ]
+   ],
+   "jp": "マジックアイテム入手率↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2638",
+   "ptr": "0x2638",
+   "slots": [
+    [
+     180,
+     0
+    ]
+   ],
+   "jp": "大器晩成",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2641",
+   "ptr": "0x2641",
+   "slots": [
+    [
+     180,
+     6
+    ]
+   ],
+   "jp": "必要経験値５０％↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2654",
+   "ptr": "0x2654",
+   "slots": [
+    [
+     183,
+     0
+    ],
+    [
+     223,
+     0
+    ]
+   ],
+   "jp": "観察眼",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x265b",
+   "ptr": "0x265b",
+   "slots": [
+    [
+     183,
+     6
+    ],
+    [
+     223,
+     6
+    ]
+   ],
+   "jp": "クリティカル時、調査完了",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2674",
+   "ptr": "0x2674",
+   "slots": [
+    [
+     186,
+     0
+    ]
+   ],
+   "jp": "大砲特化",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x267d",
+   "ptr": "0x267d",
+   "slots": [
+    [
+     186,
+     6
+    ]
+   ],
+   "jp": "大砲攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x268a",
+   "ptr": "0x268a",
+   "slots": [
+    [
+     189,
+     0
+    ]
+   ],
+   "jp": "弾道計算",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2693",
+   "ptr": "0x2693",
+   "slots": [
+    [
+     189,
+     6
+    ]
+   ],
+   "jp": "前衛時、攻撃力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x26a4",
+   "ptr": "0x26a4",
+   "slots": [
+    [
+     191,
+     0
+    ]
+   ],
+   "jp": "祝砲",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x26a9",
+   "ptr": "0x26a9",
+   "slots": [
+    [
+     191,
+     6
+    ]
+   ],
+   "jp": "敵撃破時、経験値↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x26bc",
+   "ptr": "0x26bc",
+   "slots": [
+    [
+     198,
+     0
+    ]
+   ],
+   "jp": "街の護り手",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x26c7",
+   "ptr": "0x26c7",
+   "slots": [
+    [
+     198,
+     6
+    ]
+   ],
+   "jp": "ＨＰ減少時、攻撃、防御↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x26e0",
+   "ptr": "0x26e0",
+   "slots": [
+    [
+     206,
+     0
+    ]
+   ],
+   "jp": "鋼のこころ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x26eb",
+   "ptr": "0x26eb",
+   "slots": [
+    [
+     206,
+     6
+    ]
+   ],
+   "jp": "ＨＰが高いほど魔法能力↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2704",
+   "ptr": "0x2704",
+   "slots": [
+    [
+     214,
+     0
+    ]
+   ],
+   "jp": "強者の余裕",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x270f",
+   "ptr": "0x270f",
+   "slots": [
+    [
+     214,
+     6
+    ]
+   ],
+   "jp": "ＭＰ減少時、知識、敏捷↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2728",
+   "ptr": "0x2728",
+   "slots": [
+    [
+     220,
+     0
+    ]
+   ],
+   "jp": "非力",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x272d",
+   "ptr": "0x272d",
+   "slots": [
+    [
+     220,
+     6
+    ]
+   ],
+   "jp": "重量負担効果２倍",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x273e",
+   "ptr": "0x273e",
+   "slots": [
+    [
+     222,
+     0
+    ]
+   ],
+   "jp": "トラブルメイカー",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x274f",
+   "ptr": "0x274f",
+   "slots": [
+    [
+     222,
+     6
+    ]
+   ],
+   "jp": "ＨＰ最大時、能力↓",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2762",
+   "ptr": "0x2762",
+   "slots": [
+    [
+     229,
+     0
+    ]
+   ],
+   "jp": "対魔王",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x2769",
+   "ptr": "0x2769",
+   "slots": [
+    [
+     229,
+     6
+    ]
+   ],
+   "jp": "対悪魔時、攻撃力↑↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x277e",
+   "ptr": "0x277e",
+   "slots": [
+    [
+     230,
+     0
+    ]
+   ],
+   "jp": "ハイカウンター",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x278d",
+   "ptr": "0x278d",
+   "slots": [
+    [
+     230,
+     6
+    ]
+   ],
+   "jp": "近接攻撃を高確率で反射",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x27a4",
+   "ptr": "0x27a4",
+   "slots": [
+    [
+     237,
+     0
+    ]
+   ],
+   "jp": "一意専心",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x27ad",
+   "ptr": "0x27ad",
+   "slots": [
+    [
+     237,
+     6
+    ]
+   ],
+   "jp": "初回攻撃は確実に命中",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x27c2",
+   "ptr": "0x27c2",
+   "slots": [
+    [
+     245,
+     0
+    ]
+   ],
+   "jp": "皇族の威厳",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x27cd",
+   "ptr": "0x27cd",
+   "slots": [
+    [
+     245,
+     6
+    ]
+   ],
+   "jp": "ＨＰ減少時、敏捷、器用↑",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x27e6",
+   "ptr": "0x27e6",
+   "slots": [
+    [
+     254,
+     0
+    ]
+   ],
+   "jp": "プレデターアイ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/015@0x27f5",
+   "ptr": "0x27f5",
+   "slots": [
+    [
+     254,
+     6
+    ]
+   ],
+   "jp": "ＨＰ最大時、全敵攻撃力↓",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_015",
+   "status": "todo"
+  }
+ ]
+}

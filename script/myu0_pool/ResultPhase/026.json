@@ -1,0 +1,371 @@
+{
+ "format": "myu0_pool",
+ "source": "ResultPhase.fbe/026",
+ "record_size": 28,
+ "record_count": 43,
+ "fields": [
+  3
+ ],
+ "pool_prefix_hex": "000000000400000000010c00",
+ "entries": [
+  {
+   "id": "ResultPhase.fbe/026@0x4c0",
+   "ptr": "0x4c0",
+   "slots": [
+    [
+     0,
+     3
+    ]
+   ],
+   "jp": "ダム情報",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x4c9",
+   "ptr": "0x4c9",
+   "slots": [
+    [
+     1,
+     3
+    ]
+   ],
+   "jp": "天候",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x4ce",
+   "ptr": "0x4ce",
+   "slots": [
+    [
+     2,
+     3
+    ]
+   ],
+   "jp": "　　　　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x4d7",
+   "ptr": "0x4d7",
+   "slots": [
+    [
+     3,
+     3
+    ]
+   ],
+   "jp": "流入量",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x4de",
+   "ptr": "0x4de",
+   "slots": [
+    [
+     4,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     10,
+     3
+    ]
+   ],
+   "jp": "     kl",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "keep"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x4e6",
+   "ptr": "0x4e6",
+   "slots": [
+    [
+     5,
+     3
+    ]
+   ],
+   "jp": "生活使用量",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x4f1",
+   "ptr": "0x4f1",
+   "slots": [
+    [
+     7,
+     3
+    ]
+   ],
+   "jp": "放水使用量",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x4fc",
+   "ptr": "0x4fc",
+   "slots": [
+    [
+     9,
+     3
+    ]
+   ],
+   "jp": "貯水量",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x503",
+   "ptr": "0x503",
+   "slots": [
+    [
+     11,
+     3
+    ]
+   ],
+   "jp": "築ダム状況",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x50e",
+   "ptr": "0x50e",
+   "slots": [
+    [
+     12,
+     3
+    ]
+   ],
+   "jp": "堤高",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x513",
+   "ptr": "0x513",
+   "slots": [
+    [
+     13,
+     3
+    ]
+   ],
+   "jp": "     m",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "keep"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x51a",
+   "ptr": "0x51a",
+   "slots": [
+    [
+     14,
+     3
+    ]
+   ],
+   "jp": "流入路",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x521",
+   "ptr": "0x521",
+   "slots": [
+    [
+     15,
+     3
+    ]
+   ],
+   "jp": "    系統",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x52a",
+   "ptr": "0x52a",
+   "slots": [
+    [
+     16,
+     3
+    ]
+   ],
+   "jp": "バルブ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x531",
+   "ptr": "0x531",
+   "slots": [
+    [
+     17,
+     3
+    ]
+   ],
+   "jp": "ハウエルバンガーバルブ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x548",
+   "ptr": "0x548",
+   "slots": [
+    [
+     18,
+     3
+    ],
+    [
+     19,
+     3
+    ],
+    [
+     20,
+     3
+    ],
+    [
+     21,
+     3
+    ],
+    [
+     22,
+     3
+    ],
+    [
+     23,
+     3
+    ],
+    [
+     24,
+     3
+    ],
+    [
+     25,
+     3
+    ],
+    [
+     26,
+     3
+    ],
+    [
+     27,
+     3
+    ],
+    [
+     28,
+     3
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     30,
+     3
+    ],
+    [
+     31,
+     3
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     3
+    ],
+    [
+     34,
+     3
+    ],
+    [
+     35,
+     3
+    ],
+    [
+     36,
+     3
+    ],
+    [
+     37,
+     3
+    ],
+    [
+     38,
+     3
+    ],
+    [
+     39,
+     3
+    ],
+    [
+     40,
+     3
+    ],
+    [
+     41,
+     3
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/026@0x549",
+   "ptr": "0x549",
+   "slots": [
+    [
+     42,
+     3
+    ]
+   ],
+   "jp": "0,1,2,OBJ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_026",
+   "status": "data"
+  }
+ ]
+}

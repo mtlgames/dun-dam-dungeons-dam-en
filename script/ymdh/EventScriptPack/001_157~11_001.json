@@ -1,0 +1,123 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/157~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:0",
+   "ptr": 0,
+   "jp": "広場の中央に樽があった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:1",
+   "ptr": 1,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:2",
+   "ptr": 2,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:3",
+   "ptr": 3,
+   "jp": "{var:04}が近づいて樽の表面を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:4",
+   "ptr": 4,
+   "jp": "叩くと、中から声が聞こえてきた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:5",
+   "ptr": 5,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:6",
+   "ptr": 6,
+   "jp": "「な、中に人なんかいませんよ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:7",
+   "ptr": 7,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:8",
+   "ptr": 8,
+   "jp": "「はあ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:9",
+   "ptr": 9,
+   "jp": "{var:04}はため息をつくと、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:10",
+   "ptr": 10,
+   "jp": "中のカーマットへと呼びかけるの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:11",
+   "ptr": 11,
+   "jp": "だった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/157~11/001:12",
+   "ptr": 12,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

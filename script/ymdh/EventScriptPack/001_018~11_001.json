@@ -1,0 +1,537 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/018~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:0",
+   "ptr": 0,
+   "jp": "冒険者Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:1",
+   "ptr": 1,
+   "jp": "「さてと、今日も軽くひねって",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:2",
+   "ptr": 2,
+   "jp": "やるか」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:3",
+   "ptr": 3,
+   "jp": "冒険者Ｂ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:4",
+   "ptr": 4,
+   "jp": "「へへっ、そうだな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:5",
+   "ptr": 5,
+   "jp": "終わったら一杯やろうぜ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:6",
+   "ptr": 6,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:7",
+   "ptr": 7,
+   "jp": "「油断しちゃダメですよ？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:8",
+   "ptr": 8,
+   "jp": "気をつけてください」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:9",
+   "ptr": 9,
+   "jp": "冒険者Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:10",
+   "ptr": 10,
+   "jp": "「へへへっ！　大丈夫大丈夫。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:11",
+   "ptr": 11,
+   "jp": "あんなワンパターンの連中なんて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:12",
+   "ptr": 12,
+   "jp": "弱い弱い」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:13",
+   "ptr": 13,
+   "jp": "心配する{var:04}を尻目に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:14",
+   "ptr": 14,
+   "jp": "冒険者たちは気楽な調子で",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:15",
+   "ptr": 15,
+   "jp": "出かけていく。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:16",
+   "ptr": 16,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:17",
+   "ptr": 17,
+   "jp": "「戦いに慣れたのは良いことなん",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:18",
+   "ptr": 18,
+   "jp": "だけど……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:19",
+   "ptr": 19,
+   "jp": "緊張感がなさ過ぎて、心配になる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:20",
+   "ptr": 20,
+   "jp": "{var:04}だった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:21",
+   "ptr": 21,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:22",
+   "ptr": 22,
+   "jp": "「え！？　どうして！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:23",
+   "ptr": 23,
+   "jp": "{var:04}の見つめる水晶玉には、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:24",
+   "ptr": 24,
+   "jp": "大苦戦している味方の姿が映って",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:25",
+   "ptr": 25,
+   "jp": "いる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:26",
+   "ptr": 26,
+   "jp": "昨日までの魔物であれば、味方は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:27",
+   "ptr": 27,
+   "jp": "こんなに押されたりはしない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:28",
+   "ptr": 28,
+   "jp": "しかし、見たこともない魔物の出",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:29",
+   "ptr": 29,
+   "jp": "現に加え、魔物たちが今までのて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:30",
+   "ptr": 30,
+   "jp": "んでバラバラな動きではなく、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:31",
+   "ptr": 31,
+   "jp": "まるで兵隊のように統率された動",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:32",
+   "ptr": 32,
+   "jp": "きを見せていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:33",
+   "ptr": 33,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:34",
+   "ptr": 34,
+   "jp": "「こいつ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:35",
+   "ptr": 35,
+   "jp": "驚く{var:04}の目には、指示",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:36",
+   "ptr": 36,
+   "jp": "らしきものを出している、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:37",
+   "ptr": 37,
+   "jp": "一匹の魔物が映っていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:38",
+   "ptr": 38,
+   "jp": "司令塔らしき魔物",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:39",
+   "ptr": 39,
+   "jp": "「＄％”＃＄％！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:40",
+   "ptr": 40,
+   "jp": "他とは毛色の違う、その魔物が声",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:41",
+   "ptr": 41,
+   "jp": "をあげるたび、その他の魔物の動",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:42",
+   "ptr": 42,
+   "jp": "きが変化していた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:43",
+   "ptr": 43,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:44",
+   "ptr": 44,
+   "jp": "「そんな……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:45",
+   "ptr": 45,
+   "jp": "明らかに今までの魔物にはなかっ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:46",
+   "ptr": 46,
+   "jp": "た様子に、信じられないといった",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:47",
+   "ptr": 47,
+   "jp": "表情を浮かべる{var:04}。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:48",
+   "ptr": 48,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:49",
+   "ptr": 49,
+   "jp": "「{var:04}？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:50",
+   "ptr": 50,
+   "jp": "一向に指示を出そうとしない",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:51",
+   "ptr": 51,
+   "jp": "{var:04}を現実に戻すように、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:52",
+   "ptr": 52,
+   "jp": "エルカが問いかける。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:53",
+   "ptr": 53,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:54",
+   "ptr": 54,
+   "jp": "「……ごめん。大丈夫」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:55",
+   "ptr": 55,
+   "jp": "内心の動揺を必死で静めながら、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:56",
+   "ptr": 56,
+   "jp": "{var:04}は素早く必要な指示を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:57",
+   "ptr": 57,
+   "jp": "味方へ出すのだった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/018~11/001:58",
+   "ptr": 58,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

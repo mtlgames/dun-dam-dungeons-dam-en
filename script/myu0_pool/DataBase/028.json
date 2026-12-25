@@ -1,0 +1,2585 @@
+{
+ "format": "myu0_pool",
+ "source": "DataBase.fbe/028",
+ "record_size": 36,
+ "record_count": 74,
+ "fields": [
+  0,
+  1,
+  2
+ ],
+ "pool_prefix_hex": "0200000078013400",
+ "entries": [
+  {
+   "id": "DataBase.fbe/028@0xa70",
+   "ptr": "0xa70",
+   "slots": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "jp": "なし",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xa75",
+   "ptr": "0xa75",
+   "slots": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     2
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     14,
+     2
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     16,
+     2
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     18,
+     2
+    ],
+    [
+     19,
+     2
+    ],
+    [
+     20,
+     2
+    ],
+    [
+     21,
+     2
+    ],
+    [
+     22,
+     2
+    ],
+    [
+     23,
+     2
+    ],
+    [
+     24,
+     2
+    ],
+    [
+     27,
+     2
+    ],
+    [
+     28,
+     2
+    ],
+    [
+     30,
+     2
+    ],
+    [
+     33,
+     2
+    ],
+    [
+     34,
+     2
+    ],
+    [
+     35,
+     2
+    ],
+    [
+     36,
+     2
+    ],
+    [
+     37,
+     2
+    ],
+    [
+     38,
+     2
+    ],
+    [
+     39,
+     2
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     41,
+     2
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     43,
+     2
+    ],
+    [
+     44,
+     2
+    ],
+    [
+     45,
+     2
+    ],
+    [
+     46,
+     2
+    ],
+    [
+     47,
+     2
+    ],
+    [
+     48,
+     2
+    ],
+    [
+     49,
+     2
+    ],
+    [
+     50,
+     2
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     2
+    ],
+    [
+     53,
+     2
+    ],
+    [
+     54,
+     2
+    ],
+    [
+     55,
+     2
+    ],
+    [
+     56,
+     2
+    ],
+    [
+     57,
+     2
+    ],
+    [
+     58,
+     2
+    ],
+    [
+     59,
+     2
+    ],
+    [
+     60,
+     2
+    ],
+    [
+     61,
+     2
+    ],
+    [
+     62,
+     2
+    ],
+    [
+     63,
+     2
+    ],
+    [
+     64,
+     2
+    ],
+    [
+     65,
+     2
+    ],
+    [
+     66,
+     2
+    ],
+    [
+     67,
+     2
+    ],
+    [
+     68,
+     2
+    ],
+    [
+     69,
+     2
+    ],
+    [
+     70,
+     2
+    ],
+    [
+     71,
+     2
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     2
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "data"
+  },
+  {
+   "id": "DataBase.fbe/028@0xa76",
+   "ptr": "0xa76",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "鋭い",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xa7b",
+   "ptr": "0xa7b",
+   "slots": [
+    [
+     1,
+     1
+    ]
+   ],
+   "jp": "攻撃アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xa86",
+   "ptr": "0xa86",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "尖鋭な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xa8d",
+   "ptr": "0xa8d",
+   "slots": [
+    [
+     2,
+     1
+    ]
+   ],
+   "jp": "攻撃アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xa9a",
+   "ptr": "0xa9a",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "軽い",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xa9f",
+   "ptr": "0xa9f",
+   "slots": [
+    [
+     3,
+     1
+    ]
+   ],
+   "jp": "重量軽減",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xaa8",
+   "ptr": "0xaa8",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "軽量の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xaaf",
+   "ptr": "0xaaf",
+   "slots": [
+    [
+     4,
+     1
+    ]
+   ],
+   "jp": "重量軽減大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xaba",
+   "ptr": "0xaba",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "狙いの",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xac1",
+   "ptr": "0xac1",
+   "slots": [
+    [
+     5,
+     1
+    ]
+   ],
+   "jp": "命中アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xacc",
+   "ptr": "0xacc",
+   "slots": [
+    [
+     6,
+     0
+    ]
+   ],
+   "jp": "的中の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xad3",
+   "ptr": "0xad3",
+   "slots": [
+    [
+     6,
+     1
+    ]
+   ],
+   "jp": "命中アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xae0",
+   "ptr": "0xae0",
+   "slots": [
+    [
+     7,
+     0
+    ]
+   ],
+   "jp": "硬い",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xae5",
+   "ptr": "0xae5",
+   "slots": [
+    [
+     7,
+     1
+    ]
+   ],
+   "jp": "耐久アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xaf0",
+   "ptr": "0xaf0",
+   "slots": [
+    [
+     8,
+     0
+    ]
+   ],
+   "jp": "強固な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xaf7",
+   "ptr": "0xaf7",
+   "slots": [
+    [
+     8,
+     1
+    ]
+   ],
+   "jp": "耐久アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb04",
+   "ptr": "0xb04",
+   "slots": [
+    [
+     9,
+     0
+    ]
+   ],
+   "jp": "怒りの",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb0b",
+   "ptr": "0xb0b",
+   "slots": [
+    [
+     9,
+     1
+    ]
+   ],
+   "jp": "攻撃アップ、命中ダウン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb22",
+   "ptr": "0xb22",
+   "slots": [
+    [
+     10,
+     0
+    ]
+   ],
+   "jp": "憤怒の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb29",
+   "ptr": "0xb29",
+   "slots": [
+    [
+     10,
+     1
+    ]
+   ],
+   "jp": "攻撃アップ大、命中ダウン大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb44",
+   "ptr": "0xb44",
+   "slots": [
+    [
+     11,
+     0
+    ]
+   ],
+   "jp": "身軽な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb4b",
+   "ptr": "0xb4b",
+   "slots": [
+    [
+     11,
+     1
+    ]
+   ],
+   "jp": "重量軽減、耐久ダウン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb60",
+   "ptr": "0xb60",
+   "slots": [
+    [
+     12,
+     0
+    ]
+   ],
+   "jp": "軽業の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb67",
+   "ptr": "0xb67",
+   "slots": [
+    [
+     12,
+     1
+    ]
+   ],
+   "jp": "重量軽減大、耐久ダウン大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb80",
+   "ptr": "0xb80",
+   "slots": [
+    [
+     13,
+     0
+    ]
+   ],
+   "jp": "集中の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb87",
+   "ptr": "0xb87",
+   "slots": [
+    [
+     13,
+     1
+    ]
+   ],
+   "jp": "命中アップ、重量アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xb9e",
+   "ptr": "0xb9e",
+   "slots": [
+    [
+     14,
+     0
+    ]
+   ],
+   "jp": "必中の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xba5",
+   "ptr": "0xba5",
+   "slots": [
+    [
+     14,
+     1
+    ]
+   ],
+   "jp": "命中アップ大、重量アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xbc0",
+   "ptr": "0xbc0",
+   "slots": [
+    [
+     15,
+     0
+    ]
+   ],
+   "jp": "頑丈な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xbc7",
+   "ptr": "0xbc7",
+   "slots": [
+    [
+     15,
+     1
+    ]
+   ],
+   "jp": "耐久アップ、攻撃ダウン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xbde",
+   "ptr": "0xbde",
+   "slots": [
+    [
+     16,
+     0
+    ]
+   ],
+   "jp": "頑強な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xbe5",
+   "ptr": "0xbe5",
+   "slots": [
+    [
+     16,
+     1
+    ]
+   ],
+   "jp": "耐久アップ大、攻撃ダウン大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc00",
+   "ptr": "0xc00",
+   "slots": [
+    [
+     17,
+     0
+    ]
+   ],
+   "jp": "地の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc05",
+   "ptr": "0xc05",
+   "slots": [
+    [
+     17,
+     1
+    ]
+   ],
+   "jp": "地属性アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc12",
+   "ptr": "0xc12",
+   "slots": [
+    [
+     18,
+     0
+    ]
+   ],
+   "jp": "大地の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc19",
+   "ptr": "0xc19",
+   "slots": [
+    [
+     18,
+     1
+    ]
+   ],
+   "jp": "地属性アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc28",
+   "ptr": "0xc28",
+   "slots": [
+    [
+     19,
+     0
+    ]
+   ],
+   "jp": "水の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc2d",
+   "ptr": "0xc2d",
+   "slots": [
+    [
+     19,
+     1
+    ]
+   ],
+   "jp": "水属性アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc3a",
+   "ptr": "0xc3a",
+   "slots": [
+    [
+     20,
+     0
+    ]
+   ],
+   "jp": "洪水の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc41",
+   "ptr": "0xc41",
+   "slots": [
+    [
+     20,
+     1
+    ]
+   ],
+   "jp": "水属性アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc50",
+   "ptr": "0xc50",
+   "slots": [
+    [
+     21,
+     0
+    ]
+   ],
+   "jp": "火の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc55",
+   "ptr": "0xc55",
+   "slots": [
+    [
+     21,
+     1
+    ]
+   ],
+   "jp": "火属性アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc62",
+   "ptr": "0xc62",
+   "slots": [
+    [
+     22,
+     0
+    ]
+   ],
+   "jp": "灼熱の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc69",
+   "ptr": "0xc69",
+   "slots": [
+    [
+     22,
+     1
+    ]
+   ],
+   "jp": "火属性アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc78",
+   "ptr": "0xc78",
+   "slots": [
+    [
+     23,
+     0
+    ]
+   ],
+   "jp": "風の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc7d",
+   "ptr": "0xc7d",
+   "slots": [
+    [
+     23,
+     1
+    ]
+   ],
+   "jp": "風属性アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc8a",
+   "ptr": "0xc8a",
+   "slots": [
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "暴風の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xc91",
+   "ptr": "0xc91",
+   "slots": [
+    [
+     24,
+     1
+    ]
+   ],
+   "jp": "風属性アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xca0",
+   "ptr": "0xca0",
+   "slots": [
+    [
+     25,
+     0
+    ]
+   ],
+   "jp": "深淵の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xca7",
+   "ptr": "0xca7",
+   "slots": [
+    [
+     25,
+     1
+    ]
+   ],
+   "jp": "耐久アップ、命中アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xcbe",
+   "ptr": "0xcbe",
+   "slots": [
+    [
+     25,
+     2
+    ]
+   ],
+   "jp": "耐久アップ、防御アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xcd5",
+   "ptr": "0xcd5",
+   "slots": [
+    [
+     26,
+     0
+    ]
+   ],
+   "jp": "蒼穹の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xcdc",
+   "ptr": "0xcdc",
+   "slots": [
+    [
+     26,
+     1
+    ]
+   ],
+   "jp": "重量軽減、攻撃アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xcf1",
+   "ptr": "0xcf1",
+   "slots": [
+    [
+     26,
+     2
+    ]
+   ],
+   "jp": "重量軽減、回避アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd06",
+   "ptr": "0xd06",
+   "slots": [
+    [
+     27,
+     0
+    ]
+   ],
+   "jp": "鮮血の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd0d",
+   "ptr": "0xd0d",
+   "slots": [
+    [
+     27,
+     1
+    ]
+   ],
+   "jp": "ダメージ吸収",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd1a",
+   "ptr": "0xd1a",
+   "slots": [
+    [
+     28,
+     0
+    ]
+   ],
+   "jp": "疾風の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd21",
+   "ptr": "0xd21",
+   "slots": [
+    [
+     28,
+     1
+    ]
+   ],
+   "jp": "風属性アップ、重量軽減",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd38",
+   "ptr": "0xd38",
+   "slots": [
+    [
+     29,
+     0
+    ]
+   ],
+   "jp": "爆炎の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd3f",
+   "ptr": "0xd3f",
+   "slots": [
+    [
+     29,
+     1
+    ]
+   ],
+   "jp": "火属性アップ、攻撃アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd58",
+   "ptr": "0xd58",
+   "slots": [
+    [
+     29,
+     2
+    ]
+   ],
+   "jp": "火属性アップ、防御アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd71",
+   "ptr": "0xd71",
+   "slots": [
+    [
+     30,
+     0
+    ]
+   ],
+   "jp": "流星の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd78",
+   "ptr": "0xd78",
+   "slots": [
+    [
+     30,
+     1
+    ]
+   ],
+   "jp": "地属性アップ、耐久アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd91",
+   "ptr": "0xd91",
+   "slots": [
+    [
+     31,
+     0
+    ]
+   ],
+   "jp": "激流の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xd98",
+   "ptr": "0xd98",
+   "slots": [
+    [
+     31,
+     1
+    ]
+   ],
+   "jp": "水属性アップ、命中アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xdb1",
+   "ptr": "0xdb1",
+   "slots": [
+    [
+     31,
+     2
+    ]
+   ],
+   "jp": "水属性アップ、回避アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xdca",
+   "ptr": "0xdca",
+   "slots": [
+    [
+     32,
+     0
+    ]
+   ],
+   "jp": "祖王の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xdd1",
+   "ptr": "0xdd1",
+   "slots": [
+    [
+     32,
+     1
+    ]
+   ],
+   "jp": "クリティカル率アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xde6",
+   "ptr": "0xde6",
+   "slots": [
+    [
+     32,
+     2
+    ]
+   ],
+   "jp": "被クリティカル率ダウン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xdfd",
+   "ptr": "0xdfd",
+   "slots": [
+    [
+     33,
+     0
+    ]
+   ],
+   "jp": "守りの",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe04",
+   "ptr": "0xe04",
+   "slots": [
+    [
+     33,
+     1
+    ]
+   ],
+   "jp": "防御アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe0f",
+   "ptr": "0xe0f",
+   "slots": [
+    [
+     34,
+     0
+    ]
+   ],
+   "jp": "堅牢な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe16",
+   "ptr": "0xe16",
+   "slots": [
+    [
+     34,
+     1
+    ]
+   ],
+   "jp": "防御アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe23",
+   "ptr": "0xe23",
+   "slots": [
+    [
+     35,
+     0
+    ]
+   ],
+   "jp": "高速の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe2a",
+   "ptr": "0xe2a",
+   "slots": [
+    [
+     35,
+     1
+    ]
+   ],
+   "jp": "回避アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe35",
+   "ptr": "0xe35",
+   "slots": [
+    [
+     36,
+     0
+    ]
+   ],
+   "jp": "神速の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe3c",
+   "ptr": "0xe3c",
+   "slots": [
+    [
+     36,
+     1
+    ]
+   ],
+   "jp": "回避アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe49",
+   "ptr": "0xe49",
+   "slots": [
+    [
+     37,
+     0
+    ]
+   ],
+   "jp": "防備の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe50",
+   "ptr": "0xe50",
+   "slots": [
+    [
+     37,
+     1
+    ]
+   ],
+   "jp": "防御アップ、回避ダウン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe67",
+   "ptr": "0xe67",
+   "slots": [
+    [
+     38,
+     0
+    ]
+   ],
+   "jp": "鉄壁の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe6e",
+   "ptr": "0xe6e",
+   "slots": [
+    [
+     38,
+     1
+    ]
+   ],
+   "jp": "防御アップ大、回避ダウン大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe89",
+   "ptr": "0xe89",
+   "slots": [
+    [
+     39,
+     0
+    ]
+   ],
+   "jp": "敬遠の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xe90",
+   "ptr": "0xe90",
+   "slots": [
+    [
+     39,
+     1
+    ]
+   ],
+   "jp": "回避アップ、防御ダウン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xea7",
+   "ptr": "0xea7",
+   "slots": [
+    [
+     40,
+     0
+    ]
+   ],
+   "jp": "退避の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xeae",
+   "ptr": "0xeae",
+   "slots": [
+    [
+     40,
+     1
+    ]
+   ],
+   "jp": "回避アップ大、防御ダウン大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xec9",
+   "ptr": "0xec9",
+   "slots": [
+    [
+     41,
+     0
+    ]
+   ],
+   "jp": "反射の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xed0",
+   "ptr": "0xed0",
+   "slots": [
+    [
+     41,
+     1
+    ]
+   ],
+   "jp": "ダメージ反射",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xedd",
+   "ptr": "0xedd",
+   "slots": [
+    [
+     42,
+     0
+    ]
+   ],
+   "jp": "体力の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xee4",
+   "ptr": "0xee4",
+   "slots": [
+    [
+     42,
+     1
+    ]
+   ],
+   "jp": "ＨＰアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xeef",
+   "ptr": "0xeef",
+   "slots": [
+    [
+     43,
+     0
+    ]
+   ],
+   "jp": "生命の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xef6",
+   "ptr": "0xef6",
+   "slots": [
+    [
+     43,
+     1
+    ]
+   ],
+   "jp": "ＨＰアップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf03",
+   "ptr": "0xf03",
+   "slots": [
+    [
+     44,
+     0
+    ]
+   ],
+   "jp": "精霊の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf0a",
+   "ptr": "0xf0a",
+   "slots": [
+    [
+     44,
+     1
+    ]
+   ],
+   "jp": "ＭＰアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf15",
+   "ptr": "0xf15",
+   "slots": [
+    [
+     45,
+     0
+    ]
+   ],
+   "jp": "万物の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf1c",
+   "ptr": "0xf1c",
+   "slots": [
+    [
+     45,
+     1
+    ]
+   ],
+   "jp": "ＭＰアップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf29",
+   "ptr": "0xf29",
+   "slots": [
+    [
+     46,
+     0
+    ]
+   ],
+   "jp": "力の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf2e",
+   "ptr": "0xf2e",
+   "slots": [
+    [
+     46,
+     1
+    ]
+   ],
+   "jp": "腕力アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf39",
+   "ptr": "0xf39",
+   "slots": [
+    [
+     47,
+     0
+    ]
+   ],
+   "jp": "剛力の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf40",
+   "ptr": "0xf40",
+   "slots": [
+    [
+     47,
+     1
+    ]
+   ],
+   "jp": "腕力アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf4d",
+   "ptr": "0xf4d",
+   "slots": [
+    [
+     48,
+     0
+    ]
+   ],
+   "jp": "不屈の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf54",
+   "ptr": "0xf54",
+   "slots": [
+    [
+     48,
+     1
+    ]
+   ],
+   "jp": "丈夫さアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf61",
+   "ptr": "0xf61",
+   "slots": [
+    [
+     49,
+     0
+    ]
+   ],
+   "jp": "忍耐の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf68",
+   "ptr": "0xf68",
+   "slots": [
+    [
+     49,
+     1
+    ]
+   ],
+   "jp": "丈夫さアップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf77",
+   "ptr": "0xf77",
+   "slots": [
+    [
+     50,
+     0
+    ]
+   ],
+   "jp": "知性の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf7e",
+   "ptr": "0xf7e",
+   "slots": [
+    [
+     50,
+     1
+    ]
+   ],
+   "jp": "知識アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf89",
+   "ptr": "0xf89",
+   "slots": [
+    [
+     51,
+     0
+    ]
+   ],
+   "jp": "英知の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf90",
+   "ptr": "0xf90",
+   "slots": [
+    [
+     51,
+     1
+    ]
+   ],
+   "jp": "知識アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xf9d",
+   "ptr": "0xf9d",
+   "slots": [
+    [
+     52,
+     0
+    ]
+   ],
+   "jp": "機敏な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xfa4",
+   "ptr": "0xfa4",
+   "slots": [
+    [
+     52,
+     1
+    ]
+   ],
+   "jp": "敏捷さアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xfb1",
+   "ptr": "0xfb1",
+   "slots": [
+    [
+     53,
+     0
+    ]
+   ],
+   "jp": "俊敏な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xfb8",
+   "ptr": "0xfb8",
+   "slots": [
+    [
+     53,
+     1
+    ]
+   ],
+   "jp": "敏捷さアップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xfc7",
+   "ptr": "0xfc7",
+   "slots": [
+    [
+     54,
+     0
+    ]
+   ],
+   "jp": "精密な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xfce",
+   "ptr": "0xfce",
+   "slots": [
+    [
+     54,
+     1
+    ]
+   ],
+   "jp": "器用さアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xfdb",
+   "ptr": "0xfdb",
+   "slots": [
+    [
+     55,
+     0
+    ]
+   ],
+   "jp": "精緻な",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xfe2",
+   "ptr": "0xfe2",
+   "slots": [
+    [
+     55,
+     1
+    ]
+   ],
+   "jp": "器用さアップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xff1",
+   "ptr": "0xff1",
+   "slots": [
+    [
+     56,
+     0
+    ]
+   ],
+   "jp": "抗魔の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0xff8",
+   "ptr": "0xff8",
+   "slots": [
+    [
+     56,
+     1
+    ]
+   ],
+   "jp": "精神力アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1005",
+   "ptr": "0x1005",
+   "slots": [
+    [
+     57,
+     0
+    ]
+   ],
+   "jp": "退魔の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x100c",
+   "ptr": "0x100c",
+   "slots": [
+    [
+     57,
+     1
+    ]
+   ],
+   "jp": "精神力アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x101b",
+   "ptr": "0x101b",
+   "slots": [
+    [
+     58,
+     0
+    ]
+   ],
+   "jp": "幸運の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1022",
+   "ptr": "0x1022",
+   "slots": [
+    [
+     58,
+     1
+    ]
+   ],
+   "jp": "幸運アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x102d",
+   "ptr": "0x102d",
+   "slots": [
+    [
+     59,
+     0
+    ]
+   ],
+   "jp": "豪運の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1034",
+   "ptr": "0x1034",
+   "slots": [
+    [
+     59,
+     1
+    ]
+   ],
+   "jp": "幸運アップ大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1041",
+   "ptr": "0x1041",
+   "slots": [
+    [
+     60,
+     0
+    ]
+   ],
+   "jp": "愛の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1046",
+   "ptr": "0x1046",
+   "slots": [
+    [
+     60,
+     1
+    ]
+   ],
+   "jp": "ＨＰ回復",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x104f",
+   "ptr": "0x104f",
+   "slots": [
+    [
+     61,
+     0
+    ]
+   ],
+   "jp": "癒しの",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1056",
+   "ptr": "0x1056",
+   "slots": [
+    [
+     61,
+     1
+    ]
+   ],
+   "jp": "ＨＰ回復大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1061",
+   "ptr": "0x1061",
+   "slots": [
+    [
+     62,
+     0
+    ]
+   ],
+   "jp": "祈りの",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1068",
+   "ptr": "0x1068",
+   "slots": [
+    [
+     62,
+     1
+    ]
+   ],
+   "jp": "ＭＰ回復",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1071",
+   "ptr": "0x1071",
+   "slots": [
+    [
+     63,
+     0
+    ]
+   ],
+   "jp": "祝福の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1078",
+   "ptr": "0x1078",
+   "slots": [
+    [
+     63,
+     1
+    ]
+   ],
+   "jp": "ＭＰ回復大",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1083",
+   "ptr": "0x1083",
+   "slots": [
+    [
+     64,
+     0
+    ]
+   ],
+   "jp": "加護の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x108a",
+   "ptr": "0x108a",
+   "slots": [
+    [
+     64,
+     1
+    ]
+   ],
+   "jp": "ＨＰ＆ＭＰ回復",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1099",
+   "ptr": "0x1099",
+   "slots": [
+    [
+     65,
+     0
+    ]
+   ],
+   "jp": "根源の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x10a0",
+   "ptr": "0x10a0",
+   "slots": [
+    [
+     65,
+     1
+    ]
+   ],
+   "jp": "知識＆精神力アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x10b3",
+   "ptr": "0x10b3",
+   "slots": [
+    [
+     66,
+     0
+    ]
+   ],
+   "jp": "神秘の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x10ba",
+   "ptr": "0x10ba",
+   "slots": [
+    [
+     66,
+     1
+    ]
+   ],
+   "jp": "ＨＰ＆ＭＰアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x10cb",
+   "ptr": "0x10cb",
+   "slots": [
+    [
+     67,
+     0
+    ]
+   ],
+   "jp": "根性の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x10d2",
+   "ptr": "0x10d2",
+   "slots": [
+    [
+     67,
+     1
+    ]
+   ],
+   "jp": "丈夫さ＆精神力アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x10e7",
+   "ptr": "0x10e7",
+   "slots": [
+    [
+     68,
+     0
+    ]
+   ],
+   "jp": "特攻の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x10ee",
+   "ptr": "0x10ee",
+   "slots": [
+    [
+     68,
+     1
+    ]
+   ],
+   "jp": "腕力＆知力アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x10ff",
+   "ptr": "0x10ff",
+   "slots": [
+    [
+     69,
+     0
+    ]
+   ],
+   "jp": "栄光の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1106",
+   "ptr": "0x1106",
+   "slots": [
+    [
+     69,
+     1
+    ]
+   ],
+   "jp": "命中＆敏捷アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1117",
+   "ptr": "0x1117",
+   "slots": [
+    [
+     70,
+     0
+    ]
+   ],
+   "jp": "天運の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x111e",
+   "ptr": "0x111e",
+   "slots": [
+    [
+     70,
+     1
+    ]
+   ],
+   "jp": "幸運アップ、丈夫さダウン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1137",
+   "ptr": "0x1137",
+   "slots": [
+    [
+     71,
+     0
+    ]
+   ],
+   "jp": "勝利の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x113e",
+   "ptr": "0x113e",
+   "slots": [
+    [
+     71,
+     1
+    ]
+   ],
+   "jp": "ＨＰ＆腕力＆丈夫さアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1157",
+   "ptr": "0x1157",
+   "slots": [
+    [
+     72,
+     0
+    ]
+   ],
+   "jp": "幻の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x115c",
+   "ptr": "0x115c",
+   "slots": [
+    [
+     72,
+     1
+    ]
+   ],
+   "jp": "ＭＰ＆知識＆精神力アップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x1175",
+   "ptr": "0x1175",
+   "slots": [
+    [
+     73,
+     0
+    ]
+   ],
+   "jp": "夢の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/028@0x117a",
+   "ptr": "0x117a",
+   "slots": [
+    [
+     73,
+     1
+    ]
+   ],
+   "jp": "全パラアップ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_DataBase_028",
+   "status": "todo"
+  }
+ ]
+}

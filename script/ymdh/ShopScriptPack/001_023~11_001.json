@@ -1,0 +1,132 @@
+{
+ "format": "ymdh",
+ "source": "ShopScriptPack.fbe/001/023~11/001",
+ "entries": [
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:1",
+   "ptr": 1,
+   "jp": "「ＯＫ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:2",
+   "ptr": 2,
+   "jp": "うまく伝わったみたいだ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:3",
+   "ptr": 3,
+   "jp": "このまま続けよう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:4",
+   "ptr": 4,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:5",
+   "ptr": 5,
+   "jp": "「だめだ、うまくできない……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:6",
+   "ptr": 6,
+   "jp": "もう一度やってみよう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:7",
+   "ptr": 7,
+   "jp": "マクサ隊を酒場に移動させた後、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:8",
+   "ptr": 8,
+   "jp": "広場に戻そう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:9",
+   "ptr": 9,
+   "jp": "部隊をタッチしてスライドするか、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:10",
+   "ptr": 10,
+   "jp": "カーソルで選択、移動することで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:11",
+   "ptr": 11,
+   "jp": "移動します。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:12",
+   "ptr": 12,
+   "jp": "なお、酒場はここです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/023~11/001:13",
+   "ptr": 13,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "keep"
+  }
+ ]
+}

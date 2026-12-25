@@ -1,0 +1,951 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/114~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:1",
+   "ptr": 1,
+   "jp": "「うーん……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}はメーネを助けようと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:3",
+   "ptr": 3,
+   "jp": "して溺れたことを思い出していた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:4",
+   "ptr": 4,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:5",
+   "ptr": 5,
+   "jp": "（無意識に僕が助けたなんて、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:6",
+   "ptr": 6,
+   "jp": "そんなことあるはずない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:7",
+   "ptr": 7,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:8",
+   "ptr": 8,
+   "jp": "誰かが助けてくれたんだとは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:9",
+   "ptr": 9,
+   "jp": "思うんだけど……）",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:10",
+   "ptr": 10,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:11",
+   "ptr": 11,
+   "jp": "「おっと」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:12",
+   "ptr": 12,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:13",
+   "ptr": 13,
+   "jp": "「あ！　すいません」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:14",
+   "ptr": 14,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:15",
+   "ptr": 15,
+   "jp": "「……旅の人ですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:16",
+   "ptr": 16,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:17",
+   "ptr": 17,
+   "jp": "「まあ、そんなところかな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:18",
+   "ptr": 18,
+   "jp": "私はエーデル。君は？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:19",
+   "ptr": 19,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:20",
+   "ptr": 20,
+   "jp": "「はい、{var:04}といいます」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:21",
+   "ptr": 21,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:22",
+   "ptr": 22,
+   "jp": "「なるほど、{var:04}君か。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:23",
+   "ptr": 23,
+   "jp": "ときに{var:04}君。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:24",
+   "ptr": 24,
+   "jp": "体調はどうかな？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:25",
+   "ptr": 25,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:26",
+   "ptr": 26,
+   "jp": "「……え？　別に何とも……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:27",
+   "ptr": 27,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:28",
+   "ptr": 28,
+   "jp": "「ふむ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:29",
+   "ptr": 29,
+   "jp": "君はなかなか丈夫なんだね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:30",
+   "ptr": 30,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:31",
+   "ptr": 31,
+   "jp": "「……はい？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:32",
+   "ptr": 32,
+   "jp": "えーっと……それはどういう？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:33",
+   "ptr": 33,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:34",
+   "ptr": 34,
+   "jp": "「ああ、失礼。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:35",
+   "ptr": 35,
+   "jp": "ついこの前川で溺れたわけだから、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:36",
+   "ptr": 36,
+   "jp": "大丈夫だったかと思ってね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:37",
+   "ptr": 37,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:38",
+   "ptr": 38,
+   "jp": "「……え？　あなたが助けてくれ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:39",
+   "ptr": 39,
+   "jp": "たんですか！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:40",
+   "ptr": 40,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:41",
+   "ptr": 41,
+   "jp": "「まあ、そうなるかな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:42",
+   "ptr": 42,
+   "jp": "しかし、気にすることはない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:43",
+   "ptr": 43,
+   "jp": "元々は弟子の不始末だろうからね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:44",
+   "ptr": 44,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:45",
+   "ptr": 45,
+   "jp": "「弟子……？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:46",
+   "ptr": 46,
+   "jp": "もしかしてあなたは―― 」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:47",
+   "ptr": 47,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:48",
+   "ptr": 48,
+   "jp": "「ああ、私は学者でね。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:49",
+   "ptr": 49,
+   "jp": "メーネの師匠にあたるのかな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:50",
+   "ptr": 50,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:51",
+   "ptr": 51,
+   "jp": "「メーネさんの……先生。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:52",
+   "ptr": 52,
+   "jp": "それにしてもどうやって……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:53",
+   "ptr": 53,
+   "jp": "目の前の人はお世辞にも溺れる人",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:54",
+   "ptr": 54,
+   "jp": "を二人抱えて泳げるようには見え",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:55",
+   "ptr": 55,
+   "jp": "ない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:56",
+   "ptr": 56,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:57",
+   "ptr": 57,
+   "jp": "「なに、少々魔法をね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:58",
+   "ptr": 58,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:59",
+   "ptr": 59,
+   "jp": "「魔法？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:60",
+   "ptr": 60,
+   "jp": "それでセラニア出身って……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:61",
+   "ptr": 61,
+   "jp": "まさかアークメイジ！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:62",
+   "ptr": 62,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:63",
+   "ptr": 63,
+   "jp": "「そう呼ばれることもあるね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:64",
+   "ptr": 64,
+   "jp": "大陸でも指折りの魔法使いだけに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:65",
+   "ptr": 65,
+   "jp": "与えられる称号に、{var:04}は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:66",
+   "ptr": 66,
+   "jp": "驚く。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:67",
+   "ptr": 67,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:68",
+   "ptr": 68,
+   "jp": "「すごい……すごいですよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:69",
+   "ptr": 69,
+   "jp": "とにかく、助かりました！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:70",
+   "ptr": 70,
+   "jp": "ありがとう！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:71",
+   "ptr": 71,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:72",
+   "ptr": 72,
+   "jp": "「{var:04}君。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:73",
+   "ptr": 73,
+   "jp": "君が不肖の弟子を守ってくれた",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:74",
+   "ptr": 74,
+   "jp": "ようだね」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:75",
+   "ptr": 75,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:76",
+   "ptr": 76,
+   "jp": "「守っただなんて……そんな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:77",
+   "ptr": 77,
+   "jp": "エーデルさんがいなかったら……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:78",
+   "ptr": 78,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:79",
+   "ptr": 79,
+   "jp": "「いや、結果はどうあれ、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:80",
+   "ptr": 80,
+   "jp": "メーネを助けようとしてくれたの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:81",
+   "ptr": 81,
+   "jp": "は事実だよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:82",
+   "ptr": 82,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:83",
+   "ptr": 83,
+   "jp": "弟子の恩は師匠の恩。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:84",
+   "ptr": 84,
+   "jp": "お礼代わりに、この街に居る間、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:85",
+   "ptr": 85,
+   "jp": "私の知識や技術を望む者に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:86",
+   "ptr": 86,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:87",
+   "ptr": 87,
+   "jp": "教えようかと思うんだが、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:88",
+   "ptr": 88,
+   "jp": "どうだろう？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:89",
+   "ptr": 89,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:90",
+   "ptr": 90,
+   "jp": "「本当ですか！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:91",
+   "ptr": 91,
+   "jp": "ありがとうございます！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:92",
+   "ptr": 92,
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:93",
+   "ptr": 93,
+   "jp": "「なに。気にすることはないよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:94",
+   "ptr": 94,
+   "jp": "ところでメーネはどこだろう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:95",
+   "ptr": 95,
+   "jp": "案内を頼んでもいいかな？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:96",
+   "ptr": 96,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:97",
+   "ptr": 97,
+   "jp": "「はい！　こっちです」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:98",
+   "ptr": 98,
+   "jp": "{var:04}はエーデルをメーネの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:99",
+   "ptr": 99,
+   "jp": "滞在先へと案内するのだった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:100",
+   "ptr": 100,
+   "jp": "エンチャンターへの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:101",
+   "ptr": 101,
+   "jp": "転職が可能になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:102",
+   "ptr": 102,
+   "jp": "学者が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:103",
+   "ptr": 103,
+   "jp": "雇用可能になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/114~11/001:104",
+   "ptr": 104,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

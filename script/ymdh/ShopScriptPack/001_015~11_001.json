@@ -1,0 +1,177 @@
+{
+ "format": "ymdh",
+ "source": "ShopScriptPack.fbe/001/015~11/001",
+ "entries": [
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:1",
+   "ptr": 1,
+   "jp": "「よし、これで良いな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:3",
+   "ptr": 3,
+   "jp": "「む、見つからないな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:4",
+   "ptr": 4,
+   "jp": "もう一度やってみよう……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:5",
+   "ptr": 5,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:6",
+   "ptr": 6,
+   "jp": "迷宮内のどこかに敵部隊がいる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:7",
+   "ptr": 7,
+   "jp": "探そう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:8",
+   "ptr": 8,
+   "jp": "迷宮内はタッチペンか十字ボタン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:9",
+   "ptr": 9,
+   "jp": "で視点を変えることができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:10",
+   "ptr": 10,
+   "jp": "また、注目する部隊や敵をタッチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:11",
+   "ptr": 11,
+   "jp": "するか、カーソルを合わせてＡボ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:12",
+   "ptr": 12,
+   "jp": "タンを押すことで、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:13",
+   "ptr": 13,
+   "jp": "上画面を切り替え、下画面で注目",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:14",
+   "ptr": 14,
+   "jp": "することができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:15",
+   "ptr": 15,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:16",
+   "ptr": 16,
+   "jp": "「迷宮内のどこかにいる敵部隊がい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:17",
+   "ptr": 17,
+   "jp": "るはずだ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/015~11/001:18",
+   "ptr": 18,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "keep"
+  }
+ ]
+}

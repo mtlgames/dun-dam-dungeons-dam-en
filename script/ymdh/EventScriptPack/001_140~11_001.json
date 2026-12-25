@@ -1,0 +1,888 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/140~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:0",
+   "ptr": 0,
+   "jp": "子供",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:1",
+   "ptr": 1,
+   "jp": "「うわーん、うわーん！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:3",
+   "ptr": 3,
+   "jp": "「ん？　子供の泣き声？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:4",
+   "ptr": 4,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:5",
+   "ptr": 5,
+   "jp": "「おいガキ、泣くな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:6",
+   "ptr": 6,
+   "jp": "子供",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:7",
+   "ptr": 7,
+   "jp": "「うわーん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:8",
+   "ptr": 8,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:9",
+   "ptr": 9,
+   "jp": "「うるせえんだよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:10",
+   "ptr": 10,
+   "jp": "びーびー泣くなっつってんだろう",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:11",
+   "ptr": 11,
+   "jp": "が！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:12",
+   "ptr": 12,
+   "jp": "子供",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:13",
+   "ptr": 13,
+   "jp": "「うわーん、うわーん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:14",
+   "ptr": 14,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:15",
+   "ptr": 15,
+   "jp": "「ちっ……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:16",
+   "ptr": 16,
+   "jp": "そのまま動くなよ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:17",
+   "ptr": 17,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:18",
+   "ptr": 18,
+   "jp": "「あれは……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:19",
+   "ptr": 19,
+   "jp": "子供",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:20",
+   "ptr": 20,
+   "jp": "「うっうっ……あれ？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:21",
+   "ptr": 21,
+   "jp": "いたくない？　いたくないよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:22",
+   "ptr": 22,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:23",
+   "ptr": 23,
+   "jp": "「どうだ、もう大丈夫だろ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:24",
+   "ptr": 24,
+   "jp": "子供",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:25",
+   "ptr": 25,
+   "jp": "「うん！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:26",
+   "ptr": 26,
+   "jp": "ありがとう、犬のおねえちゃん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:27",
+   "ptr": 27,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:28",
+   "ptr": 28,
+   "jp": "「犬じゃねえよ……ったく」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:29",
+   "ptr": 29,
+   "jp": "子供の母親",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:30",
+   "ptr": 30,
+   "jp": "「ウチの子に何してるの！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:31",
+   "ptr": 31,
+   "jp": "子供の母親",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:32",
+   "ptr": 32,
+   "jp": "「大丈夫だった！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:33",
+   "ptr": 33,
+   "jp": "何もされてない？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:34",
+   "ptr": 34,
+   "jp": "子供",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:35",
+   "ptr": 35,
+   "jp": "「けがをなおしてもらった！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:36",
+   "ptr": 36,
+   "jp": "子供の母親",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:37",
+   "ptr": 37,
+   "jp": "「ウソ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:38",
+   "ptr": 38,
+   "jp": "こんな野蛮な種族がそんな事",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:39",
+   "ptr": 39,
+   "jp": "するわけ――」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:40",
+   "ptr": 40,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:41",
+   "ptr": 41,
+   "jp": "「けっ……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:42",
+   "ptr": 42,
+   "jp": "そんなにガキが大事なら、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:43",
+   "ptr": 43,
+   "jp": "目ぇ離してんじゃねえよ！！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:44",
+   "ptr": 44,
+   "jp": "子供の母親",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:45",
+   "ptr": 45,
+   "jp": "「あんたなんかに言われなくても",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:46",
+   "ptr": 46,
+   "jp": "わかってるわよ！！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:47",
+   "ptr": 47,
+   "jp": "ほら、行くわよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:48",
+   "ptr": 48,
+   "jp": "子供",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:49",
+   "ptr": 49,
+   "jp": "「う、うん。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:50",
+   "ptr": 50,
+   "jp": "……おねえちゃん、ありがと！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:51",
+   "ptr": 51,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:52",
+   "ptr": 52,
+   "jp": "「……ふん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:53",
+   "ptr": 53,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:54",
+   "ptr": 54,
+   "jp": "「こんにちは」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:55",
+   "ptr": 55,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:56",
+   "ptr": 56,
+   "jp": "「！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:57",
+   "ptr": 57,
+   "jp": "……おめえか。驚かせるなよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:58",
+   "ptr": 58,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:59",
+   "ptr": 59,
+   "jp": "「いや、別に驚かせるつもりは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:60",
+   "ptr": 60,
+   "jp": "なかったんですけど」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:61",
+   "ptr": 61,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:62",
+   "ptr": 62,
+   "jp": "「後ろから話しかけるなっつって",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:63",
+   "ptr": 63,
+   "jp": "んだよ。ったく……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:64",
+   "ptr": 64,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:65",
+   "ptr": 65,
+   "jp": "「子供の怪我を治してくれて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:66",
+   "ptr": 66,
+   "jp": "ありがとう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:67",
+   "ptr": 67,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:68",
+   "ptr": 68,
+   "jp": "「う、うるせえ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:69",
+   "ptr": 69,
+   "jp": "てか何でおめぇが礼言ってんだよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:70",
+   "ptr": 70,
+   "jp": "あのガキはおめえの弟か何かか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:71",
+   "ptr": 71,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:72",
+   "ptr": 72,
+   "jp": "「違うけど、同じ街の仲間だし」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:73",
+   "ptr": 73,
+   "jp": "？？？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:74",
+   "ptr": 74,
+   "jp": "「律儀な奴だぜ…確か{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:75",
+   "ptr": 75,
+   "jp": "とか呼ばれてたっけか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:76",
+   "ptr": 76,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:77",
+   "ptr": 77,
+   "jp": "「うん。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:78",
+   "ptr": 78,
+   "jp": "……名前を聞いてもいいかな？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:79",
+   "ptr": 79,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:80",
+   "ptr": 80,
+   "jp": "「いいけどよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:81",
+   "ptr": 81,
+   "jp": "俺はサヤノ。旅のモンだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:82",
+   "ptr": 82,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:83",
+   "ptr": 83,
+   "jp": "銀の秘薬って薬を探してる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:84",
+   "ptr": 84,
+   "jp": "おめえ、知ってるか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:85",
+   "ptr": 85,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:86",
+   "ptr": 86,
+   "jp": "「……銀の秘薬？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:87",
+   "ptr": 87,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:88",
+   "ptr": 88,
+   "jp": "「このあたりにあるって聞いたん",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:89",
+   "ptr": 89,
+   "jp": "だけどな……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:90",
+   "ptr": 90,
+   "jp": "クソ、ガセネタかあ？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:91",
+   "ptr": 91,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:92",
+   "ptr": 92,
+   "jp": "噂でも聞いたら教えろよ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:93",
+   "ptr": 93,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:94",
+   "ptr": 94,
+   "jp": "「わかったよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:95",
+   "ptr": 95,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:96",
+   "ptr": 96,
+   "jp": "「んじゃあな。お人好しのガキ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/140~11/001:97",
+   "ptr": 97,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

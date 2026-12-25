@@ -1,0 +1,942 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/141~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:0",
+   "ptr": 0,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:1",
+   "ptr": 1,
+   "jp": "「おい！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}はいるか！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:3",
+   "ptr": 3,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:4",
+   "ptr": 4,
+   "jp": "「あれ、サヤノ？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:5",
+   "ptr": 5,
+   "jp": "どうしたの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:6",
+   "ptr": 6,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:7",
+   "ptr": 7,
+   "jp": "「おめえに話が……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:8",
+   "ptr": 8,
+   "jp": "サヤノが何か言おうとすると、ざ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:9",
+   "ptr": 9,
+   "jp": "わざわと騒ぎ出す酔客が目に入っ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:10",
+   "ptr": 10,
+   "jp": "た。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:11",
+   "ptr": 11,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:12",
+   "ptr": 12,
+   "jp": "「……ちょっと来い」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:13",
+   "ptr": 13,
+   "jp": "言葉と共に{var:04}の襟首を掴",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:14",
+   "ptr": 14,
+   "jp": "むと、ずるずると引きずるサヤノ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:15",
+   "ptr": 15,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:16",
+   "ptr": 16,
+   "jp": "「え？　え？　ええっ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:17",
+   "ptr": 17,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:18",
+   "ptr": 18,
+   "jp": "「んで、話なんだけどよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:19",
+   "ptr": 19,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:20",
+   "ptr": 20,
+   "jp": "「うん……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:21",
+   "ptr": 21,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:22",
+   "ptr": 22,
+   "jp": "「銀の秘薬のことだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:23",
+   "ptr": 23,
+   "jp": "それっぽいものがこの街にあった",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:24",
+   "ptr": 24,
+   "jp": "のは間違いないらしい。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:25",
+   "ptr": 25,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:26",
+   "ptr": 26,
+   "jp": "だが誰が持っているのかが",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:27",
+   "ptr": 27,
+   "jp": "わからねえ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:28",
+   "ptr": 28,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:29",
+   "ptr": 29,
+   "jp": "持っていそうな奴を片っ端から",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:30",
+   "ptr": 30,
+   "jp": "締め上げるから教えろ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:31",
+   "ptr": 31,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:32",
+   "ptr": 32,
+   "jp": "「ええっ！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:33",
+   "ptr": 33,
+   "jp": "締め上げるって……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:34",
+   "ptr": 34,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:35",
+   "ptr": 35,
+   "jp": "「いいから教えろ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:36",
+   "ptr": 36,
+   "jp": "俺は急いでるんだよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:37",
+   "ptr": 37,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:38",
+   "ptr": 38,
+   "jp": "「でも……締め上げるのは……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:39",
+   "ptr": 39,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:40",
+   "ptr": 40,
+   "jp": "「あああっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:41",
+   "ptr": 41,
+   "jp": "めんどくせえガキだな！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:42",
+   "ptr": 42,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:43",
+   "ptr": 43,
+   "jp": "「わかったよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:44",
+   "ptr": 44,
+   "jp": "話を聞くだけだ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:45",
+   "ptr": 45,
+   "jp": "ならいいだろうが！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:46",
+   "ptr": 46,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:47",
+   "ptr": 47,
+   "jp": "「それなら……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:48",
+   "ptr": 48,
+   "jp": "{var:04}は心当たりとして",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:49",
+   "ptr": 49,
+   "jp": "カーマットの名前を挙げる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:50",
+   "ptr": 50,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:51",
+   "ptr": 51,
+   "jp": "「市長だし、この街のことなら",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:52",
+   "ptr": 52,
+   "jp": "詳しいんじゃないかな？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:53",
+   "ptr": 53,
+   "jp": "……今は樽だけど」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:54",
+   "ptr": 54,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:55",
+   "ptr": 55,
+   "jp": "「樽ぅ！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:56",
+   "ptr": 56,
+   "jp": "まあいい。とにかくどっかの樽の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:57",
+   "ptr": 57,
+   "jp": "中に居るんだな！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:58",
+   "ptr": 58,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:59",
+   "ptr": 59,
+   "jp": "「いや、市長の樽は倉庫……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:60",
+   "ptr": 60,
+   "jp": "{var:04}が呼びかけた時には、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:61",
+   "ptr": 61,
+   "jp": "すでにサヤノの姿はなかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:62",
+   "ptr": 62,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:63",
+   "ptr": 63,
+   "jp": "「サヤノ、あんまり乱暴なこと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:64",
+   "ptr": 64,
+   "jp": "してないといいけど……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:65",
+   "ptr": 65,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:66",
+   "ptr": 66,
+   "jp": "「おい{var:04}のガキ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:67",
+   "ptr": 67,
+   "jp": "市長なんてどこにもいねえじゃ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:68",
+   "ptr": 68,
+   "jp": "ねえか！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:69",
+   "ptr": 69,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:70",
+   "ptr": 70,
+   "jp": "樽っつうからとにかく片っ端か",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:71",
+   "ptr": 71,
+   "jp": "ら壊しても何もいねえし、箱かと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:72",
+   "ptr": 72,
+   "jp": "思って壊してもいねえし……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:73",
+   "ptr": 73,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:74",
+   "ptr": 74,
+   "jp": "「……うわ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:75",
+   "ptr": 75,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:76",
+   "ptr": 76,
+   "jp": "「……ったく、おい{var:04}！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:77",
+   "ptr": 77,
+   "jp": "それじゃこうしようぜ？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:78",
+   "ptr": 78,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:79",
+   "ptr": 79,
+   "jp": "俺はお前等の戦いを手伝ってやる",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:80",
+   "ptr": 80,
+   "jp": "から、お前は俺の銀の秘薬探しを",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:81",
+   "ptr": 81,
+   "jp": "手伝え！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:82",
+   "ptr": 82,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:83",
+   "ptr": 83,
+   "jp": "「え、えーと……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:84",
+   "ptr": 84,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:85",
+   "ptr": 85,
+   "jp": "「さっさと返事しろ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:86",
+   "ptr": 86,
+   "jp": "戦力不足なんだろ？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:87",
+   "ptr": 87,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:88",
+   "ptr": 88,
+   "jp": "おめえがちょっと俺に協力すりゃ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:89",
+   "ptr": 89,
+   "jp": "俺も協力してやるってんだよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:90",
+   "ptr": 90,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:91",
+   "ptr": 91,
+   "jp": "「……わかったよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:92",
+   "ptr": 92,
+   "jp": "よろしく、サヤノ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:93",
+   "ptr": 93,
+   "jp": "そのころ、倉庫の片隅では――。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:94",
+   "ptr": 94,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:95",
+   "ptr": 95,
+   "jp": "「オオカミ怖い、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:96",
+   "ptr": 96,
+   "jp": "オオカミ怖い……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:97",
+   "ptr": 97,
+   "jp": "何とか見つからずにすんだ、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:98",
+   "ptr": 98,
+   "jp": "カーマット市長の樽がガタガタと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:99",
+   "ptr": 99,
+   "jp": "震えているのだった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:100",
+   "ptr": 100,
+   "jp": "サヤノが仲間になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:101",
+   "ptr": 101,
+   "jp": "ガードナイト、ブースターへの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:102",
+   "ptr": 102,
+   "jp": "転職が可能になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/141~11/001:103",
+   "ptr": 103,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

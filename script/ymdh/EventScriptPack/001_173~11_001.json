@@ -1,0 +1,402 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/173~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:1",
+   "ptr": 1,
+   "jp": "「長老。こんにちは」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:2",
+   "ptr": 2,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:3",
+   "ptr": 3,
+   "jp": "「うむ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:4",
+   "ptr": 4,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:5",
+   "ptr": 5,
+   "jp": "「今日はどうですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:6",
+   "ptr": 6,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:7",
+   "ptr": 7,
+   "jp": "「問題ないようじゃ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:8",
+   "ptr": 8,
+   "jp": "だが、夕方にかけて少し雨が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:9",
+   "ptr": 9,
+   "jp": "きそうじゃな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:10",
+   "ptr": 10,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:11",
+   "ptr": 11,
+   "jp": "「雨ですか？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:12",
+   "ptr": 12,
+   "jp": "こんな天気なのに……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:13",
+   "ptr": 13,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:14",
+   "ptr": 14,
+   "jp": "「ダムが水を喜ぶ気配を感じるの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:15",
+   "ptr": 15,
+   "jp": "じゃ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:16",
+   "ptr": 16,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:17",
+   "ptr": 17,
+   "jp": "「……いつも思うんですけど、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:18",
+   "ptr": 18,
+   "jp": "その気配ってなんなんですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:19",
+   "ptr": 19,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:20",
+   "ptr": 20,
+   "jp": "「……まあ{var:04}坊も５０年",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:21",
+   "ptr": 21,
+   "jp": "ほどダムを見続ければわかるよう",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:22",
+   "ptr": 22,
+   "jp": "になるじゃろう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:23",
+   "ptr": 23,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:24",
+   "ptr": 24,
+   "jp": "「……５０年ですか」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:25",
+   "ptr": 25,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:26",
+   "ptr": 26,
+   "jp": "「そうじゃ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:27",
+   "ptr": 27,
+   "jp": "そうすれば、自然とダムの声を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:28",
+   "ptr": 28,
+   "jp": "聞けるようになる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:29",
+   "ptr": 29,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:30",
+   "ptr": 30,
+   "jp": "ダムの声は重要じゃ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:31",
+   "ptr": 31,
+   "jp": "実に様々なことを教えてくれる」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:32",
+   "ptr": 32,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:33",
+   "ptr": 33,
+   "jp": "「ダムの声はとても僕には聞けま",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:34",
+   "ptr": 34,
+   "jp": "せんけど、長老の言うことは当た",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:35",
+   "ptr": 35,
+   "jp": "りますからね。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:36",
+   "ptr": 36,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:37",
+   "ptr": 37,
+   "jp": "雨のことはみんなにも伝えておき",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:38",
+   "ptr": 38,
+   "jp": "ますよ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:39",
+   "ptr": 39,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:40",
+   "ptr": 40,
+   "jp": "「うむ。頼むぞ、{var:04}坊」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:41",
+   "ptr": 41,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:42",
+   "ptr": 42,
+   "jp": "「ええ、では失礼します」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/173~11/001:43",
+   "ptr": 43,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

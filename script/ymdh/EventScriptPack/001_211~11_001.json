@@ -1,0 +1,24 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/211~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/211~11/001:0",
+   "ptr": 0,
+   "jp": "デバッグ用テスト～",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/211~11/001:1",
+   "ptr": 1,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

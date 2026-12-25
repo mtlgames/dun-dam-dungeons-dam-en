@@ -1,0 +1,798 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/176~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:1",
+   "ptr": 1,
+   "jp": "「長老。ダムの様子は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:2",
+   "ptr": 2,
+   "jp": "どうですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:3",
+   "ptr": 3,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:4",
+   "ptr": 4,
+   "jp": "「うむ……どうにか断水は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:5",
+   "ptr": 5,
+   "jp": "しないで済みそうじゃ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:6",
+   "ptr": 6,
+   "jp": "少しずつ水位が戻ってきておる」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:7",
+   "ptr": 7,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:8",
+   "ptr": 8,
+   "jp": "「よかった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:9",
+   "ptr": 9,
+   "jp": "ところで長老、この前長老が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:10",
+   "ptr": 10,
+   "jp": "言っていたことですけど……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:11",
+   "ptr": 11,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:12",
+   "ptr": 12,
+   "jp": "「渇水のことかの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:13",
+   "ptr": 13,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:14",
+   "ptr": 14,
+   "jp": "「そうです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:15",
+   "ptr": 15,
+   "jp": "もしかして、体験したことが",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:16",
+   "ptr": 16,
+   "jp": "あるんですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:17",
+   "ptr": 17,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:18",
+   "ptr": 18,
+   "jp": "「……かなり昔の話じゃがな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:19",
+   "ptr": 19,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:20",
+   "ptr": 20,
+   "jp": "「……一体、どんな事が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:21",
+   "ptr": 21,
+   "jp": "起こったんですか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:22",
+   "ptr": 22,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:23",
+   "ptr": 23,
+   "jp": "「雨の降らん日々……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:24",
+   "ptr": 24,
+   "jp": "貯水の下がる時期……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:25",
+   "ptr": 25,
+   "jp": "砂漠からの熱波……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:26",
+   "ptr": 26,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:27",
+   "ptr": 27,
+   "jp": "悪条件が全て重なってしまった",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:28",
+   "ptr": 28,
+   "jp": "年の事じゃった……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:29",
+   "ptr": 29,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:30",
+   "ptr": 30,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:31",
+   "ptr": 31,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:32",
+   "ptr": 32,
+   "jp": "「この前言った通りじゃ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:33",
+   "ptr": 33,
+   "jp": "断水時に誰もが川から水を取った",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:34",
+   "ptr": 34,
+   "jp": "ことで渇水となった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:35",
+   "ptr": 35,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:36",
+   "ptr": 36,
+   "jp": "街の者たちは、残ったわずかな",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:37",
+   "ptr": 37,
+   "jp": "水を求めて争い、多くの血が流れ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:38",
+   "ptr": 38,
+   "jp": "た。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:39",
+   "ptr": 39,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:40",
+   "ptr": 40,
+   "jp": "そして水を無くした畑の作物は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:41",
+   "ptr": 41,
+   "jp": "枯れ、食糧不足となり、飢餓が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:42",
+   "ptr": 42,
+   "jp": "蔓延した。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:43",
+   "ptr": 43,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:44",
+   "ptr": 44,
+   "jp": "多くの者が亡くなり、そこから",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:45",
+   "ptr": 45,
+   "jp": "伝染病が発生し、ここは死の街と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:46",
+   "ptr": 46,
+   "jp": "なった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:47",
+   "ptr": 47,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:48",
+   "ptr": 48,
+   "jp": "……それだけのことじゃ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:49",
+   "ptr": 49,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:50",
+   "ptr": 50,
+   "jp": "「……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:51",
+   "ptr": 51,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:52",
+   "ptr": 52,
+   "jp": "「……ほんの少しだけ、誰もが",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:53",
+   "ptr": 53,
+   "jp": "我慢をすることで、大した被害も",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:54",
+   "ptr": 54,
+   "jp": "なく耐えられたはずなんじゃ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:55",
+   "ptr": 55,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:56",
+   "ptr": 56,
+   "jp": "しかし現実は今言った通り。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:57",
+   "ptr": 57,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:58",
+   "ptr": 58,
+   "jp": "やがて、待ち望んだ雨が降った時",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:59",
+   "ptr": 59,
+   "jp": "には、もう街にはわしとダイドく",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:60",
+   "ptr": 60,
+   "jp": "らいしか残っとらんかった」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:61",
+   "ptr": 61,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:62",
+   "ptr": 62,
+   "jp": "「……そんなことが」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:63",
+   "ptr": 63,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:64",
+   "ptr": 64,
+   "jp": "「わしもダイドもあの時のことで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:65",
+   "ptr": 65,
+   "jp": "家族を亡くしておる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:66",
+   "ptr": 66,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:67",
+   "ptr": 67,
+   "jp": "医者が居れば、水を管理する者が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:68",
+   "ptr": 68,
+   "jp": "居れば……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:69",
+   "ptr": 69,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:70",
+   "ptr": 70,
+   "jp": "わしらには苦い後悔だけが残り、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:71",
+   "ptr": 71,
+   "jp": "二度とこんな事は起こさせまいと、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:72",
+   "ptr": 72,
+   "jp": "互いの道を決めたのじゃ」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:73",
+   "ptr": 73,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:74",
+   "ptr": 74,
+   "jp": "「そうだったんですか……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:75",
+   "ptr": 75,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:76",
+   "ptr": 76,
+   "jp": "「あの出来事があってからわしは、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:77",
+   "ptr": 77,
+   "jp": "ここに移り住み、ダムの管理をす",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:78",
+   "ptr": 78,
+   "jp": "るようになった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:79",
+   "ptr": 79,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:80",
+   "ptr": 80,
+   "jp": "ダイドは、人々を治療するため、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:81",
+   "ptr": 81,
+   "jp": "医者となる決心をしたんじゃ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:82",
+   "ptr": 82,
+   "jp": "クロヴェ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:83",
+   "ptr": 83,
+   "jp": "わしらがいる限り、もう二度と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:84",
+   "ptr": 84,
+   "jp": "あんな事は起こさせん」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:85",
+   "ptr": 85,
+   "jp": "クロヴェは決意に満ちた目で、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:86",
+   "ptr": 86,
+   "jp": "{var:04}に語るのだった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/176~11/001:87",
+   "ptr": 87,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

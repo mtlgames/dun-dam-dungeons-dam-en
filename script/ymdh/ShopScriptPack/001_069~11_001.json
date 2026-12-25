@@ -1,0 +1,51 @@
+{
+ "format": "ymdh",
+ "source": "ShopScriptPack.fbe/001/069~11/001",
+ "entries": [
+  {
+   "id": "ShopScriptPack.fbe/001/069~11/001:0",
+   "ptr": 0,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/069~11/001:1",
+   "ptr": 1,
+   "jp": "「よく来たのよ。さ、話相手にな",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/069~11/001:2",
+   "ptr": 2,
+   "jp": "るのよ。{var:04}君なら毎日で",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/069~11/001:3",
+   "ptr": 3,
+   "jp": "も良いのよ？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/069~11/001:4",
+   "ptr": 4,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "keep"
+  }
+ ]
+}

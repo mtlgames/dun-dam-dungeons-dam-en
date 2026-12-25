@@ -1,0 +1,438 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/146~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:1",
+   "ptr": 1,
+   "jp": "「増援は！？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:2",
+   "ptr": 2,
+   "jp": "どこか余っている部隊はない！？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:3",
+   "ptr": 3,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:4",
+   "ptr": 4,
+   "jp": "「無理だよっ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:5",
+   "ptr": 5,
+   "jp": "どこも手一杯でそんな余裕ない！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:6",
+   "ptr": 6,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:7",
+   "ptr": 7,
+   "jp": "「……危険」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:8",
+   "ptr": 8,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:9",
+   "ptr": 9,
+   "jp": "「このままじゃ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:10",
+   "ptr": 10,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:11",
+   "ptr": 11,
+   "jp": "「{var:04}！　これ見てっ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:12",
+   "ptr": 12,
+   "jp": "戦士たち",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:13",
+   "ptr": 13,
+   "jp": "「おおおおお！！！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:14",
+   "ptr": 14,
+   "jp": "撤退していたはずの味方部隊が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:15",
+   "ptr": 15,
+   "jp": "戻ってきていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:16",
+   "ptr": 16,
+   "jp": "完全武装で士気が高く、そもそも",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:17",
+   "ptr": 17,
+   "jp": "怪我人が誰一人として混ざってい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:18",
+   "ptr": 18,
+   "jp": "る様子がない。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:19",
+   "ptr": 19,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:20",
+   "ptr": 20,
+   "jp": "「さあ、こっからが本番だ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:21",
+   "ptr": 21,
+   "jp": "突進してきた魔物とぶつかると、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:22",
+   "ptr": 22,
+   "jp": "激しい戦闘になる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:23",
+   "ptr": 23,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:24",
+   "ptr": 24,
+   "jp": "「おら、負けんじゃねぇ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:25",
+   "ptr": 25,
+   "jp": "ケガ人なんていくらでも治して",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:26",
+   "ptr": 26,
+   "jp": "やらあ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:27",
+   "ptr": 27,
+   "jp": "サヤノの周囲では怪我人が出る度",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:28",
+   "ptr": 28,
+   "jp": "に治癒魔法が発動され、瞬時に怪",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:29",
+   "ptr": 29,
+   "jp": "我が回復している。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:30",
+   "ptr": 30,
+   "jp": "数が多くても有限の魔物と、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:31",
+   "ptr": 31,
+   "jp": "サヤノの力で不死身に近くなった",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:32",
+   "ptr": 32,
+   "jp": "味方部隊。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:33",
+   "ptr": 33,
+   "jp": "怪我を引き受けても、サヤノの中",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:34",
+   "ptr": 34,
+   "jp": "の人狼の血が、夜の怪我は短時間",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:35",
+   "ptr": 35,
+   "jp": "で癒す。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:36",
+   "ptr": 36,
+   "jp": "どちらが有利かは比べるまでもな",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:37",
+   "ptr": 37,
+   "jp": "かった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:38",
+   "ptr": 38,
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:39",
+   "ptr": 39,
+   "jp": "「おら、全員気張れ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:40",
+   "ptr": 40,
+   "jp": "ケガは俺が面倒見てやる！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:41",
+   "ptr": 41,
+   "jp": "だから安心して突っ込め！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:42",
+   "ptr": 42,
+   "jp": "サヤノの鼓舞で、いっそう活気づ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:43",
+   "ptr": 43,
+   "jp": "く味方たち。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:44",
+   "ptr": 44,
+   "jp": "こうしてサヤノとそれに治療され",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:45",
+   "ptr": 45,
+   "jp": "た味方部隊は、一丸となって南側",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:46",
+   "ptr": 46,
+   "jp": "を守り通すのだった……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/146~11/001:47",
+   "ptr": 47,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

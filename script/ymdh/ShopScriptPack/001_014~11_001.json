@@ -1,0 +1,339 @@
+{
+ "format": "ymdh",
+ "source": "ShopScriptPack.fbe/001/014~11/001",
+ "entries": [
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:1",
+   "ptr": 1,
+   "jp": "今日からダンジョンへ送った部隊",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:2",
+   "ptr": 2,
+   "jp": "への指示が必要になるな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:3",
+   "ptr": 3,
+   "jp": "一度確認しておこう",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:4",
+   "ptr": 4,
+   "jp": "迷宮へ侵攻が可能となると迷宮の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:5",
+   "ptr": 5,
+   "jp": "マップが開放されます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:6",
+   "ptr": 6,
+   "jp": "マップの切り替えには、画面下の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:7",
+   "ptr": 7,
+   "jp": "エリアボタンをタッチするか、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:8",
+   "ptr": 8,
+   "jp": "見たい側の部隊にＬ・Ｒボタンで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:9",
+   "ptr": 9,
+   "jp": "変更すると切り替わります。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:10",
+   "ptr": 10,
+   "jp": "迷宮内はタッチペンか十字ボタン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:11",
+   "ptr": 11,
+   "jp": "で視点を変えることができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:12",
+   "ptr": 12,
+   "jp": "また、注目する部隊や敵をタッチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:13",
+   "ptr": 13,
+   "jp": "するか、カーソルを合わせてＡボ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:14",
+   "ptr": 14,
+   "jp": "タンを押すことで、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:15",
+   "ptr": 15,
+   "jp": "上画面を切り替え、下画面で注目",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:16",
+   "ptr": 16,
+   "jp": "することができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:17",
+   "ptr": 17,
+   "jp": "もう一度確認しておく？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:18",
+   "ptr": 18,
+   "jp": "しておいた方がいいかも……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:19",
+   "ptr": 19,
+   "jp": "もう大丈夫",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:20",
+   "ptr": 20,
+   "jp": "じゃあ一度確認してみよう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:21",
+   "ptr": 21,
+   "jp": "迷宮内のどこかにいる敵部隊を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:22",
+   "ptr": 22,
+   "jp": "注目してみよう",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:23",
+   "ptr": 23,
+   "jp": "迷宮へ侵攻が可能となると迷宮の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:24",
+   "ptr": 24,
+   "jp": "マップが開放されます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:25",
+   "ptr": 25,
+   "jp": "マップの切り替えには、画面下の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:26",
+   "ptr": 26,
+   "jp": "エリアボタンをタッチするか、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:27",
+   "ptr": 27,
+   "jp": "見たい側の部隊にＬ・Ｒボタンで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:28",
+   "ptr": 28,
+   "jp": "変更すると切り替わります。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:29",
+   "ptr": 29,
+   "jp": "迷宮内はタッチペンか十字ボタン",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:30",
+   "ptr": 30,
+   "jp": "で視点を変えることができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:31",
+   "ptr": 31,
+   "jp": "また、注目する部隊や敵をタッチ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:32",
+   "ptr": 32,
+   "jp": "するか、カーソルを合わせてＡボ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:33",
+   "ptr": 33,
+   "jp": "タンを押すことで、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:34",
+   "ptr": 34,
+   "jp": "上画面を切り替え、下画面で注目",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:35",
+   "ptr": 35,
+   "jp": "することができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/014~11/001:36",
+   "ptr": 36,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "keep"
+  }
+ ]
+}

@@ -1,0 +1,2539 @@
+{
+ "format": "code",
+ "source": "arm9",
+ "ram_base": "0x02000000",
+ "ranges": [
+  [
+   "0x99e00",
+   "0x9c250"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "arm9@0x02099e60",
+   "ptr": "0x02099e60",
+   "slots": [
+    [
+     "arm9",
+     "0x99e88"
+    ]
+   ],
+   "jp": "セーブ完了！",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209a300",
+   "ptr": "0x0209a300",
+   "slots": [
+    [
+     "arm9",
+     "0x99e84"
+    ]
+   ],
+   "jp": "セーブ中です。\nカードを抜いたり、電源を切ったり\nしないで下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209a344",
+   "ptr": "0x0209a344",
+   "slots": [
+    [
+     "arm9",
+     "0x99e8c"
+    ]
+   ],
+   "jp": "データを 読み込めません\n\n電源を切って、カードを\n差し込みなおしてください",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209a390",
+   "ptr": "0x0209a390",
+   "slots": [
+    [
+     "arm9",
+     "0x99e90"
+    ]
+   ],
+   "jp": "データを 書き込めません\n\n電源を切って、カードを\n差し込みなおしてください",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209a3dc",
+   "ptr": "0x0209a3dc",
+   "slots": [
+    [
+     "arm9",
+     "0x99e94"
+    ]
+   ],
+   "jp": "バックアップメモリが\n破損していたので\n初期化しました\n\n電源を 入れなおしてください",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209a4b8",
+   "ptr": "0x0209a4b8",
+   "slots": [
+    [
+     "arm9",
+     "0x34168"
+    ]
+   ],
+   "jp": "シオン",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209a4c0",
+   "ptr": "0x0209a4c0",
+   "slots": [
+    [
+     "arm9",
+     "0x35fec"
+    ]
+   ],
+   "jp": "%s隊",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209adf4",
+   "ptr": "0x0209adf4",
+   "slots": [
+    [
+     "arm9",
+     "0x47ea8"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209adf8",
+   "ptr": "0x0209adf8",
+   "slots": [
+    [
+     "arm9",
+     "0x47eac"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209af5c",
+   "ptr": "0x0209af5c",
+   "slots": [
+    [
+     "arm9",
+     "0x4ad1c"
+    ]
+   ],
+   "jp": "サッカー",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b060",
+   "ptr": "0x0209b060",
+   "slots": [
+    [
+     "arm9",
+     "0x50b28"
+    ]
+   ],
+   "jp": "＋１",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b068",
+   "ptr": "0x0209b068",
+   "slots": [
+    [
+     "arm9",
+     "0x50b2c"
+    ]
+   ],
+   "jp": "＋２",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b070",
+   "ptr": "0x0209b070",
+   "slots": [
+    [
+     "arm9",
+     "0x50b30"
+    ]
+   ],
+   "jp": "＋３",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b078",
+   "ptr": "0x0209b078",
+   "slots": [
+    [
+     "arm9",
+     "0x50b34"
+    ]
+   ],
+   "jp": "＋４",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b080",
+   "ptr": "0x0209b080",
+   "slots": [
+    [
+     "arm9",
+     "0x50b38"
+    ]
+   ],
+   "jp": "＋５",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b234",
+   "ptr": "0x0209b234",
+   "slots": [
+    [
+     "arm9",
+     "0x57aa4"
+    ]
+   ],
+   "jp": "Set前",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b23c",
+   "ptr": "0x0209b23c",
+   "slots": [
+    [
+     "arm9",
+     "0x57aac"
+    ]
+   ],
+   "jp": "Set後",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b300",
+   "ptr": "0x0209b300",
+   "slots": [
+    [
+     "arm9",
+     "0x60980"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209b304",
+   "ptr": "0x0209b304",
+   "slots": [
+    [
+     "arm9",
+     "0x60984"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b308",
+   "ptr": "0x0209b308",
+   "slots": [
+    [
+     "arm9",
+     "0x60988"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b30c",
+   "ptr": "0x0209b30c",
+   "slots": [
+    [
+     "arm9",
+     "0x6098c"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209b310",
+   "ptr": "0x0209b310",
+   "slots": [
+    [
+     "arm9",
+     "0x60990"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209b314",
+   "ptr": "0x0209b314",
+   "slots": [
+    [
+     "arm9",
+     "0x60994"
+    ]
+   ],
+   "jp": "－",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b318",
+   "ptr": "0x0209b318",
+   "slots": [
+    [
+     "arm9",
+     "0x60998"
+    ]
+   ],
+   "jp": "－",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b31c",
+   "ptr": "0x0209b31c",
+   "slots": [
+    [
+     "arm9",
+     "0x6099c"
+    ]
+   ],
+   "jp": "＋",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b320",
+   "ptr": "0x0209b320",
+   "slots": [
+    [
+     "arm9",
+     "0x609a0"
+    ]
+   ],
+   "jp": "＋",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b324",
+   "ptr": "0x0209b324",
+   "slots": [
+    [
+     "arm9",
+     "0x609a4"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209b328",
+   "ptr": "0x0209b328",
+   "slots": [
+    [
+     "arm9",
+     "0x609a8"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209b32c",
+   "ptr": "0x0209b32c",
+   "slots": [
+    [
+     "arm9",
+     "0x609ac"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b330",
+   "ptr": "0x0209b330",
+   "slots": [
+    [
+     "arm9",
+     "0x609b0"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b334",
+   "ptr": "0x0209b334",
+   "slots": [
+    [
+     "arm9",
+     "0x609b8"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b338",
+   "ptr": "0x0209b338",
+   "slots": [
+    [
+     "arm9",
+     "0x609bc"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b33c",
+   "ptr": "0x0209b33c",
+   "slots": [
+    [
+     "arm9",
+     "0x609c0"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b340",
+   "ptr": "0x0209b340",
+   "slots": [
+    [
+     "arm9",
+     "0x609c4"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b344",
+   "ptr": "0x0209b344",
+   "slots": [
+    [
+     "arm9",
+     "0x6140c"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b348",
+   "ptr": "0x0209b348",
+   "slots": [
+    [
+     "arm9",
+     "0x61410"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b34c",
+   "ptr": "0x0209b34c",
+   "slots": [
+    [
+     "arm9",
+     "0x61414"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b350",
+   "ptr": "0x0209b350",
+   "slots": [
+    [
+     "arm9",
+     "0x61418"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b354",
+   "ptr": "0x0209b354",
+   "slots": [
+    [
+     "arm9",
+     "0x6141c"
+    ]
+   ],
+   "jp": "－",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b358",
+   "ptr": "0x0209b358",
+   "slots": [
+    [
+     "arm9",
+     "0x61420"
+    ]
+   ],
+   "jp": "－",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b580",
+   "ptr": "0x0209b580",
+   "slots": [
+    [
+     "arm9",
+     "0x65214"
+    ]
+   ],
+   "jp": "%s%s＋%D",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b6ac",
+   "ptr": "0x0209b6ac",
+   "slots": [
+    [
+     "arm9",
+     "0x9b6d0"
+    ]
+   ],
+   "jp": "５",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b6b0",
+   "ptr": "0x0209b6b0",
+   "slots": [
+    [
+     "arm9",
+     "0x9b6cc"
+    ]
+   ],
+   "jp": "４",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b6b4",
+   "ptr": "0x0209b6b4",
+   "slots": [
+    [
+     "arm9",
+     "0x9b6c8"
+    ]
+   ],
+   "jp": "３",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b6b8",
+   "ptr": "0x0209b6b8",
+   "slots": [
+    [
+     "arm9",
+     "0x9b6c4"
+    ]
+   ],
+   "jp": "２",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b6bc",
+   "ptr": "0x0209b6bc",
+   "slots": [
+    [
+     "arm9",
+     "0x9b6c0"
+    ]
+   ],
+   "jp": "１",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b710",
+   "ptr": "0x0209b710",
+   "slots": [
+    [
+     "arm9",
+     "0x69034"
+    ]
+   ],
+   "jp": "   　%3d",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b71c",
+   "ptr": "0x0209b71c",
+   "slots": [
+    [
+     "arm9",
+     "0x69038"
+    ]
+   ],
+   "jp": "%3d　   ",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b75c",
+   "ptr": "0x0209b75c",
+   "slots": [
+    [
+     "arm9",
+     "0x9be34"
+    ]
+   ],
+   "jp": "足",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b760",
+   "ptr": "0x0209b760",
+   "slots": [
+    [
+     "arm9",
+     "0x9be9c"
+    ]
+   ],
+   "jp": "？",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b770",
+   "ptr": "0x0209b770",
+   "slots": [
+    [
+     "arm9",
+     "0x9be2c"
+    ]
+   ],
+   "jp": "頭",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b774",
+   "ptr": "0x0209b774",
+   "slots": [
+    [
+     "arm9",
+     "0x9be30"
+    ]
+   ],
+   "jp": "体",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b778",
+   "ptr": "0x0209b778",
+   "slots": [
+    [
+     "arm9",
+     "0x9bdf0"
+    ]
+   ],
+   "jp": "重量",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b780",
+   "ptr": "0x0209b780",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf80"
+    ]
+   ],
+   "jp": "任務",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b788",
+   "ptr": "0x0209b788",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf48"
+    ]
+   ],
+   "jp": "転職",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b790",
+   "ptr": "0x0209b790",
+   "slots": [
+    [
+     "arm9",
+     "0x9beb0"
+    ]
+   ],
+   "jp": "耐性",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b798",
+   "ptr": "0x0209b798",
+   "slots": [
+    [
+     "arm9",
+     "0x9beac"
+    ]
+   ],
+   "jp": "標準",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7a0",
+   "ptr": "0x0209b7a0",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf6c"
+    ]
+   ],
+   "jp": "購入",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7a8",
+   "ptr": "0x0209b7a8",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf50"
+    ]
+   ],
+   "jp": "投資",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7b0",
+   "ptr": "0x0209b7b0",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf78"
+    ]
+   ],
+   "jp": "倉庫",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7b8",
+   "ptr": "0x0209b7b8",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf60"
+    ]
+   ],
+   "jp": "売却",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7c0",
+   "ptr": "0x0209b7c0",
+   "slots": [
+    [
+     "arm9",
+     "0x9be1c"
+    ]
+   ],
+   "jp": "敏捷",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7c8",
+   "ptr": "0x0209b7c8",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf4c"
+    ]
+   ],
+   "jp": "除籍",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7d8",
+   "ptr": "0x0209b7d8",
+   "slots": [
+    [
+     "arm9",
+     "0x9be24"
+    ]
+   ],
+   "jp": "武器",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7e0",
+   "ptr": "0x0209b7e0",
+   "slots": [
+    [
+     "arm9",
+     "0x9be08"
+    ]
+   ],
+   "jp": "腕力",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7e8",
+   "ptr": "0x0209b7e8",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf44"
+    ]
+   ],
+   "jp": "雇用",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7f0",
+   "ptr": "0x0209b7f0",
+   "slots": [
+    [
+     "arm9",
+     "0x9be28"
+    ]
+   ],
+   "jp": "防具",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b7f8",
+   "ptr": "0x0209b7f8",
+   "slots": [
+    [
+     "arm9",
+     "0x9be48"
+    ]
+   ],
+   "jp": "侵攻",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b800",
+   "ptr": "0x0209b800",
+   "slots": [
+    [
+     "arm9",
+     "0x9be4c"
+    ]
+   ],
+   "jp": "探索",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b810",
+   "ptr": "0x0209b810",
+   "slots": [
+    [
+     "arm9",
+     "0x9be60"
+    ]
+   ],
+   "jp": "採掘",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b818",
+   "ptr": "0x0209b818",
+   "slots": [
+    [
+     "arm9",
+     "0x9bec4"
+    ]
+   ],
+   "jp": "品質",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b820",
+   "ptr": "0x0209b820",
+   "slots": [
+    [
+     "arm9",
+     "0x9be3c"
+    ]
+   ],
+   "jp": "休息",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b828",
+   "ptr": "0x0209b828",
+   "slots": [
+    [
+     "arm9",
+     "0x9beb4"
+    ]
+   ],
+   "jp": "無効",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b830",
+   "ptr": "0x0209b830",
+   "slots": [
+    [
+     "arm9",
+     "0x9be10"
+    ]
+   ],
+   "jp": "知識",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b838",
+   "ptr": "0x0209b838",
+   "slots": [
+    [
+     "arm9",
+     "0x9bea8"
+    ]
+   ],
+   "jp": "苦手",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b840",
+   "ptr": "0x0209b840",
+   "slots": [
+    [
+     "arm9",
+     "0x9bea4"
+    ]
+   ],
+   "jp": "弱点",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b848",
+   "ptr": "0x0209b848",
+   "slots": [
+    [
+     "arm9",
+     "0x9bebc"
+    ]
+   ],
+   "jp": "攻撃",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b850",
+   "ptr": "0x0209b850",
+   "slots": [
+    [
+     "arm9",
+     "0x9bec0"
+    ]
+   ],
+   "jp": "防御",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b858",
+   "ptr": "0x0209b858",
+   "slots": [
+    [
+     "arm9",
+     "0x9be20"
+    ]
+   ],
+   "jp": "幸運",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b860",
+   "ptr": "0x0209b860",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf5c"
+    ]
+   ],
+   "jp": "修理",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b868",
+   "ptr": "0x0209b868",
+   "slots": [
+    [
+     "arm9",
+     "0x9beb8"
+    ]
+   ],
+   "jp": "所持",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b870",
+   "ptr": "0x0209b870",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf40"
+    ]
+   ],
+   "jp": "戻る",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b878",
+   "ptr": "0x0209b878",
+   "slots": [
+    [
+     "arm9",
+     "0x9bddc"
+    ]
+   ],
+   "jp": "未登録",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b880",
+   "ptr": "0x0209b880",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf70"
+    ]
+   ],
+   "jp": "魔物録",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b888",
+   "ptr": "0x0209b888",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf3c"
+    ]
+   ],
+   "jp": "築ダム",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b890",
+   "ptr": "0x0209b890",
+   "slots": [
+    [
+     "arm9",
+     "0x9be18"
+    ]
+   ],
+   "jp": "器用さ",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b898",
+   "ptr": "0x0209b898",
+   "slots": [
+    [
+     "arm9",
+     "0x9be38"
+    ]
+   ],
+   "jp": "装飾品",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b8a0",
+   "ptr": "0x0209b8a0",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf7c"
+    ]
+   ],
+   "jp": "防衛戦",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b8a8",
+   "ptr": "0x0209b8a8",
+   "slots": [
+    [
+     "arm9",
+     "0x9bdec"
+    ]
+   ],
+   "jp": "防御力",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b8b0",
+   "ptr": "0x0209b8b0",
+   "slots": [
+    [
+     "arm9",
+     "0x9be14"
+    ]
+   ],
+   "jp": "精神力",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b8b8",
+   "ptr": "0x0209b8b8",
+   "slots": [
+    [
+     "arm9",
+     "0x9be8c"
+    ]
+   ],
+   "jp": "　水　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b8c0",
+   "ptr": "0x0209b8c0",
+   "slots": [
+    [
+     "arm9",
+     "0x9bde8"
+    ]
+   ],
+   "jp": "攻撃力",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b8c8",
+   "ptr": "0x0209b8c8",
+   "slots": [
+    [
+     "arm9",
+     "0x9be78"
+    ]
+   ],
+   "jp": "Ｈ　Ｐ",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b8d0",
+   "ptr": "0x0209b8d0",
+   "slots": [
+    [
+     "arm9",
+     "0x9be74"
+    ]
+   ],
+   "jp": "Ｌ　Ｖ",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b8d8",
+   "ptr": "0x0209b8d8",
+   "slots": [
+    [
+     "arm9",
+     "0x9be80"
+    ]
+   ],
+   "jp": "ＥＸＰ",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b8e0",
+   "ptr": "0x0209b8e0",
+   "slots": [
+    [
+     "arm9",
+     "0x9be84"
+    ]
+   ],
+   "jp": "通　常",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b8e8",
+   "ptr": "0x0209b8e8",
+   "slots": [
+    [
+     "arm9",
+     "0x9be88"
+    ]
+   ],
+   "jp": "　地　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b8f0",
+   "ptr": "0x0209b8f0",
+   "slots": [
+    [
+     "arm9",
+     "0x9bdf8"
+    ]
+   ],
+   "jp": "不満度",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b8f8",
+   "ptr": "0x0209b8f8",
+   "slots": [
+    [
+     "arm9",
+     "0x9be90"
+    ]
+   ],
+   "jp": "　火　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b900",
+   "ptr": "0x0209b900",
+   "slots": [
+    [
+     "arm9",
+     "0x9be94"
+    ]
+   ],
+   "jp": "　風　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b908",
+   "ptr": "0x0209b908",
+   "slots": [
+    [
+     "arm9",
+     "0x9be0c"
+    ]
+   ],
+   "jp": "丈夫さ",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b910",
+   "ptr": "0x0209b910",
+   "slots": [
+    [
+     "arm9",
+     "0x9be7c"
+    ]
+   ],
+   "jp": "Ｍ　Ｐ",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "keep"
+  },
+  {
+   "id": "arm9@0x0209b918",
+   "ptr": "0x0209b918",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf38"
+    ]
+   ],
+   "jp": "部隊編成",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b924",
+   "ptr": "0x0209b924",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf74"
+    ]
+   ],
+   "jp": "百科事典",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b930",
+   "ptr": "0x0209b930",
+   "slots": [
+    [
+     "arm9",
+     "0x9bee4"
+    ]
+   ],
+   "jp": "＜火薬＞",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b93c",
+   "ptr": "0x0209b93c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bef0"
+    ]
+   ],
+   "jp": "隊長効果",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b948",
+   "ptr": "0x0209b948",
+   "slots": [
+    [
+     "arm9",
+     "0x9be40"
+    ]
+   ],
+   "jp": "市街防衛",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b954",
+   "ptr": "0x0209b954",
+   "slots": [
+    [
+     "arm9",
+     "0x9be44"
+    ]
+   ],
+   "jp": "補修作業",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b960",
+   "ptr": "0x0209b960",
+   "slots": [
+    [
+     "arm9",
+     "0x9be50"
+    ]
+   ],
+   "jp": "魔物掃討",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b96c",
+   "ptr": "0x0209b96c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf54"
+    ]
+   ],
+   "jp": "装備生産",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b978",
+   "ptr": "0x0209b978",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf94"
+    ]
+   ],
+   "jp": "薬の支給",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b984",
+   "ptr": "0x0209b984",
+   "slots": [
+    [
+     "arm9",
+     "0x9be64"
+    ]
+   ],
+   "jp": "財宝探査",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b990",
+   "ptr": "0x0209b990",
+   "slots": [
+    [
+     "arm9",
+     "0x9be68"
+    ]
+   ],
+   "jp": "戦闘訓練",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b99c",
+   "ptr": "0x0209b99c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf58"
+    ]
+   ],
+   "jp": "装備合成",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b9a8",
+   "ptr": "0x0209b9a8",
+   "slots": [
+    [
+     "arm9",
+     "0x9be70"
+    ]
+   ],
+   "jp": "任務一覧",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b9b4",
+   "ptr": "0x0209b9b4",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf84"
+    ]
+   ],
+   "jp": "部隊編成",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo",
+   "notes": "same JP as arm9@0x0209b918"
+  },
+  {
+   "id": "arm9@0x0209b9c0",
+   "ptr": "0x0209b9c0",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf98"
+    ]
+   ],
+   "jp": "探索作戦",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b9cc",
+   "ptr": "0x0209b9cc",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf64"
+    ]
+   ],
+   "jp": "素材精錬",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b9d8",
+   "ptr": "0x0209b9d8",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf88"
+    ]
+   ],
+   "jp": "侵攻作戦",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b9e4",
+   "ptr": "0x0209b9e4",
+   "slots": [
+    [
+     "arm9",
+     "0x9be6c"
+    ]
+   ],
+   "jp": "任務詳細",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b9f0",
+   "ptr": "0x0209b9f0",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf68"
+    ]
+   ],
+   "jp": "素材合成",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209b9fc",
+   "ptr": "0x0209b9fc",
+   "slots": [
+    [
+     "arm9",
+     "0x9bde0"
+    ]
+   ],
+   "jp": "ステータス",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba08",
+   "ptr": "0x0209ba08",
+   "slots": [
+    [
+     "arm9",
+     "0x9bed8"
+    ]
+   ],
+   "jp": "＜布装備＞",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba14",
+   "ptr": "0x0209ba14",
+   "slots": [
+    [
+     "arm9",
+     "0x9bedc"
+    ]
+   ],
+   "jp": "＜軽装備＞",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba20",
+   "ptr": "0x0209ba20",
+   "slots": [
+    [
+     "arm9",
+     "0x9bee0"
+    ]
+   ],
+   "jp": "＜重装備＞",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba2c",
+   "ptr": "0x0209ba2c",
+   "slots": [
+    [
+     "arm9",
+     "0x9be54"
+    ]
+   ],
+   "jp": "ゲート破壊",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba38",
+   "ptr": "0x0209ba38",
+   "slots": [
+    [
+     "arm9",
+     "0x9be58"
+    ]
+   ],
+   "jp": "魔力源討伐",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba44",
+   "ptr": "0x0209ba44",
+   "slots": [
+    [
+     "arm9",
+     "0x9be5c"
+    ]
+   ],
+   "jp": "抜け穴探査",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba50",
+   "ptr": "0x0209ba50",
+   "slots": [
+    [
+     "arm9",
+     "0x9bfa0"
+    ]
+   ],
+   "jp": "放水の操作",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba5c",
+   "ptr": "0x0209ba5c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf9c"
+    ]
+   ],
+   "jp": "探索中の部隊",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba6c",
+   "ptr": "0x0209ba6c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bde4"
+    ]
+   ],
+   "jp": "ステータス２",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba7c",
+   "ptr": "0x0209ba7c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf8c"
+    ]
+   ],
+   "jp": "迷宮での操作",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba8c",
+   "ptr": "0x0209ba8c",
+   "slots": [
+    [
+     "arm9",
+     "0x9becc"
+    ]
+   ],
+   "jp": "＜片手装備＞",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209ba9c",
+   "ptr": "0x0209ba9c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bed0"
+    ]
+   ],
+   "jp": "＜両手装備＞",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209baac",
+   "ptr": "0x0209baac",
+   "slots": [
+    [
+     "arm9",
+     "0x9bed4"
+    ]
+   ],
+   "jp": "＜火薬装備＞",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209babc",
+   "ptr": "0x0209babc",
+   "slots": [
+    [
+     "arm9",
+     "0x9be98"
+    ]
+   ],
+   "jp": "所有アイテム",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bacc",
+   "ptr": "0x0209bacc",
+   "slots": [
+    [
+     "arm9",
+     "0x9bee8"
+    ]
+   ],
+   "jp": "前衛時アクション",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bae0",
+   "ptr": "0x0209bae0",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf90"
+    ]
+   ],
+   "jp": "迷宮での部隊指示",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209baf4",
+   "ptr": "0x0209baf4",
+   "slots": [
+    [
+     "arm9",
+     "0x9beec"
+    ]
+   ],
+   "jp": "後衛時アクション",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bb08",
+   "ptr": "0x0209bb08",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf2c"
+    ]
+   ],
+   "jp": "%2d部隊が侵攻予定",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bb1c",
+   "ptr": "0x0209bb1c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf30"
+    ]
+   ],
+   "jp": "%2d部隊が探索予定",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bb30",
+   "ptr": "0x0209bb30",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf20"
+    ]
+   ],
+   "jp": "%2d部隊が休息予定",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bb44",
+   "ptr": "0x0209bb44",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf28"
+    ]
+   ],
+   "jp": "%2d部隊が補修予定",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bb58",
+   "ptr": "0x0209bb58",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf24"
+    ]
+   ],
+   "jp": "%2d部隊が市街防衛予定",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bb70",
+   "ptr": "0x0209bb70",
+   "slots": [
+    [
+     "arm9",
+     "0x9bef4"
+    ]
+   ],
+   "jp": "隊長効果はパーティ全体に影響",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bb90",
+   "ptr": "0x0209bb90",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf10"
+    ]
+   ],
+   "jp": "夜まで%sを補修します。\n大工、職人推奨",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bbb8",
+   "ptr": "0x0209bbb8",
+   "slots": [
+    [
+     "arm9",
+     "0x9bef8"
+    ]
+   ],
+   "jp": "部隊を休息させ、ＨＰとＭＰ\nを全快する。",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bbe0",
+   "ptr": "0x0209bbe0",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf18"
+    ]
+   ],
+   "jp": "魔物の遺物や財宝を探索する\n探検家推奨　Lv%2d以上",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bc14",
+   "ptr": "0x0209bc14",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf14"
+    ]
+   ],
+   "jp": "鉱石の採掘を目的とする。\n鉱山士、職人推奨　Lv%2d以上",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bc4c",
+   "ptr": "0x0209bc4c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf1c"
+    ]
+   ],
+   "jp": "戦力強化を目的とした実戦訓\n練を行う。推奨　Lv%2d以上",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bc84",
+   "ptr": "0x0209bc84",
+   "slots": [
+    [
+     "arm9",
+     "0x9befc"
+    ]
+   ],
+   "jp": "市街地に陣取り、攻めてきた\n魔物を迎撃する。　要戦闘力",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bcbc",
+   "ptr": "0x0209bcbc",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf00"
+    ]
+   ],
+   "jp": "迷宮内の魔物の掃討を目的と\nする。　　　　　　要戦闘力",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bcf4",
+   "ptr": "0x0209bcf4",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf04"
+    ]
+   ],
+   "jp": "魔物を召喚するゲートの破壊\nを目的とする。　　要戦闘力",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bd2c",
+   "ptr": "0x0209bd2c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf08"
+    ]
+   ],
+   "jp": "迷宮の主、脅威となる魔物の\n撃破を目的とする。要戦闘力",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bd64",
+   "ptr": "0x0209bd64",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf0c"
+    ]
+   ],
+   "jp": "魔物の抜け穴を探査し、破壊\nする。　　要鉱山士、探検家",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209bd9c",
+   "ptr": "0x0209bd9c",
+   "slots": [
+    [
+     "arm9",
+     "0x9bf34"
+    ]
+   ],
+   "jp": "築ダム作業中です。\n任務の割り当て、編成の変更は\nできません。",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209c00c",
+   "ptr": "0x0209c00c",
+   "slots": [
+    [
+     "arm9",
+     "0x6c9f8"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209c010",
+   "ptr": "0x0209c010",
+   "slots": [
+    [
+     "arm9",
+     "0x6c9fc"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209c014",
+   "ptr": "0x0209c014",
+   "slots": [
+    [
+     "arm9",
+     "0x6ca60"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209c018",
+   "ptr": "0x0209c018",
+   "slots": [
+    [
+     "arm9",
+     "0x6ca64"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209c01c",
+   "ptr": "0x0209c01c",
+   "slots": [
+    [
+     "arm9",
+     "0x6caf4"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209c020",
+   "ptr": "0x0209c020",
+   "slots": [
+    [
+     "arm9",
+     "0x6caf8"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "data"
+  },
+  {
+   "id": "arm9@0x0209c02c",
+   "ptr": "0x0209c02c",
+   "slots": [
+    [
+     "arm9",
+     "0x6dedc"
+    ]
+   ],
+   "jp": "熊",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo"
+  },
+  {
+   "id": "arm9@0x0209c078",
+   "ptr": "0x0209c078",
+   "slots": [
+    [
+     "arm9",
+     "0x9c08c"
+    ]
+   ],
+   "jp": "セーブ完了！",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo",
+   "notes": "same JP as arm9@0x02099e60"
+  },
+  {
+   "id": "arm9@0x0209c09c",
+   "ptr": "0x0209c09c",
+   "slots": [
+    [
+     "arm9",
+     "0x9c088"
+    ]
+   ],
+   "jp": "セーブ中です。\nカードを抜いたり、電源を切ったり\nしないで下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo",
+   "notes": "same JP as arm9@0x0209a300"
+  },
+  {
+   "id": "arm9@0x0209c0e0",
+   "ptr": "0x0209c0e0",
+   "slots": [
+    [
+     "arm9",
+     "0x9c094"
+    ]
+   ],
+   "jp": "データを 書き込めません\n\n電源を切って、カードを\n差し込みなおしてください",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo",
+   "notes": "same JP as arm9@0x0209a390"
+  },
+  {
+   "id": "arm9@0x0209c12c",
+   "ptr": "0x0209c12c",
+   "slots": [
+    [
+     "arm9",
+     "0x9c090"
+    ]
+   ],
+   "jp": "データを 読み込めません\n\n電源を切って、カードを\n差し込みなおしてください",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo",
+   "notes": "same JP as arm9@0x0209a344"
+  },
+  {
+   "id": "arm9@0x0209c178",
+   "ptr": "0x0209c178",
+   "slots": [
+    [
+     "arm9",
+     "0x9c098"
+    ]
+   ],
+   "jp": "バックアップメモリが\n破損していたので\n初期化しました\n\n電源を 入れなおしてください",
+   "en": "",
+   "max": 0,
+   "box": "code_arm9",
+   "status": "todo",
+   "notes": "same JP as arm9@0x0209a3dc"
+  }
+ ]
+}

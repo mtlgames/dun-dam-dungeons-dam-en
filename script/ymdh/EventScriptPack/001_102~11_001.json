@@ -1,0 +1,87 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/102~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/102~11/001:0",
+   "ptr": 0,
+   "jp": "窓から朝の日差しが差し込む。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/102~11/001:1",
+   "ptr": 1,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/102~11/001:2",
+   "ptr": 2,
+   "jp": "「全てが決まる……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/102~11/001:3",
+   "ptr": 3,
+   "jp": "よしっ！　と、{var:04}は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/102~11/001:4",
+   "ptr": 4,
+   "jp": "気合いを入れ直すと、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/102~11/001:5",
+   "ptr": 5,
+   "jp": "部屋を出るのだった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/102~11/001:6",
+   "ptr": 6,
+   "jp": "侵攻任務に『魔力源討伐』が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/102~11/001:7",
+   "ptr": 7,
+   "jp": "追加された。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/102~11/001:8",
+   "ptr": 8,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

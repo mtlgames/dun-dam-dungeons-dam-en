@@ -1,0 +1,510 @@
+{
+ "format": "ymdh",
+ "source": "ShopScriptPack.fbe/001/026~11/001",
+ "entries": [
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:0",
+   "ptr": 0,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:1",
+   "ptr": 1,
+   "jp": "「養生所の再開祝いに",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:2",
+   "ptr": 2,
+   "jp": "薬もらったの……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:3",
+   "ptr": 3,
+   "jp": "ライフポーションＳを１２個",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:4",
+   "ptr": 4,
+   "jp": "手に入れた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:5",
+   "ptr": 5,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:6",
+   "ptr": 6,
+   "jp": "「これからは薬が作れるから、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:7",
+   "ptr": 7,
+   "jp": "部隊に『支給』できる……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:8",
+   "ptr": 8,
+   "jp": "支給薬について",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:9",
+   "ptr": 9,
+   "jp": "編成メニューから支給薬を選択、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:10",
+   "ptr": 10,
+   "jp": "戦闘に向かう隊員たちに薬品を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:11",
+   "ptr": 11,
+   "jp": "支給することができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:12",
+   "ptr": 12,
+   "jp": "左上部は選択中部隊の情報が表示",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:13",
+   "ptr": 13,
+   "jp": "されます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:14",
+   "ptr": 14,
+   "jp": "下部にその隊に支給予定の薬品が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:15",
+   "ptr": 15,
+   "jp": "表示されます。部隊変更は左右ボ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:16",
+   "ptr": 16,
+   "jp": "タンタッチか、カーソル移動です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:17",
+   "ptr": 17,
+   "jp": "下部の薬品リストから持たせたい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:18",
+   "ptr": 18,
+   "jp": "薬品を選択すると上画面に薬品の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:19",
+   "ptr": 19,
+   "jp": "情報が表示されます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:20",
+   "ptr": 20,
+   "jp": "薬品を上部のボックスにスライド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:21",
+   "ptr": 21,
+   "jp": "するか、カーソルで選択し、移動、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:22",
+   "ptr": 22,
+   "jp": "決定すると、個数指定になります。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:23",
+   "ptr": 23,
+   "jp": "なお、薬品は部隊人数分まで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:24",
+   "ptr": 24,
+   "jp": "持たせることができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:25",
+   "ptr": 25,
+   "jp": "持たせた薬品はヒーラー、ブース",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:26",
+   "ptr": 26,
+   "jp": "ターなら戦闘中に、それ以外なら、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:27",
+   "ptr": 27,
+   "jp": "戦闘後などに自動使用します。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:28",
+   "ptr": 28,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:29",
+   "ptr": 29,
+   "jp": "「……もう一度確認する？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:30",
+   "ptr": 30,
+   "jp": "お願い",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:31",
+   "ptr": 31,
+   "jp": "もう大丈夫",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:32",
+   "ptr": 32,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:33",
+   "ptr": 33,
+   "jp": "「……やってみよう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:34",
+   "ptr": 34,
+   "jp": "全部の部隊に薬を持たせてみて」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:35",
+   "ptr": 35,
+   "jp": "支給薬について",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:36",
+   "ptr": 36,
+   "jp": "編成メニューから支給薬を選択、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:37",
+   "ptr": 37,
+   "jp": "戦闘に向かう隊員たちに薬品を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:38",
+   "ptr": 38,
+   "jp": "支給することができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:39",
+   "ptr": 39,
+   "jp": "左上部は選択中部隊の情報が表示",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:40",
+   "ptr": 40,
+   "jp": "されます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:41",
+   "ptr": 41,
+   "jp": "下部にその隊に支給予定の薬品が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:42",
+   "ptr": 42,
+   "jp": "表示されます。部隊変更は左右ボ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:43",
+   "ptr": 43,
+   "jp": "タンタッチか、カーソル移動です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:44",
+   "ptr": 44,
+   "jp": "下部の薬品リストから持たせたい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:45",
+   "ptr": 45,
+   "jp": "薬品を選択すると上画面に薬品の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:46",
+   "ptr": 46,
+   "jp": "情報が表示されます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:47",
+   "ptr": 47,
+   "jp": "薬品を上部のボックスにスライド",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:48",
+   "ptr": 48,
+   "jp": "するか、カーソルで選択し、移動、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:49",
+   "ptr": 49,
+   "jp": "決定すると、個数指定になります。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:50",
+   "ptr": 50,
+   "jp": "なお、薬品は部隊人数分まで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:51",
+   "ptr": 51,
+   "jp": "持たせることができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:52",
+   "ptr": 52,
+   "jp": "持たせた薬品はヒーラー、ブース",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:53",
+   "ptr": 53,
+   "jp": "ターなら戦闘中に、それ以外なら、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:54",
+   "ptr": 54,
+   "jp": "戦闘後などに自動使用します。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/026~11/001:55",
+   "ptr": 55,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "keep"
+  }
+ ]
+}

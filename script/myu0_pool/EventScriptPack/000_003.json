@@ -1,0 +1,192 @@
+{
+ "format": "myu0_pool",
+ "source": "EventScriptPack.fbe/000/003",
+ "record_size": 36,
+ "record_count": 12,
+ "fields": [
+  0
+ ],
+ "pool_prefix_hex": "",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/000/003@0x1b0",
+   "ptr": "0x1b0",
+   "slots": [
+    [
+     0,
+     0
+    ]
+   ],
+   "jp": "ある日の日常",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x1bd",
+   "ptr": "0x1bd",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "ある日の街中",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x1ca",
+   "ptr": "0x1ca",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "ある日の散歩",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x1d7",
+   "ptr": "0x1d7",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "ある日の酒場",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x1e4",
+   "ptr": "0x1e4",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "ある日の広場",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x1f1",
+   "ptr": "0x1f1",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "ある日の広場？",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x200",
+   "ptr": "0x200",
+   "slots": [
+    [
+     6,
+     0
+    ]
+   ],
+   "jp": "ある日の酒場？",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x20f",
+   "ptr": "0x20f",
+   "slots": [
+    [
+     7,
+     0
+    ]
+   ],
+   "jp": "ある日の鍛冶屋",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x21e",
+   "ptr": "0x21e",
+   "slots": [
+    [
+     8,
+     0
+    ]
+   ],
+   "jp": "ある日のダム",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x22b",
+   "ptr": "0x22b",
+   "slots": [
+    [
+     9,
+     0
+    ]
+   ],
+   "jp": "ある日の街",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x236",
+   "ptr": "0x236",
+   "slots": [
+    [
+     10,
+     0
+    ]
+   ],
+   "jp": "ある日の酒場内",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/000/003@0x245",
+   "ptr": "0x245",
+   "slots": [
+    [
+     11,
+     0
+    ]
+   ],
+   "jp": "ある日の朝",
+   "en": "",
+   "max": 0,
+   "box": "myu0_event_000",
+   "status": "todo"
+  }
+ ]
+}

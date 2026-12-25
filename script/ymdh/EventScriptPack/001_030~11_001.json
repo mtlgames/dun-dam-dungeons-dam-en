@@ -1,0 +1,294 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/030~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:0",
+   "ptr": 0,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:1",
+   "ptr": 1,
+   "jp": "「{var:04}」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:3",
+   "ptr": 3,
+   "jp": "「どうしたの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:4",
+   "ptr": 4,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:5",
+   "ptr": 5,
+   "jp": "「これ、部隊の人から」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:6",
+   "ptr": 6,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:7",
+   "ptr": 7,
+   "jp": "「どれどれ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:8",
+   "ptr": 8,
+   "jp": "{var:04}は受け取った報告書を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:9",
+   "ptr": 9,
+   "jp": "開く……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:10",
+   "ptr": 10,
+   "jp": "『新迷宮について』",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:11",
+   "ptr": 11,
+   "jp": "坑道最深部近くで敵側の領域と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:12",
+   "ptr": 12,
+   "jp": "思われる回廊と繋がっている部",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:13",
+   "ptr": 13,
+   "jp": "分が発見されました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:14",
+   "ptr": 14,
+   "jp": "この回廊は壁面から周囲の魔力を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:15",
+   "ptr": 15,
+   "jp": "取り込む性質があるようです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:16",
+   "ptr": 16,
+   "jp": "動けば動くほど魔法力が失われて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:17",
+   "ptr": 17,
+   "jp": "いくので、注意が必要です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:18",
+   "ptr": 18,
+   "jp": "この性質から『吸魔穴』と名付け",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:19",
+   "ptr": 19,
+   "jp": "ました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:20",
+   "ptr": 20,
+   "jp": "また、侵攻するに当たって、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:21",
+   "ptr": 21,
+   "jp": "調査班が手分けして地図を作成し",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:22",
+   "ptr": 22,
+   "jp": "ました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:23",
+   "ptr": 23,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:24",
+   "ptr": 24,
+   "jp": "「……よし」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:25",
+   "ptr": 25,
+   "jp": "{var:04}は届けられた報告書と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:26",
+   "ptr": 26,
+   "jp": "地図を真剣な顔で何度も見返すの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:27",
+   "ptr": 27,
+   "jp": "だった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:28",
+   "ptr": 28,
+   "jp": "『吸魔穴』の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:29",
+   "ptr": 29,
+   "jp": "侵攻任務が開放された。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:30",
+   "ptr": 30,
+   "jp": "編成からの選択が可能になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/030~11/001:31",
+   "ptr": 31,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

@@ -1,0 +1,2940 @@
+{
+ "format": "ymdh",
+ "source": "Ending.fbe/003",
+ "entries": [
+  {
+   "id": "Ending.fbe/003:0",
+   "ptr": 0,
+   "jp": "%DEFAULT CENTER 128 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:1",
+   "ptr": 1,
+   "jp": "　Dungeons & Dam　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:2",
+   "ptr": 2,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:3",
+   "ptr": 3,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:4",
+   "ptr": 4,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:5",
+   "ptr": 5,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:6",
+   "ptr": 6,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:7",
+   "ptr": 7,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:8",
+   "ptr": 8,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:9",
+   "ptr": 9,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:10",
+   "ptr": 10,
+   "jp": "%DEFAULT CENTER 128 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:11",
+   "ptr": 11,
+   "jp": "　CAST　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:12",
+   "ptr": 12,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:13",
+   "ptr": 13,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:14",
+   "ptr": 14,
+   "jp": "　Vier　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:15",
+   "ptr": 15,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:16",
+   "ptr": 16,
+   "jp": "　Ayahi Takagaki　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:17",
+   "ptr": 17,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:18",
+   "ptr": 18,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:19",
+   "ptr": 19,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:20",
+   "ptr": 20,
+   "jp": "　Maria　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:21",
+   "ptr": 21,
+   "jp": "　Trinity　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:22",
+   "ptr": 22,
+   "jp": "　Mohne　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:23",
+   "ptr": 23,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:24",
+   "ptr": 24,
+   "jp": "　Saori Seto　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:25",
+   "ptr": 25,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:26",
+   "ptr": 26,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:27",
+   "ptr": 27,
+   "jp": "　Elca　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:28",
+   "ptr": 28,
+   "jp": "　Ela　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:29",
+   "ptr": 29,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:30",
+   "ptr": 30,
+   "jp": "　Seiko Yoshida　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:31",
+   "ptr": 31,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:32",
+   "ptr": 32,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:33",
+   "ptr": 33,
+   "jp": "　Alisa　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:34",
+   "ptr": 34,
+   "jp": "　Sayano　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:35",
+   "ptr": 35,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:36",
+   "ptr": 36,
+   "jp": "　Momoko Ohara　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:37",
+   "ptr": 37,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:38",
+   "ptr": 38,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:39",
+   "ptr": 39,
+   "jp": "　Carzii　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:40",
+   "ptr": 40,
+   "jp": "　Macsa　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:41",
+   "ptr": 41,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:42",
+   "ptr": 42,
+   "jp": "　Yudai Sato　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:43",
+   "ptr": 43,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:44",
+   "ptr": 44,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:45",
+   "ptr": 45,
+   "jp": "　Carmctt　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:46",
+   "ptr": 46,
+   "jp": "　Crove　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:47",
+   "ptr": 47,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:48",
+   "ptr": 48,
+   "jp": "　Yuuichi Ishigami　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:49",
+   "ptr": 49,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:50",
+   "ptr": 50,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:51",
+   "ptr": 51,
+   "jp": "　Glen　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:52",
+   "ptr": 52,
+   "jp": "　Eder　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:53",
+   "ptr": 53,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:54",
+   "ptr": 54,
+   "jp": "　Daisuke Endou　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:55",
+   "ptr": 55,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:56",
+   "ptr": 56,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:57",
+   "ptr": 57,
+   "jp": "　Obre　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:58",
+   "ptr": 58,
+   "jp": "　Did　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:59",
+   "ptr": 59,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:60",
+   "ptr": 60,
+   "jp": "　Daisuke Matsuo　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:61",
+   "ptr": 61,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:62",
+   "ptr": 62,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:63",
+   "ptr": 63,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:64",
+   "ptr": 64,
+   "jp": "　Casting&Management　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:65",
+   "ptr": 65,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:66",
+   "ptr": 66,
+   "jp": "　Daiki Shirakawa　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:67",
+   "ptr": 67,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:68",
+   "ptr": 68,
+   "jp": "　Tomonori Miyamoto　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:69",
+   "ptr": 69,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:70",
+   "ptr": 70,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:71",
+   "ptr": 71,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:72",
+   "ptr": 72,
+   "jp": "　Cameo appearance　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:73",
+   "ptr": 73,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:74",
+   "ptr": 74,
+   "jp": "　Hujinotti　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:75",
+   "ptr": 75,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:76",
+   "ptr": 76,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:77",
+   "ptr": 77,
+   "jp": "　Gorch　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:78",
+   "ptr": 78,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:79",
+   "ptr": 79,
+   "jp": "　Naotaka Ueki　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:80",
+   "ptr": 80,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:81",
+   "ptr": 81,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:82",
+   "ptr": 82,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:83",
+   "ptr": 83,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:84",
+   "ptr": 84,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:85",
+   "ptr": 85,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:86",
+   "ptr": 86,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:87",
+   "ptr": 87,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:88",
+   "ptr": 88,
+   "jp": "%DEFAULT CENTER 128 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:89",
+   "ptr": 89,
+   "jp": "　IMAGE SONG　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:90",
+   "ptr": 90,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:91",
+   "ptr": 91,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:92",
+   "ptr": 92,
+   "jp": "　Writing&Composition",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:93",
+   "ptr": 93,
+   "jp": "　　&Arrangement　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:94",
+   "ptr": 94,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:95",
+   "ptr": 95,
+   "jp": "　Toshiko Tasaki　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:96",
+   "ptr": 96,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:97",
+   "ptr": 97,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:98",
+   "ptr": 98,
+   "jp": "　Vocal　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:99",
+   "ptr": 99,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:100",
+   "ptr": 100,
+   "jp": "　Ayahi Takagaki　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:101",
+   "ptr": 101,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:102",
+   "ptr": 102,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:103",
+   "ptr": 103,
+   "jp": "　Colus&Shout　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:104",
+   "ptr": 104,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:105",
+   "ptr": 105,
+   "jp": "　KIKUTARO　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:106",
+   "ptr": 106,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:107",
+   "ptr": 107,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:108",
+   "ptr": 108,
+   "jp": "　Colus　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:109",
+   "ptr": 109,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:110",
+   "ptr": 110,
+   "jp": "　RADICAL☆Ueki　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:111",
+   "ptr": 111,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:112",
+   "ptr": 112,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:113",
+   "ptr": 113,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:114",
+   "ptr": 114,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:115",
+   "ptr": 115,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:116",
+   "ptr": 116,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:117",
+   "ptr": 117,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:118",
+   "ptr": 118,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:119",
+   "ptr": 119,
+   "jp": "%DEFAULT CENTER 128 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:120",
+   "ptr": 120,
+   "jp": "　STAFF　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:121",
+   "ptr": 121,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:122",
+   "ptr": 122,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:123",
+   "ptr": 123,
+   "jp": "　Planning　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:124",
+   "ptr": 124,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:125",
+   "ptr": 125,
+   "jp": "　Rideon,Inc.　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:126",
+   "ptr": 126,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:127",
+   "ptr": 127,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:128",
+   "ptr": 128,
+   "jp": "　Program　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:129",
+   "ptr": 129,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:130",
+   "ptr": 130,
+   "jp": "　Morihide Yamamoto　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:131",
+   "ptr": 131,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:132",
+   "ptr": 132,
+   "jp": "　Tsuyoshi Kobayashi　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:133",
+   "ptr": 133,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:134",
+   "ptr": 134,
+   "jp": "　Kenichi Tanaka　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:135",
+   "ptr": 135,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:136",
+   "ptr": 136,
+   "jp": "　Takashi Fujimoto　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:137",
+   "ptr": 137,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:138",
+   "ptr": 138,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:139",
+   "ptr": 139,
+   "jp": "　2D Design　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:140",
+   "ptr": 140,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:141",
+   "ptr": 141,
+   "jp": "　Tatsuya Watanuki　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:142",
+   "ptr": 142,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:143",
+   "ptr": 143,
+   "jp": "　Maki Harada　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:144",
+   "ptr": 144,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:145",
+   "ptr": 145,
+   "jp": "　Yuusuke Tomita　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:146",
+   "ptr": 146,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:147",
+   "ptr": 147,
+   "jp": "　Yuya Nakano　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:148",
+   "ptr": 148,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:149",
+   "ptr": 149,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:150",
+   "ptr": 150,
+   "jp": "　Effect Design　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:151",
+   "ptr": 151,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:152",
+   "ptr": 152,
+   "jp": "　Yuya Nakano　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:153",
+   "ptr": 153,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:154",
+   "ptr": 154,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:155",
+   "ptr": 155,
+   "jp": "　Art work　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:156",
+   "ptr": 156,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:157",
+   "ptr": 157,
+   "jp": "　Kousuke Masukawa　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:158",
+   "ptr": 158,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:159",
+   "ptr": 159,
+   "jp": "　Hiroki Saito　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:160",
+   "ptr": 160,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:161",
+   "ptr": 161,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:162",
+   "ptr": 162,
+   "jp": "　Game Design　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:163",
+   "ptr": 163,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:164",
+   "ptr": 164,
+   "jp": "　Takashi Ujihara　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:165",
+   "ptr": 165,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:166",
+   "ptr": 166,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:167",
+   "ptr": 167,
+   "jp": "　Director　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:168",
+   "ptr": 168,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:169",
+   "ptr": 169,
+   "jp": "　Kenta Takeshima　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:170",
+   "ptr": 170,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:171",
+   "ptr": 171,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:172",
+   "ptr": 172,
+   "jp": "　Scripter　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:173",
+   "ptr": 173,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:174",
+   "ptr": 174,
+   "jp": "　Tomoyuki  Nonami　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:175",
+   "ptr": 175,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:176",
+   "ptr": 176,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:177",
+   "ptr": 177,
+   "jp": "　Art Director　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:178",
+   "ptr": 178,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:179",
+   "ptr": 179,
+   "jp": "　Tatsuya Watanuki　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:180",
+   "ptr": 180,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:181",
+   "ptr": 181,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:182",
+   "ptr": 182,
+   "jp": "　Producer　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:183",
+   "ptr": 183,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:184",
+   "ptr": 184,
+   "jp": "　Kenichi Sonoda　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:185",
+   "ptr": 185,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:186",
+   "ptr": 186,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:187",
+   "ptr": 187,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:188",
+   "ptr": 188,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:189",
+   "ptr": 189,
+   "jp": "　Character Design　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:190",
+   "ptr": 190,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:191",
+   "ptr": 191,
+   "jp": "　Ryusuke Hamamoto　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:192",
+   "ptr": 192,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:193",
+   "ptr": 193,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:194",
+   "ptr": 194,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:195",
+   "ptr": 195,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:196",
+   "ptr": 196,
+   "jp": "　Background art　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:197",
+   "ptr": 197,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:198",
+   "ptr": 198,
+   "jp": "　KUSANAGI . INC　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:199",
+   "ptr": 199,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:200",
+   "ptr": 200,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:201",
+   "ptr": 201,
+   "jp": "　Scenariowork　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:202",
+   "ptr": 202,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:203",
+   "ptr": 203,
+   "jp": "　EdgeWORKS , Inc.　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:204",
+   "ptr": 204,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:205",
+   "ptr": 205,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:206",
+   "ptr": 206,
+   "jp": "　Sound Director　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:207",
+   "ptr": 207,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:208",
+   "ptr": 208,
+   "jp": "　Toshiko Tasaki (ACQUIRE)　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:209",
+   "ptr": 209,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:210",
+   "ptr": 210,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:211",
+   "ptr": 211,
+   "jp": "　Character Dot Work　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:212",
+   "ptr": 212,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:213",
+   "ptr": 213,
+   "jp": "　WINDS CO.,LTD. 　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:214",
+   "ptr": 214,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:215",
+   "ptr": 215,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:216",
+   "ptr": 216,
+   "jp": "　Management　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:217",
+   "ptr": 217,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:218",
+   "ptr": 218,
+   "jp": "　RideonJapan,Inc.　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:219",
+   "ptr": 219,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:220",
+   "ptr": 220,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:221",
+   "ptr": 221,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:222",
+   "ptr": 222,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:223",
+   "ptr": 223,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:224",
+   "ptr": 224,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:225",
+   "ptr": 225,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:226",
+   "ptr": 226,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:227",
+   "ptr": 227,
+   "jp": "%DEFAULT CENTER 128 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:228",
+   "ptr": 228,
+   "jp": "　PROMOTION STAFF　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:229",
+   "ptr": 229,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:230",
+   "ptr": 230,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:231",
+   "ptr": 231,
+   "jp": "　Sales&Promotion　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:232",
+   "ptr": 232,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:233",
+   "ptr": 233,
+   "jp": "　ACQUIRE Corp.　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:234",
+   "ptr": 234,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:235",
+   "ptr": 235,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:236",
+   "ptr": 236,
+   "jp": "　Producer　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:237",
+   "ptr": 237,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:238",
+   "ptr": 238,
+   "jp": "　Naotaka Ueki　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:239",
+   "ptr": 239,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:240",
+   "ptr": 240,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:241",
+   "ptr": 241,
+   "jp": "　Co-Producer　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:242",
+   "ptr": 242,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:243",
+   "ptr": 243,
+   "jp": "　Takahiro Shinozaki　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:244",
+   "ptr": 244,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:245",
+   "ptr": 245,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:246",
+   "ptr": 246,
+   "jp": "　Subeditor　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:247",
+   "ptr": 247,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:248",
+   "ptr": 248,
+   "jp": "　Hiromichi Watanabe　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:249",
+   "ptr": 249,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:250",
+   "ptr": 250,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:251",
+   "ptr": 251,
+   "jp": "　Promotion　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:252",
+   "ptr": 252,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:253",
+   "ptr": 253,
+   "jp": "　Takuya Hirano　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:254",
+   "ptr": 254,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:255",
+   "ptr": 255,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:256",
+   "ptr": 256,
+   "jp": "　Exective Producer　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:257",
+   "ptr": 257,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:258",
+   "ptr": 258,
+   "jp": "　Takuma Endo　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:259",
+   "ptr": 259,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:260",
+   "ptr": 260,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:261",
+   "ptr": 261,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:262",
+   "ptr": 262,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:263",
+   "ptr": 263,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:264",
+   "ptr": 264,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:265",
+   "ptr": 265,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:266",
+   "ptr": 266,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:267",
+   "ptr": 267,
+   "jp": "%DEFAULT CENTER 128 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:268",
+   "ptr": 268,
+   "jp": "　SUPPORT　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:269",
+   "ptr": 269,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:270",
+   "ptr": 270,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:271",
+   "ptr": 271,
+   "jp": "　Sales&Promotions-artwork　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:272",
+   "ptr": 272,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:273",
+   "ptr": 273,
+   "jp": "　Sony Music Communications Inc. ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:274",
+   "ptr": 274,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:275",
+   "ptr": 275,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:276",
+   "ptr": 276,
+   "jp": "　Debug&Tuning　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:277",
+   "ptr": 277,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:278",
+   "ptr": 278,
+   "jp": "　Pole To Win Co., Ltd.　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:279",
+   "ptr": 279,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:280",
+   "ptr": 280,
+   "jp": "%DEFAULT LEFT 0 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:281",
+   "ptr": 281,
+   "jp": "　Animation　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:282",
+   "ptr": 282,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:283",
+   "ptr": 283,
+   "jp": "　STACK　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:284",
+   "ptr": 284,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:285",
+   "ptr": 285,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:286",
+   "ptr": 286,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:287",
+   "ptr": 287,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:288",
+   "ptr": 288,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:289",
+   "ptr": 289,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:290",
+   "ptr": 290,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:291",
+   "ptr": 291,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:292",
+   "ptr": 292,
+   "jp": "%DEFAULT CENTER 128 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:293",
+   "ptr": 293,
+   "jp": "　SPECIAL THANKS　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:294",
+   "ptr": 294,
+   "jp": "%DEFAULT RIGHT 256 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:295",
+   "ptr": 295,
+   "jp": "　You Miura　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:296",
+   "ptr": 296,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:297",
+   "ptr": 297,
+   "jp": "　Hiroyuki Kinoshita　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:298",
+   "ptr": 298,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:299",
+   "ptr": 299,
+   "jp": "　Kouji Uemura　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:300",
+   "ptr": 300,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:301",
+   "ptr": 301,
+   "jp": "　Yasuchika Nakajima　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:302",
+   "ptr": 302,
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:303",
+   "ptr": 303,
+   "jp": "　Yoshinao Miyazawa　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:304",
+   "ptr": 304,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:305",
+   "ptr": 305,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:306",
+   "ptr": 306,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:307",
+   "ptr": 307,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:308",
+   "ptr": 308,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:309",
+   "ptr": 309,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:310",
+   "ptr": 310,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:311",
+   "ptr": 311,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:312",
+   "ptr": 312,
+   "jp": "%DEFAULT CENTER 128 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:313",
+   "ptr": 313,
+   "jp": "　Development　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:314",
+   "ptr": 314,
+   "jp": "　RIDEON　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:315",
+   "ptr": 315,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:316",
+   "ptr": 316,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:317",
+   "ptr": 317,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:318",
+   "ptr": 318,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:319",
+   "ptr": 319,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:320",
+   "ptr": 320,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:321",
+   "ptr": 321,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:322",
+   "ptr": 322,
+   "jp": "　　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:323",
+   "ptr": 323,
+   "jp": "%DEFAULT CENTER 128 16",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "data"
+  },
+  {
+   "id": "Ending.fbe/003:324",
+   "ptr": 324,
+   "jp": "　Presented by　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  },
+  {
+   "id": "Ending.fbe/003:325",
+   "ptr": 325,
+   "jp": "　ACQUIRE　",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_ending",
+   "status": "keep"
+  }
+ ]
+}

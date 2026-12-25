@@ -1,0 +1,609 @@
+{
+ "format": "ymdh",
+ "source": "DataBase.fbe/040",
+ "entries": [
+  {
+   "id": "DataBase.fbe/040:0",
+   "ptr": 0,
+   "jp": "装備してない",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:1",
+   "ptr": 1,
+   "jp": "鉄をあしらった服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:2",
+   "ptr": 2,
+   "jp": "羽の付いた服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:3",
+   "ptr": 3,
+   "jp": "葉を合わせて作った服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:4",
+   "ptr": 4,
+   "jp": "卵の殻から作った服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:5",
+   "ptr": 5,
+   "jp": "木で作った服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:6",
+   "ptr": 6,
+   "jp": "樹皮をなめして作った服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:7",
+   "ptr": 7,
+   "jp": "骨をあしらった服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:8",
+   "ptr": 8,
+   "jp": "鉄で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:9",
+   "ptr": 9,
+   "jp": "頑丈な紐で補強した服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:10",
+   "ptr": 10,
+   "jp": "革製の服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:11",
+   "ptr": 11,
+   "jp": "鋼鉄をあしらった服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:12",
+   "ptr": 12,
+   "jp": "生地の間に綿の入った服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:13",
+   "ptr": 13,
+   "jp": "攻撃を反らすのに適した服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:14",
+   "ptr": 14,
+   "jp": "幅広の服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:15",
+   "ptr": 15,
+   "jp": "獣の牙が付いた服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:16",
+   "ptr": 16,
+   "jp": "網目状に鎖帷子が入った服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:17",
+   "ptr": 17,
+   "jp": "鋼鉄で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:18",
+   "ptr": 18,
+   "jp": "騎士が好んで身につける服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:19",
+   "ptr": 19,
+   "jp": "竜をイメージして作られた服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:20",
+   "ptr": 20,
+   "jp": "銅をあしらった服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:21",
+   "ptr": 21,
+   "jp": "大地の加護を受けた服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:22",
+   "ptr": 22,
+   "jp": "風の加護を受けた服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:23",
+   "ptr": 23,
+   "jp": "炎の加護を受けた服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:24",
+   "ptr": 24,
+   "jp": "水の加護を受けた服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:25",
+   "ptr": 25,
+   "jp": "大型獣の爪が付いた服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:26",
+   "ptr": 26,
+   "jp": "銅で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:27",
+   "ptr": 27,
+   "jp": "大地の加護を受けた鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:28",
+   "ptr": 28,
+   "jp": "水の加護を受けた鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:29",
+   "ptr": 29,
+   "jp": "白銅をあしらった服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:30",
+   "ptr": 30,
+   "jp": "風の加護を受けた鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:31",
+   "ptr": 31,
+   "jp": "木で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:32",
+   "ptr": 32,
+   "jp": "狩人が好んで身につける服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:33",
+   "ptr": 33,
+   "jp": "大型獣の骨で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:34",
+   "ptr": 34,
+   "jp": "炎の加護を受けた鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:35",
+   "ptr": 35,
+   "jp": "白銅で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:36",
+   "ptr": 36,
+   "jp": "特殊な葉を寄り合わせて作られた{var:00}鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:37",
+   "ptr": 37,
+   "jp": "表面を鱗状に加工した鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:38",
+   "ptr": 38,
+   "jp": "銀をあしらった服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:39",
+   "ptr": 39,
+   "jp": "怪鳥の羽を使った服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:40",
+   "ptr": 40,
+   "jp": "軽量素材で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:41",
+   "ptr": 41,
+   "jp": "強い魔物の表皮をなめして作っ{var:00}た服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:42",
+   "ptr": 42,
+   "jp": "硬い卵の殻をベースにした鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:43",
+   "ptr": 43,
+   "jp": "大型獣の爪をあしらった鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:44",
+   "ptr": 44,
+   "jp": "銀で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:45",
+   "ptr": 45,
+   "jp": "丸みを帯びた鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:46",
+   "ptr": 46,
+   "jp": "大型獣の牙をあしらった鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:47",
+   "ptr": 47,
+   "jp": "白銀をあしらった服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:48",
+   "ptr": 48,
+   "jp": "大砲の砲身のように厚い金属で作{var:00}られた鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:49",
+   "ptr": 49,
+   "jp": "優秀な作りをした鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:50",
+   "ptr": 50,
+   "jp": "魔術師が使いやすいように軽量素{var:00}材で作られた服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:51",
+   "ptr": 51,
+   "jp": "重く、硬い素材で作られた鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:52",
+   "ptr": 52,
+   "jp": "網目状に鎖帷子が入った鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:53",
+   "ptr": 53,
+   "jp": "白銀で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:54",
+   "ptr": 54,
+   "jp": "深い闇色をした鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:55",
+   "ptr": 55,
+   "jp": "特殊な魔力の宿る軽量鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:56",
+   "ptr": 56,
+   "jp": "金をあしらった服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:57",
+   "ptr": 57,
+   "jp": "魔力を帯びた特殊な布を使った服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:58",
+   "ptr": 58,
+   "jp": "古代文明の技術が使われた鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:59",
+   "ptr": 59,
+   "jp": "稀少な古代獣の爪や牙などを使用{var:00}して作った鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:60",
+   "ptr": 60,
+   "jp": "幻獣の素材が使われている服。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:61",
+   "ptr": 61,
+   "jp": "一流の騎士が好んで身につける鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:62",
+   "ptr": 62,
+   "jp": "金で出来た鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:63",
+   "ptr": 63,
+   "jp": "神なる獣の力が宿っているとされ{var:00}る軽量鎧。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:64",
+   "ptr": 64,
+   "jp": "地精霊の王に祝福された鎧。{var:00}精霊王への言上を許される。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:65",
+   "ptr": 65,
+   "jp": "とりあえずのベスト",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/040:66",
+   "ptr": 66,
+   "jp": "カージィ固定防具",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_db_040",
+   "status": "todo"
+  }
+ ]
+}

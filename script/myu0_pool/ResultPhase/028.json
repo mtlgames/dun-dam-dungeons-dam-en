@@ -1,0 +1,318 @@
+{
+ "format": "myu0_pool",
+ "source": "ResultPhase.fbe/028",
+ "record_size": 28,
+ "record_count": 49,
+ "fields": [
+  3
+ ],
+ "pool_prefix_hex": "00010c00",
+ "entries": [
+  {
+   "id": "ResultPhase.fbe/028@0x560",
+   "ptr": "0x560",
+   "slots": [
+    [
+     0,
+     3
+    ]
+   ],
+   "jp": "鍛冶屋",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/028@0x567",
+   "ptr": "0x567",
+   "slots": [
+    [
+     1,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     19,
+     3
+    ],
+    [
+     25,
+     3
+    ],
+    [
+     31,
+     3
+    ]
+   ],
+   "jp": "発展Lv1",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/028@0x56f",
+   "ptr": "0x56f",
+   "slots": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     20,
+     3
+    ],
+    [
+     21,
+     3
+    ],
+    [
+     22,
+     3
+    ],
+    [
+     23,
+     3
+    ],
+    [
+     26,
+     3
+    ],
+    [
+     27,
+     3
+    ],
+    [
+     28,
+     3
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     3
+    ],
+    [
+     34,
+     3
+    ],
+    [
+     35,
+     3
+    ],
+    [
+     37,
+     3
+    ],
+    [
+     38,
+     3
+    ],
+    [
+     39,
+     3
+    ],
+    [
+     40,
+     3
+    ],
+    [
+     41,
+     3
+    ],
+    [
+     42,
+     3
+    ],
+    [
+     43,
+     3
+    ],
+    [
+     44,
+     3
+    ],
+    [
+     45,
+     3
+    ],
+    [
+     46,
+     3
+    ],
+    [
+     47,
+     3
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/028@0x570",
+   "ptr": "0x570",
+   "slots": [
+    [
+     6,
+     3
+    ]
+   ],
+   "jp": "酒場　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/028@0x577",
+   "ptr": "0x577",
+   "slots": [
+    [
+     12,
+     3
+    ]
+   ],
+   "jp": "研究所",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/028@0x57e",
+   "ptr": "0x57e",
+   "slots": [
+    [
+     18,
+     3
+    ]
+   ],
+   "jp": "倉庫　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/028@0x585",
+   "ptr": "0x585",
+   "slots": [
+    [
+     24,
+     3
+    ]
+   ],
+   "jp": "養生所",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/028@0x58c",
+   "ptr": "0x58c",
+   "slots": [
+    [
+     30,
+     3
+    ]
+   ],
+   "jp": "ダム　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/028@0x593",
+   "ptr": "0x593",
+   "slots": [
+    [
+     36,
+     3
+    ]
+   ],
+   "jp": "建物投資状況",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/028@0x5a0",
+   "ptr": "0x5a0",
+   "slots": [
+    [
+     48,
+     3
+    ]
+   ],
+   "jp": "0:0,1,2,OBJ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_result_028",
+   "status": "data"
+  }
+ ]
+}

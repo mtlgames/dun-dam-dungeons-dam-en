@@ -1,0 +1,384 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/019~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:0",
+   "ptr": 0,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:1",
+   "ptr": 1,
+   "jp": "「{var:04}！　大変だよ！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:2",
+   "ptr": 2,
+   "jp": "水晶玉を見て！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:3",
+   "ptr": 3,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:4",
+   "ptr": 4,
+   "jp": "「え？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:5",
+   "ptr": 5,
+   "jp": "{var:04}が水晶玉を覗くとそこ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:6",
+   "ptr": 6,
+   "jp": "には、壊したはずのゲートが再生",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:7",
+   "ptr": 7,
+   "jp": "していく姿が映っていた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:8",
+   "ptr": 8,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:9",
+   "ptr": 9,
+   "jp": "「な、なんだこれは！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:10",
+   "ptr": 10,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:11",
+   "ptr": 11,
+   "jp": "「……わからない」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:12",
+   "ptr": 12,
+   "jp": "エルア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:13",
+   "ptr": 13,
+   "jp": "「これじゃ、魔物の侵攻が止まら",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:14",
+   "ptr": 14,
+   "jp": "ないよ！　なんとかしなきゃ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:15",
+   "ptr": 15,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:16",
+   "ptr": 16,
+   "jp": "「わかってる。わかってるけど……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:17",
+   "ptr": 17,
+   "jp": "壊れても再生されていくゲート。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:18",
+   "ptr": 18,
+   "jp": "しかし、{var:04}たちには、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:19",
+   "ptr": 19,
+   "jp": "なす術が思いつかなかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:20",
+   "ptr": 20,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:21",
+   "ptr": 21,
+   "jp": "「……とりあえず、まずはこの戦",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:22",
+   "ptr": 22,
+   "jp": "闘を乗り切ってもらわないと」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:23",
+   "ptr": 23,
+   "jp": "気を引き締め直し、{var:04}は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:24",
+   "ptr": 24,
+   "jp": "味方に指示を送るのだった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:25",
+   "ptr": 25,
+   "jp": "動揺している味方をなだめながら、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:26",
+   "ptr": 26,
+   "jp": "なんとか魔物たちを抑えきる事が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:27",
+   "ptr": 27,
+   "jp": "できた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:28",
+   "ptr": 28,
+   "jp": "司令塔らしき魔物",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:29",
+   "ptr": 29,
+   "jp": "「＃｛＊＋＋＋！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:30",
+   "ptr": 30,
+   "jp": "その魔物の声がした瞬間、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:31",
+   "ptr": 31,
+   "jp": "魔物たちは攻撃をぴたりと止め、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:32",
+   "ptr": 32,
+   "jp": "迷宮へと引いていく。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:33",
+   "ptr": 33,
+   "jp": "あまりにも鮮やかな退き際に、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:34",
+   "ptr": 34,
+   "jp": "戦っていた者たちも無言で迷宮の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:35",
+   "ptr": 35,
+   "jp": "入口に視線を注いでいる。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:36",
+   "ptr": 36,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:37",
+   "ptr": 37,
+   "jp": "「そうか。あいつが全部……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:38",
+   "ptr": 38,
+   "jp": "{var:04}の脳裏には、水晶玉に",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:39",
+   "ptr": 39,
+   "jp": "映ったあの魔物の姿が、暗い予感",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:40",
+   "ptr": 40,
+   "jp": "と共にこびりついて離れなかった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/019~11/001:41",
+   "ptr": 41,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "format": "code",
+ "source": "overlay05",
+ "ram_base": "0x020aedc0",
+ "ranges": [
+  [
+   "0xf090",
+   "0xf340"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "overlay05@0x020bddba",
+   "ptr": "0x020bddba",
+   "slots": [],
+   "jp": "街の状況",
+   "en": "",
+   "max": 13,
+   "box": "code_overlay05_struct",
+   "status": "todo",
+   "notes": "struct 0 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
+  },
+  {
+   "id": "overlay05@0x020bddce",
+   "ptr": "0x020bddce",
+   "slots": [],
+   "jp": "建物修復状況",
+   "en": "",
+   "max": 13,
+   "box": "code_overlay05_struct",
+   "status": "todo",
+   "notes": "struct 1 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
+  },
+  {
+   "id": "overlay05@0x020bdde2",
+   "ptr": "0x020bdde2",
+   "slots": [],
+   "jp": "中間報告",
+   "en": "",
+   "max": 13,
+   "box": "code_overlay05_struct",
+   "status": "todo",
+   "notes": "struct 2 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
+  },
+  {
+   "id": "overlay05@0x020bddf6",
+   "ptr": "0x020bddf6",
+   "slots": [],
+   "jp": "建物被害状況",
+   "en": "",
+   "max": 13,
+   "box": "code_overlay05_struct",
+   "status": "todo",
+   "notes": "struct 3 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
+  },
+  {
+   "id": "overlay05@0x020bde0a",
+   "ptr": "0x020bde0a",
+   "slots": [],
+   "jp": "怪我行方不明",
+   "en": "",
+   "max": 13,
+   "box": "code_overlay05_struct",
+   "status": "todo",
+   "notes": "struct 4 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
+  },
+  {
+   "id": "overlay05@0x020bde1e",
+   "ptr": "0x020bde1e",
+   "slots": [],
+   "jp": "アイテム入手",
+   "en": "",
+   "max": 13,
+   "box": "code_overlay05_struct",
+   "status": "todo",
+   "notes": "struct 5 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
+  },
+  {
+   "id": "overlay05@0x020bde32",
+   "ptr": "0x020bde32",
+   "slots": [],
+   "jp": "レベルアップ",
+   "en": "",
+   "max": 13,
+   "box": "code_overlay05_struct",
+   "status": "todo",
+   "notes": "struct 6 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
+  },
+  {
+   "id": "overlay05@0x020bde46",
+   "ptr": "0x020bde46",
+   "slots": [],
+   "jp": "ダム貯水率",
+   "en": "",
+   "max": 13,
+   "box": "code_overlay05_struct",
+   "status": "todo",
+   "notes": "struct 7 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
+  },
+  {
+   "id": "overlay05@0x020bde5a",
+   "ptr": "0x020bde5a",
+   "slots": [
+    [
+     "overlay05",
+     "0x5fb0"
+    ]
+   ],
+   "jp": "もう十分",
+   "en": "",
+   "max": 13,
+   "box": "code_overlay05_struct",
+   "status": "todo",
+   "notes": "struct 8 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
+  },
+  {
+   "id": "overlay05@0x020bdec0",
+   "ptr": "0x020bdec0",
+   "slots": [
+    [
+     "overlay05",
+     "0xef40"
+    ]
+   ],
+   "jp": "終了 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdec8",
+   "ptr": "0x020bdec8",
+   "slots": [
+    [
+     "overlay05",
+     "0xef34"
+    ]
+   ],
+   "jp": "終了 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo",
+   "notes": "same JP as overlay05@0x020bdec0"
+  },
+  {
+   "id": "overlay05@0x020bded0",
+   "ptr": "0x020bded0",
+   "slots": [
+    [
+     "overlay05",
+     "0x2e04"
+    ]
+   ],
+   "jp": "JOB順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bded8",
+   "ptr": "0x020bded8",
+   "slots": [
+    [
+     "overlay05",
+     "0xef28"
+    ]
+   ],
+   "jp": "はい ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdee0",
+   "ptr": "0x020bdee0",
+   "slots": [
+    [
+     "overlay05",
+     "0xef44"
+    ]
+   ],
+   "jp": "選択 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdee8",
+   "ptr": "0x020bdee8",
+   "slots": [
+    [
+     "overlay05",
+     "0xef38"
+    ]
+   ],
+   "jp": "選択 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo",
+   "notes": "same JP as overlay05@0x020bdee0"
+  },
+  {
+   "id": "overlay05@0x020bdef0",
+   "ptr": "0x020bdef0",
+   "slots": [
+    [
+     "overlay05",
+     "0x2dfc"
+    ]
+   ],
+   "jp": "DEF順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdef8",
+   "ptr": "0x020bdef8",
+   "slots": [
+    [
+     "overlay05",
+     "0x2df4"
+    ]
+   ],
+   "jp": "ATK順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdf00",
+   "ptr": "0x020bdf00",
+   "slots": [
+    [
+     "overlay05",
+     "0xef20"
+    ]
+   ],
+   "jp": "はい ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo",
+   "notes": "same JP as overlay05@0x020bded8"
+  },
+  {
+   "id": "overlay05@0x020bdf08",
+   "ptr": "0x020bdf08",
+   "slots": [
+    [
+     "overlay05",
+     "0xef30"
+    ]
+   ],
+   "jp": "ソート",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdf10",
+   "ptr": "0x020bdf10",
+   "slots": [
+    [
+     "overlay05",
+     "0x2e1c"
+    ]
+   ],
+   "jp": "部隊順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdf18",
+   "ptr": "0x020bdf18",
+   "slots": [
+    [
+     "overlay05",
+     "0xef3c"
+    ]
+   ],
+   "jp": "全選択",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdf20",
+   "ptr": "0x020bdf20",
+   "slots": [
+    [
+     "overlay05",
+     "0x2e14"
+    ]
+   ],
+   "jp": "名前順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdf28",
+   "ptr": "0x020bdf28",
+   "slots": [
+    [
+     "overlay05",
+     "0xef24"
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdf30",
+   "ptr": "0x020bdf30",
+   "slots": [
+    [
+     "overlay05",
+     "0xef2c"
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo",
+   "notes": "same JP as overlay05@0x020bdf28"
+  },
+  {
+   "id": "overlay05@0x020bdf38",
+   "ptr": "0x020bdf38",
+   "slots": [
+    [
+     "overlay05",
+     "0x2e0c"
+    ]
+   ],
+   "jp": "Level順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo"
+  },
+  {
+   "id": "overlay05@0x020bdfb8",
+   "ptr": "0x020bdfb8",
+   "slots": [
+    [
+     "overlay05",
+     "0xefa8"
+    ]
+   ],
+   "jp": "終了 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo",
+   "notes": "same JP as overlay05@0x020bdec0"
+  },
+  {
+   "id": "overlay05@0x020bdfc0",
+   "ptr": "0x020bdfc0",
+   "slots": [
+    [
+     "overlay05",
+     "0xefa4"
+    ]
+   ],
+   "jp": "ソート",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo",
+   "notes": "same JP as overlay05@0x020bdf08"
+  },
+  {
+   "id": "overlay05@0x020be010",
+   "ptr": "0x020be010",
+   "slots": [
+    [
+     "overlay05",
+     "0x99a0"
+    ]
+   ],
+   "jp": "終了 ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo",
+   "notes": "same JP as overlay05@0x020bdec0"
+  },
+  {
+   "id": "overlay05@0x020be018",
+   "ptr": "0x020be018",
+   "slots": [
+    [
+     "overlay05",
+     "0x99a4"
+    ]
+   ],
+   "jp": "ソート",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo",
+   "notes": "same JP as overlay05@0x020bdf08"
+  },
+  {
+   "id": "overlay05@0x020be038",
+   "ptr": "0x020be038",
+   "slots": [
+    [
+     "overlay05",
+     "0xaecc"
+    ]
+   ],
+   "jp": "建物修復状況",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay05",
+   "status": "todo",
+   "notes": "same JP as overlay05@0x020bddce"
+  }
+ ]
+}

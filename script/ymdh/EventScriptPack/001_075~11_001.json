@@ -1,0 +1,276 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/075~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:0",
+   "ptr": 0,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:1",
+   "ptr": 1,
+   "jp": "「{var:04}」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:3",
+   "ptr": 3,
+   "jp": "「どうしたの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:4",
+   "ptr": 4,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:5",
+   "ptr": 5,
+   "jp": "「これ、部隊の人から」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:6",
+   "ptr": 6,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:7",
+   "ptr": 7,
+   "jp": "「どれどれ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:8",
+   "ptr": 8,
+   "jp": "『迷宮：深淵の門について』",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:9",
+   "ptr": 9,
+   "jp": "この前の魔物の大攻勢の時、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:10",
+   "ptr": 10,
+   "jp": "侵攻してくる魔物のルートから、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:11",
+   "ptr": 11,
+   "jp": "新たな迷宮が発見されました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:12",
+   "ptr": 12,
+   "jp": "見つかったのは『深淵の門』です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:13",
+   "ptr": 13,
+   "jp": "この迷宮はゲートに何か仕掛けが",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:14",
+   "ptr": 14,
+   "jp": "あるようです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:15",
+   "ptr": 15,
+   "jp": "加えて、強力な魔物が封じられて",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:16",
+   "ptr": 16,
+   "jp": "る気配もするのですが、ゲートと",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:17",
+   "ptr": 17,
+   "jp": "の因果関係は不明です。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:18",
+   "ptr": 18,
+   "jp": "また、侵攻するに当たって、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:19",
+   "ptr": 19,
+   "jp": "調査班が手分けして迷宮の地図を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:20",
+   "ptr": 20,
+   "jp": "作成しました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:21",
+   "ptr": 21,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:22",
+   "ptr": 22,
+   "jp": "「……そうか」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:23",
+   "ptr": 23,
+   "jp": "{var:04}は届けられた報告書と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:24",
+   "ptr": 24,
+   "jp": "地図を真剣な顔で何度も見返すの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:25",
+   "ptr": 25,
+   "jp": "だった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:26",
+   "ptr": 26,
+   "jp": "『深淵の門』の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:27",
+   "ptr": 27,
+   "jp": "侵攻任務が開放された。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:28",
+   "ptr": 28,
+   "jp": "編成からの選択が可能になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/075~11/001:29",
+   "ptr": 29,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

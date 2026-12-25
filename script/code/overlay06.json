@@ -1,0 +1,4203 @@
+{
+ "format": "code",
+ "source": "overlay06",
+ "ram_base": "0x020aedc0",
+ "ranges": [
+  [
+   "0x3fb00",
+   "0x42e80"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "overlay06@0x020ee904",
+   "ptr": "0x020ee904",
+   "slots": [
+    [
+     "overlay06",
+     "0x414f8"
+    ]
+   ],
+   "jp": "鎧",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee908",
+   "ptr": "0x020ee908",
+   "slots": [
+    [
+     "overlay06",
+     "0x41510"
+    ]
+   ],
+   "jp": "第",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee90c",
+   "ptr": "0x020ee90c",
+   "slots": [
+    [
+     "overlay06",
+     "0x414f4"
+    ]
+   ],
+   "jp": "兜",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee910",
+   "ptr": "0x020ee910",
+   "slots": [
+    [
+     "overlay06",
+     "0x414cc"
+    ]
+   ],
+   "jp": "数",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee914",
+   "ptr": "0x020ee914",
+   "slots": [
+    [
+     "overlay06",
+     "0x414fc"
+    ]
+   ],
+   "jp": "靴",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee918",
+   "ptr": "0x020ee918",
+   "slots": [
+    [
+     "overlay06",
+     "0x414f0"
+    ]
+   ],
+   "jp": "盾",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee91c",
+   "ptr": "0x020ee91c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41488"
+    ]
+   ],
+   "jp": "中止",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee924",
+   "ptr": "0x020ee924",
+   "slots": [
+    [
+     "overlay06",
+     "0x4140c"
+    ]
+   ],
+   "jp": "侵攻",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee92c",
+   "ptr": "0x020ee92c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41450"
+    ]
+   ],
+   "jp": "修理",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee934",
+   "ptr": "0x020ee934",
+   "slots": [
+    [
+     "overlay06",
+     "0x41558"
+    ]
+   ],
+   "jp": "設定",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee93c",
+   "ptr": "0x020ee93c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41548"
+    ]
+   ],
+   "jp": "戻る",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee944",
+   "ptr": "0x020ee944",
+   "slots": [
+    [
+     "overlay06",
+     "0x41334"
+    ]
+   ],
+   "jp": "転職",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee94c",
+   "ptr": "0x020ee94c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41458"
+    ]
+   ],
+   "jp": "解除",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee954",
+   "ptr": "0x020ee954",
+   "slots": [
+    [
+     "overlay06",
+     "0x41464"
+    ]
+   ],
+   "jp": "回復",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee95c",
+   "ptr": "0x020ee95c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41490"
+    ]
+   ],
+   "jp": "確認",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee964",
+   "ptr": "0x020ee964",
+   "slots": [
+    [
+     "overlay06",
+     "0x41404"
+    ]
+   ],
+   "jp": "防衛",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee96c",
+   "ptr": "0x020ee96c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41544"
+    ]
+   ],
+   "jp": "品質",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee974",
+   "ptr": "0x020ee974",
+   "slots": [
+    [
+     "overlay06",
+     "0x41470"
+    ]
+   ],
+   "jp": "決定",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee97c",
+   "ptr": "0x020ee97c",
+   "slots": [
+    [
+     "overlay06",
+     "0x413f4"
+    ]
+   ],
+   "jp": "水路",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee984",
+   "ptr": "0x020ee984",
+   "slots": [
+    [
+     "overlay06",
+     "0x4131c"
+    ]
+   ],
+   "jp": "継続",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee98c",
+   "ptr": "0x020ee98c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41414"
+    ]
+   ],
+   "jp": "編成",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee994",
+   "ptr": "0x020ee994",
+   "slots": [
+    [
+     "overlay06",
+     "0x4144c"
+    ]
+   ],
+   "jp": "万能",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee99c",
+   "ptr": "0x020ee99c",
+   "slots": [
+    [
+     "overlay06",
+     "0x414ac"
+    ]
+   ],
+   "jp": "精錬",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9a4",
+   "ptr": "0x020ee9a4",
+   "slots": [
+    [
+     "overlay06",
+     "0x4141c"
+    ]
+   ],
+   "jp": "任務",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9ac",
+   "ptr": "0x020ee9ac",
+   "slots": [
+    [
+     "overlay06",
+     "0x41480"
+    ]
+   ],
+   "jp": "終了",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9b4",
+   "ptr": "0x020ee9b4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41454"
+    ]
+   ],
+   "jp": "広域",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9bc",
+   "ptr": "0x020ee9bc",
+   "slots": [
+    [
+     "overlay06",
+     "0x414dc"
+    ]
+   ],
+   "jp": "武器",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9c4",
+   "ptr": "0x020ee9c4",
+   "slots": [
+    [
+     "overlay06",
+     "0x414a4"
+    ]
+   ],
+   "jp": "修理",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020ee92c"
+  },
+  {
+   "id": "overlay06@0x020ee9cc",
+   "ptr": "0x020ee9cc",
+   "slots": [
+    [
+     "overlay06",
+     "0x41494"
+    ]
+   ],
+   "jp": "購入",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9d4",
+   "ptr": "0x020ee9d4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41408"
+    ]
+   ],
+   "jp": "補修",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9dc",
+   "ptr": "0x020ee9dc",
+   "slots": [
+    [
+     "overlay06",
+     "0x41384"
+    ]
+   ],
+   "jp": "装備",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9e4",
+   "ptr": "0x020ee9e4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41410"
+    ]
+   ],
+   "jp": "探索",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9ec",
+   "ptr": "0x020ee9ec",
+   "slots": [
+    [
+     "overlay06",
+     "0x4146c"
+    ]
+   ],
+   "jp": "調理",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9f4",
+   "ptr": "0x020ee9f4",
+   "slots": [
+    [
+     "overlay06",
+     "0x414a8"
+    ]
+   ],
+   "jp": "合成",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ee9fc",
+   "ptr": "0x020ee9fc",
+   "slots": [
+    [
+     "overlay06",
+     "0x41468"
+    ]
+   ],
+   "jp": "目利",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea04",
+   "ptr": "0x020eea04",
+   "slots": [
+    [
+     "overlay06",
+     "0x41318"
+    ]
+   ],
+   "jp": "雇用",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea0c",
+   "ptr": "0x020eea0c",
+   "slots": [
+    [
+     "overlay06",
+     "0x414e0"
+    ]
+   ],
+   "jp": "防具",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea14",
+   "ptr": "0x020eea14",
+   "slots": [
+    [
+     "overlay06",
+     "0x41400"
+    ]
+   ],
+   "jp": "休息",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea1c",
+   "ptr": "0x020eea1c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41474"
+    ]
+   ],
+   "jp": "選択",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea24",
+   "ptr": "0x020eea24",
+   "slots": [
+    [
+     "overlay06",
+     "0x41498"
+    ]
+   ],
+   "jp": "売却",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea2c",
+   "ptr": "0x020eea2c",
+   "slots": [
+    [
+     "overlay06",
+     "0x414b0"
+    ]
+   ],
+   "jp": "生産",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea34",
+   "ptr": "0x020eea34",
+   "slots": [
+    [
+     "overlay06",
+     "0x4149c"
+    ]
+   ],
+   "jp": "投資",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea3c",
+   "ptr": "0x020eea3c",
+   "slots": [
+    [
+     "overlay06",
+     "0x414d0"
+    ]
+   ],
+   "jp": "所持",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea44",
+   "ptr": "0x020eea44",
+   "slots": [
+    [
+     "overlay06",
+     "0x41448"
+    ]
+   ],
+   "jp": "採掘",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea4c",
+   "ptr": "0x020eea4c",
+   "slots": [
+    [
+     "overlay06",
+     "0x4147c"
+    ]
+   ],
+   "jp": "戻る",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020ee93c"
+  },
+  {
+   "id": "overlay06@0x020eea54",
+   "ptr": "0x020eea54",
+   "slots": [
+    [
+     "overlay06",
+     "0x41460"
+    ]
+   ],
+   "jp": "調査",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea5c",
+   "ptr": "0x020eea5c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41444"
+    ]
+   ],
+   "jp": "火薬",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea64",
+   "ptr": "0x020eea64",
+   "slots": [
+    [
+     "overlay06",
+     "0x4145c"
+    ]
+   ],
+   "jp": "梱包",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea6c",
+   "ptr": "0x020eea6c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41348"
+    ]
+   ],
+   "jp": "除籍",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea74",
+   "ptr": "0x020eea74",
+   "slots": [
+    [
+     "overlay06",
+     "0x41388"
+    ]
+   ],
+   "jp": "隊長",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea7c",
+   "ptr": "0x020eea7c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41440"
+    ]
+   ],
+   "jp": "魔法",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea84",
+   "ptr": "0x020eea84",
+   "slots": [
+    [
+     "overlay06",
+     "0x41424"
+    ]
+   ],
+   "jp": "DEF順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea8c",
+   "ptr": "0x020eea8c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41428"
+    ]
+   ],
+   "jp": "JOB順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea94",
+   "ptr": "0x020eea94",
+   "slots": [
+    [
+     "overlay06",
+     "0x41420"
+    ]
+   ],
+   "jp": "ATK順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eea9c",
+   "ptr": "0x020eea9c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41380"
+    ]
+   ],
+   "jp": "ソート",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeaa4",
+   "ptr": "0x020eeaa4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41478"
+    ]
+   ],
+   "jp": "全選択",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeaac",
+   "ptr": "0x020eeaac",
+   "slots": [
+    [
+     "overlay06",
+     "0x41484"
+    ]
+   ],
+   "jp": "やめる",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeab4",
+   "ptr": "0x020eeab4",
+   "slots": [
+    [
+     "overlay06",
+     "0x413f0"
+    ]
+   ],
+   "jp": "放水口",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeabc",
+   "ptr": "0x020eeabc",
+   "slots": [
+    [
+     "overlay06",
+     "0x41418"
+    ]
+   ],
+   "jp": "支給薬",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeac4",
+   "ptr": "0x020eeac4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41430"
+    ]
+   ],
+   "jp": "名前順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeacc",
+   "ptr": "0x020eeacc",
+   "slots": [
+    [
+     "overlay06",
+     "0x41550"
+    ]
+   ],
+   "jp": "掲示板",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eead4",
+   "ptr": "0x020eead4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41434"
+    ]
+   ],
+   "jp": "部隊順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeadc",
+   "ptr": "0x020eeadc",
+   "slots": [
+    [
+     "overlay06",
+     "0x414d4"
+    ]
+   ],
+   "jp": "所持数",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeae4",
+   "ptr": "0x020eeae4",
+   "slots": [
+    [
+     "overlay06",
+     "0x4148c"
+    ]
+   ],
+   "jp": "無所属",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeaec",
+   "ptr": "0x020eeaec",
+   "slots": [
+    [
+     "overlay06",
+     "0x4142c"
+    ]
+   ],
+   "jp": "Level順",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeaf4",
+   "ptr": "0x020eeaf4",
+   "slots": [
+    [
+     "overlay06",
+     "0x414e8"
+    ]
+   ],
+   "jp": "アイテム",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb00",
+   "ptr": "0x020eeb00",
+   "slots": [
+    [
+     "overlay06",
+     "0x414a0"
+    ]
+   ],
+   "jp": "最大まで",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb0c",
+   "ptr": "0x020eeb0c",
+   "slots": [
+    [
+     "overlay06",
+     "0x413b0"
+    ]
+   ],
+   "jp": "水路整備",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb18",
+   "ptr": "0x020eeb18",
+   "slots": [
+    [
+     "overlay06",
+     "0x41514"
+    ]
+   ],
+   "jp": "次防衛戦",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb24",
+   "ptr": "0x020eeb24",
+   "slots": [
+    [
+     "overlay06",
+     "0x41554"
+    ]
+   ],
+   "jp": "メニュー",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb30",
+   "ptr": "0x020eeb30",
+   "slots": [
+    [
+     "overlay06",
+     "0x4154c"
+    ]
+   ],
+   "jp": "謎の少女",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb3c",
+   "ptr": "0x020eeb3c",
+   "slots": [
+    [
+     "overlay06",
+     "0x414ec"
+    ]
+   ],
+   "jp": "魔法属性",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb48",
+   "ptr": "0x020eeb48",
+   "slots": [
+    [
+     "overlay06",
+     "0x41504"
+    ]
+   ],
+   "jp": "行方不明",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb54",
+   "ptr": "0x020eeb54",
+   "slots": [
+    [
+     "overlay06",
+     "0x414b8"
+    ]
+   ],
+   "jp": "倉庫残り",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb60",
+   "ptr": "0x020eeb60",
+   "slots": [
+    [
+     "overlay06",
+     "0x414c0"
+    ]
+   ],
+   "jp": "発展ＬＶ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb6c",
+   "ptr": "0x020eeb6c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41540"
+    ]
+   ],
+   "jp": "装備解除",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb78",
+   "ptr": "0x020eeb78",
+   "slots": [
+    [
+     "overlay06",
+     "0x414c4"
+    ]
+   ],
+   "jp": "入手素材",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb84",
+   "ptr": "0x020eeb84",
+   "slots": [
+    [
+     "overlay06",
+     "0x414c8"
+    ]
+   ],
+   "jp": "必要素材",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb90",
+   "ptr": "0x020eeb90",
+   "slots": [
+    [
+     "overlay06",
+     "0x414d8"
+    ]
+   ],
+   "jp": "全所持数",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeb9c",
+   "ptr": "0x020eeb9c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41354"
+    ]
+   ],
+   "jp": "さらば！",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeba8",
+   "ptr": "0x020eeba8",
+   "slots": [
+    [
+     "overlay06",
+     "0x4155c"
+    ]
+   ],
+   "jp": "隊員情報",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eebb4",
+   "ptr": "0x020eebb4",
+   "slots": [
+    [
+     "overlay06",
+     "0x413ac"
+    ]
+   ],
+   "jp": "放水口開発",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eebc0",
+   "ptr": "0x020eebc0",
+   "slots": [
+    [
+     "overlay06",
+     "0x41500"
+    ]
+   ],
+   "jp": "アクセサリ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eebcc",
+   "ptr": "0x020eebcc",
+   "slots": [
+    [
+     "overlay06",
+     "0x413e4"
+    ]
+   ],
+   "jp": "築ダム状況",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eebd8",
+   "ptr": "0x020eebd8",
+   "slots": [
+    [
+     "overlay06",
+     "0x414bc"
+    ]
+   ],
+   "jp": "投資合計額",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eebe4",
+   "ptr": "0x020eebe4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41508"
+    ]
+   ],
+   "jp": "一文字消す",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eebf0",
+   "ptr": "0x020eebf0",
+   "slots": [
+    [
+     "overlay06",
+     "0x413a8"
+    ]
+   ],
+   "jp": "流入路探索",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eebfc",
+   "ptr": "0x020eebfc",
+   "slots": [
+    [
+     "overlay06",
+     "0x413a4"
+    ]
+   ],
+   "jp": "ダム高延長",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eec08",
+   "ptr": "0x020eec08",
+   "slots": [
+    [
+     "overlay06",
+     "0x41358"
+    ]
+   ],
+   "jp": "払わず除籍",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eec14",
+   "ptr": "0x020eec14",
+   "slots": [
+    [
+     "overlay06",
+     "0x414e4"
+    ]
+   ],
+   "jp": "アクセサリ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eebc0"
+  },
+  {
+   "id": "overlay06@0x020eec20",
+   "ptr": "0x020eec20",
+   "slots": [
+    [
+     "overlay06",
+     "0x413e8"
+    ]
+   ],
+   "jp": "ダム高　%8s",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eec2c",
+   "ptr": "0x020eec2c",
+   "slots": [
+    [
+     "overlay06",
+     "0x413ec"
+    ]
+   ],
+   "jp": "流入路　%8s",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eec38",
+   "ptr": "0x020eec38",
+   "slots": [
+    [
+     "overlay06",
+     "0x41438"
+    ]
+   ],
+   "jp": "築ダム\n%s中",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eec44",
+   "ptr": "0x020eec44",
+   "slots": [
+    [
+     "overlay06",
+     "0x414b4"
+    ]
+   ],
+   "jp": "総アイテム数",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eec54",
+   "ptr": "0x020eec54",
+   "slots": [
+    [
+     "overlay06",
+     "0x41238"
+    ]
+   ],
+   "jp": "まいどあり！",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eec64",
+   "ptr": "0x020eec64",
+   "slots": [
+    [
+     "overlay06",
+     "0x41258"
+    ]
+   ],
+   "jp": "まいどあり！",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eec54"
+  },
+  {
+   "id": "overlay06@0x020eec74",
+   "ptr": "0x020eec74",
+   "slots": [
+    [
+     "overlay06",
+     "0x4128c"
+    ]
+   ],
+   "jp": "まいどあり！",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eec54"
+  },
+  {
+   "id": "overlay06@0x020eec84",
+   "ptr": "0x020eec84",
+   "slots": [
+    [
+     "overlay06",
+     "0x41278"
+    ]
+   ],
+   "jp": "まいどあり！",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eec54"
+  },
+  {
+   "id": "overlay06@0x020eec94",
+   "ptr": "0x020eec94",
+   "slots": [
+    [
+     "overlay06",
+     "0x4153c"
+    ]
+   ],
+   "jp": "おすすめ装備",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeca4",
+   "ptr": "0x020eeca4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41518"
+    ]
+   ],
+   "jp": "にて行方不明",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eecb4",
+   "ptr": "0x020eecb4",
+   "slots": [
+    [
+     "overlay06",
+     "0x4132c"
+    ]
+   ],
+   "jp": "よろしく頼む",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eecc4",
+   "ptr": "0x020eecc4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41344"
+    ]
+   ],
+   "jp": "よろしく頼む",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eecb4"
+  },
+  {
+   "id": "overlay06@0x020eecd4",
+   "ptr": "0x020eecd4",
+   "slots": [
+    [
+     "overlay06",
+     "0x4137c"
+    ]
+   ],
+   "jp": "隊員数 %2d/%2d",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eece4",
+   "ptr": "0x020eece4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41340"
+    ]
+   ],
+   "jp": "転職しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eecf4",
+   "ptr": "0x020eecf4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41350"
+    ]
+   ],
+   "jp": "除籍しました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eed04",
+   "ptr": "0x020eed04",
+   "slots": [
+    [
+     "overlay06",
+     "0x4152c"
+    ]
+   ],
+   "jp": "匹の魔物を倒し、",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eed18",
+   "ptr": "0x020eed18",
+   "slots": [
+    [
+     "overlay06",
+     "0x412dc"
+    ]
+   ],
+   "jp": "いくつ必要かの？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eed2c",
+   "ptr": "0x020eed2c",
+   "slots": [
+    [
+     "overlay06",
+     "0x4151c"
+    ]
+   ],
+   "jp": "無事だといいが…",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eed40",
+   "ptr": "0x020eed40",
+   "slots": [
+    [
+     "overlay06",
+     "0x41210"
+    ]
+   ],
+   "jp": "買い取りました～",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eed54",
+   "ptr": "0x020eed54",
+   "slots": [
+    [
+     "overlay06",
+     "0x41328"
+    ]
+   ],
+   "jp": "雇い入れました。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eed68",
+   "ptr": "0x020eed68",
+   "slots": [
+    [
+     "overlay06",
+     "0x413f8"
+    ]
+   ],
+   "jp": "最大貯水量　%5dkl",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eed7c",
+   "ptr": "0x020eed7c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41534"
+    ]
+   ],
+   "jp": "回施設を破壊された",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eed90",
+   "ptr": "0x020eed90",
+   "slots": [
+    [
+     "overlay06",
+     "0x412e4"
+    ]
+   ],
+   "jp": "いつもありがとうの",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeda4",
+   "ptr": "0x020eeda4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41530"
+    ]
+   ],
+   "jp": "人の冒険者を失い、",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eedb8",
+   "ptr": "0x020eedb8",
+   "slots": [
+    [
+     "overlay06",
+     "0x41390"
+    ]
+   ],
+   "jp": "%dspじゃな\n預かるぞ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eedcc",
+   "ptr": "0x020eedcc",
+   "slots": [
+    [
+     "overlay06",
+     "0x413fc"
+    ]
+   ],
+   "jp": "　　基本　%5dkl／日",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eede0",
+   "ptr": "0x020eede0",
+   "slots": [
+    [
+     "overlay06",
+     "0x411f8"
+    ]
+   ],
+   "jp": "こんなのできました～",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eedf8",
+   "ptr": "0x020eedf8",
+   "slots": [
+    [
+     "overlay06",
+     "0x411e0"
+    ]
+   ],
+   "jp": "こんなのできました～",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eede0"
+  },
+  {
+   "id": "overlay06@0x020eee10",
+   "ptr": "0x020eee10",
+   "slots": [
+    [
+     "overlay06",
+     "0x412b4"
+    ]
+   ],
+   "jp": "チミ、見る目あるのよ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eee28",
+   "ptr": "0x020eee28",
+   "slots": [
+    [
+     "overlay06",
+     "0x412cc"
+    ]
+   ],
+   "jp": "貧乏人に用はないのよ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eee40",
+   "ptr": "0x020eee40",
+   "slots": [
+    [
+     "overlay06",
+     "0x412d8"
+    ]
+   ],
+   "jp": "どの薬が入り用かの？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eee58",
+   "ptr": "0x020eee58",
+   "slots": [
+    [
+     "overlay06",
+     "0x412f8"
+    ]
+   ],
+   "jp": "確かに買い取ったぞい",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eee70",
+   "ptr": "0x020eee70",
+   "slots": [
+    [
+     "overlay06",
+     "0x41300"
+    ]
+   ],
+   "jp": "おお、それは助かるの",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eee88",
+   "ptr": "0x020eee88",
+   "slots": [
+    [
+     "overlay06",
+     "0x41394"
+    ]
+   ],
+   "jp": "うむ。確かに受け取った",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeea0",
+   "ptr": "0x020eeea0",
+   "slots": [
+    [
+     "overlay06",
+     "0x41230"
+    ]
+   ],
+   "jp": "どれを作りたいんだい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeeb8",
+   "ptr": "0x020eeeb8",
+   "slots": [
+    [
+     "overlay06",
+     "0x413d0"
+    ]
+   ],
+   "jp": "では、朗報を期待しよう",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeed0",
+   "ptr": "0x020eeed0",
+   "slots": [
+    [
+     "overlay06",
+     "0x4126c"
+    ]
+   ],
+   "jp": "どれを修理するんだい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeee8",
+   "ptr": "0x020eeee8",
+   "slots": [
+    [
+     "overlay06",
+     "0x41284"
+    ]
+   ],
+   "jp": "いくつ売るつもりだい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eef00",
+   "ptr": "0x020eef00",
+   "slots": [
+    [
+     "overlay06",
+     "0x41338"
+    ]
+   ],
+   "jp": "%sより%sへ転職します。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eef18",
+   "ptr": "0x020eef18",
+   "slots": [
+    [
+     "overlay06",
+     "0x4134c"
+    ]
+   ],
+   "jp": "本当によろしいですか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eef30",
+   "ptr": "0x020eef30",
+   "slots": [
+    [
+     "overlay06",
+     "0x411d8"
+    ]
+   ],
+   "jp": "どの素材を精錬します～？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eef4c",
+   "ptr": "0x020eef4c",
+   "slots": [
+    [
+     "overlay06",
+     "0x411ec"
+    ]
+   ],
+   "jp": "%sはこれ以上持てません。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eef68",
+   "ptr": "0x020eef68",
+   "slots": [
+    [
+     "overlay06",
+     "0x41528"
+    ]
+   ],
+   "jp": "おぬしらはこれまでに・・・",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eef84",
+   "ptr": "0x020eef84",
+   "slots": [
+    [
+     "overlay06",
+     "0x4139c"
+    ]
+   ],
+   "jp": "投資金額を入力して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eefa0",
+   "ptr": "0x020eefa0",
+   "slots": [
+    [
+     "overlay06",
+     "0x411f0"
+    ]
+   ],
+   "jp": "どれとどれを合成します～？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eefbc",
+   "ptr": "0x020eefbc",
+   "slots": [
+    [
+     "overlay06",
+     "0x41208"
+    ]
+   ],
+   "jp": "いくつ買い取りましょう～？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eefd8",
+   "ptr": "0x020eefd8",
+   "slots": [
+    [
+     "overlay06",
+     "0x413c4"
+    ]
+   ],
+   "jp": "これ以上の整備は不要じゃの",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eeff4",
+   "ptr": "0x020eeff4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41228"
+    ]
+   ],
+   "jp": "投資金額を入力して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eef84"
+  },
+  {
+   "id": "overlay06@0x020ef010",
+   "ptr": "0x020ef010",
+   "slots": [
+    [
+     "overlay06",
+     "0x413d8"
+    ]
+   ],
+   "jp": "マクサはそばに居てほしいな",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef022",
+   "ptr": "0x020ef022",
+   "slots": [
+    [
+     "arm9",
+     "0x7c810"
+    ]
+   ],
+   "jp": "ほしいな",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef02c",
+   "ptr": "0x020ef02c",
+   "slots": [
+    [
+     "overlay06",
+     "0x412a4"
+    ]
+   ],
+   "jp": "投資金額を入力して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eef84"
+  },
+  {
+   "id": "overlay06@0x020ef048",
+   "ptr": "0x020ef048",
+   "slots": [
+    [
+     "overlay06",
+     "0x412bc"
+    ]
+   ],
+   "jp": "投資金額を入力して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eef84"
+  },
+  {
+   "id": "overlay06@0x020ef064",
+   "ptr": "0x020ef064",
+   "slots": [
+    [
+     "overlay06",
+     "0x412ec"
+    ]
+   ],
+   "jp": "どれ買い取ればいいのかの？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef080",
+   "ptr": "0x020ef080",
+   "slots": [
+    [
+     "overlay06",
+     "0x41310"
+    ]
+   ],
+   "jp": "投資金額を入力して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020eef84"
+  },
+  {
+   "id": "overlay06@0x020ef09c",
+   "ptr": "0x020ef09c",
+   "slots": [
+    [
+     "overlay06",
+     "0x4133c"
+    ]
+   ],
+   "jp": "転職には %d sp かかります。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef0b8",
+   "ptr": "0x020ef0b8",
+   "slots": [
+    [
+     "overlay06",
+     "0x413dc"
+    ]
+   ],
+   "jp": "カージィはそばに居てほしいな",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef0d8",
+   "ptr": "0x020ef0d8",
+   "slots": [
+    [
+     "overlay06",
+     "0x41254"
+    ]
+   ],
+   "jp": "それじゃ普通に合成するかい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef0f8",
+   "ptr": "0x020ef0f8",
+   "slots": [
+    [
+     "overlay06",
+     "0x41280"
+    ]
+   ],
+   "jp": "どれを買い取ればいいんだい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef118",
+   "ptr": "0x020ef118",
+   "slots": [
+    [
+     "overlay06",
+     "0x41298"
+    ]
+   ],
+   "jp": "%d spだね。\nこれでいいかい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef138",
+   "ptr": "0x020ef138",
+   "slots": [
+    [
+     "overlay06",
+     "0x412ac"
+    ]
+   ],
+   "jp": "チミ、それは良い心がけなのよ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef158",
+   "ptr": "0x020ef158",
+   "slots": [
+    [
+     "overlay06",
+     "0x412d0"
+    ]
+   ],
+   "jp": "%5S総数 %-3d 　倉庫残り %-3d",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef178",
+   "ptr": "0x020ef178",
+   "slots": [
+    [
+     "overlay06",
+     "0x412d4"
+    ]
+   ],
+   "jp": "倉庫容量　1種類　～%2d個まで",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef198",
+   "ptr": "0x020ef198",
+   "slots": [
+    [
+     "overlay06",
+     "0x412e8"
+    ]
+   ],
+   "jp": "購入する薬を選択して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef1b8",
+   "ptr": "0x020ef1b8",
+   "slots": [
+    [
+     "overlay06",
+     "0x412f0"
+    ]
+   ],
+   "jp": "いくつ買い取ればいいのかの？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef1d8",
+   "ptr": "0x020ef1d8",
+   "slots": [
+    [
+     "overlay06",
+     "0x412fc"
+    ]
+   ],
+   "jp": "売却する薬を選択して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef1f8",
+   "ptr": "0x020ef1f8",
+   "slots": [
+    [
+     "overlay06",
+     "0x41200"
+    ]
+   ],
+   "jp": "合成する素材を選択して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef218",
+   "ptr": "0x020ef218",
+   "slots": [
+    [
+     "overlay06",
+     "0x411e8"
+    ]
+   ],
+   "jp": "精錬する素材を選択して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef238",
+   "ptr": "0x020ef238",
+   "slots": [
+    [
+     "overlay06",
+     "0x41214"
+    ]
+   ],
+   "jp": "売却する素材を選択して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef258",
+   "ptr": "0x020ef258",
+   "slots": [
+    [
+     "overlay06",
+     "0x41290"
+    ]
+   ],
+   "jp": "売却する装備を選択して下さい。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef278",
+   "ptr": "0x020ef278",
+   "slots": [
+    [
+     "overlay06",
+     "0x41244"
+    ]
+   ],
+   "jp": "どれとどれを合成したいんだ\nい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef298",
+   "ptr": "0x020ef298",
+   "slots": [
+    [
+     "overlay06",
+     "0x4136c"
+    ]
+   ],
+   "jp": "%d spですね。\nこれでいいですか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef2bc",
+   "ptr": "0x020ef2bc",
+   "slots": [
+    [
+     "overlay06",
+     "0x41240"
+    ]
+   ],
+   "jp": "生産するアイテムを選択して下さい",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef2e0",
+   "ptr": "0x020ef2e0",
+   "slots": [
+    [
+     "overlay06",
+     "0x41264"
+    ]
+   ],
+   "jp": "基本合成アイテムを選択して下さい",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef304",
+   "ptr": "0x020ef304",
+   "slots": [
+    [
+     "overlay06",
+     "0x41268"
+    ]
+   ],
+   "jp": "追加合成アイテムを選択して下さい",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef328",
+   "ptr": "0x020ef328",
+   "slots": [
+    [
+     "overlay06",
+     "0x4127c"
+    ]
+   ],
+   "jp": "修理するアイテムを選択して下さい",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef34c",
+   "ptr": "0x020ef34c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41304"
+    ]
+   ],
+   "jp": "%d spじゃな。\nこれでいいのかの？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef370",
+   "ptr": "0x020ef370",
+   "slots": [
+    [
+     "overlay06",
+     "0x41378"
+    ]
+   ],
+   "jp": "坊ちゃん、その金額じゃ無理\nですよ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef394",
+   "ptr": "0x020ef394",
+   "slots": [
+    [
+     "overlay06",
+     "0x41204"
+    ]
+   ],
+   "jp": "どれを買い取れば\nいいんですか～？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef3b8",
+   "ptr": "0x020ef3b8",
+   "slots": [
+    [
+     "overlay06",
+     "0x412b0"
+    ]
+   ],
+   "jp": "%d spなのね。\nそれじゃいただくのよ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef3dc",
+   "ptr": "0x020ef3dc",
+   "slots": [
+    [
+     "overlay06",
+     "0x412c0"
+    ]
+   ],
+   "jp": "入手したアイテムの閲覧が可能です。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef400",
+   "ptr": "0x020ef400",
+   "slots": [
+    [
+     "overlay06",
+     "0x412c4"
+    ]
+   ],
+   "jp": "アナライズした敵の閲覧が可能です。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef424",
+   "ptr": "0x020ef424",
+   "slots": [
+    [
+     "overlay06",
+     "0x412c8"
+    ]
+   ],
+   "jp": "倉庫内のアイテムの閲覧が可能です。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef448",
+   "ptr": "0x020ef448",
+   "slots": [
+    [
+     "overlay06",
+     "0x4125c"
+    ]
+   ],
+   "jp": "まいどあり！\nこんなものが出来たよ！",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef46c",
+   "ptr": "0x020ef46c",
+   "slots": [
+    [
+     "overlay06",
+     "0x411e4"
+    ]
+   ],
+   "jp": "続けて精錬しますか～？\n%d spですよ～",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef494",
+   "ptr": "0x020ef494",
+   "slots": [
+    [
+     "overlay06",
+     "0x411fc"
+    ]
+   ],
+   "jp": "続けて合成しますか～？\n%d spですよ～",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef4bc",
+   "ptr": "0x020ef4bc",
+   "slots": [
+    [
+     "overlay06",
+     "0x413d4"
+    ]
+   ],
+   "jp": "マクサとカージィは\nそばに居てほしいな",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef4e4",
+   "ptr": "0x020ef4e4",
+   "slots": [
+    [
+     "overlay06",
+     "0x4120c"
+    ]
+   ],
+   "jp": "これだと%d spですね～。\nいいですか～？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef50c",
+   "ptr": "0x020ef50c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41274"
+    ]
+   ],
+   "jp": "全部で、%d spだね。\n修理していいかい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef534",
+   "ptr": "0x020ef534",
+   "slots": [
+    [
+     "overlay06",
+     "0x412e0"
+    ]
+   ],
+   "jp": "全部で%d spになるぞい。\n構わないかの？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef55c",
+   "ptr": "0x020ef55c",
+   "slots": [
+    [
+     "overlay06",
+     "0x412f4"
+    ]
+   ],
+   "jp": "全部で%d spになるぞい。\n構わないかの？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020ef534"
+  },
+  {
+   "id": "overlay06@0x020ef584",
+   "ptr": "0x020ef584",
+   "slots": [
+    [
+     "overlay06",
+     "0x413e0"
+    ]
+   ],
+   "jp": "%sが%s中じゃ\nあと、%d日かかりそうじゃの",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef5ac",
+   "ptr": "0x020ef5ac",
+   "slots": [
+    [
+     "overlay06",
+     "0x41330"
+    ]
+   ],
+   "jp": "坊ちゃん、これ以上は\n人を雇えませんよ。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef5d4",
+   "ptr": "0x020ef5d4",
+   "slots": [
+    [
+     "overlay06",
+     "0x411dc"
+    ]
+   ],
+   "jp": "これだと%d spですね～。\n精錬しますか～？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef600",
+   "ptr": "0x020ef600",
+   "slots": [
+    [
+     "overlay06",
+     "0x411f4"
+    ]
+   ],
+   "jp": "これだと%d spですね～。\n合成しますか～？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef62c",
+   "ptr": "0x020ef62c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41248"
+    ]
+   ],
+   "jp": "これなら、%d spだね。\n合成していいかい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef658",
+   "ptr": "0x020ef658",
+   "slots": [
+    [
+     "overlay06",
+     "0x41270"
+    ]
+   ],
+   "jp": "これなら、%d spだね。\n修理していいかい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef684",
+   "ptr": "0x020ef684",
+   "slots": [
+    [
+     "overlay06",
+     "0x41398"
+    ]
+   ],
+   "jp": "今は資金は十分じゃ。\n必要な時にまた頼もう",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef6b0",
+   "ptr": "0x020ef6b0",
+   "slots": [
+    [
+     "overlay06",
+     "0x4129c"
+    ]
+   ],
+   "jp": "確かに受け取ったよ。\n無駄にはしないからね",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef6dc",
+   "ptr": "0x020ef6dc",
+   "slots": [
+    [
+     "overlay06",
+     "0x412a0"
+    ]
+   ],
+   "jp": "今日はもう十分だ。\nまた今度お願いするよ。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef708",
+   "ptr": "0x020ef708",
+   "slots": [
+    [
+     "overlay06",
+     "0x41320"
+    ]
+   ],
+   "jp": "こいつを雇用するには%d sp \nかかりますよ。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef734",
+   "ptr": "0x020ef734",
+   "slots": [
+    [
+     "overlay06",
+     "0x4121c"
+    ]
+   ],
+   "jp": "%d spですねっ。\nあなた、見る目ありますよ～",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef760",
+   "ptr": "0x020ef760",
+   "slots": [
+    [
+     "overlay06",
+     "0x41234"
+    ]
+   ],
+   "jp": "これなら、%d spだね。\nこの装備を作るかい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef78c",
+   "ptr": "0x020ef78c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41288"
+    ]
+   ],
+   "jp": "これなら、%d spで\n買い取るけど、どうだい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef7b8",
+   "ptr": "0x020ef7b8",
+   "slots": [
+    [
+     "overlay06",
+     "0x41374"
+    ]
+   ],
+   "jp": "今はもう十分です。\nまた今度お願いできますか",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef7e4",
+   "ptr": "0x020ef7e4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41218"
+    ]
+   ],
+   "jp": "まあっ、私の研究に投資して\nくれるんですか！",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef810",
+   "ptr": "0x020ef810",
+   "slots": [
+    [
+     "overlay06",
+     "0x413cc"
+    ]
+   ],
+   "jp": "この部隊で%d日かかりそうじゃ\nかまわんかの？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef83c",
+   "ptr": "0x020ef83c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41538"
+    ]
+   ],
+   "jp": "過去を振り返りたくなったら、\nまた来るが良い",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef868",
+   "ptr": "0x020ef868",
+   "slots": [
+    [
+     "overlay06",
+     "0x41364"
+    ]
+   ],
+   "jp": "可能ですが、\n他の隊員に不満が広がりますよ？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef894",
+   "ptr": "0x020ef894",
+   "slots": [
+    [
+     "overlay06",
+     "0x4130c"
+    ]
+   ],
+   "jp": "今日はもう十分じゃ。\n次の機会にしてくれるかの",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef8c4",
+   "ptr": "0x020ef8c4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41324"
+    ]
+   ],
+   "jp": "こいつを継続雇用するには\n%d sp かかりますよ。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef8f4",
+   "ptr": "0x020ef8f4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41368"
+    ]
+   ],
+   "jp": "それは助かります。\nいくら投資してくれるんです？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef924",
+   "ptr": "0x020ef924",
+   "slots": [
+    [
+     "overlay06",
+     "0x41370"
+    ]
+   ],
+   "jp": "ありがとうございます。\n大事に使わせてもらいます",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef954",
+   "ptr": "0x020ef954",
+   "slots": [
+    [
+     "overlay06",
+     "0x41224"
+    ]
+   ],
+   "jp": "今日はもう十分です～。\nまた今度お願いしますね～",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef984",
+   "ptr": "0x020ef984",
+   "slots": [
+    [
+     "overlay06",
+     "0x412b8"
+    ]
+   ],
+   "jp": "今日はもう十分なのよ。\nまた今度にしてほしいのよ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef9b4",
+   "ptr": "0x020ef9b4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41308"
+    ]
+   ],
+   "jp": "確かに受け取ったぞい。\n大事に使わせてもらうからの",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020ef9e8",
+   "ptr": "0x020ef9e8",
+   "slots": [
+    [
+     "overlay06",
+     "0x4123c"
+    ]
+   ],
+   "jp": "倉庫がイッパイだとさ。\n空きを作ってから、また来な ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efa1c",
+   "ptr": "0x020efa1c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41220"
+    ]
+   ],
+   "jp": "確かにいただきました～。\nもう返せと言っても遅いです～",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efa54",
+   "ptr": "0x020efa54",
+   "slots": [
+    [
+     "overlay06",
+     "0x41260"
+    ]
+   ],
+   "jp": "む、効果がなかったみたいだね。\nま、こんなこともあるさ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efa8c",
+   "ptr": "0x020efa8c",
+   "slots": [
+    [
+     "overlay06",
+     "0x41294"
+    ]
+   ],
+   "jp": "おっ、そいつは助かるね。\nいくら投資してくれるんだい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efac4",
+   "ptr": "0x020efac4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41520"
+    ]
+   ],
+   "jp": "今のところ行方不明者の情報は\n書き込まれていないみたいだ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efafc",
+   "ptr": "0x020efafc",
+   "slots": [
+    [
+     "overlay06",
+     "0x413c8"
+    ]
+   ],
+   "jp": "今は保留するかの？\n決まったら後で知らせに来るが\n良いぞ。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efb38",
+   "ptr": "0x020efb38",
+   "slots": [
+    [
+     "overlay06",
+     "0x4138c"
+    ]
+   ],
+   "jp": "戦乱の今、特に水は重要じゃ。\nダムへの投資は賢い選択じゃぞ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efb74",
+   "ptr": "0x020efb74",
+   "slots": [
+    [
+     "overlay06",
+     "0x412a8"
+    ]
+   ],
+   "jp": "おいおい、お金が足りないじゃ\nないか。冷やかしはお断りだよ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efbb0",
+   "ptr": "0x020efbb0",
+   "slots": [
+    [
+     "overlay06",
+     "0x41314"
+    ]
+   ],
+   "jp": "お金が足りないようじゃの。\n冷やかしをするものではないぞい",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efbec",
+   "ptr": "0x020efbec",
+   "slots": [
+    [
+     "overlay06",
+     "0x4150c"
+    ]
+   ],
+   "jp": "尋ね人の掲示板だ\n行方不明になった人たちの名前が\n書かれている",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efc2c",
+   "ptr": "0x020efc2c",
+   "slots": [
+    [
+     "overlay06",
+     "0x413a0"
+    ]
+   ],
+   "jp": "お金が足りないようじゃの。\n……うむ。その気持ちだけで十分じゃ。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efc6c",
+   "ptr": "0x020efc6c",
+   "slots": [
+    [
+     "overlay06",
+     "0x4124c"
+    ]
+   ],
+   "jp": "この組み合わせなら違う武器が\n作れそうだね。\n%d spだけど、いいかい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efcb0",
+   "ptr": "0x020efcb0",
+   "slots": [
+    [
+     "overlay06",
+     "0x41250"
+    ]
+   ],
+   "jp": "この組み合わせなら違う防具が\n作れそうだね。\n%d spだけど、いいかい？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efcf4",
+   "ptr": "0x020efcf4",
+   "slots": [
+    [
+     "overlay06",
+     "0x41524"
+    ]
+   ],
+   "jp": "わしの名はナディ\n時には振り返ることも必要じゃ\nおぬしの歴史を教えてやろう",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efd40",
+   "ptr": "0x020efd40",
+   "slots": [
+    [
+     "overlay06",
+     "0x4135c"
+    ]
+   ],
+   "jp": "彼は行方不明ですね。\n除籍にあわせ餞別を用意しましょう。\n%d sp用意できますか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efd90",
+   "ptr": "0x020efd90",
+   "slots": [
+    [
+     "overlay06",
+     "0x4122c"
+    ]
+   ],
+   "jp": "お金が足りませんよ～。\n冷やかしするような人は実験体に\nなってもらいますからね～",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efde0",
+   "ptr": "0x020efde0",
+   "slots": [
+    [
+     "overlay06",
+     "0x41360"
+    ]
+   ],
+   "jp": "彼女は行方不明ですね。\n除籍にあわせ餞別を用意しましょう。\n%d sp用意できますか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efe30",
+   "ptr": "0x020efe30",
+   "slots": [
+    [
+     "overlay06",
+     "0x413bc"
+    ]
+   ],
+   "jp": "新しい放水口を開発し、水攻めに\n役立てようという計画じゃ\n学者がいると良いかもしれんの。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efe88",
+   "ptr": "0x020efe88",
+   "slots": [
+    [
+     "overlay06",
+     "0x413c0"
+    ]
+   ],
+   "jp": "ダムからの放水路を整備して\n迷宮への到着を早める計画じゃ\n大工や職人がいると効率的だの。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020efee0",
+   "ptr": "0x020efee0",
+   "slots": [
+    [
+     "overlay06",
+     "0x413b8"
+    ]
+   ],
+   "jp": "水をさらに引くことができないか\n周囲山間部を探索する計画じゃ。\n探検家がいると効率的だの。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020eff3c",
+   "ptr": "0x020eff3c",
+   "slots": [
+    [
+     "overlay06",
+     "0x413b4"
+    ]
+   ],
+   "jp": "老朽化したダム上部を整備して\nより貯水できるようにするのじゃ\n大工や職人がいると効率的だの。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f051c",
+   "ptr": "0x020f051c",
+   "slots": [
+    [
+     "overlay06",
+     "0x8194"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "data"
+  },
+  {
+   "id": "overlay06@0x020f0520",
+   "ptr": "0x020f0520",
+   "slots": [
+    [
+     "overlay06",
+     "0x8198"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "data"
+  },
+  {
+   "id": "overlay06@0x020f0540",
+   "ptr": "0x020f0540",
+   "slots": [
+    [
+     "overlay06",
+     "0x9054"
+    ]
+   ],
+   "jp": "シオン",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f05c0",
+   "ptr": "0x020f05c0",
+   "slots": [
+    [
+     "overlay06",
+     "0xda10"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f05c4",
+   "ptr": "0x020f05c4",
+   "slots": [
+    [
+     "overlay06",
+     "0xda14"
+    ]
+   ],
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f05f8",
+   "ptr": "0x020f05f8",
+   "slots": [
+    [
+     "overlay06",
+     "0x1158c"
+    ]
+   ],
+   "jp": "合計所持数",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f0604",
+   "ptr": "0x020f0604",
+   "slots": [
+    [
+     "overlay06",
+     "0x11590"
+    ]
+   ],
+   "jp": "合計金額",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f0610",
+   "ptr": "0x020f0610",
+   "slots": [
+    [
+     "overlay06",
+     "0x11594"
+    ]
+   ],
+   "jp": "残個数",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f065c",
+   "ptr": "0x020f065c",
+   "slots": [
+    [
+     "overlay06",
+     "0x13f18"
+    ]
+   ],
+   "jp": "%s　　　%dsp",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f066c",
+   "ptr": "0x020f066c",
+   "slots": [
+    [
+     "overlay06",
+     "0x13f1c"
+    ]
+   ],
+   "jp": "%s　　　%dsp",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f0d28",
+   "ptr": "0x020f0d28",
+   "slots": [
+    [
+     "overlay06",
+     "0x24234"
+    ]
+   ],
+   "jp": "失敗",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f0d30",
+   "ptr": "0x020f0d30",
+   "slots": [
+    [
+     "overlay06",
+     "0x24238"
+    ]
+   ],
+   "jp": "－",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f0d34",
+   "ptr": "0x020f0d34",
+   "slots": [
+    [
+     "overlay06",
+     "0x2423c"
+    ]
+   ],
+   "jp": "－",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f0d58",
+   "ptr": "0x020f0d58",
+   "slots": [
+    [
+     "overlay06",
+     "0x274ac"
+    ]
+   ],
+   "jp": "未装備",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f0fd8",
+   "ptr": "0x020f0fd8",
+   "slots": [
+    [
+     "overlay06",
+     "0x2da64"
+    ]
+   ],
+   "jp": "戦闘力 %4d",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1150",
+   "ptr": "0x020f1150",
+   "slots": [
+    [
+     "overlay06",
+     "0x356e4"
+    ]
+   ],
+   "jp": "％",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1154",
+   "ptr": "0x020f1154",
+   "slots": [
+    [
+     "overlay06",
+     "0x356e8"
+    ]
+   ],
+   "jp": "％",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f15ac",
+   "ptr": "0x020f15ac",
+   "slots": [
+    [
+     "overlay06",
+     "0x377ec"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "data"
+  },
+  {
+   "id": "overlay06@0x020f15b0",
+   "ptr": "0x020f15b0",
+   "slots": [
+    [
+     "overlay06",
+     "0x377f0"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "data"
+  },
+  {
+   "id": "overlay06@0x020f15b4",
+   "ptr": "0x020f15b4",
+   "slots": [
+    [
+     "overlay06",
+     "0x377f4"
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "data"
+  },
+  {
+   "id": "overlay06@0x020f15c4",
+   "ptr": "0x020f15c4",
+   "slots": [
+    [
+     "overlay06",
+     "0x38c1c"
+    ]
+   ],
+   "jp": "かな",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f15cc",
+   "ptr": "0x020f15cc",
+   "slots": [
+    [
+     "overlay06",
+     "0x38c20"
+    ]
+   ],
+   "jp": "カナ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f15d4",
+   "ptr": "0x020f15d4",
+   "slots": [
+    [
+     "overlay06",
+     "0x38c24"
+    ]
+   ],
+   "jp": "英数",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f15e0",
+   "ptr": "0x020f15e0",
+   "slots": [
+    [
+     "overlay06",
+     "0x38d10"
+    ]
+   ],
+   "jp": "゛",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f15e4",
+   "ptr": "0x020f15e4",
+   "slots": [
+    [
+     "overlay06",
+     "0x38d14"
+    ]
+   ],
+   "jp": "゜",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f15e8",
+   "ptr": "0x020f15e8",
+   "slots": [
+    [
+     "overlay06",
+     "0x395b0"
+    ]
+   ],
+   "jp": "かな",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020f15c4"
+  },
+  {
+   "id": "overlay06@0x020f15f0",
+   "ptr": "0x020f15f0",
+   "slots": [
+    [
+     "overlay06",
+     "0x395b4"
+    ]
+   ],
+   "jp": "カナ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020f15cc"
+  },
+  {
+   "id": "overlay06@0x020f15f8",
+   "ptr": "0x020f15f8",
+   "slots": [
+    [
+     "overlay06",
+     "0x395b8"
+    ]
+   ],
+   "jp": "英数",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020f15d4"
+  },
+  {
+   "id": "overlay06@0x020f1600",
+   "ptr": "0x020f1600",
+   "slots": [
+    [
+     "overlay06",
+     "0x395bc"
+    ]
+   ],
+   "jp": "゛",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f1604",
+   "ptr": "0x020f1604",
+   "slots": [
+    [
+     "overlay06",
+     "0x395c0"
+    ]
+   ],
+   "jp": "゜",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f1608",
+   "ptr": "0x020f1608",
+   "slots": [
+    [
+     "overlay06",
+     "0x39a88"
+    ]
+   ],
+   "jp": "シオン",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020f0540"
+  },
+  {
+   "id": "overlay06@0x020f1610",
+   "ptr": "0x020f1610",
+   "slots": [
+    [
+     "overlay06",
+     "0x428ec"
+    ]
+   ],
+   "jp": "はい",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1618",
+   "ptr": "0x020f1618",
+   "slots": [
+    [
+     "overlay06",
+     "0x428d8"
+    ]
+   ],
+   "jp": "ＳＥ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f1620",
+   "ptr": "0x020f1620",
+   "slots": [
+    [
+     "overlay06",
+     "0x428e8"
+    ]
+   ],
+   "jp": "戻る",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020ee93c"
+  },
+  {
+   "id": "overlay06@0x020f1628",
+   "ptr": "0x020f1628",
+   "slots": [
+    [
+     "overlay06",
+     "0x428d4"
+    ]
+   ],
+   "jp": "ＢＧＭ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f1630",
+   "ptr": "0x020f1630",
+   "slots": [
+    [
+     "overlay06",
+     "0x428f0"
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1638",
+   "ptr": "0x020f1638",
+   "slots": [
+    [
+     "overlay06",
+     "0x428c8"
+    ]
+   ],
+   "jp": "環境設定",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1644",
+   "ptr": "0x020f1644",
+   "slots": [
+    [
+     "overlay06",
+     "0x428cc"
+    ]
+   ],
+   "jp": "文字速度",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1650",
+   "ptr": "0x020f1650",
+   "slots": [
+    [
+     "overlay06",
+     "0x428dc"
+    ]
+   ],
+   "jp": "ＶＯＩＣＥ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "keep"
+  },
+  {
+   "id": "overlay06@0x020f165c",
+   "ptr": "0x020f165c",
+   "slots": [
+    [
+     "overlay06",
+     "0x428e0"
+    ]
+   ],
+   "jp": "デフォルト",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1668",
+   "ptr": "0x020f1668",
+   "slots": [
+    [
+     "overlay06",
+     "0x428e4"
+    ]
+   ],
+   "jp": "タイトルへ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1674",
+   "ptr": "0x020f1674",
+   "slots": [
+    [
+     "overlay06",
+     "0x428d0"
+    ]
+   ],
+   "jp": "サンプルテキスト",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f16f4",
+   "ptr": "0x020f16f4",
+   "slots": [
+    [
+     "overlay06",
+     "0x428f4"
+    ]
+   ],
+   "jp": "オプションをデフォルトの設定に\n戻します。よろしいですか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1730",
+   "ptr": "0x020f1730",
+   "slots": [
+    [
+     "overlay06",
+     "0x428f8"
+    ]
+   ],
+   "jp": "現在のプレイ状況を破棄して\nタイトル画面に戻ります。\nよろしいですか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1934",
+   "ptr": "0x020f1934",
+   "slots": [
+    [
+     "overlay06",
+     "0x3cb90"
+    ]
+   ],
+   "jp": " 　",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "data"
+  },
+  {
+   "id": "overlay06@0x020f19a8",
+   "ptr": "0x020f19a8",
+   "slots": [
+    [
+     "overlay06",
+     "0x42bd8"
+    ]
+   ],
+   "jp": "はい",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020f1610"
+  },
+  {
+   "id": "overlay06@0x020f19b0",
+   "ptr": "0x020f19b0",
+   "slots": [
+    [
+     "overlay06",
+     "0x42bdc"
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo",
+   "notes": "same JP as overlay06@0x020f1630"
+  },
+  {
+   "id": "overlay06@0x020f19b8",
+   "ptr": "0x020f19b8",
+   "slots": [
+    [
+     "overlay06",
+     "0x42bd0"
+    ]
+   ],
+   "jp": "クリアデータをセーブしますか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f19d8",
+   "ptr": "0x020f19d8",
+   "slots": [
+    [
+     "overlay06",
+     "0x42bc8"
+    ]
+   ],
+   "jp": "タイトルへ戻ります。\nよろしいですか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1a28",
+   "ptr": "0x020f1a28",
+   "slots": [
+    [
+     "overlay06",
+     "0x42bd4"
+    ]
+   ],
+   "jp": "クリアデータをセーブせずに\n画面へ戻ります。\nよろしいですか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1a68",
+   "ptr": "0x020f1a68",
+   "slots": [
+    [
+     "overlay06",
+     "0x42bc4"
+    ]
+   ],
+   "jp": "これより、クリアデータを引き\n継いで、探索や戦闘を続けられま\nすが続けますか？",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  },
+  {
+   "id": "overlay06@0x020f1ab8",
+   "ptr": "0x020f1ab8",
+   "slots": [
+    [
+     "overlay06",
+     "0x42bcc"
+    ]
+   ],
+   "jp": "クリアデータをセーブできます。\nクリアデータからは探索と戦闘を\nしばらく続けることができます。",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay06",
+   "status": "todo"
+  }
+ ]
+}

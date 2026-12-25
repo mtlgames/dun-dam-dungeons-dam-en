@@ -1,0 +1,73 @@
+{
+ "format": "myu0_fixed",
+ "source": "DataBase.fbe/030",
+ "record_size": 44,
+ "record_count": 7,
+ "str_offset": 0,
+ "max_bytes": 31,
+ "entries": [
+  {
+   "id": "DataBase.fbe/030:0",
+   "ptr": 0,
+   "jp": "マクサ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_030",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/030:1",
+   "ptr": 1,
+   "jp": "シャスタ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_030",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/030:2",
+   "ptr": 2,
+   "jp": "メラルダ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_030",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/030:3",
+   "ptr": 3,
+   "jp": "カージィ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_030",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/030:4",
+   "ptr": 4,
+   "jp": "メローネ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_030",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/030:5",
+   "ptr": 5,
+   "jp": "スイフ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_030",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/030:6",
+   "ptr": 6,
+   "jp": "ナタナ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_030",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "format": "myu0_fixed",
+ "source": "DataBase.fbe/010",
+ "record_size": 48,
+ "record_count": 68,
+ "str_offset": 0,
+ "max_bytes": 31,
+ "entries": [
+  {
+   "id": "DataBase.fbe/010:0",
+   "ptr": 0,
+   "jp": "なし",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:1",
+   "ptr": 1,
+   "jp": "鉄の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:2",
+   "ptr": 2,
+   "jp": "フェザーフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:3",
+   "ptr": 3,
+   "jp": "リーフフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:4",
+   "ptr": 4,
+   "jp": "エッグフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:5",
+   "ptr": 5,
+   "jp": "ウッドフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:6",
+   "ptr": 6,
+   "jp": "樹皮の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:7",
+   "ptr": 7,
+   "jp": "ボーンフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:8",
+   "ptr": 8,
+   "jp": "鉄のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:9",
+   "ptr": 9,
+   "jp": "コードフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:10",
+   "ptr": 10,
+   "jp": "レザーフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:11",
+   "ptr": 11,
+   "jp": "鋼鉄の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:12",
+   "ptr": 12,
+   "jp": "キルトフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:13",
+   "ptr": 13,
+   "jp": "カーブフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:14",
+   "ptr": 14,
+   "jp": "ラージフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:15",
+   "ptr": 15,
+   "jp": "ファングフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:16",
+   "ptr": 16,
+   "jp": "チェーンフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:17",
+   "ptr": 17,
+   "jp": "鋼鉄のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:18",
+   "ptr": 18,
+   "jp": "ナイトフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:19",
+   "ptr": 19,
+   "jp": "ケルトフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:20",
+   "ptr": 20,
+   "jp": "銅色の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:21",
+   "ptr": 21,
+   "jp": "アースフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:22",
+   "ptr": 22,
+   "jp": "ウインドフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:23",
+   "ptr": 23,
+   "jp": "レッドフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:24",
+   "ptr": 24,
+   "jp": "ブルーフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:25",
+   "ptr": 25,
+   "jp": "ネイルフット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:26",
+   "ptr": 26,
+   "jp": "銅のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:27",
+   "ptr": 27,
+   "jp": "アースブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:28",
+   "ptr": 28,
+   "jp": "ブルーブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:29",
+   "ptr": 29,
+   "jp": "白銅の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:30",
+   "ptr": 30,
+   "jp": "ウインドブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:31",
+   "ptr": 31,
+   "jp": "ウッドブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:32",
+   "ptr": 32,
+   "jp": "狩人の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:33",
+   "ptr": 33,
+   "jp": "ボーンブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:34",
+   "ptr": 34,
+   "jp": "レッドブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:35",
+   "ptr": 35,
+   "jp": "白銅のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:36",
+   "ptr": 36,
+   "jp": "リーフブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:37",
+   "ptr": 37,
+   "jp": "スケイルブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:38",
+   "ptr": 38,
+   "jp": "銀色の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:39",
+   "ptr": 39,
+   "jp": "フェザーブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:40",
+   "ptr": 40,
+   "jp": "ライトブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:41",
+   "ptr": 41,
+   "jp": "強皮の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:42",
+   "ptr": 42,
+   "jp": "エッグブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:43",
+   "ptr": 43,
+   "jp": "ネイルブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:44",
+   "ptr": 44,
+   "jp": "銀のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:45",
+   "ptr": 45,
+   "jp": "アークブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:46",
+   "ptr": 46,
+   "jp": "ファングブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:47",
+   "ptr": 47,
+   "jp": "白銀の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:48",
+   "ptr": 48,
+   "jp": "バレルブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:49",
+   "ptr": 49,
+   "jp": "グレートブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:50",
+   "ptr": 50,
+   "jp": "魔術師の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:51",
+   "ptr": 51,
+   "jp": "ヘビィブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:52",
+   "ptr": 52,
+   "jp": "チェーンブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:53",
+   "ptr": 53,
+   "jp": "白銀のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:54",
+   "ptr": 54,
+   "jp": "ダークブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:55",
+   "ptr": 55,
+   "jp": "マジカルブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:56",
+   "ptr": 56,
+   "jp": "金色の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:57",
+   "ptr": 57,
+   "jp": "マナの靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:58",
+   "ptr": 58,
+   "jp": "古代のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:59",
+   "ptr": 59,
+   "jp": "牙獣のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:60",
+   "ptr": 60,
+   "jp": "幻獣の靴",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:61",
+   "ptr": 61,
+   "jp": "ナイトブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:62",
+   "ptr": 62,
+   "jp": "金のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:63",
+   "ptr": 63,
+   "jp": "神獣のブーツ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:64",
+   "ptr": 64,
+   "jp": "イフリーテグ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:65",
+   "ptr": 65,
+   "jp": "データ最大数",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:66",
+   "ptr": 66,
+   "jp": "ボロレッグ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/010:67",
+   "ptr": 67,
+   "jp": "表示系最大数",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_010",
+   "status": "todo"
+  }
+ ]
+}

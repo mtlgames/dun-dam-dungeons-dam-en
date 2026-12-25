@@ -1,0 +1,132 @@
+{
+ "format": "myu0_pool",
+ "source": "ScriptResource.fbe/007",
+ "record_size": 8,
+ "record_count": 8,
+ "fields": [
+  1
+ ],
+ "pool_prefix_hex": "",
+ "entries": [
+  {
+   "id": "ScriptResource.fbe/007@0x40",
+   "ptr": "0x40",
+   "slots": [
+    [
+     0,
+     1
+    ]
+   ],
+   "jp": "マクサ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_ScriptResource_007",
+   "status": "todo"
+  },
+  {
+   "id": "ScriptResource.fbe/007@0x47",
+   "ptr": "0x47",
+   "slots": [
+    [
+     1,
+     1
+    ]
+   ],
+   "jp": "カージィ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_ScriptResource_007",
+   "status": "todo"
+  },
+  {
+   "id": "ScriptResource.fbe/007@0x50",
+   "ptr": "0x50",
+   "slots": [
+    [
+     2,
+     1
+    ]
+   ],
+   "jp": "エーデル",
+   "en": "",
+   "max": 0,
+   "box": "myu0_ScriptResource_007",
+   "status": "todo"
+  },
+  {
+   "id": "ScriptResource.fbe/007@0x59",
+   "ptr": "0x59",
+   "slots": [
+    [
+     3,
+     1
+    ]
+   ],
+   "jp": "メーネ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_ScriptResource_007",
+   "status": "todo"
+  },
+  {
+   "id": "ScriptResource.fbe/007@0x60",
+   "ptr": "0x60",
+   "slots": [
+    [
+     4,
+     1
+    ]
+   ],
+   "jp": "グレン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_ScriptResource_007",
+   "status": "todo"
+  },
+  {
+   "id": "ScriptResource.fbe/007@0x67",
+   "ptr": "0x67",
+   "slots": [
+    [
+     5,
+     1
+    ]
+   ],
+   "jp": "オブリ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_ScriptResource_007",
+   "status": "todo"
+  },
+  {
+   "id": "ScriptResource.fbe/007@0x6e",
+   "ptr": "0x6e",
+   "slots": [
+    [
+     6,
+     1
+    ]
+   ],
+   "jp": "トリニティ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_ScriptResource_007",
+   "status": "todo"
+  },
+  {
+   "id": "ScriptResource.fbe/007@0x79",
+   "ptr": "0x79",
+   "slots": [
+    [
+     7,
+     1
+    ]
+   ],
+   "jp": "サヤノ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_ScriptResource_007",
+   "status": "todo"
+  }
+ ]
+}

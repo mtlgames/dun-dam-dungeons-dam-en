@@ -1,0 +1,667 @@
+{
+ "format": "myu0_fixed",
+ "source": "DataBase.fbe/011",
+ "record_size": 48,
+ "record_count": 73,
+ "str_offset": 0,
+ "max_bytes": 31,
+ "entries": [
+  {
+   "id": "DataBase.fbe/011:0",
+   "ptr": 0,
+   "jp": "なし",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:1",
+   "ptr": 1,
+   "jp": "鉄の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:2",
+   "ptr": 2,
+   "jp": "フェザーハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:3",
+   "ptr": 3,
+   "jp": "リーフハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:4",
+   "ptr": 4,
+   "jp": "エッグハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:5",
+   "ptr": 5,
+   "jp": "ウッドハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:6",
+   "ptr": 6,
+   "jp": "樹皮の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:7",
+   "ptr": 7,
+   "jp": "ボーンハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:8",
+   "ptr": 8,
+   "jp": "鉄の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:9",
+   "ptr": 9,
+   "jp": "コードハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:10",
+   "ptr": 10,
+   "jp": "レザーハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:11",
+   "ptr": 11,
+   "jp": "鋼鉄の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:12",
+   "ptr": 12,
+   "jp": "キルトハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:13",
+   "ptr": 13,
+   "jp": "カーブハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:14",
+   "ptr": 14,
+   "jp": "ラージハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:15",
+   "ptr": 15,
+   "jp": "ファングハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:16",
+   "ptr": 16,
+   "jp": "チェーンハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:17",
+   "ptr": 17,
+   "jp": "鋼鉄の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:18",
+   "ptr": 18,
+   "jp": "ナイトハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:19",
+   "ptr": 19,
+   "jp": "ケルトハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:20",
+   "ptr": 20,
+   "jp": "銅の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:21",
+   "ptr": 21,
+   "jp": "アースハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:22",
+   "ptr": 22,
+   "jp": "ウインドハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:23",
+   "ptr": 23,
+   "jp": "レッドハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:24",
+   "ptr": 24,
+   "jp": "ブルーハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:25",
+   "ptr": 25,
+   "jp": "ネイルハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:26",
+   "ptr": 26,
+   "jp": "銅の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:27",
+   "ptr": 27,
+   "jp": "アースヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:28",
+   "ptr": 28,
+   "jp": "ブルーヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:29",
+   "ptr": 29,
+   "jp": "白銅の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:30",
+   "ptr": 30,
+   "jp": "ウインドヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:31",
+   "ptr": 31,
+   "jp": "ウッドヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:32",
+   "ptr": 32,
+   "jp": "狩人の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:33",
+   "ptr": 33,
+   "jp": "ボーンヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:34",
+   "ptr": 34,
+   "jp": "レッドヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:35",
+   "ptr": 35,
+   "jp": "白銅の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:36",
+   "ptr": 36,
+   "jp": "リーフヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:37",
+   "ptr": 37,
+   "jp": "スケイルヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:38",
+   "ptr": 38,
+   "jp": "銀の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:39",
+   "ptr": 39,
+   "jp": "フェザーヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:40",
+   "ptr": 40,
+   "jp": "ライトヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:41",
+   "ptr": 41,
+   "jp": "強皮の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:42",
+   "ptr": 42,
+   "jp": "エッグヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:43",
+   "ptr": 43,
+   "jp": "ネイルヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:44",
+   "ptr": 44,
+   "jp": "銀の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:45",
+   "ptr": 45,
+   "jp": "アークヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:46",
+   "ptr": 46,
+   "jp": "ファングヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:47",
+   "ptr": 47,
+   "jp": "白銀の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:48",
+   "ptr": 48,
+   "jp": "バレルヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:49",
+   "ptr": 49,
+   "jp": "グレートヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:50",
+   "ptr": 50,
+   "jp": "魔術師の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:51",
+   "ptr": 51,
+   "jp": "ヘビィヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:52",
+   "ptr": 52,
+   "jp": "チェーンヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:53",
+   "ptr": 53,
+   "jp": "白銀の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:54",
+   "ptr": 54,
+   "jp": "ダークヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:55",
+   "ptr": 55,
+   "jp": "マジカルヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:56",
+   "ptr": 56,
+   "jp": "金の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:57",
+   "ptr": 57,
+   "jp": "マナの帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:58",
+   "ptr": 58,
+   "jp": "古代の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:59",
+   "ptr": 59,
+   "jp": "牙獣の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:60",
+   "ptr": 60,
+   "jp": "幻獣の帽子",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:61",
+   "ptr": 61,
+   "jp": "ナイトヘルム",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:62",
+   "ptr": 62,
+   "jp": "金の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:63",
+   "ptr": 63,
+   "jp": "神獣の兜",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:64",
+   "ptr": 64,
+   "jp": "シェルフード",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:65",
+   "ptr": 65,
+   "jp": "最大値",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:66",
+   "ptr": 66,
+   "jp": "マスク",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:67",
+   "ptr": 67,
+   "jp": "ハチマキ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:68",
+   "ptr": 68,
+   "jp": "ゴーグル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:69",
+   "ptr": 69,
+   "jp": "蒼空のモノクル",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:70",
+   "ptr": 70,
+   "jp": "マゲマゲ",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:71",
+   "ptr": 71,
+   "jp": "ボロハット",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  },
+  {
+   "id": "DataBase.fbe/011:72",
+   "ptr": 72,
+   "jp": "表示系最大数",
+   "en": "",
+   "max": 31,
+   "box": "myu0_fixed_db_011",
+   "status": "todo"
+  }
+ ]
+}

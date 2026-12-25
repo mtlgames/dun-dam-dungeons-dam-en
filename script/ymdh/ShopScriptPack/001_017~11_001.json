@@ -1,0 +1,132 @@
+{
+ "format": "ymdh",
+ "source": "ShopScriptPack.fbe/001/017~11/001",
+ "entries": [
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:0",
+   "ptr": 0,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:1",
+   "ptr": 1,
+   "jp": "「よし、何とかなりそうだ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:2",
+   "ptr": 2,
+   "jp": "続けるぞ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:3",
+   "ptr": 3,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:4",
+   "ptr": 4,
+   "jp": "「う、うまく行かなかった……",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:5",
+   "ptr": 5,
+   "jp": "もう一度やってみよう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:6",
+   "ptr": 6,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "data"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:7",
+   "ptr": 7,
+   "jp": "部隊をこの辺りで待機させよう」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:8",
+   "ptr": 8,
+   "jp": "命令は部隊を選択した状態で、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:9",
+   "ptr": 9,
+   "jp": "指示ボタンをタッチするか、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:10",
+   "ptr": 10,
+   "jp": "Ｘボタンを押すことで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:11",
+   "ptr": 11,
+   "jp": "前進、停止、後退の指示が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:12",
+   "ptr": 12,
+   "jp": "変更できます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "todo"
+  },
+  {
+   "id": "ShopScriptPack.fbe/001/017~11/001:13",
+   "ptr": 13,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_shop",
+   "status": "keep"
+  }
+ ]
+}

@@ -1,0 +1,4782 @@
+{
+ "format": "myu0_pool",
+ "source": "ExplanationData.fbe/004",
+ "record_size": 24,
+ "record_count": 67,
+ "fields": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "pool_prefix_hex": "0000000000000000",
+ "entries": [
+  {
+   "id": "ExplanationData.fbe/004@0x650",
+   "ptr": "0x650",
+   "slots": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "jp": "装備してない",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x65d",
+   "ptr": "0x65d",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "鉄のプレートが入っている靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x67a",
+   "ptr": "0x67a",
+   "slots": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     20,
+     1
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     22,
+     1
+    ],
+    [
+     23,
+     1
+    ],
+    [
+     24,
+     1
+    ],
+    [
+     25,
+     1
+    ],
+    [
+     26,
+     1
+    ],
+    [
+     27,
+     1
+    ],
+    [
+     28,
+     1
+    ],
+    [
+     29,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     1
+    ],
+    [
+     32,
+     1
+    ],
+    [
+     33,
+     1
+    ],
+    [
+     34,
+     1
+    ],
+    [
+     35,
+     1
+    ],
+    [
+     36,
+     1
+    ],
+    [
+     37,
+     1
+    ],
+    [
+     38,
+     1
+    ],
+    [
+     39,
+     1
+    ],
+    [
+     40,
+     1
+    ],
+    [
+     41,
+     1
+    ],
+    [
+     42,
+     1
+    ],
+    [
+     42,
+     5
+    ],
+    [
+     43,
+     1
+    ],
+    [
+     44,
+     1
+    ],
+    [
+     45,
+     1
+    ],
+    [
+     46,
+     1
+    ],
+    [
+     47,
+     1
+    ],
+    [
+     48,
+     1
+    ],
+    [
+     49,
+     1
+    ],
+    [
+     50,
+     1
+    ],
+    [
+     50,
+     5
+    ],
+    [
+     51,
+     1
+    ],
+    [
+     52,
+     1
+    ],
+    [
+     53,
+     1
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     55,
+     1
+    ],
+    [
+     56,
+     1
+    ],
+    [
+     57,
+     1
+    ],
+    [
+     58,
+     1
+    ],
+    [
+     59,
+     1
+    ],
+    [
+     60,
+     1
+    ],
+    [
+     61,
+     1
+    ],
+    [
+     62,
+     1
+    ],
+    [
+     63,
+     1
+    ],
+    [
+     64,
+     1
+    ],
+    [
+     65,
+     0
+    ],
+    [
+     65,
+     1
+    ],
+    [
+     65,
+     2
+    ],
+    [
+     65,
+     3
+    ],
+    [
+     65,
+     4
+    ],
+    [
+     65,
+     5
+    ],
+    [
+     66,
+     1
+    ],
+    [
+     66,
+     2
+    ],
+    [
+     66,
+     3
+    ],
+    [
+     66,
+     4
+    ],
+    [
+     66,
+     5
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "data"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x67b",
+   "ptr": "0x67b",
+   "slots": [
+    [
+     1,
+     2
+    ]
+   ],
+   "jp": "極薄の鉄板を靴の要所に埋め込ん",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x69a",
+   "ptr": "0x69a",
+   "slots": [
+    [
+     1,
+     3
+    ]
+   ],
+   "jp": "で作られた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x6a7",
+   "ptr": "0x6a7",
+   "slots": [
+    [
+     1,
+     4
+    ]
+   ],
+   "jp": "広く冒険者にも普及している、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x6c4",
+   "ptr": "0x6c4",
+   "slots": [
+    [
+     1,
+     5
+    ]
+   ],
+   "jp": "一般的な靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x6d1",
+   "ptr": "0x6d1",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "羽の付いた靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x6e0",
+   "ptr": "0x6e0",
+   "slots": [
+    [
+     2,
+     2
+    ]
+   ],
+   "jp": "丈夫な生地を使った靴に飾り羽が",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x6ff",
+   "ptr": "0x6ff",
+   "slots": [
+    [
+     2,
+     3
+    ]
+   ],
+   "jp": "付けられている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x710",
+   "ptr": "0x710",
+   "slots": [
+    [
+     2,
+     4
+    ]
+   ],
+   "jp": "布と羽からできている為、かなり",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x72f",
+   "ptr": "0x72f",
+   "slots": [
+    [
+     2,
+     5
+    ]
+   ],
+   "jp": "軽量。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x736",
+   "ptr": "0x736",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "葉を合わせて作った靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x74d",
+   "ptr": "0x74d",
+   "slots": [
+    [
+     3,
+     2
+    ]
+   ],
+   "jp": "伸縮性のある繊維質の葉を寄り合",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x76c",
+   "ptr": "0x76c",
+   "slots": [
+    [
+     3,
+     3
+    ]
+   ],
+   "jp": "わせて作られた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x77d",
+   "ptr": "0x77d",
+   "slots": [
+    [
+     3,
+     4
+    ]
+   ],
+   "jp": "元が葉からできている為、軽量だ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x79c",
+   "ptr": "0x79c",
+   "slots": [
+    [
+     3,
+     5
+    ]
+   ],
+   "jp": "があまり防御力は期待できない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x7bb",
+   "ptr": "0x7bb",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "魔獣の卵の殻から作った靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x7d6",
+   "ptr": "0x7d6",
+   "slots": [
+    [
+     4,
+     2
+    ]
+   ],
+   "jp": "大型の魔獣の卵の殻を加工し、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x7f3",
+   "ptr": "0x7f3",
+   "slots": [
+    [
+     4,
+     3
+    ]
+   ],
+   "jp": "靴状に加工したもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x808",
+   "ptr": "0x808",
+   "slots": [
+    [
+     4,
+     4
+    ]
+   ],
+   "jp": "軽量で、なおかつ多少の防御力も",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x827",
+   "ptr": "0x827",
+   "slots": [
+    [
+     4,
+     5
+    ]
+   ],
+   "jp": "ある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x82e",
+   "ptr": "0x82e",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "木で作った靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x83d",
+   "ptr": "0x83d",
+   "slots": [
+    [
+     5,
+     2
+    ]
+   ],
+   "jp": "強度はあまり期待できないが、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x85a",
+   "ptr": "0x85a",
+   "slots": [
+    [
+     5,
+     3
+    ]
+   ],
+   "jp": "手軽で使いやすい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x86d",
+   "ptr": "0x86d",
+   "slots": [
+    [
+     5,
+     4
+    ]
+   ],
+   "jp": "そこそこ軽量。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x87c",
+   "ptr": "0x87c",
+   "slots": [
+    [
+     6,
+     0
+    ]
+   ],
+   "jp": "樹皮をなめして作った靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x895",
+   "ptr": "0x895",
+   "slots": [
+    [
+     6,
+     2
+    ]
+   ],
+   "jp": "弾性に優れ、そこそこの防御力と",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x8b4",
+   "ptr": "0x8b4",
+   "slots": [
+    [
+     6,
+     3
+    ]
+   ],
+   "jp": "柔軟性がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x8c3",
+   "ptr": "0x8c3",
+   "slots": [
+    [
+     6,
+     4
+    ]
+   ],
+   "jp": "樹皮に含まれた水分により、やや",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x8e2",
+   "ptr": "0x8e2",
+   "slots": [
+    [
+     6,
+     5
+    ]
+   ],
+   "jp": "重さがある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x8ef",
+   "ptr": "0x8ef",
+   "slots": [
+    [
+     7,
+     0
+    ]
+   ],
+   "jp": "骨をあしらった靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x902",
+   "ptr": "0x902",
+   "slots": [
+    [
+     7,
+     2
+    ]
+   ],
+   "jp": "魔物の骨を加工して靴型に加工し",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x921",
+   "ptr": "0x921",
+   "slots": [
+    [
+     7,
+     3
+    ],
+    [
+     10,
+     3
+    ]
+   ],
+   "jp": "たもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x92a",
+   "ptr": "0x92a",
+   "slots": [
+    [
+     7,
+     4
+    ]
+   ],
+   "jp": "骨の以外の部分は保護されていな",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x949",
+   "ptr": "0x949",
+   "slots": [
+    [
+     7,
+     5
+    ]
+   ],
+   "jp": "い為、全体の防御力はそこそこ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x968",
+   "ptr": "0x968",
+   "slots": [
+    [
+     8,
+     0
+    ]
+   ],
+   "jp": "鉄でできたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x97b",
+   "ptr": "0x97b",
+   "slots": [
+    [
+     8,
+     2
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     26,
+     2
+    ],
+    [
+     35,
+     2
+    ],
+    [
+     44,
+     2
+    ],
+    [
+     53,
+     2
+    ],
+    [
+     62,
+     2
+    ]
+   ],
+   "jp": "足を覆うように薄く加工した金属",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x99a",
+   "ptr": "0x99a",
+   "slots": [
+    [
+     8,
+     3
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     26,
+     3
+    ],
+    [
+     35,
+     3
+    ],
+    [
+     44,
+     3
+    ],
+    [
+     53,
+     3
+    ],
+    [
+     62,
+     3
+    ]
+   ],
+   "jp": "プレートを繋げて作られた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x9b5",
+   "ptr": "0x9b5",
+   "slots": [
+    [
+     8,
+     4
+    ]
+   ],
+   "jp": "ベースが鉄でできている為、かな",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x9d4",
+   "ptr": "0x9d4",
+   "slots": [
+    [
+     8,
+     5
+    ]
+   ],
+   "jp": "り重たい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x9df",
+   "ptr": "0x9df",
+   "slots": [
+    [
+     9,
+     0
+    ]
+   ],
+   "jp": "頑丈な紐で補強した靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x9f6",
+   "ptr": "0x9f6",
+   "slots": [
+    [
+     9,
+     2
+    ]
+   ],
+   "jp": "ウッドフットの底に紐を巻きつけ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xa15",
+   "ptr": "0xa15",
+   "slots": [
+    [
+     9,
+     3
+    ]
+   ],
+   "jp": "て衝撃吸収力を高めたもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xa30",
+   "ptr": "0xa30",
+   "slots": [
+    [
+     9,
+     4
+    ]
+   ],
+   "jp": "重さが増した分、防御力も増して",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xa4f",
+   "ptr": "0xa4f",
+   "slots": [
+    [
+     9,
+     5
+    ],
+    [
+     45,
+     3
+    ]
+   ],
+   "jp": "いる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xa56",
+   "ptr": "0xa56",
+   "slots": [
+    [
+     10,
+     0
+    ]
+   ],
+   "jp": "革製の靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xa61",
+   "ptr": "0xa61",
+   "slots": [
+    [
+     10,
+     2
+    ]
+   ],
+   "jp": "伸縮性のある革を使用して作られ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xa80",
+   "ptr": "0xa80",
+   "slots": [
+    [
+     10,
+     4
+    ]
+   ],
+   "jp": "衝撃にそこそこ強く、ある程度軽",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xa9f",
+   "ptr": "0xa9f",
+   "slots": [
+    [
+     10,
+     5
+    ]
+   ],
+   "jp": "量でもある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xaac",
+   "ptr": "0xaac",
+   "slots": [
+    [
+     11,
+     0
+    ]
+   ],
+   "jp": "鋼鉄のプレートが入っている靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xacb",
+   "ptr": "0xacb",
+   "slots": [
+    [
+     11,
+     2
+    ]
+   ],
+   "jp": "極薄の鋼鉄板を靴の要所に埋め込",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xaea",
+   "ptr": "0xaea",
+   "slots": [
+    [
+     11,
+     3
+    ],
+    [
+     20,
+     3
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     38,
+     3
+    ],
+    [
+     47,
+     3
+    ],
+    [
+     56,
+     3
+    ]
+   ],
+   "jp": "んで作られた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xaf9",
+   "ptr": "0xaf9",
+   "slots": [
+    [
+     11,
+     4
+    ]
+   ],
+   "jp": "耐久性に比例して、靴の重量も増",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xb18",
+   "ptr": "0xb18",
+   "slots": [
+    [
+     11,
+     5
+    ]
+   ],
+   "jp": "している。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xb23",
+   "ptr": "0xb23",
+   "slots": [
+    [
+     12,
+     0
+    ]
+   ],
+   "jp": "生地の間に綿の入った靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xb3c",
+   "ptr": "0xb3c",
+   "slots": [
+    [
+     12,
+     2
+    ]
+   ],
+   "jp": "布を重ね、その間に綿を詰めるこ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xb5b",
+   "ptr": "0xb5b",
+   "slots": [
+    [
+     12,
+     3
+    ]
+   ],
+   "jp": "とで衝撃をやわらげている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xb76",
+   "ptr": "0xb76",
+   "slots": [
+    [
+     12,
+     4
+    ]
+   ],
+   "jp": "軽量で使いやすい為、広く使われ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xb95",
+   "ptr": "0xb95",
+   "slots": [
+    [
+     12,
+     5
+    ]
+   ],
+   "jp": "ている靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xba0",
+   "ptr": "0xba0",
+   "slots": [
+    [
+     13,
+     0
+    ]
+   ],
+   "jp": "攻撃の回避がしやすくなる靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xbbd",
+   "ptr": "0xbbd",
+   "slots": [
+    [
+     13,
+     2
+    ]
+   ],
+   "jp": "底が若干丸みを帯びた形状をして",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xbdc",
+   "ptr": "0xbdc",
+   "slots": [
+    [
+     13,
+     3
+    ]
+   ],
+   "jp": "いる為、体重移動で体を躱せる。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xbfb",
+   "ptr": "0xbfb",
+   "slots": [
+    [
+     13,
+     4
+    ]
+   ],
+   "jp": "慣れない者にはかなり扱いづらい",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xc1a",
+   "ptr": "0xc1a",
+   "slots": [
+    [
+     13,
+     5
+    ]
+   ],
+   "jp": "特殊な靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xc25",
+   "ptr": "0xc25",
+   "slots": [
+    [
+     14,
+     0
+    ]
+   ],
+   "jp": "かなり大きく作られた靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xc3e",
+   "ptr": "0xc3e",
+   "slots": [
+    [
+     14,
+     2
+    ]
+   ],
+   "jp": "幅広のため、直立したときの安定",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xc5d",
+   "ptr": "0xc5d",
+   "slots": [
+    [
+     14,
+     3
+    ]
+   ],
+   "jp": "感がある造りになっている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xc78",
+   "ptr": "0xc78",
+   "slots": [
+    [
+     14,
+     4
+    ]
+   ],
+   "jp": "重くはないが、無駄に大きい為、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xc97",
+   "ptr": "0xc97",
+   "slots": [
+    [
+     14,
+     5
+    ]
+   ],
+   "jp": "多少歩きにくい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xca8",
+   "ptr": "0xca8",
+   "slots": [
+    [
+     15,
+     0
+    ]
+   ],
+   "jp": "獣の牙が付いた靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xcbb",
+   "ptr": "0xcbb",
+   "slots": [
+    [
+     15,
+     2
+    ]
+   ],
+   "jp": "ところどころに魔獣の牙をあしら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xcda",
+   "ptr": "0xcda",
+   "slots": [
+    [
+     15,
+     3
+    ],
+    [
+     55,
+     3
+    ]
+   ],
+   "jp": "って作られた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xce9",
+   "ptr": "0xce9",
+   "slots": [
+    [
+     15,
+     4
+    ]
+   ],
+   "jp": "魔獣の牙が付いている為、防御力",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xd08",
+   "ptr": "0xd08",
+   "slots": [
+    [
+     15,
+     5
+    ]
+   ],
+   "jp": "が他より高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xd17",
+   "ptr": "0xd17",
+   "slots": [
+    [
+     16,
+     0
+    ]
+   ],
+   "jp": "網目状に金属が入った靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xd30",
+   "ptr": "0xd30",
+   "slots": [
+    [
+     16,
+     2
+    ]
+   ],
+   "jp": "相手の攻撃を通しにくいように作",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xd4f",
+   "ptr": "0xd4f",
+   "slots": [
+    [
+     16,
+     3
+    ]
+   ],
+   "jp": "られている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xd5c",
+   "ptr": "0xd5c",
+   "slots": [
+    [
+     16,
+     4
+    ]
+   ],
+   "jp": "格子状の金属を布のように加工し",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xd7b",
+   "ptr": "0xd7b",
+   "slots": [
+    [
+     16,
+     5
+    ]
+   ],
+   "jp": "ている為、高い柔軟性をつ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xd96",
+   "ptr": "0xd96",
+   "slots": [
+    [
+     17,
+     0
+    ]
+   ],
+   "jp": "鋼鉄でできたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xdab",
+   "ptr": "0xdab",
+   "slots": [
+    [
+     17,
+     4
+    ]
+   ],
+   "jp": "ベースが鋼鉄でできている為、か",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xdca",
+   "ptr": "0xdca",
+   "slots": [
+    [
+     17,
+     5
+    ]
+   ],
+   "jp": "なり重たい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xdd7",
+   "ptr": "0xdd7",
+   "slots": [
+    [
+     18,
+     0
+    ]
+   ],
+   "jp": "騎士が好んで履く靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xdec",
+   "ptr": "0xdec",
+   "slots": [
+    [
+     18,
+     2
+    ]
+   ],
+   "jp": "通気性が良く、軽量な素材で作ら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xe0b",
+   "ptr": "0xe0b",
+   "slots": [
+    [
+     18,
+     3
+    ]
+   ],
+   "jp": "れている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xe16",
+   "ptr": "0xe16",
+   "slots": [
+    [
+     18,
+     4
+    ]
+   ],
+   "jp": "ある程度バランスの取れた、でき",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xe35",
+   "ptr": "0xe35",
+   "slots": [
+    [
+     18,
+     5
+    ]
+   ],
+   "jp": "のいい靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xe40",
+   "ptr": "0xe40",
+   "slots": [
+    [
+     19,
+     0
+    ]
+   ],
+   "jp": "竜をイメージして作られた靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xe5d",
+   "ptr": "0xe5d",
+   "slots": [
+    [
+     19,
+     2
+    ]
+   ],
+   "jp": "竜信仰のある古代種族が日常的に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xe7c",
+   "ptr": "0xe7c",
+   "slots": [
+    [
+     19,
+     3
+    ]
+   ],
+   "jp": "使用していた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xe8b",
+   "ptr": "0xe8b",
+   "slots": [
+    [
+     19,
+     4
+    ]
+   ],
+   "jp": "丈夫な生地ではできているが、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xea8",
+   "ptr": "0xea8",
+   "slots": [
+    [
+     19,
+     5
+    ]
+   ],
+   "jp": "防御力は高くない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xebb",
+   "ptr": "0xebb",
+   "slots": [
+    [
+     20,
+     0
+    ]
+   ],
+   "jp": "銅のプレートが入っている靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xed8",
+   "ptr": "0xed8",
+   "slots": [
+    [
+     20,
+     2
+    ]
+   ],
+   "jp": "極薄の銅の板を靴の要所に埋め込",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xef7",
+   "ptr": "0xef7",
+   "slots": [
+    [
+     20,
+     4
+    ]
+   ],
+   "jp": "柔軟性はあるが、防御力上昇値は",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xf16",
+   "ptr": "0xf16",
+   "slots": [
+    [
+     20,
+     5
+    ]
+   ],
+   "jp": "高くない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xf21",
+   "ptr": "0xf21",
+   "slots": [
+    [
+     21,
+     0
+    ]
+   ],
+   "jp": "大地の加護を受けた靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xf38",
+   "ptr": "0xf38",
+   "slots": [
+    [
+     21,
+     2
+    ]
+   ],
+   "jp": "大地の加護を受けた素材を利用し",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xf57",
+   "ptr": "0xf57",
+   "slots": [
+    [
+     21,
+     3
+    ]
+   ],
+   "jp": "て作り上げた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xf66",
+   "ptr": "0xf66",
+   "slots": [
+    [
+     21,
+     4
+    ]
+   ],
+   "jp": "防御力よりも、地属性攻撃に対す",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xf85",
+   "ptr": "0xf85",
+   "slots": [
+    [
+     21,
+     5
+    ],
+    [
+     22,
+     5
+    ],
+    [
+     23,
+     5
+    ],
+    [
+     24,
+     5
+    ]
+   ],
+   "jp": "る耐性が特徴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xf94",
+   "ptr": "0xf94",
+   "slots": [
+    [
+     22,
+     0
+    ]
+   ],
+   "jp": "風の加護を受けた靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xfa9",
+   "ptr": "0xfa9",
+   "slots": [
+    [
+     22,
+     2
+    ]
+   ],
+   "jp": "風の加護を受けた素材を利用して",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xfc8",
+   "ptr": "0xfc8",
+   "slots": [
+    [
+     22,
+     3
+    ],
+    [
+     23,
+     3
+    ],
+    [
+     24,
+     3
+    ]
+   ],
+   "jp": "作り上げた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xfd5",
+   "ptr": "0xfd5",
+   "slots": [
+    [
+     22,
+     4
+    ]
+   ],
+   "jp": "防御力よりも、風属性攻撃に対す",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0xff4",
+   "ptr": "0xff4",
+   "slots": [
+    [
+     23,
+     0
+    ]
+   ],
+   "jp": "炎の加護を受けた靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1009",
+   "ptr": "0x1009",
+   "slots": [
+    [
+     23,
+     2
+    ]
+   ],
+   "jp": "炎の加護を受けた素材を利用して",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1028",
+   "ptr": "0x1028",
+   "slots": [
+    [
+     23,
+     4
+    ]
+   ],
+   "jp": "防御力よりも、炎属性攻撃に対す",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1047",
+   "ptr": "0x1047",
+   "slots": [
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "水の加護を受けた靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x105c",
+   "ptr": "0x105c",
+   "slots": [
+    [
+     24,
+     2
+    ]
+   ],
+   "jp": "水の加護を受けた素材を利用して",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x107b",
+   "ptr": "0x107b",
+   "slots": [
+    [
+     24,
+     4
+    ]
+   ],
+   "jp": "防御力よりも、水属性攻撃に対す",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x109a",
+   "ptr": "0x109a",
+   "slots": [
+    [
+     25,
+     0
+    ]
+   ],
+   "jp": "大型獣の爪が付いた靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x10b1",
+   "ptr": "0x10b1",
+   "slots": [
+    [
+     25,
+     2
+    ]
+   ],
+   "jp": "大型の硬い魔獣の爪を靴にあしら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x10d0",
+   "ptr": "0x10d0",
+   "slots": [
+    [
+     25,
+     3
+    ]
+   ],
+   "jp": "って作成されたもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x10e5",
+   "ptr": "0x10e5",
+   "slots": [
+    [
+     25,
+     4
+    ]
+   ],
+   "jp": "魔獣の爪によって靴の弱所を守っ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1104",
+   "ptr": "0x1104",
+   "slots": [
+    [
+     25,
+     5
+    ],
+    [
+     60,
+     5
+    ]
+   ],
+   "jp": "ている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x110d",
+   "ptr": "0x110d",
+   "slots": [
+    [
+     26,
+     0
+    ]
+   ],
+   "jp": "銅でできたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1120",
+   "ptr": "0x1120",
+   "slots": [
+    [
+     26,
+     4
+    ]
+   ],
+   "jp": "ベースが銅でできている為、重量",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x113f",
+   "ptr": "0x113f",
+   "slots": [
+    [
+     26,
+     5
+    ]
+   ],
+   "jp": "があり、傷が付きやすい。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1158",
+   "ptr": "0x1158",
+   "slots": [
+    [
+     27,
+     0
+    ]
+   ],
+   "jp": "大地の加護を受けたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1173",
+   "ptr": "0x1173",
+   "slots": [
+    [
+     27,
+     2
+    ]
+   ],
+   "jp": "強い大地の加護を受けた素材を利",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1192",
+   "ptr": "0x1192",
+   "slots": [
+    [
+     27,
+     3
+    ]
+   ],
+   "jp": "用して作り上げた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x11a5",
+   "ptr": "0x11a5",
+   "slots": [
+    [
+     27,
+     4
+    ]
+   ],
+   "jp": "防御力に加えて、高い地属性防御",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x11c4",
+   "ptr": "0x11c4",
+   "slots": [
+    [
+     27,
+     5
+    ],
+    [
+     28,
+     5
+    ],
+    [
+     30,
+     5
+    ],
+    [
+     34,
+     5
+    ]
+   ],
+   "jp": "値が特徴の鎧。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x11d3",
+   "ptr": "0x11d3",
+   "slots": [
+    [
+     28,
+     0
+    ]
+   ],
+   "jp": "水の加護を受けたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x11ec",
+   "ptr": "0x11ec",
+   "slots": [
+    [
+     28,
+     2
+    ]
+   ],
+   "jp": "強い水の加護を受けた素材を利用",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x120b",
+   "ptr": "0x120b",
+   "slots": [
+    [
+     28,
+     3
+    ],
+    [
+     30,
+     3
+    ],
+    [
+     34,
+     3
+    ]
+   ],
+   "jp": "して作り上げた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x121c",
+   "ptr": "0x121c",
+   "slots": [
+    [
+     28,
+     4
+    ]
+   ],
+   "jp": "防御力に加えて、高い水属性防御",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x123b",
+   "ptr": "0x123b",
+   "slots": [
+    [
+     29,
+     0
+    ]
+   ],
+   "jp": "白銅のプレートが入っている靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x125a",
+   "ptr": "0x125a",
+   "slots": [
+    [
+     29,
+     2
+    ]
+   ],
+   "jp": "極薄の白銅板を靴の要所に埋め込",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1279",
+   "ptr": "0x1279",
+   "slots": [
+    [
+     29,
+     4
+    ]
+   ],
+   "jp": "銅の柔軟性を保ったまま、防御力",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1298",
+   "ptr": "0x1298",
+   "slots": [
+    [
+     29,
+     5
+    ]
+   ],
+   "jp": "を上昇させている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x12ab",
+   "ptr": "0x12ab",
+   "slots": [
+    [
+     30,
+     0
+    ]
+   ],
+   "jp": "風の加護を受けたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x12c4",
+   "ptr": "0x12c4",
+   "slots": [
+    [
+     30,
+     2
+    ]
+   ],
+   "jp": "強い風の加護を受けた素材を利用",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x12e3",
+   "ptr": "0x12e3",
+   "slots": [
+    [
+     30,
+     4
+    ]
+   ],
+   "jp": "防御力に加えて、高い風属性防御",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1302",
+   "ptr": "0x1302",
+   "slots": [
+    [
+     31,
+     0
+    ]
+   ],
+   "jp": "木でできたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1315",
+   "ptr": "0x1315",
+   "slots": [
+    [
+     31,
+     2
+    ]
+   ],
+   "jp": "特別な硬度を持つ木を原料にして",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1334",
+   "ptr": "0x1334",
+   "slots": [
+    [
+     31,
+     3
+    ]
+   ],
+   "jp": "作られた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x133f",
+   "ptr": "0x133f",
+   "slots": [
+    [
+     31,
+     4
+    ]
+   ],
+   "jp": "そこそこ軽量でありながら、防御",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x135e",
+   "ptr": "0x135e",
+   "slots": [
+    [
+     31,
+     5
+    ]
+   ],
+   "jp": "力もある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1369",
+   "ptr": "0x1369",
+   "slots": [
+    [
+     32,
+     0
+    ]
+   ],
+   "jp": "狩人が好んで履く靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x137e",
+   "ptr": "0x137e",
+   "slots": [
+    [
+     32,
+     2
+    ]
+   ],
+   "jp": "強靱で伸縮性の高い布素材で作ら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x139d",
+   "ptr": "0x139d",
+   "slots": [
+    [
+     32,
+     3
+    ],
+    [
+     39,
+     3
+    ]
+   ],
+   "jp": "れた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x13a4",
+   "ptr": "0x13a4",
+   "slots": [
+    [
+     32,
+     4
+    ]
+   ],
+   "jp": "かなり軽量でありながら、ある程",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x13c3",
+   "ptr": "0x13c3",
+   "slots": [
+    [
+     32,
+     5
+    ]
+   ],
+   "jp": "度の防御力もある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x13d6",
+   "ptr": "0x13d6",
+   "slots": [
+    [
+     33,
+     0
+    ]
+   ],
+   "jp": "大型獣の骨からできたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x13f3",
+   "ptr": "0x13f3",
+   "slots": [
+    [
+     33,
+     2
+    ]
+   ],
+   "jp": "強度の高い、大型の魔獣の骨を組",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1412",
+   "ptr": "0x1412",
+   "slots": [
+    [
+     33,
+     3
+    ]
+   ],
+   "jp": "み上げて作成された。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1427",
+   "ptr": "0x1427",
+   "slots": [
+    [
+     33,
+     4
+    ]
+   ],
+   "jp": "かなりの硬度はあるが、守れる面",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1446",
+   "ptr": "0x1446",
+   "slots": [
+    [
+     33,
+     5
+    ]
+   ],
+   "jp": "積は狭い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1451",
+   "ptr": "0x1451",
+   "slots": [
+    [
+     34,
+     0
+    ]
+   ],
+   "jp": "炎の加護を受けたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x146a",
+   "ptr": "0x146a",
+   "slots": [
+    [
+     34,
+     2
+    ]
+   ],
+   "jp": "強い炎の加護を受けた素材を利用",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1489",
+   "ptr": "0x1489",
+   "slots": [
+    [
+     34,
+     4
+    ]
+   ],
+   "jp": "防御力に加えて、高い炎属性防御",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x14a8",
+   "ptr": "0x14a8",
+   "slots": [
+    [
+     35,
+     0
+    ]
+   ],
+   "jp": "白銅でできたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x14bd",
+   "ptr": "0x14bd",
+   "slots": [
+    [
+     35,
+     4
+    ]
+   ],
+   "jp": "銅のブーツに比べて硬く、重さに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x14dc",
+   "ptr": "0x14dc",
+   "slots": [
+    [
+     35,
+     5
+    ]
+   ],
+   "jp": "ついても多少軽くなっている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x14f9",
+   "ptr": "0x14f9",
+   "slots": [
+    [
+     36,
+     0
+    ]
+   ],
+   "jp": "特殊な葉を寄り合わせたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1518",
+   "ptr": "0x1518",
+   "slots": [
+    [
+     36,
+     2
+    ]
+   ],
+   "jp": "魔力を帯びた伸縮性のある葉を重",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1537",
+   "ptr": "0x1537",
+   "slots": [
+    [
+     36,
+     3
+    ]
+   ],
+   "jp": "ねてブーツ状にしたもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1550",
+   "ptr": "0x1550",
+   "slots": [
+    [
+     36,
+     4
+    ]
+   ],
+   "jp": "かなり軽量だが、魔力効果により",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x156f",
+   "ptr": "0x156f",
+   "slots": [
+    [
+     36,
+     5
+    ]
+   ],
+   "jp": "防御力もある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x157e",
+   "ptr": "0x157e",
+   "slots": [
+    [
+     37,
+     0
+    ]
+   ],
+   "jp": "表面を鱗状に加工したブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x159b",
+   "ptr": "0x159b",
+   "slots": [
+    [
+     37,
+     2
+    ]
+   ],
+   "jp": "魔物の鱗をブーツの外側に貼り付",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x15ba",
+   "ptr": "0x15ba",
+   "slots": [
+    [
+     37,
+     3
+    ]
+   ],
+   "jp": "けたもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x15c5",
+   "ptr": "0x15c5",
+   "slots": [
+    [
+     37,
+     4
+    ]
+   ],
+   "jp": "重なった魔物の鱗が高い防御力を",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x15e4",
+   "ptr": "0x15e4",
+   "slots": [
+    [
+     37,
+     5
+    ]
+   ],
+   "jp": "発揮する。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x15ef",
+   "ptr": "0x15ef",
+   "slots": [
+    [
+     38,
+     0
+    ]
+   ],
+   "jp": "銀のプレートが入っている靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x160c",
+   "ptr": "0x160c",
+   "slots": [
+    [
+     38,
+     2
+    ]
+   ],
+   "jp": "極薄の銀の板を靴の要所に埋め込",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x162b",
+   "ptr": "0x162b",
+   "slots": [
+    [
+     38,
+     4
+    ]
+   ],
+   "jp": "防御力や硬度、対魔力など全般的",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x164a",
+   "ptr": "0x164a",
+   "slots": [
+    [
+     38,
+     5
+    ]
+   ],
+   "jp": "に優秀だが、重さもかなりある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1669",
+   "ptr": "0x1669",
+   "slots": [
+    [
+     39,
+     0
+    ]
+   ],
+   "jp": "怪鳥の羽をあしらった靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1682",
+   "ptr": "0x1682",
+   "slots": [
+    [
+     39,
+     2
+    ]
+   ],
+   "jp": "全体に古鳥の羽をあしらって作ら",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x16a1",
+   "ptr": "0x16a1",
+   "slots": [
+    [
+     39,
+     4
+    ]
+   ],
+   "jp": "金属ではなく、魔獣素材をベース",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x16c0",
+   "ptr": "0x16c0",
+   "slots": [
+    [
+     39,
+     5
+    ]
+   ],
+   "jp": "にしている為、軽量。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x16d5",
+   "ptr": "0x16d5",
+   "slots": [
+    [
+     40,
+     0
+    ]
+   ],
+   "jp": "軽量素材で作られたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x16f0",
+   "ptr": "0x16f0",
+   "slots": [
+    [
+     40,
+     2
+    ]
+   ],
+   "jp": "軽い素材を集め、それを原料とす",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x170f",
+   "ptr": "0x170f",
+   "slots": [
+    [
+     40,
+     3
+    ]
+   ],
+   "jp": "ることで軽量さを追求した。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x172a",
+   "ptr": "0x172a",
+   "slots": [
+    [
+     40,
+     4
+    ]
+   ],
+   "jp": "防御力はあまり高くないが、かな",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1749",
+   "ptr": "0x1749",
+   "slots": [
+    [
+     40,
+     5
+    ]
+   ],
+   "jp": "り軽量。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1752",
+   "ptr": "0x1752",
+   "slots": [
+    [
+     41,
+     0
+    ]
+   ],
+   "jp": "強皮をなめして作った靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x176b",
+   "ptr": "0x176b",
+   "slots": [
+    [
+     41,
+     2
+    ]
+   ],
+   "jp": "厚く強靭な魔物の皮を原料として",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x178a",
+   "ptr": "0x178a",
+   "slots": [
+    [
+     41,
+     3
+    ]
+   ],
+   "jp": "靴に加工している。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x179d",
+   "ptr": "0x179d",
+   "slots": [
+    [
+     41,
+     4
+    ]
+   ],
+   "jp": "弾性が強い為、軽くても防御力は",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x17bc",
+   "ptr": "0x17bc",
+   "slots": [
+    [
+     41,
+     5
+    ]
+   ],
+   "jp": "優秀。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x17c3",
+   "ptr": "0x17c3",
+   "slots": [
+    [
+     42,
+     0
+    ]
+   ],
+   "jp": "卵の殻をあしらったブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x17de",
+   "ptr": "0x17de",
+   "slots": [
+    [
+     42,
+     2
+    ]
+   ],
+   "jp": "大型の魔獣の硬い卵の殻を加工し、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x17ff",
+   "ptr": "0x17ff",
+   "slots": [
+    [
+     42,
+     3
+    ]
+   ],
+   "jp": "靴にしたもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x180e",
+   "ptr": "0x180e",
+   "slots": [
+    [
+     42,
+     4
+    ]
+   ],
+   "jp": "かなりの硬度、防御力がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x182b",
+   "ptr": "0x182b",
+   "slots": [
+    [
+     43,
+     0
+    ]
+   ],
+   "jp": "大型獣の爪をあしらったブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x184a",
+   "ptr": "0x184a",
+   "slots": [
+    [
+     43,
+     2
+    ]
+   ],
+   "jp": "大型の硬い魔獣の爪をブーツにち",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1869",
+   "ptr": "0x1869",
+   "slots": [
+    [
+     43,
+     3
+    ]
+   ],
+   "jp": "りばめて作成された。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x187e",
+   "ptr": "0x187e",
+   "slots": [
+    [
+     43,
+     4
+    ]
+   ],
+   "jp": "魔獣の爪がブーツの弱所を守って",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x189d",
+   "ptr": "0x189d",
+   "slots": [
+    [
+     43,
+     5
+    ],
+    [
+     46,
+     5
+    ]
+   ],
+   "jp": "いる為、防御力が高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x18b4",
+   "ptr": "0x18b4",
+   "slots": [
+    [
+     44,
+     0
+    ]
+   ],
+   "jp": "銀でできたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x18c7",
+   "ptr": "0x18c7",
+   "slots": [
+    [
+     44,
+     4
+    ]
+   ],
+   "jp": "ベースが銀でできている為、防御",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x18e6",
+   "ptr": "0x18e6",
+   "slots": [
+    [
+     44,
+     5
+    ]
+   ],
+   "jp": "力は高いが、ものすごく重い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1903",
+   "ptr": "0x1903",
+   "slots": [
+    [
+     45,
+     0
+    ]
+   ],
+   "jp": "丸みを帯びたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1918",
+   "ptr": "0x1918",
+   "slots": [
+    [
+     45,
+     2
+    ]
+   ],
+   "jp": "全体的に緩く弧を描く形状をして",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1937",
+   "ptr": "0x1937",
+   "slots": [
+    [
+     45,
+     4
+    ]
+   ],
+   "jp": "足元への攻撃を反らしやすく、そ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1956",
+   "ptr": "0x1956",
+   "slots": [
+    [
+     45,
+     5
+    ]
+   ],
+   "jp": "のため防御力が高い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x196b",
+   "ptr": "0x196b",
+   "slots": [
+    [
+     46,
+     0
+    ]
+   ],
+   "jp": "大型獣の牙をあしらったブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x198a",
+   "ptr": "0x198a",
+   "slots": [
+    [
+     46,
+     2
+    ]
+   ],
+   "jp": "爪よりもさらに硬い、大型の魔獣",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x19a9",
+   "ptr": "0x19a9",
+   "slots": [
+    [
+     46,
+     3
+    ]
+   ],
+   "jp": "の牙をブーツの要所に取り付けた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x19ca",
+   "ptr": "0x19ca",
+   "slots": [
+    [
+     46,
+     4
+    ]
+   ],
+   "jp": "魔獣の牙がブーツの弱所を守って",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x19e9",
+   "ptr": "0x19e9",
+   "slots": [
+    [
+     47,
+     0
+    ]
+   ],
+   "jp": "白銀のプレートが入っている靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1a08",
+   "ptr": "0x1a08",
+   "slots": [
+    [
+     47,
+     2
+    ]
+   ],
+   "jp": "極薄の白銀板を靴の要所に埋め込",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1a27",
+   "ptr": "0x1a27",
+   "slots": [
+    [
+     47,
+     4
+    ]
+   ],
+   "jp": "銀の防御力を保ったまま、他の金",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1a46",
+   "ptr": "0x1a46",
+   "slots": [
+    [
+     47,
+     5
+    ]
+   ],
+   "jp": "属を混ぜることで軽量化された。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1a65",
+   "ptr": "0x1a65",
+   "slots": [
+    [
+     48,
+     0
+    ]
+   ],
+   "jp": "厚い金属で作られたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1a80",
+   "ptr": "0x1a80",
+   "slots": [
+    [
+     48,
+     2
+    ]
+   ],
+   "jp": "防御力のみにこだわり、厚い金属",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1a9f",
+   "ptr": "0x1a9f",
+   "slots": [
+    [
+     48,
+     3
+    ]
+   ],
+   "jp": "を重ねて作られた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1ab2",
+   "ptr": "0x1ab2",
+   "slots": [
+    [
+     48,
+     4
+    ]
+   ],
+   "jp": "防御力は随一だが、その重さもト",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1ad1",
+   "ptr": "0x1ad1",
+   "slots": [
+    [
+     48,
+     5
+    ]
+   ],
+   "jp": "ップクラスに重い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1ae4",
+   "ptr": "0x1ae4",
+   "slots": [
+    [
+     49,
+     0
+    ]
+   ],
+   "jp": "優秀な作りをしたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1afd",
+   "ptr": "0x1afd",
+   "slots": [
+    [
+     49,
+     2
+    ]
+   ],
+   "jp": "重量と防御力を高い水準で両立さ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1b1c",
+   "ptr": "0x1b1c",
+   "slots": [
+    [
+     49,
+     3
+    ]
+   ],
+   "jp": "せている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1b27",
+   "ptr": "0x1b27",
+   "slots": [
+    [
+     49,
+     4
+    ]
+   ],
+   "jp": "バランスの良さが一番の特徴の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1b44",
+   "ptr": "0x1b44",
+   "slots": [
+    [
+     49,
+     5
+    ]
+   ],
+   "jp": "ブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1b4d",
+   "ptr": "0x1b4d",
+   "slots": [
+    [
+     50,
+     0
+    ]
+   ],
+   "jp": "魔術師用の軽量素材の靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1b66",
+   "ptr": "0x1b66",
+   "slots": [
+    [
+     50,
+     2
+    ]
+   ],
+   "jp": "魔力を帯びた素材を中心して、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1b83",
+   "ptr": "0x1b83",
+   "slots": [
+    [
+     50,
+     3
+    ]
+   ],
+   "jp": "作成された。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1b90",
+   "ptr": "0x1b90",
+   "slots": [
+    [
+     50,
+     4
+    ]
+   ],
+   "jp": "魔術士向けなので、かなり軽量。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1baf",
+   "ptr": "0x1baf",
+   "slots": [
+    [
+     51,
+     0
+    ]
+   ],
+   "jp": "重く、硬い素材で作られたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1bd0",
+   "ptr": "0x1bd0",
+   "slots": [
+    [
+     51,
+     2
+    ]
+   ],
+   "jp": "何よりも防御力一番に考えて作成",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1bef",
+   "ptr": "0x1bef",
+   "slots": [
+    [
+     51,
+     3
+    ]
+   ],
+   "jp": "された。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1bf8",
+   "ptr": "0x1bf8",
+   "slots": [
+    [
+     51,
+     4
+    ]
+   ],
+   "jp": "防御力はかなり高いが、それに比",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1c17",
+   "ptr": "0x1c17",
+   "slots": [
+    [
+     51,
+     5
+    ]
+   ],
+   "jp": "例して重さもかなりのもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1c32",
+   "ptr": "0x1c32",
+   "slots": [
+    [
+     52,
+     0
+    ]
+   ],
+   "jp": "網目状に金属が入ったブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1c4f",
+   "ptr": "0x1c4f",
+   "slots": [
+    [
+     52,
+     2
+    ]
+   ],
+   "jp": "鎧の外側の金属の継ぎ目や下に、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1c6e",
+   "ptr": "0x1c6e",
+   "slots": [
+    [
+     52,
+     3
+    ]
+   ],
+   "jp": "鎖帷子が入っている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1c83",
+   "ptr": "0x1c83",
+   "slots": [
+    [
+     52,
+     4
+    ]
+   ],
+   "jp": "高い柔軟性と優秀な防御力が特徴",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1ca2",
+   "ptr": "0x1ca2",
+   "slots": [
+    [
+     52,
+     5
+    ]
+   ],
+   "jp": "のブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1cad",
+   "ptr": "0x1cad",
+   "slots": [
+    [
+     53,
+     0
+    ]
+   ],
+   "jp": "白銀でできたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1cc2",
+   "ptr": "0x1cc2",
+   "slots": [
+    [
+     53,
+     4
+    ]
+   ],
+   "jp": "高い防御力を保ちつつ、銀のブー",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1ce1",
+   "ptr": "0x1ce1",
+   "slots": [
+    [
+     53,
+     5
+    ]
+   ],
+   "jp": "ツよりも軽量化された。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1cf8",
+   "ptr": "0x1cf8",
+   "slots": [
+    [
+     54,
+     0
+    ]
+   ],
+   "jp": "深い闇色をしたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1d0f",
+   "ptr": "0x1d0f",
+   "slots": [
+    [
+     54,
+     2
+    ]
+   ],
+   "jp": "魔物の血を受けたブーツが変化し、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1d30",
+   "ptr": "0x1d30",
+   "slots": [
+    [
+     54,
+     3
+    ]
+   ],
+   "jp": "強い魔力を持つようになったもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1d51",
+   "ptr": "0x1d51",
+   "slots": [
+    [
+     54,
+     4
+    ]
+   ],
+   "jp": "強力な魔力の効果で高い防御力が",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1d70",
+   "ptr": "0x1d70",
+   "slots": [
+    [
+     54,
+     5
+    ]
+   ],
+   "jp": "付加されている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1d81",
+   "ptr": "0x1d81",
+   "slots": [
+    [
+     55,
+     0
+    ]
+   ],
+   "jp": "特殊な魔力の宿る軽量ブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1d9e",
+   "ptr": "0x1d9e",
+   "slots": [
+    [
+     55,
+     2
+    ]
+   ],
+   "jp": "硬度の高い魔力を帯びた素材を使",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1dbd",
+   "ptr": "0x1dbd",
+   "slots": [
+    [
+     55,
+     4
+    ]
+   ],
+   "jp": "魔力効果により重量が軽減されて",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1ddc",
+   "ptr": "0x1ddc",
+   "slots": [
+    [
+     55,
+     5
+    ]
+   ],
+   "jp": "いる為、かなり軽量。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1df1",
+   "ptr": "0x1df1",
+   "slots": [
+    [
+     56,
+     0
+    ]
+   ],
+   "jp": "金のプレートが入っている靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1e0e",
+   "ptr": "0x1e0e",
+   "slots": [
+    [
+     56,
+     2
+    ]
+   ],
+   "jp": "極薄の金の板を靴の要所に埋め込",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1e2d",
+   "ptr": "0x1e2d",
+   "slots": [
+    [
+     56,
+     4
+    ]
+   ],
+   "jp": "靴の中ではトップクラスの防御力",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1e4c",
+   "ptr": "0x1e4c",
+   "slots": [
+    [
+     56,
+     5
+    ]
+   ],
+   "jp": "がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1e55",
+   "ptr": "0x1e55",
+   "slots": [
+    [
+     57,
+     0
+    ]
+   ],
+   "jp": "魔力を帯びた特殊な生地のブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1e76",
+   "ptr": "0x1e76",
+   "slots": [
+    [
+     57,
+     2
+    ]
+   ],
+   "jp": "高純度の魔力を秘めた自然素材と、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1e97",
+   "ptr": "0x1e97",
+   "slots": [
+    [
+     57,
+     3
+    ]
+   ],
+   "jp": "魔物の素材を組み合わせたもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1eb6",
+   "ptr": "0x1eb6",
+   "slots": [
+    [
+     57,
+     4
+    ]
+   ],
+   "jp": "圧倒的な魔力を秘め、それにより",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1ed5",
+   "ptr": "0x1ed5",
+   "slots": [
+    [
+     57,
+     5
+    ]
+   ],
+   "jp": "すさまじい防御力がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1eee",
+   "ptr": "0x1eee",
+   "slots": [
+    [
+     58,
+     0
+    ]
+   ],
+   "jp": "古代文明の技術が使われたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1f0f",
+   "ptr": "0x1f0f",
+   "slots": [
+    [
+     58,
+     2
+    ]
+   ],
+   "jp": "過去の記録に登場する、古代文明",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1f2e",
+   "ptr": "0x1f2e",
+   "slots": [
+    [
+     58,
+     3
+    ]
+   ],
+   "jp": "の戦士が装備していた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1f45",
+   "ptr": "0x1f45",
+   "slots": [
+    [
+     58,
+     4
+    ]
+   ],
+   "jp": "高いレベルで安定した重量と防御",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1f64",
+   "ptr": "0x1f64",
+   "slots": [
+    [
+     58,
+     5
+    ]
+   ],
+   "jp": "力がある。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1f6f",
+   "ptr": "0x1f6f",
+   "slots": [
+    [
+     59,
+     0
+    ]
+   ],
+   "jp": "古代獣の素材を使用したブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1f8e",
+   "ptr": "0x1f8e",
+   "slots": [
+    [
+     59,
+     2
+    ]
+   ],
+   "jp": "古代獣の素材を組み合わせ、ブー",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1fad",
+   "ptr": "0x1fad",
+   "slots": [
+    [
+     59,
+     3
+    ]
+   ],
+   "jp": "ツに加工したもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1fc0",
+   "ptr": "0x1fc0",
+   "slots": [
+    [
+     59,
+     4
+    ]
+   ],
+   "jp": "サイズはかなり大きいが、それに",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1fdf",
+   "ptr": "0x1fdf",
+   "slots": [
+    [
+     59,
+     5
+    ]
+   ],
+   "jp": "見合わずそこそこ軽い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x1ff6",
+   "ptr": "0x1ff6",
+   "slots": [
+    [
+     60,
+     0
+    ]
+   ],
+   "jp": "幻獣の素材が使われている靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2013",
+   "ptr": "0x2013",
+   "slots": [
+    [
+     60,
+     2
+    ]
+   ],
+   "jp": "不思議な力を宿している幻獣の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2030",
+   "ptr": "0x2030",
+   "slots": [
+    [
+     60,
+     3
+    ]
+   ],
+   "jp": "素材を利用して作られた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2049",
+   "ptr": "0x2049",
+   "slots": [
+    [
+     60,
+     4
+    ]
+   ],
+   "jp": "最高レベルの軽さと防御力を持っ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2068",
+   "ptr": "0x2068",
+   "slots": [
+    [
+     61,
+     0
+    ]
+   ],
+   "jp": "一流の騎士が身に付けるブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2087",
+   "ptr": "0x2087",
+   "slots": [
+    [
+     61,
+     2
+    ]
+   ],
+   "jp": "熟練の職人によって作られた、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x20a4",
+   "ptr": "0x20a4",
+   "slots": [
+    [
+     61,
+     3
+    ]
+   ],
+   "jp": "完成度の高いもの。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x20b7",
+   "ptr": "0x20b7",
+   "slots": [
+    [
+     61,
+     4
+    ]
+   ],
+   "jp": "無駄のないつくりと、高い防御力",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x20d6",
+   "ptr": "0x20d6",
+   "slots": [
+    [
+     61,
+     5
+    ]
+   ],
+   "jp": "が特徴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x20df",
+   "ptr": "0x20df",
+   "slots": [
+    [
+     62,
+     0
+    ]
+   ],
+   "jp": "金でできたブーツ。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x20f2",
+   "ptr": "0x20f2",
+   "slots": [
+    [
+     62,
+     4
+    ]
+   ],
+   "jp": "防御力は最高レベルだが、その重",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2111",
+   "ptr": "0x2111",
+   "slots": [
+    [
+     62,
+     5
+    ]
+   ],
+   "jp": "さも最高レベル。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2122",
+   "ptr": "0x2122",
+   "slots": [
+    [
+     63,
+     0
+    ]
+   ],
+   "jp": "神なる獣の力が宿っている軽量靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2143",
+   "ptr": "0x2143",
+   "slots": [
+    [
+     63,
+     2
+    ]
+   ],
+   "jp": "幻獣の中でも、神格化されている",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2162",
+   "ptr": "0x2162",
+   "slots": [
+    [
+     63,
+     3
+    ]
+   ],
+   "jp": "獣の素材が利用されている。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x217d",
+   "ptr": "0x217d",
+   "slots": [
+    [
+     63,
+     4
+    ]
+   ],
+   "jp": "幻獣の靴を超える、圧倒的な防御",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x219c",
+   "ptr": "0x219c",
+   "slots": [
+    [
+     63,
+     5
+    ]
+   ],
+   "jp": "力と軽さが両立している。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x21b5",
+   "ptr": "0x21b5",
+   "slots": [
+    [
+     64,
+     0
+    ]
+   ],
+   "jp": "火精霊の王に祝福された靴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x21d0",
+   "ptr": "0x21d0",
+   "slots": [
+    [
+     64,
+     2
+    ]
+   ],
+   "jp": "６柱の『精霊』に守護された男に",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x21ef",
+   "ptr": "0x21ef",
+   "slots": [
+    [
+     64,
+     3
+    ]
+   ],
+   "jp": "より、かつて世界は救われた。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x220c",
+   "ptr": "0x220c",
+   "slots": [
+    [
+     64,
+     4
+    ]
+   ],
+   "jp": "男は戦いにより体を失い、意志の",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x222b",
+   "ptr": "0x222b",
+   "slots": [
+    [
+     64,
+     5
+    ]
+   ],
+   "jp": "力のみで戦ったという。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  },
+  {
+   "id": "ExplanationData.fbe/004@0x2242",
+   "ptr": "0x2242",
+   "slots": [
+    [
+     66,
+     0
+    ]
+   ],
+   "jp": "とりあえずのブーツ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_expl_004",
+   "status": "todo"
+  }
+ ]
+}

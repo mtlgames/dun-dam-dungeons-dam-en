@@ -1,0 +1,771 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/020~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:0",
+   "ptr": 0,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:1",
+   "ptr": 1,
+   "jp": "「皆の衆！　せーしゅくに！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:2",
+   "ptr": 2,
+   "jp": "これより第一回、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:3",
+   "ptr": 3,
+   "jp": "魔物対策住民総会を開会する！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:4",
+   "ptr": 4,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:5",
+   "ptr": 5,
+   "jp": "今回は{var:04}君から",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:6",
+   "ptr": 6,
+   "jp": "なにやら新しい作戦を提案したい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:7",
+   "ptr": 7,
+   "jp": "とのことじゃが？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:8",
+   "ptr": 8,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:9",
+   "ptr": 9,
+   "jp": "{var:04}君、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:10",
+   "ptr": 10,
+   "jp": "どないな作戦かね？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:11",
+   "ptr": 11,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:12",
+   "ptr": 12,
+   "jp": "「はい、わかりました」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:13",
+   "ptr": 13,
+   "jp": "市長に呼ばれた{var:04}は",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:14",
+   "ptr": 14,
+   "jp": "みんなの前に出ると、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:15",
+   "ptr": 15,
+   "jp": "説明を始めた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:16",
+   "ptr": 16,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:17",
+   "ptr": 17,
+   "jp": "「新しい作戦と言うのは",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:18",
+   "ptr": 18,
+   "jp": "簡単に言えば、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:19",
+   "ptr": 19,
+   "jp": "迷宮への水攻めです」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:20",
+   "ptr": 20,
+   "jp": "{var:04}の言葉に議会に集",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:21",
+   "ptr": 21,
+   "jp": "まった人々がどよめいた。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:22",
+   "ptr": 22,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:23",
+   "ptr": 23,
+   "jp": "「これを行うためには水路の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:24",
+   "ptr": 24,
+   "jp": "建設が必要になります。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:25",
+   "ptr": 25,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:26",
+   "ptr": 26,
+   "jp": "しかし、水攻めが可能になれば、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:27",
+   "ptr": 27,
+   "jp": "迷宮への侵攻を一気に進めること",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:28",
+   "ptr": 28,
+   "jp": "ができます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:29",
+   "ptr": 29,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:30",
+   "ptr": 30,
+   "jp": "みなさん、協力してもらえない",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:31",
+   "ptr": 31,
+   "jp": "でしょうか？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:32",
+   "ptr": 32,
+   "jp": "街の人Ａ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:33",
+   "ptr": 33,
+   "jp": "「なあ……お前、どう思う？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:34",
+   "ptr": 34,
+   "jp": "街の人Ｂ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:35",
+   "ptr": 35,
+   "jp": "「水攻めとか言われてもな……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:36",
+   "ptr": 36,
+   "jp": "飲み水まで無くなったりしない",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:37",
+   "ptr": 37,
+   "jp": "だろうな……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:38",
+   "ptr": 38,
+   "jp": "アリサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:39",
+   "ptr": 39,
+   "jp": "「マリア、どうだい？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:40",
+   "ptr": 40,
+   "jp": "マリア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:41",
+   "ptr": 41,
+   "jp": "「そうですね～。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:42",
+   "ptr": 42,
+   "jp": "とても合理的だと思います～。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:43",
+   "ptr": 43,
+   "jp": "マリア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:44",
+   "ptr": 44,
+   "jp": "ダムと迷宮の位置関係から推測さ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:45",
+   "ptr": 45,
+   "jp": "れる位置エネルギーは放水した水",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:46",
+   "ptr": 46,
+   "jp": "に対して重力加速度をプラスして",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:47",
+   "ptr": 47,
+   "jp": "マリア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:48",
+   "ptr": 48,
+   "jp": "流れ落ちる水はその勢いを増して",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:49",
+   "ptr": 49,
+   "jp": "いきそれが――もがッ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:50",
+   "ptr": 50,
+   "jp": "アリサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:51",
+   "ptr": 51,
+   "jp": "「はいはい。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:52",
+   "ptr": 52,
+   "jp": "とにかく良い案だってことだよな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:53",
+   "ptr": 53,
+   "jp": "街の人Ｃ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:54",
+   "ptr": 54,
+   "jp": "「……マリアが言うなら、良い案",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:55",
+   "ptr": 55,
+   "jp": "なのかもな」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:56",
+   "ptr": 56,
+   "jp": "街の人Ｄ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:57",
+   "ptr": 57,
+   "jp": "「いや、逆にマリアだと不安にな",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:58",
+   "ptr": 58,
+   "jp": "らないか……？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:59",
+   "ptr": 59,
+   "jp": "……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:60",
+   "ptr": 60,
+   "jp": "…………。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:61",
+   "ptr": 61,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:62",
+   "ptr": 62,
+   "jp": "「そろそろどうかな？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:63",
+   "ptr": 63,
+   "jp": "意見はまとまったかの？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:64",
+   "ptr": 64,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:65",
+   "ptr": 65,
+   "jp": "決を採りたいんじゃが、賛成の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:66",
+   "ptr": 66,
+   "jp": "者は前にでてもらえるかの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:67",
+   "ptr": 67,
+   "jp": "カーマットの言葉が終わるか終わ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:68",
+   "ptr": 68,
+   "jp": "らないかのうちに、アリサがまず",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:69",
+   "ptr": 69,
+   "jp": "反応する。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:70",
+   "ptr": 70,
+   "jp": "アリサ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:71",
+   "ptr": 71,
+   "jp": "「やろうぜ！　{var:04}！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:72",
+   "ptr": 72,
+   "jp": "あたいも協力するよ！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:73",
+   "ptr": 73,
+   "jp": "アリサに続いてマリアも前へ出た。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:74",
+   "ptr": 74,
+   "jp": "マリア",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:75",
+   "ptr": 75,
+   "jp": "「ふふふ……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:76",
+   "ptr": 76,
+   "jp": "とっても魅力的な作戦です～」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:77",
+   "ptr": 77,
+   "jp": "その後も集まった人々のほとんど",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:78",
+   "ptr": 78,
+   "jp": "が、やる気に満ちた様子で次々と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:79",
+   "ptr": 79,
+   "jp": "賛同の言葉を口にした。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:80",
+   "ptr": 80,
+   "jp": "カーマット",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:81",
+   "ptr": 81,
+   "jp": "「決まったようじゃな。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:82",
+   "ptr": 82,
+   "jp": "それでは賛成多数で可決！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:83",
+   "ptr": 83,
+   "jp": "これにて閉会！」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/020~11/001:84",
+   "ptr": 84,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

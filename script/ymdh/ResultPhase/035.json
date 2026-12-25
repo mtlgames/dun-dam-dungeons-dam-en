@@ -1,0 +1,834 @@
+{
+ "format": "ymdh",
+ "source": "ResultPhase.fbe/035",
+ "entries": [
+  {
+   "id": "ResultPhase.fbe/035:0",
+   "ptr": 0,
+   "jp": "昨日は大変だったねー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:1",
+   "ptr": 1,
+   "jp": "昨日も大変だったねー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:2",
+   "ptr": 2,
+   "jp": "おつかれー。正式に報告係に{var:00}なったからよろしくね♪",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:3",
+   "ptr": 3,
+   "jp": "日中の報告だよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:4",
+   "ptr": 4,
+   "jp": "昨日の報告だよー♪",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:5",
+   "ptr": 5,
+   "jp": "日中の報告からー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:6",
+   "ptr": 6,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:7",
+   "ptr": 7,
+   "jp": "続いて夜の報告だよー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:8",
+   "ptr": 8,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:9",
+   "ptr": 9,
+   "jp": "夜の報告だよー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:10",
+   "ptr": 10,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:11",
+   "ptr": 11,
+   "jp": "投資具合の報告だよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:12",
+   "ptr": 12,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:13",
+   "ptr": 13,
+   "jp": "{ctl:03000000}が発展したよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:14",
+   "ptr": 14,
+   "jp": "{ctl:03000100}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:15",
+   "ptr": 15,
+   "jp": "まだ傷跡が残ってるね。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:16",
+   "ptr": 16,
+   "jp": "すっかり元通りだよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:17",
+   "ptr": 17,
+   "jp": "襲撃前より良くなってない？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:18",
+   "ptr": 18,
+   "jp": "すっかり見違えたよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:19",
+   "ptr": 19,
+   "jp": "戦いながら発展するなんて凄いよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:20",
+   "ptr": 20,
+   "jp": "収入報告だよー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:21",
+   "ptr": 21,
+   "jp": "寄付金が集まってるよー",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:22",
+   "ptr": 22,
+   "jp": "{ctl:03000000}ｓｐの{var:00}寄付があったよ。　　　　{var:00}{ctl:03000100}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:23",
+   "ptr": 23,
+   "jp": "街は活気にあふれているよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:24",
+   "ptr": 24,
+   "jp": "街はいつも通りの様子だよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:25",
+   "ptr": 25,
+   "jp": "街中重い雰囲気みたい。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:26",
+   "ptr": 26,
+   "jp": "街の雰囲気、かなり悪い感じだよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:27",
+   "ptr": 27,
+   "jp": "貯水状況、クロヴェさんから{var:00}聞いてきたよ。　　　　{var:00}{ctl:03000000}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:28",
+   "ptr": 28,
+   "jp": "水を使うことになったから{var:00}今日から貯水報告もするよー",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:29",
+   "ptr": 29,
+   "jp": "{ctl:03000000}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:30",
+   "ptr": 30,
+   "jp": "「しばらく問題ない」ってさ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:31",
+   "ptr": 31,
+   "jp": "「無駄使いしないように」だって。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:32",
+   "ptr": 32,
+   "jp": "「ちょっと水不足気味」だって。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:33",
+   "ptr": 33,
+   "jp": "「しばらく放水は使うな」ってさ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:34",
+   "ptr": 34,
+   "jp": "あと姉さんから天気予報    {var:00}「{ctl:03000000}」    {var:00}だってさ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:35",
+   "ptr": 35,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:36",
+   "ptr": 36,
+   "jp": "今日は暑くなりそう･･･。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:37",
+   "ptr": 37,
+   "jp": "明日は暑くなりそう･･･。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:38",
+   "ptr": 38,
+   "jp": "しばらく過ごしやすそう･･･。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:39",
+   "ptr": 39,
+   "jp": "この暑さはしばらく続きそう･･･。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:40",
+   "ptr": 40,
+   "jp": "水にはしばらく困らなそう･･･。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:41",
+   "ptr": 41,
+   "jp": "今日の隊員達の様子だよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:42",
+   "ptr": 42,
+   "jp": "冒険者さんたちも頑張ったよー",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:43",
+   "ptr": 43,
+   "jp": "{ctl:03000000}{ctl:03000100}が報告されたよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:44",
+   "ptr": 44,
+   "jp": "{ctl:03000000}{ctl:03000100}だってさー。 ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:45",
+   "ptr": 45,
+   "jp": "負傷も疲労もゼロだって！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:46",
+   "ptr": 46,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:47",
+   "ptr": 47,
+   "jp": "あ、行方不明だった{var:00}*が{end:000000}帰ってきたみたい！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:48",
+   "ptr": 48,
+   "jp": "じゃあ書き換えてっと。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:49",
+   "ptr": 49,
+   "jp": "あと、追加報酬の要望が出てるよ。{var:00}*。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:50",
+   "ptr": 50,
+   "jp": "酒場にいるみたいだから、{var:00}継続するなら報酬払ってきてね♪",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:51",
+   "ptr": 51,
+   "jp": "はい、詳しくはこっち",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:52",
+   "ptr": 52,
+   "jp": "戦闘での施設被害状況だよー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:53",
+   "ptr": 53,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:54",
+   "ptr": 54,
+   "jp": "戦闘の被害が出たよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:55",
+   "ptr": 55,
+   "jp": "昨日の損害はほとんどないってさ♪",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:56",
+   "ptr": 56,
+   "jp": "{ctl:03000000}　が{var:00}危険みたい。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:57",
+   "ptr": 57,
+   "jp": "{ctl:03000000}　が{var:00}使用不能だよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:58",
+   "ptr": 58,
+   "jp": "アイテムの発見報告だよ。　　　　{var:00}持って帰るアイテムを指定してね。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:59",
+   "ptr": 59,
+   "jp": "マリアさんから聞いたよ～{var:00}使えそうな素材を持ち帰るんだね。{var:00}装備とかもあるかもだしね！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:60",
+   "ptr": 60,
+   "jp": "でも、荷物になるから量は無理み{var:00}たい。使えそうなアイテムを{var:00}持って帰るよう指示しようね！",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:61",
+   "ptr": 61,
+   "jp": "まだ確認していない部隊がいるけど{var:00}終了していいの？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:62",
+   "ptr": 62,
+   "jp": "{ctl:03000000}{ctl:03000100}手に入れたよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:63",
+   "ptr": 63,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:64",
+   "ptr": 64,
+   "jp": "レベルアップ報告をするね。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:65",
+   "ptr": 65,
+   "jp": "レベルアップした人がいるみたい",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:66",
+   "ptr": 66,
+   "jp": "*{end:000000}のレベルが上がったよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:67",
+   "ptr": 67,
+   "jp": "*{end:000000}のレベルが上がったって。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:68",
+   "ptr": 68,
+   "jp": "これから訓練の割り振りもするん{var:00}だって。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:69",
+   "ptr": 69,
+   "jp": "部隊の得た経験値の一部が訓練ポ{var:00}イントとなって入手できます。{var:00}訓練ポイントを割り振ることで",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:70",
+   "ptr": 70,
+   "jp": "レベルアップが可能です。非戦闘{var:00}職の強化やレベルの平均化などに{var:00}利用できます。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:71",
+   "ptr": 71,
+   "jp": "あと、訓練に使えるポイントが{var:00}*{end:000000}たまったよ♪",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:72",
+   "ptr": 72,
+   "jp": "訓練に使えるポイントが{var:00}*{end:000000}たまったよ♪",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:73",
+   "ptr": 73,
+   "jp": "たまったポイントを使って{var:00}レベルアップできるよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:74",
+   "ptr": 74,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:75",
+   "ptr": 75,
+   "jp": "経験値を{ctl:03000000}pt使って{var:00}{ctl:03000100}さんのレベルをあげるけど{var:00}それでいい？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:76",
+   "ptr": 76,
+   "jp": "{ctl:03000000}人がレベルアップしたよ。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:77",
+   "ptr": 77,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:78",
+   "ptr": 78,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:79",
+   "ptr": 79,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:80",
+   "ptr": 80,
+   "jp": "もういちど確認したいことある？",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:81",
+   "ptr": 81,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:82",
+   "ptr": 82,
+   "jp": "いやです。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:83",
+   "ptr": 83,
+   "jp": "きょひけんを　はつどうします。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:84",
+   "ptr": 84,
+   "jp": "施設の修復状況はー",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:85",
+   "ptr": 85,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:86",
+   "ptr": 86,
+   "jp": "{ctl:03000000}　が{var:00}復活したよー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:87",
+   "ptr": 87,
+   "jp": "{var:01}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "data"
+  },
+  {
+   "id": "ResultPhase.fbe/035:88",
+   "ptr": 88,
+   "jp": "万全だったよー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:89",
+   "ptr": 89,
+   "jp": "修復急いだ方が良いかもー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:90",
+   "ptr": 90,
+   "jp": "修理の人手がいるよー。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  },
+  {
+   "id": "ResultPhase.fbe/035:91",
+   "ptr": 91,
+   "jp": "引越し考えないと･･････。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_result_035",
+   "status": "todo"
+  }
+ ]
+}

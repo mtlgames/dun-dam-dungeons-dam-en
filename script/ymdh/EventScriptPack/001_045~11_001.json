@@ -1,0 +1,285 @@
+{
+ "format": "ymdh",
+ "source": "EventScriptPack.fbe/001/045~11/001",
+ "entries": [
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:0",
+   "ptr": 0,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:1",
+   "ptr": 1,
+   "jp": "「{var:04}」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:2",
+   "ptr": 2,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:3",
+   "ptr": 3,
+   "jp": "「どうしたの？」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:4",
+   "ptr": 4,
+   "jp": "エルカ",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:5",
+   "ptr": 5,
+   "jp": "「これ、部隊の人から」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:6",
+   "ptr": 6,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:7",
+   "ptr": 7,
+   "jp": "「どれどれ……」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:8",
+   "ptr": 8,
+   "jp": "{var:04}は受け取った報告書を",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:9",
+   "ptr": 9,
+   "jp": "開く……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:10",
+   "ptr": 10,
+   "jp": "『新迷宮について』",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:11",
+   "ptr": 11,
+   "jp": "逃げる魔物を追跡した隊が",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:12",
+   "ptr": 12,
+   "jp": "新たに迷宮を発見しました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:13",
+   "ptr": 13,
+   "jp": "この迷宮は夜でも比較的暑く、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:14",
+   "ptr": 14,
+   "jp": "迷宮全体が高温で包まれています。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:15",
+   "ptr": 15,
+   "jp": "体力の減少が予想されるので、",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:16",
+   "ptr": 16,
+   "jp": "出来るだけ熱のこもらない装備で",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:17",
+   "ptr": 17,
+   "jp": "の突入が望ましいでしょう。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:18",
+   "ptr": 18,
+   "jp": "性質から『炎の迷宮』と名付けま",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:19",
+   "ptr": 19,
+   "jp": "した。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:20",
+   "ptr": 20,
+   "jp": "侵攻に当たり、調査班が手分けし",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:21",
+   "ptr": 21,
+   "jp": "て迷宮の地図を作成しました。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:22",
+   "ptr": 22,
+   "jp": "{var:04}",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "data"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:23",
+   "ptr": 23,
+   "jp": "「……なるほど」",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:24",
+   "ptr": 24,
+   "jp": "{var:04}は届けられた報告書と",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:25",
+   "ptr": 25,
+   "jp": "地図を真剣な顔で何度も見返すの",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:26",
+   "ptr": 26,
+   "jp": "だった……。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:27",
+   "ptr": 27,
+   "jp": "『炎の迷宮』の",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:28",
+   "ptr": 28,
+   "jp": "侵攻任務が開放された。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:29",
+   "ptr": 29,
+   "jp": "編成からの選択が可能になった。",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "todo"
+  },
+  {
+   "id": "EventScriptPack.fbe/001/045~11/001:30",
+   "ptr": 30,
+   "jp": "a",
+   "en": "",
+   "max": 0,
+   "box": "ymdh_event",
+   "status": "keep"
+  }
+ ]
+}

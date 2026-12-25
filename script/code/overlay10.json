@@ -1,0 +1,43 @@
+{
+ "format": "code",
+ "source": "overlay10",
+ "ram_base": "0x020aedc0",
+ "ranges": [
+  [
+   "0x30900",
+   "0x30e00"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "overlay10@0x020df74c",
+   "ptr": "0x020df74c",
+   "slots": [
+    [
+     "overlay10",
+     "0x27f8"
+    ]
+   ],
+   "jp": "施設",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay10",
+   "status": "todo"
+  },
+  {
+   "id": "overlay10@0x020df9ec",
+   "ptr": "0x020df9ec",
+   "slots": [
+    [
+     "overlay10",
+     "0x1cca4"
+    ]
+   ],
+   "jp": "閉じる",
+   "en": "",
+   "max": 0,
+   "box": "code_overlay10",
+   "status": "todo"
+  }
+ ]
+}

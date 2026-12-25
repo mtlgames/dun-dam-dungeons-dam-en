@@ -1,0 +1,193 @@
+{
+ "format": "myu0_pool",
+ "source": "TuriTest.fbe/039",
+ "record_size": 36,
+ "record_count": 6,
+ "fields": [
+  0,
+  1
+ ],
+ "pool_prefix_hex": "6c13430066013400",
+ "entries": [
+  {
+   "id": "TuriTest.fbe/039@0xe0",
+   "ptr": "0xe0",
+   "slots": [
+    [
+     0,
+     0
+    ]
+   ],
+   "jp": "Normal Rod",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/039@0xeb",
+   "ptr": "0xeb",
+   "slots": [
+    [
+     0,
+     1
+    ]
+   ],
+   "jp": "いたって普通の竿。\\n特徴がないのが特徴。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x114",
+   "ptr": "0x114",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "Long Rod",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x11d",
+   "ptr": "0x11d",
+   "slots": [
+    [
+     1,
+     1
+    ]
+   ],
+   "jp": "長めの竿。\\n長いので遠くまで届きそう。だけどちょっと重いかも・・・",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x160",
+   "ptr": "0x160",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "Short Rod",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x16a",
+   "ptr": "0x16a",
+   "slots": [
+    [
+     2,
+     1
+    ]
+   ],
+   "jp": "短めの竿。\\n短いので扱いやすい。左手一本でも振れそうだ！",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x1a3",
+   "ptr": "0x1a3",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "Expensive Rod",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x1b1",
+   "ptr": "0x1b1",
+   "slots": [
+    [
+     3,
+     1
+    ]
+   ],
+   "jp": "高価な竿。\\n何かよくわからない装置が沢山付いていて重い。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x1ea",
+   "ptr": "0x1ea",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "Cheap Rod",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x1f4",
+   "ptr": "0x1f4",
+   "slots": [
+    [
+     4,
+     1
+    ]
+   ],
+   "jp": "安価な竿。\\nいつだって、ぼろは着てても心は錦。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "todo"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x223",
+   "ptr": "0x223",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "Broken Rod",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "keep"
+  },
+  {
+   "id": "TuriTest.fbe/039@0x22e",
+   "ptr": "0x22e",
+   "slots": [
+    [
+     5,
+     1
+    ]
+   ],
+   "jp": "折れた竿。\\n何か折れているんですけど。\\nわざわざ使ってみても何も得しない。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_turitest_039",
+   "status": "todo"
+  }
+ ]
+}

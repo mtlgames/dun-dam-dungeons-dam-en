@@ -1,0 +1,1910 @@
+{
+ "format": "myu0_pool",
+ "source": "NameEntryData.fbec~11/005",
+ "record_size": 12,
+ "record_count": 70,
+ "fields": [
+  0,
+  1,
+  2
+ ],
+ "pool_prefix_hex": "6c13430078013400",
+ "entries": [
+  {
+   "id": "NameEntryData.fbec~11/005@0x350",
+   "ptr": "0x350",
+   "slots": [
+    [
+     0,
+     0
+    ]
+   ],
+   "jp": "ア",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x353",
+   "ptr": "0x353",
+   "slots": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     2
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     14,
+     2
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     16,
+     2
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     18,
+     2
+    ],
+    [
+     19,
+     2
+    ],
+    [
+     20,
+     1
+    ],
+    [
+     20,
+     2
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     21,
+     2
+    ],
+    [
+     22,
+     1
+    ],
+    [
+     22,
+     2
+    ],
+    [
+     23,
+     1
+    ],
+    [
+     23,
+     2
+    ],
+    [
+     24,
+     1
+    ],
+    [
+     24,
+     2
+    ],
+    [
+     25,
+     1
+    ],
+    [
+     25,
+     2
+    ],
+    [
+     26,
+     1
+    ],
+    [
+     26,
+     2
+    ],
+    [
+     27,
+     1
+    ],
+    [
+     27,
+     2
+    ],
+    [
+     28,
+     1
+    ],
+    [
+     28,
+     2
+    ],
+    [
+     29,
+     1
+    ],
+    [
+     29,
+     2
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     30,
+     2
+    ],
+    [
+     31,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     1
+    ],
+    [
+     32,
+     2
+    ],
+    [
+     33,
+     1
+    ],
+    [
+     33,
+     2
+    ],
+    [
+     34,
+     1
+    ],
+    [
+     34,
+     2
+    ],
+    [
+     40,
+     1
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     41,
+     1
+    ],
+    [
+     41,
+     2
+    ],
+    [
+     42,
+     1
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     43,
+     1
+    ],
+    [
+     43,
+     2
+    ],
+    [
+     44,
+     1
+    ],
+    [
+     44,
+     2
+    ],
+    [
+     45,
+     1
+    ],
+    [
+     45,
+     2
+    ],
+    [
+     46,
+     1
+    ],
+    [
+     46,
+     2
+    ],
+    [
+     47,
+     1
+    ],
+    [
+     47,
+     2
+    ],
+    [
+     48,
+     1
+    ],
+    [
+     48,
+     2
+    ],
+    [
+     49,
+     1
+    ],
+    [
+     49,
+     2
+    ],
+    [
+     50,
+     1
+    ],
+    [
+     50,
+     2
+    ],
+    [
+     51,
+     1
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ],
+    [
+     52,
+     2
+    ],
+    [
+     53,
+     1
+    ],
+    [
+     53,
+     2
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     54,
+     2
+    ],
+    [
+     55,
+     1
+    ],
+    [
+     55,
+     2
+    ],
+    [
+     56,
+     1
+    ],
+    [
+     56,
+     2
+    ],
+    [
+     57,
+     1
+    ],
+    [
+     57,
+     2
+    ],
+    [
+     58,
+     1
+    ],
+    [
+     58,
+     2
+    ],
+    [
+     59,
+     1
+    ],
+    [
+     59,
+     2
+    ],
+    [
+     60,
+     1
+    ],
+    [
+     60,
+     2
+    ],
+    [
+     61,
+     1
+    ],
+    [
+     61,
+     2
+    ],
+    [
+     62,
+     1
+    ],
+    [
+     62,
+     2
+    ],
+    [
+     63,
+     1
+    ],
+    [
+     63,
+     2
+    ],
+    [
+     64,
+     1
+    ],
+    [
+     64,
+     2
+    ],
+    [
+     65,
+     1
+    ],
+    [
+     65,
+     2
+    ],
+    [
+     66,
+     1
+    ],
+    [
+     66,
+     2
+    ],
+    [
+     67,
+     1
+    ],
+    [
+     67,
+     2
+    ],
+    [
+     68,
+     1
+    ],
+    [
+     68,
+     2
+    ],
+    [
+     69,
+     1
+    ],
+    [
+     69,
+     2
+    ]
+   ],
+   "jp": "",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "data"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x354",
+   "ptr": "0x354",
+   "slots": [
+    [
+     1,
+     0
+    ]
+   ],
+   "jp": "イ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x357",
+   "ptr": "0x357",
+   "slots": [
+    [
+     2,
+     0
+    ]
+   ],
+   "jp": "ウ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x35a",
+   "ptr": "0x35a",
+   "slots": [
+    [
+     2,
+     1
+    ]
+   ],
+   "jp": "ヴ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x35d",
+   "ptr": "0x35d",
+   "slots": [
+    [
+     3,
+     0
+    ]
+   ],
+   "jp": "エ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x360",
+   "ptr": "0x360",
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "jp": "オ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x363",
+   "ptr": "0x363",
+   "slots": [
+    [
+     5,
+     0
+    ]
+   ],
+   "jp": "カ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x366",
+   "ptr": "0x366",
+   "slots": [
+    [
+     5,
+     1
+    ]
+   ],
+   "jp": "ガ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x369",
+   "ptr": "0x369",
+   "slots": [
+    [
+     6,
+     0
+    ]
+   ],
+   "jp": "キ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x36c",
+   "ptr": "0x36c",
+   "slots": [
+    [
+     6,
+     1
+    ]
+   ],
+   "jp": "ギ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x36f",
+   "ptr": "0x36f",
+   "slots": [
+    [
+     7,
+     0
+    ]
+   ],
+   "jp": "ク",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x372",
+   "ptr": "0x372",
+   "slots": [
+    [
+     7,
+     1
+    ]
+   ],
+   "jp": "グ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x375",
+   "ptr": "0x375",
+   "slots": [
+    [
+     8,
+     0
+    ]
+   ],
+   "jp": "ケ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x378",
+   "ptr": "0x378",
+   "slots": [
+    [
+     8,
+     1
+    ]
+   ],
+   "jp": "ゲ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x37b",
+   "ptr": "0x37b",
+   "slots": [
+    [
+     9,
+     0
+    ]
+   ],
+   "jp": "コ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x37e",
+   "ptr": "0x37e",
+   "slots": [
+    [
+     9,
+     1
+    ]
+   ],
+   "jp": "ゴ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x381",
+   "ptr": "0x381",
+   "slots": [
+    [
+     10,
+     0
+    ]
+   ],
+   "jp": "サ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x384",
+   "ptr": "0x384",
+   "slots": [
+    [
+     10,
+     1
+    ]
+   ],
+   "jp": "ザ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x387",
+   "ptr": "0x387",
+   "slots": [
+    [
+     11,
+     0
+    ]
+   ],
+   "jp": "シ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x38a",
+   "ptr": "0x38a",
+   "slots": [
+    [
+     11,
+     1
+    ]
+   ],
+   "jp": "ジ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x38d",
+   "ptr": "0x38d",
+   "slots": [
+    [
+     12,
+     0
+    ]
+   ],
+   "jp": "ス",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x390",
+   "ptr": "0x390",
+   "slots": [
+    [
+     12,
+     1
+    ]
+   ],
+   "jp": "ズ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x393",
+   "ptr": "0x393",
+   "slots": [
+    [
+     13,
+     0
+    ]
+   ],
+   "jp": "セ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x396",
+   "ptr": "0x396",
+   "slots": [
+    [
+     13,
+     1
+    ]
+   ],
+   "jp": "ゼ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x399",
+   "ptr": "0x399",
+   "slots": [
+    [
+     14,
+     0
+    ]
+   ],
+   "jp": "ソ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x39c",
+   "ptr": "0x39c",
+   "slots": [
+    [
+     14,
+     1
+    ]
+   ],
+   "jp": "ゾ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x39f",
+   "ptr": "0x39f",
+   "slots": [
+    [
+     15,
+     0
+    ]
+   ],
+   "jp": "タ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3a2",
+   "ptr": "0x3a2",
+   "slots": [
+    [
+     15,
+     1
+    ]
+   ],
+   "jp": "ダ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3a5",
+   "ptr": "0x3a5",
+   "slots": [
+    [
+     16,
+     0
+    ]
+   ],
+   "jp": "チ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3a8",
+   "ptr": "0x3a8",
+   "slots": [
+    [
+     16,
+     1
+    ]
+   ],
+   "jp": "ヂ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3ab",
+   "ptr": "0x3ab",
+   "slots": [
+    [
+     17,
+     0
+    ]
+   ],
+   "jp": "ツ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3ae",
+   "ptr": "0x3ae",
+   "slots": [
+    [
+     17,
+     1
+    ]
+   ],
+   "jp": "ヅ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3b1",
+   "ptr": "0x3b1",
+   "slots": [
+    [
+     18,
+     0
+    ]
+   ],
+   "jp": "テ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3b4",
+   "ptr": "0x3b4",
+   "slots": [
+    [
+     18,
+     1
+    ]
+   ],
+   "jp": "デ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3b7",
+   "ptr": "0x3b7",
+   "slots": [
+    [
+     19,
+     0
+    ]
+   ],
+   "jp": "ト",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3ba",
+   "ptr": "0x3ba",
+   "slots": [
+    [
+     19,
+     1
+    ]
+   ],
+   "jp": "ド",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3bd",
+   "ptr": "0x3bd",
+   "slots": [
+    [
+     20,
+     0
+    ]
+   ],
+   "jp": "ナ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3c0",
+   "ptr": "0x3c0",
+   "slots": [
+    [
+     21,
+     0
+    ]
+   ],
+   "jp": "ニ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3c3",
+   "ptr": "0x3c3",
+   "slots": [
+    [
+     22,
+     0
+    ]
+   ],
+   "jp": "ヌ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3c6",
+   "ptr": "0x3c6",
+   "slots": [
+    [
+     23,
+     0
+    ]
+   ],
+   "jp": "ネ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3c9",
+   "ptr": "0x3c9",
+   "slots": [
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "ノ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3cc",
+   "ptr": "0x3cc",
+   "slots": [
+    [
+     25,
+     0
+    ]
+   ],
+   "jp": "ァ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3cf",
+   "ptr": "0x3cf",
+   "slots": [
+    [
+     26,
+     0
+    ]
+   ],
+   "jp": "ィ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3d2",
+   "ptr": "0x3d2",
+   "slots": [
+    [
+     27,
+     0
+    ]
+   ],
+   "jp": "ゥ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3d5",
+   "ptr": "0x3d5",
+   "slots": [
+    [
+     28,
+     0
+    ]
+   ],
+   "jp": "ェ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3d8",
+   "ptr": "0x3d8",
+   "slots": [
+    [
+     29,
+     0
+    ]
+   ],
+   "jp": "ォ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3db",
+   "ptr": "0x3db",
+   "slots": [
+    [
+     30,
+     0
+    ]
+   ],
+   "jp": "・",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3de",
+   "ptr": "0x3de",
+   "slots": [
+    [
+     31,
+     0
+    ]
+   ],
+   "jp": "：",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3e1",
+   "ptr": "0x3e1",
+   "slots": [
+    [
+     32,
+     0
+    ]
+   ],
+   "jp": "；",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3e4",
+   "ptr": "0x3e4",
+   "slots": [
+    [
+     33,
+     0
+    ]
+   ],
+   "jp": "／",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3e7",
+   "ptr": "0x3e7",
+   "slots": [
+    [
+     34,
+     0
+    ]
+   ],
+   "jp": "＝",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3ea",
+   "ptr": "0x3ea",
+   "slots": [
+    [
+     35,
+     0
+    ]
+   ],
+   "jp": "ハ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3ed",
+   "ptr": "0x3ed",
+   "slots": [
+    [
+     35,
+     1
+    ]
+   ],
+   "jp": "バ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3f0",
+   "ptr": "0x3f0",
+   "slots": [
+    [
+     35,
+     2
+    ]
+   ],
+   "jp": "パ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3f3",
+   "ptr": "0x3f3",
+   "slots": [
+    [
+     36,
+     0
+    ]
+   ],
+   "jp": "ヒ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3f6",
+   "ptr": "0x3f6",
+   "slots": [
+    [
+     36,
+     1
+    ]
+   ],
+   "jp": "ビ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3f9",
+   "ptr": "0x3f9",
+   "slots": [
+    [
+     36,
+     2
+    ]
+   ],
+   "jp": "ピ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3fc",
+   "ptr": "0x3fc",
+   "slots": [
+    [
+     37,
+     0
+    ]
+   ],
+   "jp": "フ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x3ff",
+   "ptr": "0x3ff",
+   "slots": [
+    [
+     37,
+     1
+    ]
+   ],
+   "jp": "ブ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x402",
+   "ptr": "0x402",
+   "slots": [
+    [
+     37,
+     2
+    ]
+   ],
+   "jp": "プ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x405",
+   "ptr": "0x405",
+   "slots": [
+    [
+     38,
+     0
+    ]
+   ],
+   "jp": "ヘ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x408",
+   "ptr": "0x408",
+   "slots": [
+    [
+     38,
+     1
+    ]
+   ],
+   "jp": "ベ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x40b",
+   "ptr": "0x40b",
+   "slots": [
+    [
+     38,
+     2
+    ]
+   ],
+   "jp": "ペ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x40e",
+   "ptr": "0x40e",
+   "slots": [
+    [
+     39,
+     0
+    ]
+   ],
+   "jp": "ホ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x411",
+   "ptr": "0x411",
+   "slots": [
+    [
+     39,
+     1
+    ]
+   ],
+   "jp": "ボ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x414",
+   "ptr": "0x414",
+   "slots": [
+    [
+     39,
+     2
+    ]
+   ],
+   "jp": "ポ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x417",
+   "ptr": "0x417",
+   "slots": [
+    [
+     40,
+     0
+    ]
+   ],
+   "jp": "マ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x41a",
+   "ptr": "0x41a",
+   "slots": [
+    [
+     41,
+     0
+    ]
+   ],
+   "jp": "ミ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x41d",
+   "ptr": "0x41d",
+   "slots": [
+    [
+     42,
+     0
+    ]
+   ],
+   "jp": "ム",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x420",
+   "ptr": "0x420",
+   "slots": [
+    [
+     43,
+     0
+    ]
+   ],
+   "jp": "メ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x423",
+   "ptr": "0x423",
+   "slots": [
+    [
+     44,
+     0
+    ]
+   ],
+   "jp": "モ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x426",
+   "ptr": "0x426",
+   "slots": [
+    [
+     45,
+     0
+    ]
+   ],
+   "jp": "ヤ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x429",
+   "ptr": "0x429",
+   "slots": [
+    [
+     46,
+     0
+    ]
+   ],
+   "jp": "ユ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x42c",
+   "ptr": "0x42c",
+   "slots": [
+    [
+     47,
+     0
+    ]
+   ],
+   "jp": "ヨ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x42f",
+   "ptr": "0x42f",
+   "slots": [
+    [
+     48,
+     0
+    ],
+    [
+     49,
+     0
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "data"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x432",
+   "ptr": "0x432",
+   "slots": [
+    [
+     50,
+     0
+    ]
+   ],
+   "jp": "ラ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x435",
+   "ptr": "0x435",
+   "slots": [
+    [
+     51,
+     0
+    ]
+   ],
+   "jp": "リ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x438",
+   "ptr": "0x438",
+   "slots": [
+    [
+     52,
+     0
+    ]
+   ],
+   "jp": "ル",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x43b",
+   "ptr": "0x43b",
+   "slots": [
+    [
+     53,
+     0
+    ]
+   ],
+   "jp": "レ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x43e",
+   "ptr": "0x43e",
+   "slots": [
+    [
+     54,
+     0
+    ]
+   ],
+   "jp": "ロ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x441",
+   "ptr": "0x441",
+   "slots": [
+    [
+     55,
+     0
+    ]
+   ],
+   "jp": "ワ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x444",
+   "ptr": "0x444",
+   "slots": [
+    [
+     56,
+     0
+    ]
+   ],
+   "jp": "ヲ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x447",
+   "ptr": "0x447",
+   "slots": [
+    [
+     57,
+     0
+    ]
+   ],
+   "jp": "ン",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x44a",
+   "ptr": "0x44a",
+   "slots": [
+    [
+     58,
+     0
+    ]
+   ],
+   "jp": "、",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x44d",
+   "ptr": "0x44d",
+   "slots": [
+    [
+     59,
+     0
+    ]
+   ],
+   "jp": "。",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x450",
+   "ptr": "0x450",
+   "slots": [
+    [
+     60,
+     0
+    ]
+   ],
+   "jp": "ッ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x453",
+   "ptr": "0x453",
+   "slots": [
+    [
+     61,
+     0
+    ]
+   ],
+   "jp": "ャ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x456",
+   "ptr": "0x456",
+   "slots": [
+    [
+     62,
+     0
+    ]
+   ],
+   "jp": "ュ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x459",
+   "ptr": "0x459",
+   "slots": [
+    [
+     63,
+     0
+    ]
+   ],
+   "jp": "ョ",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "todo"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x45c",
+   "ptr": "0x45c",
+   "slots": [
+    [
+     64,
+     0
+    ]
+   ],
+   "jp": "ー",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "keep"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x45f",
+   "ptr": "0x45f",
+   "slots": [
+    [
+     65,
+     0
+    ]
+   ],
+   "jp": "●",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "keep"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x462",
+   "ptr": "0x462",
+   "slots": [
+    [
+     66,
+     0
+    ]
+   ],
+   "jp": "◆",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "keep"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x465",
+   "ptr": "0x465",
+   "slots": [
+    [
+     67,
+     0
+    ]
+   ],
+   "jp": "★",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "keep"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x468",
+   "ptr": "0x468",
+   "slots": [
+    [
+     68,
+     0
+    ]
+   ],
+   "jp": "①",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "keep"
+  },
+  {
+   "id": "NameEntryData.fbec~11/005@0x46b",
+   "ptr": "0x46b",
+   "slots": [
+    [
+     69,
+     0
+    ]
+   ],
+   "jp": "②",
+   "en": "",
+   "max": 0,
+   "box": "myu0_name_entry_005",
+   "status": "keep"
+  }
+ ]
+}
