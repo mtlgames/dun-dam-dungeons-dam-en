@@ -30,4 +30,31 @@ local swaps = {
     end)
   end,
 }
-assert(swaps[SWAP], "swap.lua: no swap " .. tostring(SWAP))()
+-- sweep:TABLE:FROM-TO hands the screen the table's next rows at every redraw: each row it asks for becomes the next one
+-- not shown yet, the same one until the screen has been quiet for 10 frames. The getters take the row in r0
+-- (docs/re/flow.md, Tables).
+local GETTER = { ["013"] = 0x0203ee18, ["032"] = 0x0203ee30, ["000"] = 0x0203ee64, ["011"] = 0x0203ee7c,
+                 ["029"] = 0x0203ee94, ["003"] = 0x0203eeac, ["010"] = 0x0203eec4, ["015"] = 0x0203f3d0,
+                 ["028"] = 0x0203f248, ["044"] = 0x0203f7c8, ["045"] = 0x0203f800, ["046"] = 0x0203f7e4,
+                 ["047"] = 0x0203f81c, attack = 0x0203f838, attack_help = 0x0203f854 }
+local function sweep(tables, from, to)
+  local rows, next_row, last = {}, from, -100
+  local function give()
+    if L.frame - last > 10 then rows = {} end
+    last = L.frame
+    local row = memory.getregister("arm9.r0")
+    if not rows[row] then
+      rows[row] = next_row
+      next_row = next_row < to and next_row + 1 or from
+    end
+    set("r0", rows[row])
+  end
+  for name in tables:gmatch("[^,]+") do L.on_exec(assert(GETTER[name], "swap.lua: no table " .. name), give) end
+end
+
+local tables, from, to = SWAP:match("^sweep:([%w_,]+):(%d+)%-(%d+)$")
+if tables then
+  sweep(tables, tonumber(from), tonumber(to))
+else
+  assert(swaps[SWAP], "swap.lua: no swap " .. tostring(SWAP))()
+end

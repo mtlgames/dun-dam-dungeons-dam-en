@@ -22,7 +22,8 @@ import insert  # noqa: E402
 
 PACKS = {"event": "EventScriptPack.fbe/001/{:03d}~11/001", "chara": "CharaScriptPack.fbe/001/{:03d}~11/001",
          "shop": "ShopScriptPack.fbe/001/{:03d}~11/001"}
-DRAW = re.compile(r"DRAW (?:\S+ ){9}([0-9a-f]+)$", re.M)
+DRAW = re.compile(r"DRAW \S+ (\S+) \S+ \S+ (\S+) (\S+) (?:\S+ ){3}([0-9a-f]+)$", re.M)     # layer, x, y, text
+LINES = 8
 WILD = re.compile(rb"\xff[\x00\x01]\x04\x00|\xff\x01\x03\x00..|\xff\xff\x00\x00\x00|%-?\d*[sSdD]", re.S)
 BREAK = b"\xff\x00\x00\x00"
 BLANKS = re.compile(rb"^[ \xb0-\xbc]+|[ \xb0-\xbc]+$")     # padding (tools/engine.py, PAD)
@@ -55,6 +56,21 @@ def spoken(folder, known, rows):
     return {rows[leaf, n] for n in map(int, re.findall(r"^ROW \S+ (\d+)", known, re.M)) if (leaf, n) in rows}
 
 
+def blocks(log):
+    """Every text drawn, and every run of up to LINES texts drawn one after the other in one column, joined: the item
+    pages draw a description line by line."""
+    drawn = [(layer, x, int(y), bytes.fromhex(t).replace(BREAK, b"\n")) for layer, x, y, t in DRAW.findall(log)]
+    out = set()
+    for i, (layer, x, y, text) in enumerate(drawn):
+        out.add(text)
+        for layer2, x2, y2, more in drawn[i + 1:i + LINES]:
+            if (layer2, x2) != (layer, x) or not 8 <= y2 - y <= 20:
+                break
+            text, y = text + b"\n" + more, y2
+            out.add(text)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("runs", nargs="*", type=Path, default=[Path("work/qa/tour"), Path("work/qa/menus")])
@@ -79,10 +95,9 @@ def main():
             if folder.name[0] == "_":
                 continue
             got = spoken(folder, text, rows) if re.fullmatch(r"(event|chara|shop)_\d+", folder.name) else set()
-            for line in set(DRAW.findall(text)):
+            for line in blocks(text):
                 if line not in drawn_by:
-                    data = bytes.fromhex(line).replace(BREAK, b"\n")
-                    pieces = {data} | set(data.split(b"\n"))
+                    pieces = {line} | set(line.split(b"\n"))
                     hits = set().union(*(plain.get(BLANKS.sub(b"", p), set()) for p in pieces))
                     drawn_by[line] = hits | {i for i, rule in wild if any(rule.match(p) for p in pieces)}
                 got |= drawn_by[line]

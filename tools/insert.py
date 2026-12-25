@@ -37,6 +37,9 @@ REPORT_TEMPLATE = "ResultPhase.fbe/021@0x4d7"
 # party panel; names of 8 wide letters still run over.
 SQUAD_NAME = "arm9@0x0209a4c0"
 SQUAD_SUFFIX = ("'s Squad", "ｽｾｿd")
+# Several panels draw a string as a printf format: "10% of" came out as "100f" ("% o"). The Japanese has a full-width
+# sign there, so a "%" the original does not have as a code is stored as the look-alike glyph of tools/font_en.py.
+PERCENT = "ﾀ"
 FULL_WIDTH = {c: c + 0xFEE0 for c in range(0x21, 0x7F)} | {0x20: 0x3000}
 
 
@@ -54,6 +57,8 @@ def stored(entry, text):
         text = text.replace("%", "  %")
     if entry["id"] == SQUAD_NAME:
         text = text.replace(*SQUAD_SUFFIX)
+    if "%" not in entry["jp"]:
+        text = text.replace("%", PERCENT)
     if entry["box"].startswith(BREAK_CODE):
         text = text.replace("\n", "{var:00}")
     if not is_name(entry):

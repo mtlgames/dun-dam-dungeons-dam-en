@@ -27,6 +27,7 @@ import pool  # noqa: E402
 
 MENUS, SCENES = ROOT / "tools/debug/menus.tsv", ROOT / "tools/debug/scenes.tsv"
 ORIGINAL = "Dun-Dam - Dungeons & Dam.nds"
+LATE = "late:"             # start scenes with every building, mission and event unlocked (warp.lua, PROGRESS)
 WAIT, HOLD = 40, 8
 COLUMNS, TILES = 4, 12     # a sheet: whole frames at full size, 1030 px wide
 EMU = [sys.executable, "-X", "utf8", SKILL + "/scripts/emu.py"]
@@ -36,23 +37,34 @@ def table(path):
     return [line.split("\t") for line in path.read_text(encoding="utf-8").splitlines() if line and line[0] != "#"]
 
 
+def state(folder, scene):
+    """The savestate of a start scene; "late:SCENE" is the same scene at the end of the story."""
+    return folder / "late" / f"{scene[len(LATE):]}.dst" if scene.startswith(LATE) else folder / f"{scene}.dst"
+
+
 def states(rom, stamp, folder, scenes, jobs):
     """Every start scene as folder/SCENE.dst; the names that could not be reached."""
     if not pool.current(folder / "rom", stamp):
         shutil.rmtree(folder, ignore_errors=True)
         folder.mkdir(parents=True)
         pool.mark(folder / "rom", stamp)
-    missing = [s for s in scenes if not (folder / f"{s}.dst").is_file()]
-    if missing:
-        rows = {r[0]: r for r in table(SCENES)}
-        listing = folder / "scenes.tsv"
-        listing.write_text("".join("\t".join(rows[s]) + "\n" for s in missing), encoding="utf-8", newline="\n")
-        with open(folder / "regen.log", "w", encoding="utf-8") as log:
+    rows = {r[0]: r for r in table(SCENES)}
+    for late in (False, True):
+        some = [s for s in scenes if s.startswith(LATE) == late and not state(folder, s).is_file()]
+        if not some:
+            continue
+        out = folder / "late" if late else folder
+        out.mkdir(exist_ok=True)
+        listing = out / "scenes.tsv"
+        listing.write_text("".join("\t".join(rows[s.removeprefix(LATE)]) + "\n" for s in some), encoding="utf-8",
+                           newline="\n")
+        extra = ["--var", "PROGRESS=1", "--var", "TOWN_PRESSES=0"] if late else []
+        with open(out / "regen.log", "w", encoding="utf-8") as log:
             subprocess.run([sys.executable, "-X", "utf8", "tools/debug/regen.py", "regen", str(listing), "--rom",
-                            str(rom), "--warp", "tools/debug/warp.lua", "--out", str(folder), "--jobs", str(jobs),
-                            "--frames", "1500", "--var", "RICH=1"], stdin=subprocess.DEVNULL, stdout=log,
+                            str(rom), "--warp", "tools/debug/warp.lua", "--out", str(out), "--jobs", str(jobs),
+                            "--frames", "1500", "--var", "RICH=1", *extra], stdin=subprocess.DEVNULL, stdout=log,
                            stderr=subprocess.STDOUT)
-    return [s for s in scenes if not (folder / f"{s}.dst").is_file()]
+    return [s for s in scenes if not state(folder, s).is_file()]
 
 
 def sheets(folder, shots):
@@ -105,13 +117,12 @@ def main():
                                       encoding="ascii", newline="\n")
         parts = [h for h in helpers.split("+") if h != "-"]
         swap = [h for h in parts if h != "loot"]
-        files = ["drawlog"] + ["loot"] * ("loot" in parts) + ["swap"] * bool(swap)
+        load = "dofile(ROOT .. 'tools/debug/{}.lua')\n"
         lua = folder / "route.lua"
-        lua.write_text("".join([f"SWAP = '{s}'\n" for s in swap] +
-                               [f"dofile(ROOT .. 'tools/debug/{f}.lua')\n" for f in files]), encoding="ascii",
-                       newline="\n")
+        lua.write_text(load.format("drawlog") + load.format("loot") * ("loot" in parts) +
+                       "".join(f"SWAP = '{s}'\n" + load.format("swap") for s in swap), encoding="ascii", newline="\n")
         code = pool.run_cmd([*EMU, str(a.rom), "--out", str(folder), "--debugger", "--state-in",
-                             str(out / "_states" / f"{scene}.dst"), "--route", str(folder / "route.txt"), "--script",
+                             str(state(out / "_states", scene)), "--route", str(folder / "route.txt"), "--script",
                              str(lua), "--frames", str(frame), "--shots", ",".join(map(str, ends)), "--timeout",
                              "600"], folder / "emu.txt", 900)
         shots = [folder / f"f{f:06d}.png" for f in ends]

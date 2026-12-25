@@ -104,11 +104,14 @@ MIN_CUT, LONG_NAMES, NAME_FIELD = 14, 18, 36
 # FIX instead: the blanks fill exactly N bytes, up to a width in pixels; a longer name pushes the columns right.
 SQUAD_CUT = "ｽ".encode("cp932")[0]   # "'s " in the squad name (tools/font_en.py, LIGATURES)
 SQUAD_NAME_FUNC = 0x02035FF0         # r0 squad, r1 buffer, r2 name source
+# A string that starts with TIGHT (the font's 0 px blank) is drawn with its letters 1 px closer (MISSION_ROWS).
+DRAW_TEXT, TIGHT = 0x0206FE0C, 0xB0
 PAD = f"""
     b pad_name                  @ RESIDENT
     b fix_name                  @ RESIDENT + 4: r0 NUL-terminated buffer, r1 = N, r2 = px; returns max(N, length)
     b set_name                  @ RESIDENT + 8: r0 name, r1 record or 0 (flags of cmp r1, #0 still set)
     b leader_name               @ RESIDENT + 12: r0 squad, r1 buffer
+    b tight_text                @ RESIDENT + 16: r1 text layer, r2 text item: DRAW_TEXT, tighter after a TIGHT byte
 pad_name:
     push {{r4, r5, r6, r7, r8, lr}}
     cmp r0, #0
@@ -285,7 +288,20 @@ cut:
     mov r2, #0
     strb r2, [r4]
     pop {{r4, pc}}
-wide_px:                        @ r6, r12 = a two-byte character -> r12 = its advance
+tight_text:
+    push {{r4, r5, r6, lr}}
+    mov r4, r1
+    ldrsh r5, [r4, #0x3c]       @ letter spacing of text typed out letter by letter, as list rows are
+    ldr r3, [r2, #4]
+    cmp r3, #0
+    ldrbne r3, [r3]
+    cmp r3, #{TIGHT}
+    subeq r3, r5, #1
+    strheq r3, [r4, #0x3c]
+    bl {DRAW_TEXT}
+    strh r5, [r4, #0x3c]
+    pop {{r4, r5, r6, pc}}
+wide_px:                       @ r6, r12 = a two-byte character -> r12 = its advance
     cmp r6, #0x82               @ 82 4f-9a: full-width digits and letters (an item's "+5"), drawn like ASCII
     bne kana
     cmp r12, #0x4f
@@ -339,6 +355,39 @@ MISSION_LIST = (mission_row(0x0207881C) + mission_row(0x020788B8)
                     (0x020789F0, 0xEBFEF57E), (0x02078AA0, 0xEBFEF552), (0x02078B48, 0xEBFEF528))])
 
 
+# Mission menu, the lists of invasions ("%s %s" of dungeon and mission) and explorations (the two names joined without a
+# blank by strcpy and strcat): "Flame Labyrinth Mana Source Hunt" is 177 px in a box of 150, so the rows are drawn TIGHT.
+# The explorations use the invasions' format too. The mission buttons' text starts at 13 instead of 18 ("Explore").
+ROW_FORMATS = (0x020F0E3C, 0x020F0E44, 0x020F0E4C, 0x020F0E54)
+ROW_OLD, ROW_NEW = (struct.unpack("<2I", s) for s in (b"%s %s\0\0\0", bytes([TIGHT]) + b"%s %s\0\0"))
+SPRINTF = 0x0201C7AC
+MISSION_ROWS = ([(at + 4 * i, ROW_OLD[i], ROW_NEW[i]) for at in ROW_FORMATS for i in range(2)]
+                + [(0x020D7CD8, 0xE3A01012, 0xE3A0100D)]    # mov r1, #13
+                + [(0x020D81F0 + 4 * i, old, new) for i, (old, new) in enumerate((
+                    (0xE28D000C, 0xE59F106C),               # ldr r1, [pc, #0x6c]: the exploration table 0x020f0ddc
+                    (0xE1A01007, 0xE7912189),               # ldr r2, [r1, sb, lsl #3]
+                    (0xEBFD118E, 0xE59F1068),               # ldr r1, [pc, #0x68]: the menu words 0x0209bddc
+                    (0xE59F1060, 0xE7913102),               # ldr r3, [r1, r2, lsl #2]: the mission
+                    (0xE28D000C, 0xE1A02007),               # mov r2, r7: the dungeon
+                    (0xE7912189, 0xE51F1148),               # ldr r1, [pc, #-0x148]: 0x020f0e3c, the format
+                    (0xE59F1058, 0xE28D000C),               # add r0, sp, #0xc
+                    (0xE7911102, branch_link(0x020D820C, SPRINTF)),
+                    (0xEBFD11CE, 0xE1A00000)))])            # nop
+
+
+# The squad's mission box is 100 px wide: "%s %s\n" of dungeon and "Invasion"/"Exploration", then the mission. The mission
+# says which of the two it is, so the first line is the dungeon alone.
+MISSION_BOX = [(at + 4 * i, old, new) for at in (0x020F0FC8, 0x020F0FD0) for i, (old, new) in enumerate(zip(
+    struct.unpack("<2I", b"%s %s\n\0\0"), struct.unpack("<2I", b"%s\n" + bytes(5))))]
+
+# Status pages: a change of member wipes the numbers with rectangles that began at 48, 55, 183 and 56, over the end of
+# "Discontent", "Knowledge", "Toughness" and "Leader Skill". They begin behind the labels now (62 or 190), and end where
+# they did. tools/cut_labels.py finds labels cut like this.
+STATUS_WIPES = [(0x02068C1C, 0xE3A01030, 0xE3A0103E), (0x02068C28, 0xE1A03001, 0xE3A03022),    # x 62, width 34
+                (0x02068C40, 0xE3A01037, 0xE3A0103E), (0x02068C48, 0xE3A03040, 0xE3A03039),    # x 62, width 57
+                (0x02068C60, 0xE3A010B7, 0xE3A010BE), (0x02068C68, 0xE3A03040, 0xE3A03039),    # x 190, width 57
+                (0x02069AC0, 0xE3A01038, 0xE3A0103E)]                                          # x 62
+
 # Daily report, building rows: three digits go behind the 6-letter label (tools/insert.py, REPORT_TEMPLATE).
 REPORT_DIGITS = [(0x020B9AE8, 0xE2800004, 0xE2800006)]  # add r0, r0, #4 -> #6
 
@@ -383,14 +432,15 @@ EQUIP_NAME = [(at, 0xE28D1020, 0xE28D1000) for at in (0x020B6EA0, 0x020B6EAC)]  
 MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 = 0xE1A00004, 0xE1A00006, 0xE284000C
 LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000, 0xE7C43000)
 PATCHES = {  # module (overlay number): [(address, old word, new word)]
-    "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS
-    + [(PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT)),
+    "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS + STATUS_WIPES
+    + [(0x0206E39C, 0xEB00069A, branch_link(0x0206E39C, RESIDENT + 16)),            # the one call of DRAW_TEXT
+       (PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT)),
        (0x020341FC, 0x059F1028, branch(0x020341FC, RESIDENT + 8))]           # the hero's setter: set_name
     + call_fix(0x0206C9A0, LOOP_R4, MOV_R0_R4, 169, 0x0206C9C8)
     + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000, 0xE7C43000), MOV_R0_R4, 195, 0x0206CA40)
     + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000, 0xE7C63000), MOV_R0_R6, 160, 0x0206CAAC),
     5: REPORT_DIGITS,
-    6: NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
+    6: MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
     + moved([(0x020B6EFC, 0xE350001C)], 0x1C)
     + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000, 0xE2800002), ADD_R0_R4_12, 182, 0x020B6F2C),
 }

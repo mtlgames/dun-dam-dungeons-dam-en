@@ -149,13 +149,25 @@ end
 -- The daily report (ov5) shows its pages from story steps 2 (level up, town funds), 4, 8 (items to take home) and 18 on.
 local STORY_STEP = 0x020ae9a8
 
--- --var PROGRESS=N, a sum: 1 a late story step, 2 every event flag, 4 every building built (docs/re/flow.md, Progress)
-local BUILDINGS, FLAGS = 0x020ae9bc, 0x020aea34
+-- --var PROGRESS=1: the end of the story. No ruined building, two damaged ones, every exploration mission, a known
+-- dungeon with every room seen, a late story step (docs/re/flow.md, Progress)
+local BUILDINGS, MISSIONS, DUNGEON = 0x020ad948, 0x020ae48c, 0x020ae498
+local progress_done = false
 local function progress()
-  local n = PROGRESS
-  if n % 2 >= 1 then memory.writeword(STORY_STEP, 200) end
-  if n % 4 >= 2 then for a = FLAGS, FLAGS + 0x1c, 4 do memory.writedword(a, 0xffffffff) end end
-  if n % 8 >= 4 then for a = BUILDINGS, BUILDINGS + 9 do memory.writebyte(a, 2) end end
+  memory.writeword(STORY_STEP, 200)
+  if progress_done then return end
+  progress_done = true
+  for b = 0, 9 do
+    local a = BUILDINGS + 16 * b
+    local flags = memory.readbyte(a + 12)
+    memory.writebyte(a + 12, flags - flags % 2)
+    memory.writeword(a + 8, (b == 2 or b == 8) and 40 or 100)
+  end
+  for m = 1, 10 do memory.writebyte(MISSIONS + m, 1) end
+  local d = memory.readdword(DUNGEON)
+  if math.floor(d / 0x400) % 2 == 1 then memory.writedword(DUNGEON, d - 0x400) end
+  memory.writedword(DUNGEON + 4, 0xffffffff)
+  memory.writedword(DUNGEON + 8, 0xffffffff)
 end
 
 -- The bestiary and the encyclopedia are one screen with a mode word (0, 1); facility 9 of the scene list is mode 1.
@@ -169,7 +181,10 @@ local swapped = false
 L.on_exec(CHANGE_PHASE, function()
   local p = r(0)
   if RICH and p ~= PHASE.title then rich() end
-  if PROGRESS and (p == PHASE.town or p == PHASE.organize or p == PHASE.night) then progress() end
+  if PROGRESS and (p == PHASE.town or p == PHASE.organize or p == PHASE.night) then
+    progress()
+    if kind == "menu" then reached = true end   -- no tutorial at the late step, so its hook does not run
+  end
   if RICH and phase_swap == PHASE.result then memory.writeword(STORY_STEP, 20) end
   if facility and p == PHASE.organize and not swapped then
     swapped = true

@@ -1,4 +1,5 @@
 """The code the build puts into the game (tools/engine.py, PAD), run on an ARM core, and the sizes it must keep."""
+import re
 import sys
 from pathlib import Path
 
@@ -13,7 +14,7 @@ import insert  # noqa: E402
 BUF, SRC, STACK, END = 0x02100000, 0x02101000, 0x02110000, 0x02120000
 HERO = 0x020ACB78    # the hero's name
 ADVANCE = 6          # every ASCII glyph of the made-up font
-PAD_NAME, FIX_NAME, SET_NAME, LEADER_NAME = 0, 4, 8, 12
+PAD_NAME, FIX_NAME, SET_NAME, LEADER_NAME, TIGHT_TEXT = 0, 4, 8, 12, 16
 Z = 1 << 30
 
 
@@ -116,11 +117,40 @@ def test_leader_name_cuts_the_squad_suffix():
     assert cstr(call(LEADER_NAME, SRC, BUF, name=b"none")[0]) == b"none"
 
 
+def test_marked_strings_are_drawn_tighter():
+    """tight_text lowers the canvas's letter spacing while DRAW_TEXT runs, for a string that starts with TIGHT only."""
+    layer, item = 0x02102000, 0x02103000
+    for text, spacing in ((bytes([engine.TIGHT]) + b"Tunnel 13", 1), (b"Tunnel 13", 2), (None, 2)):
+        mu = unicorn.Uc(unicorn.UC_ARCH_ARM, unicorn.UC_MODE_ARM)
+        mu.mem_map(0x02000000, 0x200000)
+        mu.mem_write(engine.RESIDENT, engine.resident(Font()))
+        stub = "ldrsh r0, [r1, #0x3c]; strh r0, [r1, #0x40]; mov r0, #7; mov r3, #0; bx lr"
+        mu.mem_write(engine.DRAW_TEXT, bytes(
+            keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(stub, engine.DRAW_TEXT)[0]))
+        mu.mem_write(SRC, (text or b"") + b"\0")
+        mu.mem_write(layer + 0x3C, (2).to_bytes(2, "little"))
+        mu.mem_write(item + 4, (SRC if text else 0).to_bytes(4, "little"))
+        for reg, value in ((arm_const.UC_ARM_REG_R1, layer), (arm_const.UC_ARM_REG_R2, item),
+                           (arm_const.UC_ARM_REG_SP, STACK), (arm_const.UC_ARM_REG_LR, END)):
+            mu.reg_write(reg, value)
+        mu.emu_start(engine.RESIDENT + TIGHT_TEXT, END, count=1000)
+        half = lambda at: int.from_bytes(mu.mem_read(at, 2), "little")
+        assert (half(layer + 0x40), half(layer + 0x3C), mu.reg_read(arm_const.UC_ARM_REG_R0)) == (spacing, 2, 7)
+
+
 def test_squad_names_fit_their_16_byte_buffers():
     entry = next(e for d in insert.docs() for e in d["entries"] if e["id"] == insert.SQUAD_NAME)
     stored = insert.raw(insert.stored(entry, entry["en"]), entry["id"])
     assert stored.startswith(b"%s") and len(stored) - 2 + engine.NAME_BYTES + 1 <= 16
     assert insert.NAME_LENGTH <= engine.NAME_BYTES
+
+
+def test_no_percent_sign_becomes_a_printf_code():
+    """Panels draw strings as printf formats: "10% of" was drawn as "100f"."""
+    code = re.compile(r"%[-+ #0]*\d*(?:\.\d+)?[A-Za-z%]?")
+    for e in (e for d in insert.docs() for e in d["entries"] if e.get("en")):
+        assert sorted(code.findall(insert.stored(e, e["en"]).strip())) == sorted(code.findall(e["jp"].strip())) \
+            or e["id"] == insert.REPORT_TEMPLATE, e["id"]
 
 
 def test_item_names_with_prefix_fit_their_field():

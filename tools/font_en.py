@@ -39,8 +39,9 @@ ADDED = dict(zip("$*+`", "ｦｧｨｩ"))
 # Blanks of 0..12 px (bytes 0xB0..0xBC), for the column padding of tools/engine.py.
 BLANKS = "ｰｱｲｳｴｵｶｷｸｹｺｻｼ"
 # Several characters in one glyph, drawn as the characters would be: "'s Squad" is 5 bytes as "ｽｾｿd", so a squad name
-# fits the 16-byte buffers made for a Japanese one (tools/insert.py, SQUAD_NAME).
-LIGATURES = {"ｽ": "'sｳ", "ｾ": "Sq", "ｿ": "ua"}
+# fits the 16-byte buffers made for a Japanese one (tools/insert.py, SQUAD_NAME). "ﾀ" is a "%" that the game's printf
+# leaves alone (tools/insert.py, PERCENT).
+LIGATURES = {"ｽ": "'sｳ", "ｾ": "Sq", "ｿ": "ua", "ﾀ": "%"}
 
 
 def with_shadow(rows, font):
