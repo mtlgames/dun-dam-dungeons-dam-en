@@ -241,6 +241,18 @@ SQUAD_COLUMN = [(0x020F058C + 4 * i, old, new) for i, (old, new) in enumerate(zi
     struct.unpack("<4I", b"%s            \0\0"), struct.unpack("<4I", b"%s" + b"\xbc" * 7 + bytes(7))))]
 
 
+# Mission list: mission at 8, squads at 78 and 162 (14 * 5 or 11, + 8). Mission names need 92 px: mission at 4, squads at
+# 100 and 178 (13 * 6 or 12, + 22); tools/gfx_en.py moves the two upright lines of the row sprite to match.
+def mission_row(mul_eq):
+    """The four words that compute a squad's x, from the `moveq r1` on (the mul at mul_eq + 0xc stays)."""
+    return [(mul_eq, 0x03A01005, 0x03A01006), (mul_eq + 4, 0x13A0100B, 0x13A0100C), (mul_eq + 8, 0xE3A0000E, 0xE3A0000D)]
+
+
+MISSION_LIST = (mission_row(0x0207881C) + mission_row(0x020788B8)
+                + [(at, 0xE2801008, 0xE2801016) for at in (0x0207882C, 0x020788C8)]          # add r1, r0, #22
+                + [(at, 0xE3A01008, 0xE3A01004) for at in (0x020787F0, 0x02078894, 0x0207891C)])  # mov r1, #4
+
+
 def call_fix(at, first_words, buffer, size, after):
     """Four words over the head of an inline padding loop: FIX(buffer, size), then on past the loop. `buffer` is the
     instruction that sets r0."""
@@ -251,7 +263,7 @@ def call_fix(at, first_words, buffer, size, after):
 MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 = 0xE1A00004, 0xE1A00006, 0xE284000C
 LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000)
 PATCHES = {  # module (overlay number): [(address, old word, new word)]
-    "arm9": UNALIGNED_CODES + HERO_NAME + [(PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT))]
+    "arm9": UNALIGNED_CODES + HERO_NAME + MISSION_LIST + [(PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT))]
     + call_fix(0x0206C9A0, LOOP_R4, MOV_R0_R4, 0x1A, 0x0206C9C8)
     + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000), MOV_R0_R4, 0x1E, 0x0206CA40)
     + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000), MOV_R0_R6, 0x16, 0x0206CAAC),

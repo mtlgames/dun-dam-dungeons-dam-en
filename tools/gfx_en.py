@@ -431,6 +431,23 @@ def images(key):
     return out
 
 
+MISSION_ROW = "CommonInterface.fbe/037/002"  # tiles of the mission list's rows (8bpp, 64x32 objects, 128 B a step)
+# upright lines moved for the English columns (tools/engine.py, MISSION_LIST): (tile number of the object, from x, to x)
+MISSION_LINES = [(32, 3, 32), (16, 31, 46)]
+ROW_PLATE, ROW_LINE = 31, 28
+
+
+def move_lines(old):
+    data = bytearray(old)
+    for tile, from_x, to_x in MISSION_LINES:
+        for y in range(15):  # the sixteenth row is the bottom border
+            at = [tile * 128 + (y // 8 * 8 + x // 8) * 64 + y % 8 * 8 + x % 8 for x in (from_x, to_x)]
+            if (data[at[0]], data[at[1]]) != (ROW_LINE, ROW_PLATE):
+                raise ValueError(f"gfx_en.py: no line at x {from_x} of tile {tile}, row {y}")
+            data[at[0]], data[at[1]] = ROW_PLATE, ROW_LINE
+    return bytes(data)
+
+
 def leaves():
     """{tile leaf path: function(old bytes) -> new bytes} for tools/insert.py rebuild()."""
     return {split(key)[2]: (lambda old, key=key: write(key, images(key), old))
