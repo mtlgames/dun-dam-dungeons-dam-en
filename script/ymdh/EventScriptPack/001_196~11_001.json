@@ -6,10 +6,10 @@
    "id": "EventScriptPack.fbe/001/196~11/001:0",
    "ptr": 0,
    "jp": "{var:04}の見つめる先には、\n封印されたテレードの姿がある。",
-   "en": "",
+   "en": "Before {var:04}'s eyes was\nthe sealed form of Teredo.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     0,
     1
@@ -28,20 +28,20 @@
    "id": "EventScriptPack.fbe/001/196~11/001:3",
    "ptr": 3,
    "jp": "「……必ず、倒してみせる」",
-   "en": "",
+   "en": "\"...I will defeat you. No matter what.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/196~11/001:4",
    "ptr": 4,
    "jp": "決意を心に刻み、{var:04}は\nテレードを睨みつけるのだった。",
-   "en": "",
+   "en": "With that vow carved into his\nheart, {var:04} glared at Teredo.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     4,

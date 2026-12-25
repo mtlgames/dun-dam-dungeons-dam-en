@@ -15,10 +15,10 @@
    "id": "ShopScriptPack.fbe/001/056~11/001:1",
    "ptr": 1,
    "jp": "「{var:04}坊か\nダムが泣いておる。\n急ぎ補修を頼むぞ」",
-   "en": "",
+   "en": "\"{var:04}, my boy. The dam is weeping.\nSee to the repairs, and quickly now.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "クロヴェ",
    "lines": [
     1,

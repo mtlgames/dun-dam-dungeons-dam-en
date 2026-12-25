@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:1",
    "ptr": 1,
    "jp": "「{var:04}」",
-   "en": "",
+   "en": "\"{var:04}\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア"
   },
   {
@@ -34,10 +34,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:3",
    "ptr": 3,
    "jp": "「姉さん？　どうしたんです？」",
-   "en": "",
+   "en": "\"Sis? What is it?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -53,10 +53,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:5",
    "ptr": 5,
    "jp": "「あなた、日誌って書いてる？」",
-   "en": "",
+   "en": "\"Tell me, are you keeping a journal?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア"
   },
   {
@@ -72,10 +72,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:7",
    "ptr": 7,
    "jp": "「日誌ですか？」",
-   "en": "",
+   "en": "\"A journal?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -91,10 +91,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:9",
    "ptr": 9,
    "jp": "「そうよ。\nお父様も何度か書いてたじゃない。",
-   "en": "",
+   "en": "\"Yes, a journal. Father used to write\nin one now and then, remember?",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア",
    "lines": [
     9,
@@ -114,10 +114,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:12",
    "ptr": 12,
    "jp": "今はあなたが防衛の責任者なんだ\nから、ちゃんと書いておかないと」",
-   "en": "",
+   "en": "You're the one in charge of the defense\nnow, so you need to keep it up properly.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア",
    "lines": [
     12,
@@ -137,10 +137,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:15",
    "ptr": 15,
    "jp": "「あ……そうでした」",
-   "en": "",
+   "en": "\"Oh... You're right.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -156,10 +156,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:17",
    "ptr": 17,
    "jp": "「……忘れてたんでしょ」",
-   "en": "",
+   "en": "\"...You forgot, didn't you?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア"
   },
   {
@@ -175,10 +175,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:19",
    "ptr": 19,
    "jp": "「はい……すいません」",
-   "en": "",
+   "en": "\"Yes... Sorry.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -194,10 +194,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:21",
    "ptr": 21,
    "jp": "「仕方ないわね。\nわたしも手伝ってあげるわ。",
-   "en": "",
+   "en": "\"Honestly. Fine, I'll help you with it.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア",
    "lines": [
     21,
@@ -217,10 +217,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:24",
    "ptr": 24,
    "jp": "神殿で待っているから、\n後でちゃんと来なさいよ」",
-   "en": "",
+   "en": "I'll be waiting at the temple, so\nyou'd better show up later.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア",
    "lines": [
     24,
@@ -231,10 +231,10 @@
    "id": "EventScriptPack.fbe/001/007~11/001:26",
    "ptr": 26,
    "jp": "神殿で『記録』が\n選択出来るようになった。",
-   "en": "",
+   "en": "'Records' can now be\nselected at the temple.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     26,
     27

@@ -15,10 +15,10 @@
    "id": "ShopScriptPack.fbe/001/046~11/001:1",
    "ptr": 1,
    "jp": "「やっと片付きましたね。\nお客様からもそれなりと\n好評をいただいていますよ」",
-   "en": "",
+   "en": "\"It is tidied up at last. Our\nguests have had some rather\nkind things to say about it, too.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マクサ",
    "lines": [
     1,
@@ -30,10 +30,10 @@
    "id": "ShopScriptPack.fbe/001/046~11/001:4",
    "ptr": 4,
    "jp": "酒場が快適になった。\n日ごとの不満度上昇がやや減少し\nた。",
-   "en": "",
+   "en": "The Tavern became more comfortable.\nDaily Discontent gain fell slightly.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     4,
     5,
@@ -44,10 +44,10 @@
    "id": "ShopScriptPack.fbe/001/046~11/001:7",
    "ptr": 7,
    "jp": "酒場の耐久度が上昇した。\n最大雇用人数が増えた。",
-   "en": "",
+   "en": "The Tavern's Durability rose.\nThe hiring limit went up.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     7,
     8

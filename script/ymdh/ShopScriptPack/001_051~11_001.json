@@ -15,10 +15,10 @@
    "id": "ShopScriptPack.fbe/001/051~11/001:1",
    "ptr": 1,
    "jp": "「ちょっと倉庫が広がったのよ。",
-   "en": "",
+   "en": "\"The depot's gotten a bit bigger, it has!",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "カーマット"
   },
   {
@@ -34,10 +34,10 @@
    "id": "ShopScriptPack.fbe/001/051~11/001:3",
    "ptr": 3,
    "jp": "あとほれ、今夜分の照明。\nちょっと出力も上がって\n明るくなったのよ」",
-   "en": "",
+   "en": "And here, the lighting for tonight.\nIt's a little more powerful now,\nso it's nice and bright, it is!\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "カーマット",
    "lines": [
     3,
@@ -49,10 +49,10 @@
    "id": "ShopScriptPack.fbe/001/051~11/001:6",
    "ptr": 6,
    "jp": "倉庫の耐久度が上昇した。\n夜間照明（基本命中上昇）が\n改良された。",
-   "en": "",
+   "en": "The Depot's Durability rose.\nThe night lighting (base Accuracy up)\nwas improved.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     6,
     7,
@@ -63,10 +63,10 @@
    "id": "ShopScriptPack.fbe/001/051~11/001:9",
    "ptr": 9,
    "jp": "倉庫が広がった。",
-   "en": "",
+   "en": "The Depot got bigger.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/051~11/001:10",

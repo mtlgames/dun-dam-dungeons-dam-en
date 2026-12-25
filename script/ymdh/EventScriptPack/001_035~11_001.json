@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/035~11/001:1",
    "ptr": 1,
    "jp": "「{var:04}」",
-   "en": "",
+   "en": "\"{var:04}\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -34,10 +34,10 @@
    "id": "EventScriptPack.fbe/001/035~11/001:3",
    "ptr": 3,
    "jp": "「何？」",
-   "en": "",
+   "en": "\"What is it?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -53,10 +53,10 @@
    "id": "EventScriptPack.fbe/001/035~11/001:5",
    "ptr": 5,
    "jp": "「こっち」",
-   "en": "",
+   "en": "\"This way.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -72,10 +72,10 @@
    "id": "EventScriptPack.fbe/001/035~11/001:7",
    "ptr": 7,
    "jp": "「え？」",
-   "en": "",
+   "en": "\"Huh?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -91,10 +91,10 @@
    "id": "EventScriptPack.fbe/001/035~11/001:9",
    "ptr": 9,
    "jp": "「ちょ、ちょっとエルカ！？」",
-   "en": "",
+   "en": "\"H-Hey, Elca!?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -110,20 +110,20 @@
    "id": "EventScriptPack.fbe/001/035~11/001:11",
    "ptr": 11,
    "jp": "「ここ」",
-   "en": "",
+   "en": "\"Here.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/035~11/001:12",
    "ptr": 12,
    "jp": "水晶玉の前まで{var:04}を\n連れてくると、エルカは以前の\n迷宮を映し出した。",
-   "en": "",
+   "en": "Elca led {var:04} up to the crystal ball\nand made it show a dungeon from before.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     12,
@@ -144,10 +144,10 @@
    "id": "EventScriptPack.fbe/001/035~11/001:16",
    "ptr": 16,
    "jp": "「あれ？　ここって……」",
-   "en": "",
+   "en": "\"Oh? Isn't this...?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -163,10 +163,10 @@
    "id": "EventScriptPack.fbe/001/035~11/001:18",
    "ptr": 18,
    "jp": "「そう。この前までの迷宮。\n探索できると思う。\n……死霊はいるけど」",
-   "en": "",
+   "en": "\"Yes. The last dungeon. Can explore it,\nI think. ...There are wraiths, though.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     18,
@@ -187,20 +187,20 @@
    "id": "EventScriptPack.fbe/001/035~11/001:22",
    "ptr": 22,
    "jp": "「そっか。わかったよ、エルカ」",
-   "en": "",
+   "en": "\"I see. Got it, Elca.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/035~11/001:23",
    "ptr": 23,
    "jp": "第２１坑道の\n探索任務が追加された。\n編成からの選択が可能になった。",
-   "en": "",
+   "en": "New exploration mission: Tunnel 21. You\ncan now select it in Squad Formation.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     23,
     24,

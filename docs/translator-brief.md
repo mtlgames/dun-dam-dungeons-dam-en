@@ -59,7 +59,13 @@ wording that passes for now.
 - Suggested names (`myu0_name_entry_007`): at most 8 letters, a plain romanisation or the English word they stand for; no two alike.
 
 ## Mistakes from earlier batches
-- (added as batches are reviewed)
+- Facility names are lower case in running dialogue and narration (the smithy, the depot, the clinic, the tavern), capitals only in menus, tutorials and unlock messages.
+- Cries and gasps are English: no "Uuh", "Fweeeh", "Ugyah", "Hwah", "Kyui". Crying is "Sniff", "Waaah"; a shriek is "Eek!", "Eeep!".
+- 溺れた of someone who lived: "nearly drowned" / "were drowning", never "drowned".
+- A speaker who uses the listener's name (「{var:04}が正しい」) says "you" in English; one who talks of an absent person does not.
+- No doubled vocative ("{var:04}-kun, my boy") where the Japanese has one.
+- Match every quote mark: a line whose 「 closes in a later box stays open in English too.
+- American English: no "Well done, you!", "Best ever, today too!".
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.

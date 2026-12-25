@@ -6,10 +6,10 @@
    "id": "DataBase.fbe/037:0",
    "ptr": 0,
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:1",
@@ -24,10 +24,10 @@
    "id": "DataBase.fbe/037:2",
    "ptr": 2,
    "jp": "命中率、威力はやや下がる",
-   "en": "",
+   "en": "Slightly lower accuracy and power",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:3",
@@ -42,10 +42,10 @@
    "id": "DataBase.fbe/037:4",
    "ptr": 4,
    "jp": "飛行系の魔物には威力が高い",
-   "en": "",
+   "en": "High power against flying monsters",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:5",
@@ -60,10 +60,10 @@
    "id": "DataBase.fbe/037:6",
    "ptr": 6,
    "jp": "威力はやや下がる",
-   "en": "",
+   "en": "Slightly lower power",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:7",
@@ -96,28 +96,28 @@
    "id": "DataBase.fbe/037:10",
    "ptr": 10,
    "jp": "威力を下げない",
-   "en": "",
+   "en": "without losing power",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:11",
    "ptr": 11,
    "jp": "装備武器に対応した魔法を放つ。",
-   "en": "",
+   "en": "Casts the magic that suits the equipped weapon",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:12",
    "ptr": 12,
    "jp": "装備武器に対応した魔法を放つ。",
-   "en": "",
+   "en": "Casts the magic that suits the equipped weapon",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:13",
@@ -141,37 +141,37 @@
    "id": "DataBase.fbe/037:15",
    "ptr": 15,
    "jp": "火薬、ＭＰがないとそれぞれ威力半減",
-   "en": "",
+   "en": "No gunpowder: half power. No MP: half power",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:16",
    "ptr": 16,
    "jp": "爆発させる横範囲攻撃",
-   "en": "",
+   "en": "a wide explosion, hitting a whole row",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:17",
    "ptr": 17,
    "jp": "ＭＰ不足時は殴りのみ",
-   "en": "",
+   "en": "Only strikes if short on MP",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:18",
    "ptr": 18,
    "jp": "を放つ",
-   "en": "",
+   "en": "the equipped weapon",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:19",
@@ -195,37 +195,37 @@
    "id": "DataBase.fbe/037:21",
    "ptr": 21,
    "jp": "薬品があれば使用し、回復する。",
-   "en": "",
+   "en": "heals them, using medicine if there is any",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:22",
    "ptr": 22,
    "jp": "薬品の力を引き出し、高回復する。",
-   "en": "",
+   "en": "heals them greatly, drawing on medicine's power",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:23",
    "ptr": 23,
    "jp": "象とし、敵を殴り、ダメージの１割、味方",
-   "en": "",
+   "en": "and an enemy. Strikes the enemy, and 10% of the",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:24",
    "ptr": 24,
    "jp": "し、自分の最大ＨＰの５％まで対象のダ",
-   "en": "",
+   "en": "and takes damage in their place, up to 5% of the",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:25",
@@ -249,19 +249,19 @@
    "id": "DataBase.fbe/037:27",
    "ptr": 27,
    "jp": "御力を上昇する。ＭＰ不足時は効果なし",
-   "en": "",
+   "en": "Magic Defense. No effect if short on MP",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:28",
    "ptr": 28,
    "jp": "とする。対象を薬品があれば使用し、",
-   "en": "",
+   "en": "the one beside them. Uses any medicine there is",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:29",
@@ -276,10 +276,10 @@
    "id": "DataBase.fbe/037:30",
    "ptr": 30,
    "jp": "命中率の高い攻撃",
-   "en": "",
+   "en": "Attack with high accuracy",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:31",
@@ -294,46 +294,46 @@
    "id": "DataBase.fbe/037:32",
    "ptr": 32,
    "jp": "高クリティカル攻撃　",
-   "en": "",
+   "en": "Attack with a high critical rate ",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:33",
    "ptr": 33,
    "jp": "命中率がやや下がる",
-   "en": "",
+   "en": "Slightly lower accuracy",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:34",
    "ptr": 34,
    "jp": "狙うことで、やや回避ダウン",
-   "en": "",
+   "en": "Aiming slightly lowers Evasion",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:35",
    "ptr": 35,
    "jp": "命中率が低いがクリティカル率が高い",
-   "en": "",
+   "en": "Low accuracy, but a high critical rate",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:36",
    "ptr": 36,
    "jp": "命中率が高い",
-   "en": "",
+   "en": "High accuracy",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:37",
@@ -456,46 +456,46 @@
    "id": "DataBase.fbe/037:50",
    "ptr": 50,
    "jp": "食により味方全体のＨＰＭＰをやや回復",
-   "en": "",
+   "en": "The food restores a little HP and MP to all allies",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:51",
    "ptr": 51,
    "jp": "以降ダメージＵＰ１０％",
-   "en": "",
+   "en": "Damage +10% from then on",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:52",
    "ptr": 52,
    "jp": "以降ダメージＵＰ１０％",
-   "en": "",
+   "en": "Damage +10% from then on",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:53",
    "ptr": 53,
    "jp": "縦列範囲攻撃",
-   "en": "",
+   "en": "Hits a whole column",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:54",
    "ptr": 54,
    "jp": "全体攻撃",
-   "en": "",
+   "en": "Hits all enemies",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:55",
@@ -510,28 +510,28 @@
    "id": "DataBase.fbe/037:56",
    "ptr": 56,
    "jp": "命中率、威力はやや下がる",
-   "en": "",
+   "en": "Slightly lower accuracy and power",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:57",
    "ptr": 57,
    "jp": "無属性魔法攻撃",
-   "en": "",
+   "en": "Non-elemental magic attack",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:58",
    "ptr": 58,
    "jp": "放つ。",
-   "en": "",
+   "en": "the equipped weapon",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:59",
@@ -555,19 +555,19 @@
    "id": "DataBase.fbe/037:61",
    "ptr": 61,
    "jp": "殴る。　ＭＰ不足時は殴りのみ",
-   "en": "",
+   "en": "strikes. Only strikes if short on MP",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:62",
    "ptr": 62,
    "jp": "放つ。　ＭＰ不足時は効果低",
-   "en": "",
+   "en": "the equipped weapon. Weak effect if low on MP",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:63",
@@ -591,28 +591,28 @@
    "id": "DataBase.fbe/037:65",
    "ptr": 65,
    "jp": "以降ダメージＵＰ１０％",
-   "en": "",
+   "en": "Damage +10% from then on",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:66",
    "ptr": 66,
    "jp": "（薬品があれば使用し）回復する。",
-   "en": "",
+   "en": "heals them (using medicine if there is any)",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:67",
    "ptr": 67,
    "jp": "浸透させる打撃。",
-   "en": "",
+   "en": "that sends the shock deep inside the target",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:68",
@@ -645,37 +645,37 @@
    "id": "DataBase.fbe/037:71",
    "ptr": 71,
    "jp": "命中率が低いがクリティカル率が高い",
-   "en": "",
+   "en": "Low accuracy, but a high critical rate",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:72",
    "ptr": 72,
    "jp": "命中率、クリティカル率が高い",
-   "en": "",
+   "en": "High accuracy and critical rate",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:73",
    "ptr": 73,
    "jp": "象とし、敵を殴り、ダメージの１割、味方",
-   "en": "",
+   "en": "and an enemy. Strikes the enemy, and 10% of the",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/037:74",
    "ptr": 74,
    "jp": "し、自分の最大ＨＰの８％まで対象のダ",
-   "en": "",
+   "en": "and takes damage in their place, up to 8% of the",
    "max": 0,
    "box": "ymdh_db_037",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

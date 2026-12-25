@@ -24,10 +24,10 @@
    ],
    "span": 2,
    "jp": "なし\nなし",
-   "en": "",
+   "en": "None",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:0.2",
@@ -40,10 +40,10 @@
    ],
    "span": 4,
    "jp": "なし\nなし\nなし\nなし",
-   "en": "",
+   "en": "None",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:1.0",
@@ -56,10 +56,10 @@
    ],
    "span": 2,
    "jp": "鋭さを増す魔法\n＋１につき、攻撃力が１上昇",
-   "en": "",
+   "en": "Magic that sharpens.\nEach +1 raises Attack by 1.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:1.2",
@@ -208,10 +208,10 @@
    ],
    "span": 2,
    "jp": "切断の古代魔法\n＋１につき、攻撃力が２上昇",
-   "en": "",
+   "en": "Ancient magic of severing.\nEach +1 raises Attack by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:3.0",
@@ -224,10 +224,10 @@
    ],
    "span": 2,
    "jp": "軽量化の魔法\n＋１につき、重さが１軽減",
-   "en": "",
+   "en": "Magic of lightness.\nEach +1 cuts Weight by 1.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:4.0",
@@ -240,10 +240,10 @@
    ],
    "span": 2,
    "jp": "浮遊の古代魔法\n＋１につき、重さが２軽減",
-   "en": "",
+   "en": "Ancient magic of floating.\nEach +1 cuts Weight by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:5.0",
@@ -256,10 +256,10 @@
    ],
    "span": 2,
    "jp": "外れずの魔法\n＋１につき、命中が３％上昇",
-   "en": "",
+   "en": "Magic of true aim.\nEach +1 raises Accuracy by 3%.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:6.0",
@@ -272,10 +272,10 @@
    ],
    "span": 2,
    "jp": "的中の古代魔法\n＋１につき、命中が５％上昇",
-   "en": "",
+   "en": "Ancient magic of direct hits.\nEach +1 raises Accuracy by 5%.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:7.0",
@@ -288,10 +288,10 @@
    ],
    "span": 2,
    "jp": "修繕の魔法\n＋１につき、最大品質が３増加",
-   "en": "",
+   "en": "Magic of mending.\nEach +1 raises max Quality by 3.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:8.0",
@@ -304,10 +304,10 @@
    ],
    "span": 2,
    "jp": "硬質化の古代魔法\n＋１につき、最大品質が５増加",
-   "en": "",
+   "en": "Ancient magic of hardening.\nEach +1 raises max Quality by 5.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:9.0",
@@ -320,10 +320,10 @@
    ],
    "span": 2,
    "jp": "高揚化の魔法\n＋１につき、攻撃力が１上昇し、",
-   "en": "",
+   "en": "Magic of exaltation.\nEach +1 raises Attack by 1",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:9.2",
@@ -336,10 +336,10 @@
    ],
    "span": 4,
    "jp": "命中が２％ダウン",
-   "en": "",
+   "en": "but lowers Accuracy by 2%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:10.0",
@@ -352,10 +352,10 @@
    ],
    "span": 2,
    "jp": "憤怒の古代魔法\n＋１につき、攻撃力が２上昇し、",
-   "en": "",
+   "en": "Ancient magic of fury.\nEach +1 raises Attack by 2",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:10.2",
@@ -368,10 +368,10 @@
    ],
    "span": 4,
    "jp": "命中が３％ダウン",
-   "en": "",
+   "en": "but lowers Accuracy by 3%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:11.0",
@@ -384,10 +384,10 @@
    ],
    "span": 2,
    "jp": "軽量化の呪い\n＋１につき、重量が１軽減され、",
-   "en": "",
+   "en": "Curse of lightness.\nEach +1 cuts Weight by 1",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:11.2",
@@ -400,10 +400,10 @@
    ],
    "span": 4,
    "jp": "品質値が３ダウン",
-   "en": "",
+   "en": "but lowers Quality by 3.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:12.0",
@@ -416,10 +416,10 @@
    ],
    "span": 2,
    "jp": "軽量化の古代呪詛\n＋１につき、重量が２軽減され、",
-   "en": "",
+   "en": "Ancient curse of lightness.\nEach +1 cuts Weight by 2",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:12.2",
@@ -432,10 +432,10 @@
    ],
    "span": 4,
    "jp": "品質値が５ダウン",
-   "en": "",
+   "en": "but lowers Quality by 5.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:13.0",
@@ -448,10 +448,10 @@
    ],
    "span": 2,
    "jp": "必中の呪い\n＋１につき、命中が３％上昇し、",
-   "en": "",
+   "en": "Curse of the sure hit.\nEach +1 raises Accuracy by 3%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:13.2",
@@ -464,10 +464,10 @@
    ],
    "span": 4,
    "jp": "重量が１増加",
-   "en": "",
+   "en": "but adds 1 to Weight.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:14.0",
@@ -480,10 +480,10 @@
    ],
    "span": 2,
    "jp": "必中の古代呪詛\n＋１につき、命中が５％上昇し、",
-   "en": "",
+   "en": "Ancient curse of the sure hit.\nEach +1 raises Accuracy by 5%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:14.2",
@@ -496,10 +496,10 @@
    ],
    "span": 4,
    "jp": "重量が２増加",
-   "en": "",
+   "en": "but adds 2 to Weight.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:15.0",
@@ -512,10 +512,10 @@
    ],
    "span": 2,
    "jp": "不動の呪い\n＋１につき、品質値が＋３され、",
-   "en": "",
+   "en": "Curse of the immovable.\nEach +1 raises Quality by 3",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:15.2",
@@ -528,10 +528,10 @@
    ],
    "span": 4,
    "jp": "攻撃力が１ダウン",
-   "en": "",
+   "en": "but lowers Attack by 1.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:16.0",
@@ -544,10 +544,10 @@
    ],
    "span": 2,
    "jp": "不動の古代呪詛\n＋１につき、品質値が＋５され、",
-   "en": "",
+   "en": "Ancient curse of the immovable.\nEach +1 raises Quality by 5",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:16.2",
@@ -560,10 +560,10 @@
    ],
    "span": 4,
    "jp": "攻撃力が２ダウン",
-   "en": "",
+   "en": "but lowers Attack by 2.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:17.0",
@@ -576,10 +576,10 @@
    ],
    "span": 2,
    "jp": "地属性の魔法\n＋１につき、地属性の加護が２％",
-   "en": "",
+   "en": "Earth magic.\nEach +1 makes earth protection 2%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:17.2",
@@ -624,10 +624,10 @@
    ],
    "span": 4,
    "jp": "上昇",
-   "en": "",
+   "en": "higher.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:18.0",
@@ -640,10 +640,10 @@
    ],
    "span": 2,
    "jp": "地属性の古代魔法\n＋１につき、地属性の加護が３％",
-   "en": "",
+   "en": "Ancient earth magic.\nEach +1 makes earth protection 3%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:19.0",
@@ -656,10 +656,10 @@
    ],
    "span": 2,
    "jp": "水属性の魔法\n＋１につき、水属性の加護が２％",
-   "en": "",
+   "en": "Water magic.\nEach +1 makes water protection 2%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:20.0",
@@ -672,10 +672,10 @@
    ],
    "span": 2,
    "jp": "水属性の古代魔法\n＋１につき、水属性の加護が３％",
-   "en": "",
+   "en": "Ancient water magic.\nEach +1 makes water protection 3%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:21.0",
@@ -688,10 +688,10 @@
    ],
    "span": 2,
    "jp": "火属性の魔法\n＋１につき、火属性の加護が２％",
-   "en": "",
+   "en": "Fire magic.\nEach +1 makes fire protection 2%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:22.0",
@@ -704,10 +704,10 @@
    ],
    "span": 2,
    "jp": "火属性の古代魔法\n＋１につき、火属性の加護が３％",
-   "en": "",
+   "en": "Ancient fire magic.\nEach +1 makes fire protection 3%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:23.0",
@@ -720,10 +720,10 @@
    ],
    "span": 2,
    "jp": "風属性の魔法\n＋１につき、風属性の加護が２％",
-   "en": "",
+   "en": "Wind magic.\nEach +1 makes wind protection 2%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:24.0",
@@ -736,10 +736,10 @@
    ],
    "span": 2,
    "jp": "風属性の古代魔法\n＋１につき、風属性の加護が３％",
-   "en": "",
+   "en": "Ancient wind magic.\nEach +1 makes wind protection 3%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:25.0",
@@ -752,10 +752,10 @@
    ],
    "span": 2,
    "jp": "学院開発の複合付加魔法　壊れず\n＋１につき、品質値が２上昇し、",
-   "en": "",
+   "en": "Academy compound spell: Unbreakable.\nEach +1 raises Quality by 2,",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:25.2",
@@ -768,10 +768,10 @@
    ],
    "span": 4,
    "jp": "武器なら命中が２％上昇\n防具なら防御力が１上昇",
-   "en": "",
+   "en": "plus Accuracy by 2% on weapons\nor Defense by 1 on armor.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:26.0",
@@ -784,10 +784,10 @@
    ],
    "span": 2,
    "jp": "学院開発の複合付加魔法　強化\n＋１につき、重量が２軽減され、",
-   "en": "",
+   "en": "Academy compound spell: Strengthen.\nEach +1 cuts Weight by 2",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:26.2",
@@ -800,10 +800,10 @@
    ],
    "span": 4,
    "jp": "武器なら攻撃力が１上昇\n防具なら回避が２％上昇",
-   "en": "",
+   "en": "and raises Attack by 1 on weapons\nor Evasion by 2% on armor.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:27.0",
@@ -816,10 +816,10 @@
    ],
    "span": 2,
    "jp": "魔族に伝わる付与魔法　吸収\n＋１につき、与えたダメージの",
-   "en": "",
+   "en": "Demon enchantment: Absorb.\nOf the damage dealt, each +1 absorbs",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:27.2",
@@ -832,10 +832,10 @@
    ],
    "span": 4,
    "jp": "２％吸収",
-   "en": "",
+   "en": "2%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:28.0",
@@ -848,10 +848,10 @@
    ],
    "span": 2,
    "jp": "風精霊の王による祝福\n＋１につき、風の属性の加護が",
-   "en": "",
+   "en": "Blessing of the wind spirit king.\nEach +1 makes wind protection",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:28.2",
@@ -864,10 +864,10 @@
    ],
    "span": 4,
    "jp": "２％上昇し、重さが２軽減",
-   "en": "",
+   "en": "2% higher and cuts Weight by 2.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:29.0",
@@ -880,10 +880,10 @@
    ],
    "span": 2,
    "jp": "火精霊の王による祝福\n＋１につき、火の属性の加護が",
-   "en": "",
+   "en": "Blessing of the fire spirit king.\nEach +1 makes fire protection",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:29.2",
@@ -896,10 +896,10 @@
    ],
    "span": 4,
    "jp": "２％上昇し、\n武器なら攻撃力が１上昇\n防具なら防御力が１上昇",
-   "en": "",
+   "en": "2% higher and raises\nAttack by 1 on weapons\nor Defense by 1 on armor.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:30.0",
@@ -912,10 +912,10 @@
    ],
    "span": 2,
    "jp": "地精霊の王による祝福\n＋１につき、地の属性の加護が",
-   "en": "",
+   "en": "Blessing of the earth spirit king.\nEach +1 makes earth protection",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:30.2",
@@ -928,10 +928,10 @@
    ],
    "span": 4,
    "jp": "２％上昇し、品質値が２上昇",
-   "en": "",
+   "en": "2% higher and raises Quality by 2.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:31.0",
@@ -944,10 +944,10 @@
    ],
    "span": 2,
    "jp": "水精霊の王による祝福\n＋１につき、水の属性の加護が",
-   "en": "",
+   "en": "Blessing of the water spirit king.\nEach +1 makes water protection",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:31.2",
@@ -960,10 +960,10 @@
    ],
    "span": 4,
    "jp": "２％上昇し、\n武器なら命中が２％上昇\n防具なら回避が２％上昇",
-   "en": "",
+   "en": "2% higher and raises\nAccuracy by 2% on weapons\nor Evasion by 2% on armor.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:32.0",
@@ -976,10 +976,10 @@
    ],
    "span": 2,
    "jp": "伝承に名を残す古代王の遺産\n＋１につき、武器ならクリティカ",
-   "en": "",
+   "en": "Legacy of an ancient king of legend.\nOn weapons, each +1 raises the critical",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:32.2",
@@ -992,10 +992,10 @@
    ],
    "span": 4,
    "jp": "ル率を１％アップさせ、\n防具なら被クリティカル率を\n１％ダウンする。",
-   "en": "",
+   "en": "rate by 1%. On armor, it lowers the\nrate of critical hits taken by 1%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:33.0",
@@ -1008,10 +1008,10 @@
    ],
    "span": 2,
    "jp": "守りの魔法\n＋１につき、防御力が１上昇",
-   "en": "",
+   "en": "Magic of defense.\nEach +1 raises Defense by 1.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:34.0",
@@ -1024,10 +1024,10 @@
    ],
    "span": 2,
    "jp": "守護の古代魔法\n＋１につき、防御力が２上昇",
-   "en": "",
+   "en": "Ancient magic of protection.\nEach +1 raises Defense by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:35.0",
@@ -1040,10 +1040,10 @@
    ],
    "span": 2,
    "jp": "加速の魔法\n＋１につき、回避が３％上昇",
-   "en": "",
+   "en": "Magic of acceleration.\nEach +1 raises Evasion by 3%.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:36.0",
@@ -1056,10 +1056,10 @@
    ],
    "span": 2,
    "jp": "神速の古代魔法\n＋１につき、回避が５％上昇",
-   "en": "",
+   "en": "Ancient magic of godspeed.\nEach +1 raises Evasion by 5%.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:37.0",
@@ -1072,10 +1072,10 @@
    ],
    "span": 2,
    "jp": "守護の呪い\n＋１につき、防御力が１上昇し、",
-   "en": "",
+   "en": "Curse of protection.\nEach +1 raises Defense by 1",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:37.2",
@@ -1088,10 +1088,10 @@
    ],
    "span": 4,
    "jp": "回避が１％ダウン",
-   "en": "",
+   "en": "but lowers Evasion by 1%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:38.0",
@@ -1104,10 +1104,10 @@
    ],
    "span": 2,
    "jp": "守護の古代呪詛\n＋１につき、防御力が２上昇し、",
-   "en": "",
+   "en": "Ancient curse of protection.\nEach +1 raises Defense by 2",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:38.2",
@@ -1120,10 +1120,10 @@
    ],
    "span": 4,
    "jp": "回避が２％ダウン",
-   "en": "",
+   "en": "but lowers Evasion by 2%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:39.0",
@@ -1136,10 +1136,10 @@
    ],
    "span": 2,
    "jp": "回避の呪い\n＋１につき、回避が２％上昇し、",
-   "en": "",
+   "en": "Curse of evasion.\nEach +1 raises Evasion by 2%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:39.2",
@@ -1152,10 +1152,10 @@
    ],
    "span": 4,
    "jp": "防御力が１ダウン",
-   "en": "",
+   "en": "but lowers Defense by 1.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:40.0",
@@ -1168,10 +1168,10 @@
    ],
    "span": 2,
    "jp": "回避の古代呪詛\n＋１につき、回避が３％上昇し、",
-   "en": "",
+   "en": "Ancient curse of evasion.\nEach +1 raises Evasion by 3%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:40.2",
@@ -1184,10 +1184,10 @@
    ],
    "span": 4,
    "jp": "防御力が２ダウン",
-   "en": "",
+   "en": "but lowers Defense by 2.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:41.0",
@@ -1200,10 +1200,10 @@
    ],
    "span": 2,
    "jp": "魔族に伝わる付与魔法　反射\n＋１につき、受けたダメージの",
-   "en": "",
+   "en": "Demon enchantment: Reflect.\nOf the damage taken, each +1 reflects",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:41.2",
@@ -1216,10 +1216,10 @@
    ],
    "span": 4,
    "jp": "５％を反射",
-   "en": "",
+   "en": "5%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:42.0",
@@ -1232,10 +1232,10 @@
    ],
    "span": 2,
    "jp": "体力増強の魔法\n＋１につき、ＨＰが２％上昇",
-   "en": "",
+   "en": "Magic that boosts vitality.\nEach +1 raises HP by 2%.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:43.0",
@@ -1248,10 +1248,10 @@
    ],
    "span": 2,
    "jp": "体力増強の強化魔法\n＋１につき、ＨＰが３％上昇",
-   "en": "",
+   "en": "Stronger magic that boosts vitality.\nEach +1 raises HP by 3%.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:44.0",
@@ -1264,10 +1264,10 @@
    ],
    "span": 2,
    "jp": "魔力増強の魔法\n＋１につき、ＭＰが２％上昇",
-   "en": "",
+   "en": "Magic that boosts magic power.\nEach +1 raises MP by 2%.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:45.0",
@@ -1280,10 +1280,10 @@
    ],
    "span": 2,
    "jp": "魔力増強の強化魔法\n＋１につき、ＭＰが３％上昇",
-   "en": "",
+   "en": "Stronger magic that boosts magic power.\nEach +1 raises MP by 3%.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:46.0",
@@ -1296,10 +1296,10 @@
    ],
    "span": 2,
    "jp": "腕力増強の魔法\n＋１につき、腕力が２上昇",
-   "en": "",
+   "en": "Magic that boosts Strength.\nEach +1 raises Strength by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:47.0",
@@ -1312,10 +1312,10 @@
    ],
    "span": 2,
    "jp": "腕力増強の強化魔法\n＋１につき、腕力が３上昇",
-   "en": "",
+   "en": "Stronger magic that boosts Strength.\nEach +1 raises Strength by 3.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:48.0",
@@ -1328,10 +1328,10 @@
    ],
    "span": 2,
    "jp": "丈夫さ増強の魔法\n＋１につき、丈夫さが２上昇",
-   "en": "",
+   "en": "Magic that boosts Toughness.\nEach +1 raises Toughness by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:49.0",
@@ -1344,10 +1344,10 @@
    ],
    "span": 2,
    "jp": "丈夫さ増強の強化魔法\n＋１につき、丈夫さが３上昇",
-   "en": "",
+   "en": "Stronger magic that boosts Toughness.\nEach +1 raises Toughness by 3.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:50.0",
@@ -1360,10 +1360,10 @@
    ],
    "span": 2,
    "jp": "知識増強の魔法\n＋１につき、知識が２上昇",
-   "en": "",
+   "en": "Magic that boosts Knowledge.\nEach +1 raises Knowledge by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:51.0",
@@ -1376,10 +1376,10 @@
    ],
    "span": 2,
    "jp": "知識増強の強化魔法\n＋１につき、知識が３上昇",
-   "en": "",
+   "en": "Stronger magic that boosts Knowledge.\nEach +1 raises Knowledge by 3.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:52.0",
@@ -1392,10 +1392,10 @@
    ],
    "span": 2,
    "jp": "敏捷さ増強の魔法\n＋１につき、敏捷さが２上昇",
-   "en": "",
+   "en": "Magic that boosts Agility.\nEach +1 raises Agility by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:53.0",
@@ -1408,10 +1408,10 @@
    ],
    "span": 2,
    "jp": "敏捷さ増強の強化魔法\n＋１につき、敏捷さが３上昇",
-   "en": "",
+   "en": "Stronger magic that boosts Agility.\nEach +1 raises Agility by 3.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:54.0",
@@ -1424,10 +1424,10 @@
    ],
    "span": 2,
    "jp": "器用さ増強の魔法\n＋１につき、器用さが２上昇",
-   "en": "",
+   "en": "Magic that boosts Dexterity.\nEach +1 raises Dexterity by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:55.0",
@@ -1440,10 +1440,10 @@
    ],
    "span": 2,
    "jp": "器用さ増強の強化魔法\n＋１につき、器用さが３上昇",
-   "en": "",
+   "en": "Stronger magic that boosts Dexterity.\nEach +1 raises Dexterity by 3.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:56.0",
@@ -1456,10 +1456,10 @@
    ],
    "span": 2,
    "jp": "精神力増強の魔法\n＋１につき、精神力が２上昇",
-   "en": "",
+   "en": "Magic that boosts Spirit.\nEach +1 raises Spirit by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:57.0",
@@ -1472,10 +1472,10 @@
    ],
    "span": 2,
    "jp": "精神力増強の強化魔法\n＋１につき、精神力が３上昇",
-   "en": "",
+   "en": "Stronger magic that boosts Spirit.\nEach +1 raises Spirit by 3.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:58.0",
@@ -1488,10 +1488,10 @@
    ],
    "span": 2,
    "jp": "幸運増強の魔法\n＋１につき、幸運が２上昇",
-   "en": "",
+   "en": "Magic that boosts Luck.\nEach +1 raises Luck by 2.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:59.0",
@@ -1504,10 +1504,10 @@
    ],
    "span": 2,
    "jp": "幸運増強の強化魔法\n＋１につき、幸運が３上昇",
-   "en": "",
+   "en": "Stronger magic that boosts Luck.\nEach +1 raises Luck by 3.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:60.0",
@@ -1520,10 +1520,10 @@
    ],
    "span": 2,
    "jp": "疲労回復の祈り\n＋１につき、戦闘終了時にＨＰが",
-   "en": "",
+   "en": "Prayer to ease fatigue.\nAfter battle, each +1 restores HP",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:60.2",
@@ -1540,10 +1540,10 @@
    ],
    "span": 4,
    "jp": "２％回復する",
-   "en": "",
+   "en": "by 2%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:61.0",
@@ -1556,10 +1556,10 @@
    ],
    "span": 2,
    "jp": "強化された疲労回復の祈り\n＋１につき、戦闘終了時にＨＰが",
-   "en": "",
+   "en": "Stronger prayer to ease fatigue.\nAfter battle, each +1 restores HP",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:61.2",
@@ -1576,10 +1576,10 @@
    ],
    "span": 4,
    "jp": "３％回復する",
-   "en": "",
+   "en": "by 3%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:62.0",
@@ -1592,10 +1592,10 @@
    ],
    "span": 2,
    "jp": "心労緩和の祈り\n＋１につき、戦闘終了時にＭＰが",
-   "en": "",
+   "en": "Prayer to ease the mind.\nAfter battle, each +1 restores MP",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:63.0",
@@ -1608,10 +1608,10 @@
    ],
    "span": 2,
    "jp": "強化された心労緩和の祈り\n＋１につき、戦闘終了時にＭＰが",
-   "en": "",
+   "en": "Stronger prayer to ease the mind.\nAfter battle, each +1 restores MP",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:64.0",
@@ -1624,10 +1624,10 @@
    ],
    "span": 2,
    "jp": "癒しの祈り\n＋１につき、戦闘終了時にＨＰと",
-   "en": "",
+   "en": "Prayer of healing.\nAfter battle, each +1 restores HP",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:64.2",
@@ -1640,10 +1640,10 @@
    ],
    "span": 4,
    "jp": "ＭＰが２％回復する",
-   "en": "",
+   "en": "and MP by 2%.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:65.0",
@@ -1656,10 +1656,10 @@
    ],
    "span": 2,
    "jp": "学院開発の複合付加魔法　魔王\n＋１につき、知識と精神力が",
-   "en": "",
+   "en": "Academy compound spell: Demon King.\nEach +1 raises Knowledge and Spirit",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:65.2",
@@ -1680,10 +1680,10 @@
    ],
    "span": 4,
    "jp": "１上昇",
-   "en": "",
+   "en": "by 1.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:66.0",
@@ -1696,10 +1696,10 @@
    ],
    "span": 2,
    "jp": "体力と魔力を増強する水神の祈り\n＋１につき、ＨＰとＭＰが４％",
-   "en": "",
+   "en": "Water God's prayer for vitality and\nmagic. Each +1 makes HP and MP 4%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:67.0",
@@ -1712,10 +1712,10 @@
    ],
    "span": 2,
    "jp": "学院開発の複合付加魔法　耐える\n＋１につき、丈夫さと精神力が",
-   "en": "",
+   "en": "Academy compound spell: Endure.\nEach +1 raises Toughness and Spirit",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:68.0",
@@ -1728,10 +1728,10 @@
    ],
    "span": 2,
    "jp": "学院開発の複合付加魔法　攻める\n＋１につき、腕力と知力が１上昇",
-   "en": "",
+   "en": "Academy compound spell: Assault. Each\n+1 raises Strength and Knowledge by 1.",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:69.0",
@@ -1744,10 +1744,10 @@
    ],
    "span": 2,
    "jp": "英雄の武具から抽出した魔法\n＋１につき、器用さと敏捷さが",
-   "en": "",
+   "en": "Magic drawn from a hero's gear.\nEach +1 raises Dexterity and Agility",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:70.0",
@@ -1760,10 +1760,10 @@
    ],
    "span": 2,
    "jp": "魔族に伝わる付与魔法　一か八か\n＋１につき、幸運が４上昇し、",
-   "en": "",
+   "en": "Demon enchantment: All or Nothing.\nEach +1 raises Luck by 4",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:70.2",
@@ -1776,10 +1776,10 @@
    ],
    "span": 4,
    "jp": "丈夫さが２ダウン",
-   "en": "",
+   "en": "but lowers Toughness by 2.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:71.0",
@@ -1792,10 +1792,10 @@
    ],
    "span": 2,
    "jp": "竜族の加護　戦闘関連強化\n＋１につき、ＨＰが２％、",
-   "en": "",
+   "en": "Dragons' blessing: battle boost.\nEach +1 raises HP by 2%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:71.2",
@@ -1808,10 +1808,10 @@
    ],
    "span": 4,
    "jp": "腕力、丈夫さが１上昇",
-   "en": "",
+   "en": "and Strength and Toughness by 1.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:72.0",
@@ -1824,10 +1824,10 @@
    ],
    "span": 2,
    "jp": "妖精の加護　魔法関連強化\n＋１につき、ＭＰが２％、",
-   "en": "",
+   "en": "Fairies' blessing: magic boost.\nEach +1 raises MP by 2%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:72.2",
@@ -1840,10 +1840,10 @@
    ],
    "span": 4,
    "jp": "知識、精神力が１上昇",
-   "en": "",
+   "en": "and Knowledge and Spirit by 1.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:73.0",
@@ -1856,10 +1856,10 @@
    ],
    "span": 2,
    "jp": "神族の加護　多くの能力を強化\n＋１につき、ＨＰ、ＭＰが２％、",
-   "en": "",
+   "en": "Gods' blessing: boost to many stats.\nEach +1 raises HP and MP by 2%",
    "max": 0,
    "box": "myu0_expl_009",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/009:73.2",
@@ -1872,10 +1872,10 @@
    ],
    "span": 4,
    "jp": "腕力、丈夫さ、知識、敏捷、\n器用さ、精神力、幸運が１上昇",
-   "en": "",
+   "en": "and Strength, Toughness, Knowledge,\nAgility, Dexterity, Spirit and Luck by 1.",
    "max": 0,
    "box": "myu0_expl_009_detail",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

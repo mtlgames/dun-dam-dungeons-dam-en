@@ -6,19 +6,19 @@
    "id": "EventScriptPack.fbe/001/135~11/001:0",
    "ptr": 0,
    "jp": "魔物の襲撃は激しかった。",
-   "en": "",
+   "en": "The monsters' raids were fierce.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/135~11/001:1",
    "ptr": 1,
    "jp": "連日街を攻めたて、防衛部隊との\n間に激しい戦果を散らす。",
-   "en": "",
+   "en": "Day after day they assaulted\nthe town, and sparks flew as\nthey clashed with the defenders.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     1,
     2
@@ -28,10 +28,10 @@
    "id": "EventScriptPack.fbe/001/135~11/001:3",
    "ptr": 3,
    "jp": "今は何とか街への被害は抑えられ\nているが、いつそれが崩壊しても\nおかしくないほどだった……。",
-   "en": "",
+   "en": "For now, damage to the town was\nsomehow being held down, but it\ncould all fall apart at any moment...",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     3,
     4,

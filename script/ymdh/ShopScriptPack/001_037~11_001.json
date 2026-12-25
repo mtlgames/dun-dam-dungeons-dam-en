@@ -15,10 +15,10 @@
    "id": "ShopScriptPack.fbe/001/037~11/001:1",
    "ptr": 1,
    "jp": "「よく来たな！\n設備はもう完璧に直ったぜ！\n寄付の礼に修理は値引いてやるよ」",
-   "en": "",
+   "en": "\"Good to see ya! The equipment's\ntotally fixed now! For your donations,\nI'm gonna knock a bit off repairs.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ",
    "lines": [
     1,
@@ -30,10 +30,10 @@
    "id": "ShopScriptPack.fbe/001/037~11/001:4",
    "ptr": 4,
    "jp": "修理価格が減少した。\n鍛冶屋の耐久度が上昇した。",
-   "en": "",
+   "en": "Repair prices went down.\nThe Smithy's Durability rose.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     4,
     5
@@ -52,10 +52,10 @@
    "id": "ShopScriptPack.fbe/001/037~11/001:7",
    "ptr": 7,
    "jp": "「ついでに、こいつも持ってけよ。\n客が代金代わりに置いてった鉱石\nなんだ。",
-   "en": "",
+   "en": "\"And while you're here, take this,\ntoo. It's some ore a customer\nleft me instead of payin'.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ",
    "lines": [
     7,
@@ -76,10 +76,10 @@
    "id": "ShopScriptPack.fbe/001/037~11/001:11",
    "ptr": 11,
    "jp": "こいつで武器でも注文したらどう\nだい？」",
-   "en": "",
+   "en": "Why not order a weapon\nwith it? Whaddaya think?\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ",
    "lines": [
     11,
@@ -90,19 +90,19 @@
    "id": "ShopScriptPack.fbe/001/037~11/001:13",
    "ptr": 13,
    "jp": "白銅鉱石を３個手に入れた。",
-   "en": "",
+   "en": "Got 3 Nickel Ore!",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:14",
    "ptr": 14,
    "jp": "しかし倉庫は一杯だ。",
-   "en": "",
+   "en": "But the Depot is full.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/037~11/001:15",
@@ -117,10 +117,10 @@
    "id": "ShopScriptPack.fbe/001/037~11/001:16",
    "ptr": 16,
    "jp": "「随分持ってるんだな。他にも\n欲しそうな奴がいたんだ。\n今日中は取っとくから、",
-   "en": "",
+   "en": "\"Ya sure own a lot of stuff. Somebody\nelse looked like they wanted this,\ntoo. I'll hold onto it for today,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ",
    "lines": [
     16,
@@ -141,10 +141,10 @@
    "id": "ShopScriptPack.fbe/001/037~11/001:20",
    "ptr": 20,
    "jp": "倉庫を空けてまた来いよ」",
-   "en": "",
+   "en": "so clear some room in the\ndepot and come on back.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ"
   },
   {

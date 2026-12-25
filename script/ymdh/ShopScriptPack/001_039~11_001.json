@@ -15,10 +15,10 @@
    "id": "ShopScriptPack.fbe/001/039~11/001:1",
    "ptr": 1,
    "jp": "「ありがとう{var:04}。\n寄付のおかげで最新の設備を用意\nできたよ」",
-   "en": "",
+   "en": "\"Thanks, {var:04}. Your donations\ngot me the very latest equipment.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ",
    "lines": [
     1,
@@ -39,10 +39,10 @@
    "id": "ShopScriptPack.fbe/001/039~11/001:5",
    "ptr": 5,
    "jp": "できるだけのことはするから、\nこれからもよろしくな！」",
-   "en": "",
+   "en": "I'm gonna do everything I can for\nya, so keep on comin', yeah?\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ",
    "lines": [
     5,
@@ -53,10 +53,10 @@
    "id": "ShopScriptPack.fbe/001/039~11/001:7",
    "ptr": 7,
    "jp": "装備合成で魔法が\nかかりやすくなった。\n修理価格が減少した。",
-   "en": "",
+   "en": "Fusing gear now adds magic more easily.\nRepair prices went down.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     7,
     8,
@@ -67,10 +67,10 @@
    "id": "ShopScriptPack.fbe/001/039~11/001:10",
    "ptr": 10,
    "jp": "鍛冶屋の耐久度が上昇した。",
-   "en": "",
+   "en": "The Smithy's Durability rose.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/039~11/001:11",
@@ -85,10 +85,10 @@
    "id": "ShopScriptPack.fbe/001/039~11/001:12",
    "ptr": 12,
    "jp": "「お、そうそう、こいつも持って\nけよ。また代金代わりの鉱石があ\nるんだ。",
-   "en": "",
+   "en": "\"Oh, right, right. Take this, too.\nI've got some more ore somebody\ngave me instead of payment.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ",
    "lines": [
     12,
@@ -109,29 +109,29 @@
    "id": "ShopScriptPack.fbe/001/039~11/001:16",
    "ptr": 16,
    "jp": "これで鎧でも作ったらどうだい？」",
-   "en": "",
+   "en": "Why not make some armor\nwith it? Whaddaya think?\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ"
   },
   {
    "id": "ShopScriptPack.fbe/001/039~11/001:17",
    "ptr": 17,
    "jp": "白銀鉱石を５個手に入れた。",
-   "en": "",
+   "en": "Got 5 Platinum Ore!",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/039~11/001:18",
    "ptr": 18,
    "jp": "しかし倉庫は一杯だ。",
-   "en": "",
+   "en": "But the Depot is full.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/039~11/001:19",
@@ -146,10 +146,10 @@
    "id": "ShopScriptPack.fbe/001/039~11/001:20",
    "ptr": 20,
    "jp": "「随分持ってるんだな。他にも\n欲しそうな奴がいたんだが、\n今日中は取っとくよ。",
-   "en": "",
+   "en": "\"Ya sure own a lot of stuff. Somebody\nelse looked like they wanted this,\ntoo, but I'll hold onto it for today.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ",
    "lines": [
     20,
@@ -170,10 +170,10 @@
    "id": "ShopScriptPack.fbe/001/039~11/001:24",
    "ptr": 24,
    "jp": "倉庫を空けてまた来いよ」",
-   "en": "",
+   "en": "So clear out your depot\nand come on back.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "アリサ"
   },
   {

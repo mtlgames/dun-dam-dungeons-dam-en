@@ -15,10 +15,10 @@
    "id": "CharaScriptPack.fbe/001/277~11/001:1",
    "ptr": 1,
    "jp": "「おつかれさまです隊長！",
-   "en": "",
+   "en": "\"Good work today, Captain!",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ミスティ"
   },
   {
@@ -34,10 +34,10 @@
    "id": "CharaScriptPack.fbe/001/277~11/001:3",
    "ptr": 3,
    "jp": "第２１坑道は前より広くなってま\nす。あと、何度かトラップに\nひっかかりました。",
-   "en": "",
+   "en": "Tunnel 21 is bigger than the last one.\nAlso, I got caught in traps a few times.",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ミスティ",
    "lines": [
     3,
@@ -58,10 +58,10 @@
    "id": "CharaScriptPack.fbe/001/277~11/001:7",
    "ptr": 7,
    "jp": "罠の解除ができるシーフを送る方\nが良いかもしれません。\n着実に攻略したいですしね」",
-   "en": "",
+   "en": "It might be a good idea to send a Thief\nwho can disarm traps. We want to\ntake this one step by step, after all!\"",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ミスティ",
    "lines": [
     7,

@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/189~11/001:1",
    "ptr": 1,
    "jp": "「{var:04}くん。\nちょっといいかなぁ？」",
-   "en": "",
+   "en": "\"{var:04}-kun. Can I\nhave a teensy moment?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "赤い目のヒーラー",
    "lines": [
     1,
@@ -38,10 +38,10 @@
    "id": "EventScriptPack.fbe/001/189~11/001:4",
    "ptr": 4,
    "jp": "「はい？　なんでしょう？」",
-   "en": "",
+   "en": "\"Yes? What can I do for you?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -57,10 +57,10 @@
    "id": "EventScriptPack.fbe/001/189~11/001:6",
    "ptr": 6,
    "jp": "「あのね、あのね。\nいつになったら第２１坑道は\n攻略しきるのカナ？　カナ？」",
-   "en": "",
+   "en": "\"You see, you see... When\nwill you be all done clearing\nTunnel 21, I wonder? I wonder?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "赤い目のヒーラー",
    "lines": [
     6,
@@ -81,10 +81,10 @@
    "id": "EventScriptPack.fbe/001/189~11/001:10",
    "ptr": 10,
    "jp": "「……え？」",
-   "en": "",
+   "en": "\"...Huh?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -100,10 +100,10 @@
    "id": "EventScriptPack.fbe/001/189~11/001:12",
    "ptr": 12,
    "jp": "（悪意は感じないのになんで脅迫\nめいたものを感じるんだろう……",
-   "en": "",
+   "en": "(I don't sense any malice, so why does\nit feel like I'm being threatened...?",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     12,
@@ -123,10 +123,10 @@
    "id": "EventScriptPack.fbe/001/189~11/001:15",
    "ptr": 15,
    "jp": "とにかく早く攻略しないと……）",
-   "en": "",
+   "en": "Anyway, we'd better clear it soon...)",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {

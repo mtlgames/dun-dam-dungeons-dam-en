@@ -15,10 +15,10 @@
    "id": "CharaScriptPack.fbe/001/267~11/001:1",
    "ptr": 1,
    "jp": "…………",
-   "en": "",
+   "en": "......",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -34,29 +34,29 @@
    "id": "CharaScriptPack.fbe/001/267~11/001:3",
    "ptr": 3,
    "jp": "…………日誌つけようか",
-   "en": "",
+   "en": "......Guess I'll write in my journal.",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "CharaScriptPack.fbe/001/267~11/001:4",
    "ptr": 4,
    "jp": "日誌をつける（記録）",
-   "en": "",
+   "en": "Write in the journal (save)",
    "max": 0,
    "box": "ymdh_chara_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "CharaScriptPack.fbe/001/267~11/001:5",
    "ptr": 5,
    "jp": "やめておく",
-   "en": "",
+   "en": "Not now",
    "max": 0,
    "box": "ymdh_chara_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "CharaScriptPack.fbe/001/267~11/001:6",

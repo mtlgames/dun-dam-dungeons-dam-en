@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/195~11/001:1",
    "ptr": 1,
    "jp": "「もうすぐ、もうすぐなの……」",
-   "en": "",
+   "en": "\"Almost, almost there...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "読書家学者"
   },
   {
@@ -34,10 +34,10 @@
    "id": "EventScriptPack.fbe/001/195~11/001:3",
    "ptr": 3,
    "jp": "「なにがですか？」",
-   "en": "",
+   "en": "\"Almost where?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -53,10 +53,10 @@
    "id": "EventScriptPack.fbe/001/195~11/001:5",
    "ptr": 5,
    "jp": "「この小説のラストが近いの！　\nこの先には何があるのかしら……」",
-   "en": "",
+   "en": "\"The end of this novel! Oh, what\ncould be waiting beyond this point...?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "読書家学者",
    "lines": [
     5,
@@ -76,10 +76,10 @@
    "id": "EventScriptPack.fbe/001/195~11/001:8",
    "ptr": 8,
    "jp": "「……」",
-   "en": "",
+   "en": "\"...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -95,10 +95,10 @@
    "id": "EventScriptPack.fbe/001/195~11/001:10",
    "ptr": 10,
    "jp": "（……そうだ。僕たちの戦いも\nもうすぐ終わるんだ",
-   "en": "",
+   "en": "(...That's right. Our fight\nwill be over soon, too.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     10,
@@ -118,10 +118,10 @@
    "id": "EventScriptPack.fbe/001/195~11/001:13",
    "ptr": 13,
    "jp": "早くテレードを倒してその先を\n見るんだ……）",
-   "en": "",
+   "en": "We'll beat Teredo quickly, and\nsee what's waiting beyond it...)",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     13,

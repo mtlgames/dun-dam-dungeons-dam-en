@@ -46,6 +46,28 @@ SMALLER = [
     # the 112x16 tag over the enemy party on the upper screen
     ("ymdh_night_dgn", r"敵パーティ|ボス|ボスパーティ|ゲート|抜け穴|(罠|解除|解錠|宝箱|鉱脈|採掘中|薬品使用).*", 112),
 ]
+# Menu strings no draw log reached have only their Japanese width; these take the box of the labels of the same kind that
+# were seen (pixels, lines). To confirm on screen in phase 8.
+KIN = {
+    72: ((r"arm9@0x0209b(788|7c8|860|880|888|924)|overlay06@0x020ee(944|a6c|c08)|overlay12@0x020b(cfac|cfcc|d004)"), 1),      # key tags (128x16)
+    96: ((r"arm9@0x0209b930"), 1),                                                         # like <Cloth Gear>
+    38: ((r"overlay06@0x020ee(92c|94c|9c4|9fc)"), 1),                                       # actions, party panel
+    64: ((r"overlay06@0x020ee(a5c|b30)"), 1),                                               # item kinds (128x16 at 64)
+    30: ((r"arm9@0x0209b(75c|770|774)|overlay06@0x020ee9(04|0c|14|18)"), 1),               # one-character slot labels
+    40: ((r"overlay10@0x020df74c|ResultPhase\.fbe/036:[12]"), 1),
+    95: ((r"ResultPhase\.fbe/036:[3-6]"), 1),                                               # mood, report at 160,104
+    34: ((r"ResultPhase\.fbe/036:[789]"), 1),                                               # weather at 222,22
+    65: ((r"ResultPhase\.fbe/036:1[0-5]"), 1),                                              # item kinds at 178,19
+    225: ((r"ResultPhase\.fbe/036:(1[89]|2[0-6])"), 1),                                     # a line of the report
+    # Texts with names or numbers in them: %s counts 90 px, the names in use are at most 56.
+    210: ((r"arm9@0x0209b580"), 1),   # item name with prefix and "+N"
+    132: ((r"arm9@0x0209a4c0"), 1),
+    224: ((r"arm9@0x0209bb90|overlay06@0x020ee(c38|f4c)|overlay06@0x020ef158|overlay12@0x020bd(6ac|728)"), 3),
+    272: ((r"overlay06@0x020ee(f00)|overlay06@0x020ef584"), 2),
+}
+# Mission names stand in the mission list at x = 8 with the squad at x = 78. English needs 92: phase 7 moves the squad
+# column right (docs/status.md).
+KIN[93] = (r"arm9@0x0209b(948|954|960|96c|984|990|99c|9cc|9f0|a2c|a38|a44)", 1)
 # The same for a table whose record fields go to different boxes: (group, field number): pixels.
 FIELDS = {
     ("myu0_DataBase_015", 0): 80,     # skill name: the 80x80 party panel
@@ -77,12 +99,15 @@ def limits(found, entries):
         rows = len(shown)
         if px > SCREEN:   # a line wider than the screen: its window breaks it
             px, rows = MESSAGE, rows - 1 + -(-px // MESSAGE)
-        out[ident] = px, rows
+        out[ident] = next(((kin, n) for kin, (ids, n) in KIN.items() if re.fullmatch(ids, ident)), (px, rows))
     for ident, e in entries.items():
         smaller = [px for box, jp, px in SMALLER if e["box"] == box and re.fullmatch(jp, e["jp"])]
         smaller += [FIELDS[e["box"], field] for _, field, *_ in e.get("slots", ()) if (e["box"], field) in FIELDS]
         if smaller:
             out[ident] = min(smaller), 1
+        name, _, n = ident.rpartition(":")
+        if name == "EventScriptPack.fbe/001/210~11/001" and int(n) < 192:  # epilogue cards: each entry is one line of a card
+            out[ident] = MESSAGE, 1
     return out
 
 

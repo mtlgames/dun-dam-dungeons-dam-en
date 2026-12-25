@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:1",
    "ptr": 1,
    "jp": "「坊ちゃん！\nあそこに砂煙が！」",
-   "en": "",
+   "en": "\"Young master! There's a\ncloud of dust over there!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マクサ",
    "lines": [
     1,
@@ -38,10 +38,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:4",
    "ptr": 4,
    "jp": "「まさか！」",
-   "en": "",
+   "en": "\"It can't be!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -57,10 +57,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:6",
    "ptr": 6,
    "jp": "「魔物じゃ！\n魔物が隊商を襲っているんじゃ！",
-   "en": "",
+   "en": "\"Monsters! There are\nmonsters attacking a caravan!",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "オブリ",
    "lines": [
     6,
@@ -80,10 +80,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:9",
    "ptr": 9,
    "jp": "……お先にごめん！」",
-   "en": "",
+   "en": "...Forgive me, I go on ahead!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "オブリ"
   },
   {
@@ -99,10 +99,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:11",
    "ptr": 11,
    "jp": "「オブリさん！」",
-   "en": "",
+   "en": "\"Obre-san!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -118,10 +118,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:13",
    "ptr": 13,
    "jp": "「私も行きます！\n坊ちゃんはここに居てください！」",
-   "en": "",
+   "en": "\"I will go as well! Please\nstay here, young master!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マクサ",
    "lines": [
     13,
@@ -141,10 +141,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:16",
    "ptr": 16,
    "jp": "「お願いします！」",
-   "en": "",
+   "en": "\"I'm counting on you!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -160,10 +160,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:18",
    "ptr": 18,
    "jp": "「どぉおおおりゃぁああ！」",
-   "en": "",
+   "en": "\"Hrrraaaaaaaagh!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "オブリ"
   },
   {
@@ -179,20 +179,20 @@
    "id": "EventScriptPack.fbe/001/124~11/001:20",
    "ptr": 20,
    "jp": "「……あきれた力ですね」",
-   "en": "",
+   "en": "\"...His strength is simply absurd.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マクサ"
   },
   {
    "id": "EventScriptPack.fbe/001/124~11/001:21",
    "ptr": 21,
    "jp": "マクサは流れるような動きで\n魔物の攻撃をかわし、斬りつける。",
-   "en": "",
+   "en": "With flowing movements, Macsa\nslipped past the monsters'\nattacks and cut them down.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     21,
     22
@@ -202,10 +202,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:23",
    "ptr": 23,
    "jp": "二人の剣士はほどなく魔物を\n撃退するのだった。",
-   "en": "",
+   "en": "Before long, the two swordsmen\nhad driven the monsters off.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     23,
     24
@@ -224,10 +224,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:26",
    "ptr": 26,
    "jp": "「……すごいですね」",
-   "en": "",
+   "en": "\"...That was amazing.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -243,10 +243,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:28",
    "ptr": 28,
    "jp": "「ええ。凄い力です。\n凄まじく鍛えられてますね」",
-   "en": "",
+   "en": "\"Yes, his strength is amazing. He has\ntrained himself to a fearsome degree.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マクサ",
    "lines": [
     28,
@@ -266,10 +266,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:31",
    "ptr": 31,
    "jp": "「なんの。\nマクサ殿こそ、あんな華麗な剣は\nワシも見たことがないわ」",
-   "en": "",
+   "en": "\"Not at all. You are the one to\npraise, Macsa-dono. Never have I\nseen such splendid swordsmanship.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "オブリ",
    "lines": [
     31,
@@ -290,10 +290,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:35",
    "ptr": 35,
    "jp": "「オブリ様……」",
-   "en": "",
+   "en": "\"Obre-sama...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "商人Ａ"
   },
   {
@@ -309,10 +309,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:37",
    "ptr": 37,
    "jp": "「む……お主等。\nサブサームの者だったか」",
-   "en": "",
+   "en": "\"Hm... You there. So you\nare people of Subsarm.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "オブリ",
    "lines": [
     37,
@@ -323,10 +323,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:39",
    "ptr": 39,
    "jp": "助けた隊商はサブサームからの\n伝書とオブリの武具を携えていた\nのだった……。",
-   "en": "",
+   "en": "The caravan they had saved was\ncarrying a letter from Subsarm, along\nwith Obre's own arms and armor...",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "オブリ",
    "lines": [
     39,
@@ -338,10 +338,10 @@
    "id": "EventScriptPack.fbe/001/124~11/001:42",
    "ptr": 42,
    "jp": "サムライ、クノイチへの\n転職が可能になった。",
-   "en": "",
+   "en": "You can now change jobs\nto Samurai and Kunoichi.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     42,
     43

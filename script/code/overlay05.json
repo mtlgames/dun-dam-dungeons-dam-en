@@ -14,10 +14,10 @@
    "ptr": "0x020bddba",
    "slots": [],
    "jp": "街の状況",
-   "en": "",
+   "en": "Town Status",
    "max": 13,
    "box": "code_overlay05_struct",
-   "status": "todo",
+   "status": "done",
    "notes": "struct 0 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
   },
   {
@@ -25,10 +25,10 @@
    "ptr": "0x020bddce",
    "slots": [],
    "jp": "建物修復状況",
-   "en": "",
+   "en": "Repair Status",
    "max": 13,
    "box": "code_overlay05_struct",
-   "status": "todo",
+   "status": "done",
    "notes": "struct 1 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
   },
   {
@@ -36,10 +36,10 @@
    "ptr": "0x020bdde2",
    "slots": [],
    "jp": "中間報告",
-   "en": "",
+   "en": "Progress",
    "max": 13,
    "box": "code_overlay05_struct",
-   "status": "todo",
+   "status": "done",
    "notes": "struct 2 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
   },
   {
@@ -47,10 +47,10 @@
    "ptr": "0x020bddf6",
    "slots": [],
    "jp": "建物被害状況",
-   "en": "",
+   "en": "Damage Status",
    "max": 13,
    "box": "code_overlay05_struct",
-   "status": "todo",
+   "status": "done",
    "notes": "struct 3 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
   },
   {
@@ -58,10 +58,10 @@
    "ptr": "0x020bde0a",
    "slots": [],
    "jp": "怪我行方不明",
-   "en": "",
+   "en": "Hurt/Missing",
    "max": 13,
    "box": "code_overlay05_struct",
-   "status": "todo",
+   "status": "done",
    "notes": "struct 4 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
   },
   {
@@ -69,10 +69,10 @@
    "ptr": "0x020bde1e",
    "slots": [],
    "jp": "アイテム入手",
-   "en": "",
+   "en": "Items Found",
    "max": 13,
    "box": "code_overlay05_struct",
-   "status": "todo",
+   "status": "done",
    "notes": "struct 5 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
   },
   {
@@ -80,10 +80,10 @@
    "ptr": "0x020bde32",
    "slots": [],
    "jp": "レベルアップ",
-   "en": "",
+   "en": "Level Up",
    "max": 13,
    "box": "code_overlay05_struct",
-   "status": "todo",
+   "status": "done",
    "notes": "struct 6 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
   },
   {
@@ -91,10 +91,10 @@
    "ptr": "0x020bde46",
    "slots": [],
    "jp": "ダム貯水率",
-   "en": "",
+   "en": "Dam Storage",
    "max": 13,
    "box": "code_overlay05_struct",
-   "status": "todo",
+   "status": "done",
    "notes": "struct 7 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
   },
   {
@@ -107,10 +107,10 @@
     ]
    ],
    "jp": "もう十分",
-   "en": "",
+   "en": "That's Enough",
    "max": 13,
    "box": "code_overlay05_struct",
-   "status": "todo",
+   "status": "done",
    "notes": "struct 8 of overlay05 table at 0x020bddb8 (stride 0x14, +2)"
   },
   {
@@ -123,10 +123,10 @@
     ]
    ],
    "jp": "終了 ",
-   "en": "",
+   "en": "Exit ",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdec8",
@@ -138,10 +138,10 @@
     ]
    ],
    "jp": "終了 ",
-   "en": "",
+   "en": "Exit ",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo",
+   "status": "done",
    "notes": "same JP as overlay05@0x020bdec0"
   },
   {
@@ -154,10 +154,10 @@
     ]
    ],
    "jp": "JOB順",
-   "en": "",
+   "en": "Job",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bded8",
@@ -169,10 +169,10 @@
     ]
    ],
    "jp": "はい ",
-   "en": "",
+   "en": "Yes ",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdee0",
@@ -184,10 +184,10 @@
     ]
    ],
    "jp": "選択 ",
-   "en": "",
+   "en": "Select ",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdee8",
@@ -199,10 +199,10 @@
     ]
    ],
    "jp": "選択 ",
-   "en": "",
+   "en": "Select ",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo",
+   "status": "done",
    "notes": "same JP as overlay05@0x020bdee0"
   },
   {
@@ -215,10 +215,10 @@
     ]
    ],
    "jp": "DEF順",
-   "en": "",
+   "en": "DEF",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdef8",
@@ -230,10 +230,10 @@
     ]
    ],
    "jp": "ATK順",
-   "en": "",
+   "en": "ATK",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdf00",
@@ -245,10 +245,10 @@
     ]
    ],
    "jp": "はい ",
-   "en": "",
+   "en": "Yes ",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo",
+   "status": "done",
    "notes": "same JP as overlay05@0x020bded8"
   },
   {
@@ -261,10 +261,10 @@
     ]
    ],
    "jp": "ソート",
-   "en": "",
+   "en": "Sort",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdf10",
@@ -276,10 +276,10 @@
     ]
    ],
    "jp": "部隊順",
-   "en": "",
+   "en": "Squad",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdf18",
@@ -291,10 +291,10 @@
     ]
    ],
    "jp": "全選択",
-   "en": "",
+   "en": "Select All",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdf20",
@@ -306,10 +306,10 @@
     ]
    ],
    "jp": "名前順",
-   "en": "",
+   "en": "Name",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdf28",
@@ -321,10 +321,10 @@
     ]
    ],
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdf30",
@@ -336,10 +336,10 @@
     ]
    ],
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo",
+   "status": "done",
    "notes": "same JP as overlay05@0x020bdf28"
   },
   {
@@ -352,10 +352,10 @@
     ]
    ],
    "jp": "Level順",
-   "en": "",
+   "en": "Level",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "overlay05@0x020bdfb8",
@@ -367,10 +367,10 @@
     ]
    ],
    "jp": "終了 ",
-   "en": "",
+   "en": "Exit ",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo",
+   "status": "done",
    "notes": "same JP as overlay05@0x020bdec0"
   },
   {
@@ -383,10 +383,10 @@
     ]
    ],
    "jp": "ソート",
-   "en": "",
+   "en": "Sort",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo",
+   "status": "done",
    "notes": "same JP as overlay05@0x020bdf08"
   },
   {
@@ -399,10 +399,10 @@
     ]
    ],
    "jp": "終了 ",
-   "en": "",
+   "en": "Exit ",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo",
+   "status": "done",
    "notes": "same JP as overlay05@0x020bdec0"
   },
   {
@@ -415,10 +415,10 @@
     ]
    ],
    "jp": "ソート",
-   "en": "",
+   "en": "Sort",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo",
+   "status": "done",
    "notes": "same JP as overlay05@0x020bdf08"
   },
   {
@@ -431,10 +431,10 @@
     ]
    ],
    "jp": "建物修復状況",
-   "en": "",
+   "en": "Repair Status",
    "max": 0,
    "box": "code_overlay05",
-   "status": "todo",
+   "status": "done",
    "notes": "same JP as overlay05@0x020bddce"
   }
  ]

@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:1",
    "ptr": 1,
    "jp": "「エルカ、前から聞きたかったん\nだけど……」",
-   "en": "",
+   "en": "\"Elca, there's something I've\nbeen wanting to ask you...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     1,
@@ -38,10 +38,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:4",
    "ptr": 4,
    "jp": "「……？」",
-   "en": "",
+   "en": "\"...?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -57,10 +57,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:6",
    "ptr": 6,
    "jp": "「お告げってどんな感じなのか\nな？」",
-   "en": "",
+   "en": "\"What does an oracle feel like?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     6,
@@ -80,10 +80,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:9",
    "ptr": 9,
    "jp": "「感じ……？」",
-   "en": "",
+   "en": "\"Feel...?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -99,10 +99,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:11",
    "ptr": 11,
    "jp": "「そう。何か見えるのか、聞こえ\nるのか……どんな風なのかなって」",
-   "en": "",
+   "en": "\"Right. Do you see something,\nor hear something...? I was\njust wondering what it's like.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     11,
@@ -122,20 +122,20 @@
    "id": "EventScriptPack.fbe/001/148~11/001:14",
    "ptr": 14,
    "jp": "「……」",
-   "en": "",
+   "en": "\"...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/148~11/001:15",
    "ptr": 15,
    "jp": "エルカは小首を傾げながら、\nどう説明するか考える。",
-   "en": "",
+   "en": "Elca tilted her head a little and\nthought about how to explain it.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     15,
@@ -155,10 +155,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:18",
    "ptr": 18,
    "jp": "「上から……」",
-   "en": "",
+   "en": "\"From above...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -174,10 +174,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:20",
    "ptr": 20,
    "jp": "「うん」",
-   "en": "",
+   "en": "\"Uh-huh.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -193,10 +193,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:22",
    "ptr": 22,
    "jp": "「シューッ、ほわほわ……」",
-   "en": "",
+   "en": "\"Fwoosh. Then fuzzy-wuzzy...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -212,10 +212,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:24",
    "ptr": 24,
    "jp": "「……全然わからないんだけど」",
-   "en": "",
+   "en": "\"...I don't get it at all.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -231,10 +231,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:26",
    "ptr": 26,
    "jp": "「何かが入ってくる」",
-   "en": "",
+   "en": "\"Something comes in.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -250,10 +250,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:28",
    "ptr": 28,
    "jp": "「うん」",
-   "en": "",
+   "en": "\"Uh-huh.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -269,10 +269,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:30",
    "ptr": 30,
    "jp": "「それがサーッとして、\nそれからふよふよ……」",
-   "en": "",
+   "en": "\"It goes whoosh. Then floaty-floaty...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     30,
@@ -292,10 +292,10 @@
    "id": "EventScriptPack.fbe/001/148~11/001:33",
    "ptr": 33,
    "jp": "「……ごめん、わからない」",
-   "en": "",
+   "en": "\"...Sorry, I'm lost.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -311,20 +311,20 @@
    "id": "EventScriptPack.fbe/001/148~11/001:35",
    "ptr": 35,
    "jp": "「……説明、難しい」",
-   "en": "",
+   "en": "\"...Explaining. Hard.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
    "id": "EventScriptPack.fbe/001/148~11/001:36",
    "ptr": 36,
    "jp": "結局{var:04}にわかったのは、\n本人でないと理解できない感覚\nだということだけだった……",
-   "en": "",
+   "en": "In the end, all {var:04} learned\nwas that it was a feeling only\nElca herself could understand...",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     36,

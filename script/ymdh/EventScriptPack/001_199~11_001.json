@@ -15,20 +15,20 @@
    "id": "EventScriptPack.fbe/001/199~11/001:1",
    "ptr": 1,
    "jp": "『オオオォォォォン！』",
-   "en": "",
+   "en": "'Awoooooooo!'",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "？？？"
   },
   {
    "id": "EventScriptPack.fbe/001/199~11/001:2",
    "ptr": 2,
    "jp": "迷宮内に獣の雄叫びが響き渡る。",
-   "en": "",
+   "en": "The roar of a beast rang\nthrough the dungeon.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "？？？"
   },
   {
@@ -44,10 +44,10 @@
    "id": "EventScriptPack.fbe/001/199~11/001:4",
    "ptr": 4,
    "jp": "「ひゃっ！？」",
-   "en": "",
+   "en": "\"Eek!?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ヒーラー"
   },
   {
@@ -63,10 +63,10 @@
    "id": "EventScriptPack.fbe/001/199~11/001:6",
    "ptr": 6,
    "jp": "「……何か声がしたけど」",
-   "en": "",
+   "en": "\"...I heard some sort of cry.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ウィザード"
   },
   {
@@ -82,10 +82,10 @@
    "id": "EventScriptPack.fbe/001/199~11/001:8",
    "ptr": 8,
    "jp": "「オオオォォォォン！」",
-   "en": "",
+   "en": "\"Awoooooooo!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "？？？"
   },
   {
@@ -101,10 +101,10 @@
    "id": "EventScriptPack.fbe/001/199~11/001:10",
    "ptr": 10,
    "jp": "「で、ででででましたよぅ！？」",
-   "en": "",
+   "en": "\"I-i-i-it's heeere!?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ヒーラー"
   },
   {
@@ -120,10 +120,10 @@
    "id": "EventScriptPack.fbe/001/199~11/001:12",
    "ptr": 12,
    "jp": "「……ケルベロスですね」",
-   "en": "",
+   "en": "\"...That would be Cerberus.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ウィザード"
   },
   {
@@ -139,10 +139,10 @@
    "id": "EventScriptPack.fbe/001/199~11/001:14",
    "ptr": 14,
    "jp": "「げ、ゲートが動いてますよ？」",
-   "en": "",
+   "en": "\"Th-the gate's active, isn't it?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ヒーラー"
   },
   {
@@ -158,10 +158,10 @@
    "id": "EventScriptPack.fbe/001/199~11/001:16",
    "ptr": 16,
    "jp": "「わっ、わわわっ、\nど、どうします？」",
-   "en": "",
+   "en": "\"Wah, wah-wah-waaah, wh-what do we do?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ヒーラー",
    "lines": [
     16,
@@ -181,20 +181,20 @@
    "id": "EventScriptPack.fbe/001/199~11/001:19",
    "ptr": 19,
    "jp": "「……逃げましょう」",
-   "en": "",
+   "en": "\"...Let's run.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ウィザード"
   },
   {
    "id": "EventScriptPack.fbe/001/199~11/001:20",
    "ptr": 20,
    "jp": "ケルベロスの魔力のこもった遠吠\nえで、復活していくゲートを横目\nに冒険者たちは逃げ帰るのだった。",
-   "en": "",
+   "en": "Cerberus's mana-laden howl was bringing\nthe gates back to life. With one sidelong\nlook, the adventurers ran for home.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     20,
     21,
@@ -205,10 +205,10 @@
    "id": "EventScriptPack.fbe/001/199~11/001:23",
    "ptr": 23,
    "jp": "侵攻任務に『魔力源討伐』が\n追加された。",
-   "en": "",
+   "en": "New invasion mission: Mana Source Hunt.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     23,
     24

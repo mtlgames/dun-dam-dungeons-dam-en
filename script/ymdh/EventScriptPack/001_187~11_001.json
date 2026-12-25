@@ -6,10 +6,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:0",
    "ptr": 0,
    "jp": "今日も街の人たちの明るい声が\n聞こえてくる。",
-   "en": "",
+   "en": "Today, too, the cheerful voices of\nthe townspeople could be heard.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     0,
     1
@@ -28,10 +28,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:3",
    "ptr": 3,
    "jp": "「今日はどうしよう？　\n見回りにでも行こうかな？」",
-   "en": "",
+   "en": "\"What should I do today?\nMaybe go on patrol?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     3,
@@ -42,28 +42,28 @@
    "id": "EventScriptPack.fbe/001/187~11/001:5",
    "ptr": 5,
    "jp": "Ａ.酒場",
-   "en": "",
+   "en": "A. Tavern",
    "max": 0,
    "box": "ymdh_event_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/187~11/001:6",
    "ptr": 6,
    "jp": "Ｂ.養生所",
-   "en": "",
+   "en": "B. Clinic",
    "max": 0,
    "box": "ymdh_event_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/187~11/001:7",
    "ptr": 7,
    "jp": "Ｃ.ダム",
-   "en": "",
+   "en": "C. Dam",
    "max": 0,
    "box": "ymdh_event_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/187~11/001:8",
@@ -78,10 +78,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:9",
    "ptr": 9,
    "jp": "「よう{var:04}。\n当たり前な事だけど、\nマジで重要な事を教えてやるよ」",
-   "en": "",
+   "en": "\"Yo, {var:04}. Got a tip for you.\nIt's obvious, but it's important:\nlike, seriously important!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りウォリアー",
    "lines": [
     9,
@@ -102,10 +102,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:13",
    "ptr": 13,
    "jp": "「なんですか？」",
-   "en": "",
+   "en": "\"What is it?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -121,10 +121,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:15",
    "ptr": 15,
    "jp": "「編隊を組む時はヒーラーを\n最低一人はいれておいた方が」\nいいぞ！」",
-   "en": "",
+   "en": "\"When you put a squad together, you'd\nbetter have at least one Healer in it!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りウォリアー",
    "lines": [
     15,
@@ -145,10 +145,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:19",
    "ptr": 19,
    "jp": "「どうしてですか？」",
-   "en": "",
+   "en": "\"Why is that?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -164,10 +164,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:21",
    "ptr": 21,
    "jp": "「そりゃお前、ヒーラーがいたら\n回復出来るんだから、",
-   "en": "",
+   "en": "\"Why? Man, if you've got\na Healer, you can heal,",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りウォリアー",
    "lines": [
     21,
@@ -187,10 +187,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:24",
    "ptr": 24,
    "jp": "戦闘終了時に負傷者が出にくいに\nきまってるじゃないか」",
-   "en": "",
+   "en": "so of course you'll have fewer\nwounded when the battle's over!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りウォリアー",
    "lines": [
     24,
@@ -210,10 +210,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:27",
    "ptr": 27,
    "jp": "「ああ、なるほど」",
-   "en": "",
+   "en": "\"Oh, that makes sense.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -229,10 +229,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:29",
    "ptr": 29,
    "jp": "「あら、{var:04}くん。\n当たり前な事だけど、なかなか\n重要な事を教えてあげるわ」",
-   "en": "",
+   "en": "\"Oh, {var:04}-kun. Here's a\ntip for you. It's obvious, but it's\nimportant: rather important!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りポーター",
    "lines": [
     29,
@@ -253,10 +253,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:33",
    "ptr": 33,
    "jp": "「なんですか？」",
-   "en": "",
+   "en": "\"What is it?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -272,10 +272,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:35",
    "ptr": 35,
    "jp": "「編隊を組む時はキャラによって、\n前衛、後衛の行動をよく見て\n配置した方がいいわよ」",
-   "en": "",
+   "en": "\"When you form a squad, check what\neach character does in the front row\nand back row before placing them.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りポーター",
    "lines": [
     35,
@@ -296,10 +296,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:39",
    "ptr": 39,
    "jp": "「どういう意味ですか？」",
-   "en": "",
+   "en": "\"What do you mean by that?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -315,10 +315,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:41",
    "ptr": 41,
    "jp": "「前衛キャラっぽく見えて、\n案外後衛でも使えたりとか、\nそういう事ってあると思うのよ」",
-   "en": "",
+   "en": "\"Someone may look like a front row\ntype, yet do surprisingly well in\nthe back row. It happens, I think.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りポーター",
    "lines": [
     41,
@@ -339,10 +339,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:45",
    "ptr": 45,
    "jp": "「なるほど……」",
-   "en": "",
+   "en": "\"I see...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -358,10 +358,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:47",
    "ptr": 47,
    "jp": "「あ、{var:04}くん。当たり前\nな事だけど、覚えておいて欲しい\n重要な事を教えてあげよう」",
-   "en": "",
+   "en": "\"Ah, {var:04}-kun. Let me tell\nyou something. It's obvious, but it's\nimportant: make sure you remember it!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りアーチャー",
    "lines": [
     47,
@@ -382,10 +382,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:51",
    "ptr": 51,
    "jp": "「なんですか？」",
-   "en": "",
+   "en": "\"What is it?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -401,10 +401,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:53",
    "ptr": 53,
    "jp": "「僕らみたいな基本職のキャラは、\n一通りレベルを上げといた方が\nいいんだよ」",
-   "en": "",
+   "en": "\"It pays to level up every one of the\nbasic jobs, like the ones we have.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りアーチャー",
    "lines": [
     53,
@@ -425,10 +425,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:57",
    "ptr": 57,
    "jp": "「……そりゃそうでしょ」",
-   "en": "",
+   "en": "\"...Well, obviously.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -444,10 +444,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:59",
    "ptr": 59,
    "jp": "「その顔、わかってはいないね？\n基本職のレベルが上がるとあ～ん\nな事や、こ～んな事が……」",
-   "en": "",
+   "en": "\"That face says you don't get\nit, eh? Level up a basic job, and\nooooh, the things that happen...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りアーチャー",
    "lines": [
     59,
@@ -468,10 +468,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:63",
    "ptr": 63,
    "jp": "「え？　なんですか？」",
-   "en": "",
+   "en": "\"Huh? What things?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -487,10 +487,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:65",
    "ptr": 65,
    "jp": "「とりあえず、上級職ってカッコ\nいいよね。とだけ言っておこうか」",
-   "en": "",
+   "en": "\"For now, let's just say this: advanced\njobs sure are cool, aren't they?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りアーチャー",
    "lines": [
     65,
@@ -510,10 +510,10 @@
    "id": "EventScriptPack.fbe/001/187~11/001:68",
    "ptr": 68,
    "jp": "「ほとんど答えですよね」",
-   "en": "",
+   "en": "\"You've pretty much given me the answer.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {

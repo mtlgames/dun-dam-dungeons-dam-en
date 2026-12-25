@@ -6,10 +6,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:0",
    "ptr": 0,
    "jp": "今日も街は慌ただしい雰囲気に\n満ち溢れている。",
-   "en": "",
+   "en": "Today, too, the town was\nbrimming with a restless, busy air.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     0,
     1
@@ -28,10 +28,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:3",
    "ptr": 3,
    "jp": "「さて、どこかに見回りにでも行\nこうかな？」",
-   "en": "",
+   "en": "\"Now then, maybe I'll go\non patrol somewhere?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     3,
@@ -42,28 +42,28 @@
    "id": "EventScriptPack.fbe/001/186~11/001:5",
    "ptr": 5,
    "jp": "Ａ.鍛冶屋",
-   "en": "",
+   "en": "A. Smithy",
    "max": 0,
    "box": "ymdh_event_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:6",
    "ptr": 6,
    "jp": "Ｂ.研究所",
-   "en": "",
+   "en": "B. Laboratory",
    "max": 0,
    "box": "ymdh_event_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:7",
    "ptr": 7,
    "jp": "Ｃ.倉庫",
-   "en": "",
+   "en": "C. Depot",
    "max": 0,
    "box": "ymdh_event_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/186~11/001:8",
@@ -78,10 +78,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:9",
    "ptr": 9,
    "jp": "「よう{var:04}。\n当たり前な事だけど、\n一番重要な事を教えてやるよ」",
-   "en": "",
+   "en": "\"Hey, {var:04}. Got a tip for\nya. It's obvious, but it's important:\nthe most important thing of all!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知り職人",
    "lines": [
     9,
@@ -102,10 +102,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:13",
    "ptr": 13,
    "jp": "「なんですか？」",
-   "en": "",
+   "en": "\"What is it?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -121,10 +121,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:15",
    "ptr": 15,
    "jp": "「装備品ってのは装備しないと\n意味無いんだぜ！」",
-   "en": "",
+   "en": "\"Gear does you no good\nat all unless you equip it!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知り職人",
    "lines": [
     15,
@@ -144,10 +144,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:18",
    "ptr": 18,
    "jp": "「……そりゃそうでしょ」",
-   "en": "",
+   "en": "\"...Well, obviously.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -163,10 +163,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:20",
    "ptr": 20,
    "jp": "「あら、{var:04}くん。\n当たり前な事だけど、\nかなり重要な事を教えてあげるわ」",
-   "en": "",
+   "en": "\"Oh, {var:04}-kun. Here's a\ntip for you. It's obvious, but\nit's important: quite important!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りポーター",
    "lines": [
     20,
@@ -187,10 +187,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:24",
    "ptr": 24,
    "jp": "「なんですか？」",
-   "en": "",
+   "en": "\"What is it?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -206,10 +206,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:26",
    "ptr": 26,
    "jp": "「リーダーを決める時は、\nその部隊の特色を見て\n決めた方がいいのよ」",
-   "en": "",
+   "en": "\"When you choose a leader,\nyou should look at what makes\nthat squad special first.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りポーター",
    "lines": [
     26,
@@ -230,10 +230,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:30",
    "ptr": 30,
    "jp": "「どういう意味ですか？」",
-   "en": "",
+   "en": "\"What do you mean by that?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -249,10 +249,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:32",
    "ptr": 32,
    "jp": "「リーダースキルを上手く\n部隊に反映させろって事ね」",
-   "en": "",
+   "en": "\"I mean, make sure the squad gets\nthe most out of the Leader Skill.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りポーター",
    "lines": [
     32,
@@ -272,10 +272,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:35",
    "ptr": 35,
    "jp": "「なるほど……」",
-   "en": "",
+   "en": "\"I see...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -291,10 +291,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:37",
    "ptr": 37,
    "jp": "「あ、{var:04}くん。\n当たり前な事だけど、ものすごく\n重要な事を教えてあげるね」",
-   "en": "",
+   "en": "\"Ah, {var:04}-kun. Let me give\nyou a tip. It's obvious, but it's\nimportant: hugely important!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りアーチャー",
    "lines": [
     37,
@@ -315,10 +315,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:41",
    "ptr": 41,
    "jp": "「なんですか？」",
-   "en": "",
+   "en": "\"What is it?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -334,10 +334,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:43",
    "ptr": 43,
    "jp": "「街の施設ってのは発展させれば\nさせるほどいいんだよ」",
-   "en": "",
+   "en": "\"The more you develop the\ntown's facilities, the better.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りアーチャー",
    "lines": [
     43,
@@ -357,10 +357,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:46",
    "ptr": 46,
    "jp": "「……そりゃそうでしょ」",
-   "en": "",
+   "en": "\"...Well, obviously.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -376,10 +376,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:48",
    "ptr": 48,
    "jp": "「その顔はわかってないなぁ。\n発展すると来訪者も増えるんだよ。\nって事は……」",
-   "en": "",
+   "en": "\"That face tells me you don't\nget it. Develop them, and more\nvisitors come. Which means...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りアーチャー",
    "lines": [
     48,
@@ -400,10 +400,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:52",
    "ptr": 52,
    "jp": "「って事は……？」",
-   "en": "",
+   "en": "\"Which means...?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -419,10 +419,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:54",
    "ptr": 54,
    "jp": "「寄付金が増えてさらに\n発展できるってことさ！」",
-   "en": "",
+   "en": "\"More donations, so you can\ndevelop them even further!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "物知りアーチャー",
    "lines": [
     54,
@@ -442,10 +442,10 @@
    "id": "EventScriptPack.fbe/001/186~11/001:57",
    "ptr": 57,
    "jp": "「なるほど。勉強になります」",
-   "en": "",
+   "en": "\"I see. Good to know.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {

@@ -118,7 +118,7 @@ Official romaji spellings from the game's own staff roll (`Ending.fbe/003`).
 | 光明宮 | Palace of Light | | dungeon | |
 | 神殿 | Temple | | facility | |
 | 酒場 | Tavern | | facility | |
-| 鍛冶屋 / 鍛冶場 | Smithy | | facility | |
+| 鍛冶屋 / 鍛冶場 | Smithy / smith | | facility | |
 | 研究所 | Laboratory / Lab | | facility | |
 | 養生所 | Clinic | | facility | |
 | 倉庫 | Depot | | facility | |
@@ -133,6 +133,7 @@ Official romaji spellings from the game's own staff roll (`Ending.fbe/003`).
 | 地底人 | undergrounder / underground / people from below | | neutral, from 082 | |
 | 神子 | Divine Child | | Nasser's title | |
 | 巫女 | priestess | | Elca; 巫女様 "Lady Priestess"; 小巫女 "little priestess" | shrine maiden |
+| 巫女様 / 巫女さま | Lady Priestess / my lady / Priestess | | address to Elca | Priestess-sama |
 | 水神様 / 水神 | Water God | | sex unknown | |
 | 水晶玉 | crystal ball | | | |
 | 迷宮 | dungeon / labyrinth | | dungeon by default | |
@@ -140,14 +141,53 @@ Official romaji spellings from the game's own staff roll (`Ending.fbe/003`).
 | 抜け穴 | burrow | | monsters' way into town | |
 | 魔力源 | mana source | | what a dungeon boss is | |
 | ラストバイター | Rust Biter | | ラスト = rust | Last Biter |
-| 人狼 | werewolf | | | |
+| 人狼 | werewolf / werewolves | | | |
+| 魔道書 / 魔導書 | grimoire | |  | |
+| 魔法使い | wizard | |  | |
+| 魔術士 / 魔術師 | mage / sorcerer | |  | |
+| ボロ雑巾 | filthy old rag | | running gag for Glen | |
+| じさま | old-timer | | Alisa to Obre | |
+| ゴーチ坊 | young Gorch | | Crove | |
+| 破呪 | curse-breaking | |  | |
+| 死の呪い | curse of death | |  | |
+| 特異体質 | peculiar constitution / unusual constitution | | Did on Vier: keep it vague | |
+| 水攻め | flood attack / flood / flooding | |  | |
+| 陽動 | feint / diversion | |  | |
+| 学者さん | scholar | | general "scholar", no -san | |
+| ボロ雑巾さん | filthy old rag | |  | |
+| 魔術師様 / 魔術士様 | mage / sorcerer | |  | |
+| 惑いの書庫 | Archive of Bewilderment | |  | |
+| 古代文明 | ancient civilization / ancient | |  | |
+| 魔物対策住民総会 | Residents' Assembly on Monster Countermeasures | |  | |
+| 父ちゃん | Pa / Dad / Daddy | | Nibo says Pa | |
+| 魔物の手先 | monsters' minion | | children's taunt at Vier | |
+| 大型獣 | large beast | |  | |
+| 怪鳥 | monster bird | |  | |
+| 幻獣 | phantom beast / Phantom Beast | |  | |
+| 神獣 | divine beast / Divine Beast | |  | |
+| 古代種族 | ancient race | |  | |
+| 通訳ゴーレム | interpreter golem | |  | |
+| マクサ殿 | Sir Macsa / Macsa | | like Sir Gorch | |
+| 隔離小屋 | isolation hut | |  | |
+| 雨乞い | rain ritual | |  | |
+| 渇水 | drought | |  | |
+| 伝染病 | plague | |  | |
+| 人造人間 | artificial human | |  | |
+| 地上人 | surface people / surface folk / surface-dweller / surface dweller | |  | |
+| 砲術士 | Cannoneer | | same job as 大砲使い | |
+| 犬っころ | mutt | | Alisa to Sayano | |
+| 盗賊団 | gang of bandits / bandit | |  | |
+| ダム高 | Dam Height / Height / raise the dam / Raise Dam / dam's height / height of the dam / taller | | button and label: Height | |
+| 鍛冶屋さん | smith / Smithy | | no -san when general | |
+| 巫女さん | priestess / Priestess-san | |  | |
+| 銃姫と銀の秘薬 | Princess & Silver Remedy | | event title, 140 px | |
 | 強硬派 | hardliner | | | |
 | 転送陣 | transfer circle | | | |
 | 死霊 | wraith | | | |
 | オニキス | Onyx | | curse-breaking gem | |
 | 銀の秘薬 | Silver Remedy | | rubbed on, not drunk | Silver Elixir |
 | 狂王病 | Mad King's Disease | | | |
-| 銃姫 | Gun Princess | | Trinity | |
+| 銃姫 | Gun Princess / Princess | | Trinity | |
 | 魔王 | Demon King | | Eder's nickname | |
 
 ## Game terms
@@ -166,15 +206,15 @@ Official romaji spellings from the game's own staff roll (`Ending.fbe/003`).
 | 築ダム | Dam Works | | improving the dam | |
 | ダム高延長 | Raise Dam | | dam work | |
 | 流入路探査 / 流入路探索 | Survey Inflow | | dam work | |
-| 放水口開発 | Improve Outlet | | dam work | |
-| 水路整備 | Improve Channel | | dam work | |
+| 放水口開発 | Improve Outlet / Outlet | | dam work | |
+| 水路整備 | Improve Channel / Channel | | dam work | |
 | 放水 | water release / release the water / release water / flood / released / releasing / Release | | | |
-| 部隊編成 | Squad Formation | | | |
+| 部隊編成 | Squad Formation / Formation | | | |
 | 百科事典 | Encyclopedia | | | |
 | 魔物録 | Bestiary | | | |
 | 不満度 | Discontent | | | |
 | 救急箱 | First Aid Kit | | | First-Aid Kit |
-| 支給薬 | Issued Medicine | | | |
+| 支給薬 | Issued Medicine / Medicine | | | |
 | 隊長効果 / リーダースキル | Leader Skill | | | |
 | 除籍 | Dismiss / Dismissal / Dismissed / Dismissing | | | |
 | 精錬 | Refine / Refining / Refined | | lab, one material | |
@@ -235,11 +275,11 @@ combine (materials) or fuse (gear), 生産 forge, 修理 repair, 品質 Quality,
 | ルーペ | Loupe | | | |
 | ロングソード | Longsword | | | |
 | ロングボウ | Longbow | | | |
-| 剣士 | Swordsman | | | |
+| 剣士 | Swordsman / swordsmen | | | |
 | 合成革 | Synthetic Leather | | | |
 | 和弓 | Wakyu | | | |
 | 土塊 | Clod of Dirt | | | |
-| 大きな葉 | Large Leaf | | | |
+| 大きな葉 | Large Leaf / large leaves | | | |
 | 大樹の葉 | Great Tree Leaf | | | |
 | 大砲使い | Cannoneer | | | |
 | 天使の翼 | Angel Wing | | | |
@@ -266,7 +306,7 @@ combine (materials) or fuse (gear), 生産 forge, 修理 repair, 品質 Quality,
 | 謎の液体 | Mystery Liquid | | | |
 | 重骨塊 | Heavy Bone Lump | | | |
 | 鉄杖 | Iron Staff | | | |
-| 鉄槌 | Iron Hammer | | | |
+| 鉄槌 | Iron Hammer / hammer | | | |
 | 鉄槍 | Iron Spear | | | |
 | 鉄鍋 | Iron Pot | | | |
 | 鉱山士 | Miner | | | |

@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:1",
    "ptr": 1,
    "jp": "「おかしい……」",
-   "en": "",
+   "en": "\"Something's not right...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -34,10 +34,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:3",
    "ptr": 3,
    "jp": "「どうしたの？」",
-   "en": "",
+   "en": "\"What's up?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルア"
   },
   {
@@ -53,10 +53,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:5",
    "ptr": 5,
    "jp": "「うん。\nなんて言ったらわからないけど、\n違和感を感じるんだ」",
-   "en": "",
+   "en": "\"Well, I don't really know how to put\nit, but something just feels off.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     5,
@@ -77,10 +77,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:9",
    "ptr": 9,
    "jp": "「ボクは感じないけど？」",
-   "en": "",
+   "en": "\"Really? I don't feel anything!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルア"
   },
   {
@@ -96,10 +96,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:11",
    "ptr": 11,
    "jp": "「そうか。エルアがそう言うなら\n気のせいなのかも……」",
-   "en": "",
+   "en": "\"I see. If you say so, Ela, maybe\nI'm just imagining things...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     11,
@@ -119,10 +119,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:14",
    "ptr": 14,
    "jp": "「……気のせいじゃない」",
-   "en": "",
+   "en": "\"...Not imagining it.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -138,10 +138,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:16",
    "ptr": 16,
    "jp": "「姉さん？」",
-   "en": "",
+   "en": "\"Sis?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルア"
   },
   {
@@ -157,10 +157,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:18",
    "ptr": 18,
    "jp": "「……坑道の中に変な魔力を\n感じる。どこにでもいるようで、\nどこにもいない」",
-   "en": "",
+   "en": "\"...Strange magic in the tunnels.\nLike it's everywhere, and nowhere.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     18,
@@ -181,10 +181,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:22",
    "ptr": 22,
    "jp": "「……そうか。ありがとうエルカ。\nみんなにも気をつけるように連絡\nしておくね」",
-   "en": "",
+   "en": "\"...I see. Thanks, Elca. I'll let\neveryone know to be careful, too.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     22,
@@ -205,10 +205,10 @@
    "id": "EventScriptPack.fbe/001/010~11/001:26",
    "ptr": 26,
    "jp": "「……うん」",
-   "en": "",
+   "en": "\"...Mm.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {

@@ -15,6 +15,7 @@ import ndspy.rom
 import check_rom
 import engine
 import font_en
+import gfx_en
 import insert
 import marker
 import ndsrom
@@ -33,7 +34,17 @@ def build(orig, texts=None, documents=None, font=False):
     if font:
         rom.setFileByName(nftr.NAME, font_en.build(rom.getFileByName(nftr.NAME)))
         engine.apply(rom)
+        graphics(rom)
     return ndsrom.save(rom, orig)
+
+
+def graphics(rom):
+    """The redrawn sprites (gfx/en) into their files."""
+    new = gfx_en.leaves()
+    for name in dict.fromkeys(path.split("/")[0].split("~")[0] for path in new):
+        rom.setFileByName(name, insert.rebuild(name, rom.getFileByName(name), new))
+    if new:  # rebuild takes out what it wrote
+        raise ValueError(f"sprites without a place in the ROM: {', '.join(new)}")
 
 
 def marker_texts(documents, orig_font, scale=1.0, columns=0, groups=()):

@@ -24,10 +24,10 @@
    ],
    "span": 2,
    "jp": "装備なし\n装備なし",
-   "en": "",
+   "en": "Nothing equipped",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:0.2",
@@ -40,10 +40,10 @@
    ],
    "span": 4,
    "jp": "装備なし\n装備なし\n装備なし\n装備なし",
-   "en": "",
+   "en": "Nothing equipped",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:1.0",
@@ -56,10 +56,10 @@
    ],
    "span": 2,
    "jp": "初期に制作された銃。弓に劣る。",
-   "en": "",
+   "en": "An early gun. Inferior to the bow.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:1.2",
@@ -72,10 +72,10 @@
    ],
    "span": 4,
    "jp": "後に火薬と名付けられる爆発物が\n発見され、利用法が模索されたが\n魔法が幅を効かせたこの世界で、\n威力の低い銃技術は一度捨てられた",
-   "en": "",
+   "en": "An explosive later named gunpowder\nwas found and uses for it were sought,\nbut in a world ruled by magic, weak\ngun technology was once cast aside.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:2.0",
@@ -88,10 +88,10 @@
    ],
    "span": 2,
    "jp": "銃身を伸ばし射程を上昇させた。",
-   "en": "",
+   "en": "Longer barrel for greater range.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:2.2",
@@ -104,10 +104,10 @@
    ],
    "span": 4,
    "jp": "非魔法技術によって実用性を上げ\nようと試作されたが焼け石に水。\n技術者は投げ槍だった。ちなみに\nこれの威力は子供の投石と同程度",
-   "en": "",
+   "en": "A prototype to make guns practical\nwithout magic: a drop in the bucket.\nThe engineers threw in the towel. Hits\nas hard as a stone thrown by a child.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:3.0",
@@ -120,10 +120,10 @@
    ],
    "span": 2,
    "jp": "着火システム変更。故障しやすい。",
-   "en": "",
+   "en": "New ignition system. Breaks easily.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:3.2",
@@ -136,10 +136,10 @@
    ],
    "span": 4,
    "jp": "稼働部品が増えたことによりメン\nテ性が悪化した試行錯誤時代の品。\n暴発性も高く、銃の悪名を高くし\nた原因とも言われる。",
-   "en": "",
+   "en": "From the age of trial and error: more\nmoving parts made upkeep harder. Prone\nto accidental discharge, it is said to\nbe one reason guns got a bad name.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:4.0",
@@ -152,10 +152,10 @@
    ],
    "span": 2,
    "jp": "操作性と速射性に注力した実験作。",
-   "en": "",
+   "en": "Test model for handling and rapid fire.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:4.2",
@@ -168,10 +168,10 @@
    ],
    "span": 4,
    "jp": "より遠くへ、より強くという概念\nを捨てようやく実用的になった。\n嫌がらせのための武器、支援兵器\nとして確立された新しい銃である",
-   "en": "",
+   "en": "Dropping the idea of farther and\nstronger finally made it practical.\nA new kind of gun, established as a\nweapon for harassment and support.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:5.0",
@@ -184,10 +184,10 @@
    ],
    "span": 2,
    "jp": "魔力を用い、命中が上昇した傑作。",
-   "en": "",
+   "en": "Masterpiece. Mana aids its accuracy.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:5.2",
@@ -200,10 +200,10 @@
    ],
    "span": 4,
    "jp": "では、魔法使いのための銃とは、\nと開発されたこの銃は革命となる\n火薬は魔法との併用で威力を発揮\nし始めた。新しい夜明けだった",
-   "en": "",
+   "en": "'Then what is a gun for wizards?'\nThe answer was a revolution. Paired\nwith magic, gunpowder began to\nshow its power. It was a new dawn.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:6.0",
@@ -216,10 +216,10 @@
    ],
    "span": 2,
    "jp": "貫通性を上昇させた帝国制式銃。",
-   "en": "",
+   "en": "Imperial standard gun. Pierces better.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:6.2",
@@ -232,10 +232,10 @@
    ],
    "span": 4,
    "jp": "対ウィザード計画、彼らの魔法障\n壁を破壊するため練られた技術。\n魔法付加により”回転”の呪いを\n得た弾丸は障壁を容易に貫いた。",
-   "en": "",
+   "en": "The Anti-Wizard Project: technology\nto break their magic barriers.\nBullets enchanted with a curse of\n'rotation' pierced them with ease.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:7.0",
@@ -248,10 +248,10 @@
    ],
    "span": 2,
    "jp": "威力を追求した大口径銃。",
-   "en": "",
+   "en": "Large-bore gun built for power.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:7.2",
@@ -264,10 +264,10 @@
    ],
    "span": 4,
    "jp": "対重装兵計画、彼らの鎧と盾を破\n壊するために練られた技術。\n巨大な弾頭は衝突と同時に弾け、\n盾や鎧を切り裂くのだった。",
-   "en": "",
+   "en": "The Anti-Heavy Infantry Project:\ntechnology to break their armor\nand shields. The huge shell burst\non impact and tore through both.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:8.0",
@@ -280,10 +280,10 @@
    ],
    "span": 2,
    "jp": "古代遺物、闇のような色をした銃。",
-   "en": "",
+   "en": "Ancient relic, a gun as dark as night.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:8.2",
@@ -296,10 +296,10 @@
    ],
    "span": 4,
    "jp": "今でこそ銃として使用しているが\nかつて、銃だった保証はない。\n”魔の寝所”同タイプの発掘され\nた遺跡にはこうあった。",
-   "en": "",
+   "en": "It is used as a gun now, but there is\nno guarantee it ever was one. 'Demon's\nBedchamber.' That was written in a\nruin where the same type was found.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:9.0",
@@ -312,10 +312,10 @@
    ],
    "span": 2,
    "jp": "自走する大砲。着弾予想は匠の技。",
-   "en": "",
+   "en": "Self-propelled cannon. Aiming is an art.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:9.2",
@@ -328,10 +328,10 @@
    ],
    "span": 4,
    "jp": "ある学者により、多人数で動かし\nていた砲に自走機能が発明された\n魔法と火薬で石を飛ばす投石大砲\nの基礎となった兵器",
-   "en": "",
+   "en": "A scholar gave self-propulsion to a\ngun that took a whole crew to move.\nIt became the basis of cannons that\nhurl stones with magic and gunpowder.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:10.0",
@@ -344,10 +344,10 @@
    ],
    "span": 2,
    "jp": "岩を飛ばす大砲。弾が安定しない。",
-   "en": "",
+   "en": "Fires rocks. The shots are unstable.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:10.2",
@@ -360,10 +360,10 @@
    ],
    "span": 4,
    "jp": "弾の入手が容易な投石大砲の普及\n品。まだ威力は低く投石機に劣る。\n砲は効果範囲が広いので、命中精\n度は重要視されていなかった。",
-   "en": "",
+   "en": "A common stone-hurling cannon\nwith easy-to-find ammo. Still weaker\nthan a catapult. With its wide blast,\naccuracy was not thought important.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:11.0",
@@ -376,10 +376,10 @@
    ],
    "span": 2,
    "jp": "炸裂性の高い弾を飛ばす大砲。",
-   "en": "",
+   "en": "Fires highly explosive shells.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:11.2",
@@ -392,10 +392,10 @@
    ],
    "span": 4,
    "jp": "より効果範囲を広げようと中空の\n弾に色々なものをつめて発射する\n軽量化と同時に自走機能が強化さ\nれ、超信地旋回が可能となった。",
-   "en": "",
+   "en": "To widen the blast, it fires hollow\nshells packed with all sorts of\nthings. Lighter and with better\nself-propulsion, it can turn on the spot.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:12.0",
@@ -408,10 +408,10 @@
    ],
    "span": 2,
    "jp": "魔法着火機構を重視した大砲。",
-   "en": "",
+   "en": "Cannon built around magical ignition.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:12.2",
@@ -424,10 +424,10 @@
    ],
    "span": 4,
    "jp": "その真の力は追随を許さぬ悪路走\n破性能、自走機能に現れていた。\n川を、砂漠を、崖を、あらゆる難\n所を超え、それは常に主と共に。",
-   "en": "",
+   "en": "Its true strength was unrivaled off-road\nmobility and self-propulsion. Over\nrivers, deserts, cliffs, every obstacle,\nit was always at its master's side.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:13.0",
@@ -440,10 +440,10 @@
    ],
    "span": 2,
    "jp": "魔法着火機構を備えた強力な大砲。",
-   "en": "",
+   "en": "Powerful cannon with magical ignition.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:13.2",
@@ -456,10 +456,10 @@
    ],
    "span": 4,
    "jp": "自走機能を廃したものは帝国の多\nくの拠点で利用されている。\n外観通りに無骨な機構で作られ、\n部品数も少ない安定した兵器",
-   "en": "",
+   "en": "Models without self-propulsion\nserve in many imperial bases.\nBuilt as ruggedly as it looks, it is\na stable weapon with few parts.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:14.0",
@@ -472,10 +472,10 @@
    ],
    "span": 2,
    "jp": "大口径に魔強化されたカノン砲。",
-   "en": "",
+   "en": "Large-bore cannon boosted by magic.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:14.2",
@@ -488,10 +488,10 @@
    ],
    "span": 4,
    "jp": "自走化には１００人のウィザード\nの７日分の魔力が必要だった。\n砲に車輪を付けた奴は死ねば良い。\n疲労した魔術士らは後に語った。",
-   "en": "",
+   "en": "Making it self-propelled took seven\ndays of mana from 100 Wizards.\n'Whoever put wheels on a gun can drop\ndead,' the weary mages later said.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:15.0",
@@ -504,10 +504,10 @@
    ],
    "span": 2,
    "jp": "威力のみを追求した超重砲。",
-   "en": "",
+   "en": "Superheavy gun made only for power.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:15.2",
@@ -520,10 +520,10 @@
    ],
    "span": 4,
    "jp": "古代帝国同士の戦争で使われ、\n史上最大の大きさを誇る。\nその重量と破壊力は、\n現代においても並ぶものはない。",
-   "en": "",
+   "en": "Used in a war between ancient\nempires, it is the largest in history.\nEven today, nothing equals its\nweight and destructive power.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:16.0",
@@ -536,10 +536,10 @@
    ],
    "span": 2,
    "jp": "古代遺物から再構成された巨砲。",
-   "en": "",
+   "en": "Giant gun rebuilt from an ancient relic.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:16.2",
@@ -552,10 +552,10 @@
    ],
    "span": 4,
    "jp": "元となった遺跡『破壊された砲』\nは城並みの巨大さを誇る。\n伝説によると元となる砲の弾は\n天の星々にまで届いたと言う。",
-   "en": "",
+   "en": "The ruin it came from, the 'Broken\nCannon', is as huge as a castle.\nLegend says the original's shells\nreached the stars in the sky.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:17.0",
@@ -568,10 +568,10 @@
    ],
    "span": 2,
    "jp": "刀身が短い主武装の予備の小刀。",
-   "en": "",
+   "en": "Short backup blade to a main weapon.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:17.2",
@@ -584,10 +584,10 @@
    ],
    "span": 4,
    "jp": "刃渡り３０ｃｍ以上、６０ｃｍ未\n満の刃物を指す。\n比較的入手は容易。",
-   "en": "",
+   "en": "Refers to a blade with an edge\nof at least 30 cm but under\n60 cm. Fairly easy to obtain.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:18.0",
@@ -600,10 +600,10 @@
    ],
    "span": 2,
    "jp": "短く、狭い場所でも扱いやすい刀。",
-   "en": "",
+   "en": "Short katana, handy in tight spaces.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:18.2",
@@ -616,10 +616,10 @@
    ],
    "span": 4,
    "jp": "小太刀術という、柔術的な技法を\n用いる剣術に使われる。\n脇差のうち、特に長めの物を指す\nとされている。",
-   "en": "",
+   "en": "Used in kodachi-jutsu, a sword art with\njujutsu-like techniques. The name is said\nto mean the longer kind of Wakizashi.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:19.0",
@@ -632,10 +632,10 @@
    ],
    "span": 2,
    "jp": "最も一般的な長さ、強度の刀。",
-   "en": "",
+   "en": "Katana of common length and strength.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:19.2",
@@ -648,10 +648,10 @@
    ],
    "span": 4,
    "jp": "７０ｃｍ～９０ｃｍ程度の長さが\nある。\n腰に帯びた際に抜刀しやすいよう\nに工夫されている。",
-   "en": "",
+   "en": "About 70 to 90 cm long. Designed to be\neasy to draw when worn at the waist.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:20.0",
@@ -664,10 +664,10 @@
    ],
    "span": 2,
    "jp": "獣が化けて打ったとされる鋭い刀。",
-   "en": "",
+   "en": "Sharp katana. A disguised beast's work?",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:20.2",
@@ -680,10 +680,10 @@
    ],
    "span": 4,
    "jp": "刀身には三日月を模した特徴的な\n刃文が入っている。\n時の執政者に献上され、宝刀と\nされた。",
-   "en": "",
+   "en": "Its blade bears a distinctive temper\npattern like a crescent moon. It\nwas presented to the ruler of the\nday and became a treasured sword.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:21.0",
@@ -696,10 +696,10 @@
    ],
    "span": 2,
    "jp": "刀身の半分以上が両刃の刀。",
-   "en": "",
+   "en": "Katana two-edged past half its length.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:21.2",
@@ -712,10 +712,10 @@
    ],
    "span": 4,
    "jp": "緩やかな反りを持ち、斬撃よりも\n刺突に適した造りになっている。\n大鴉の羽から出てきたという、\n伝承がある。",
-   "en": "",
+   "en": "Gently curved, it is made more\nfor thrusting than for slashing.\nLegend has it that it came out\nof a giant raven's feathers.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:22.0",
@@ -728,10 +728,10 @@
    ],
    "span": 2,
    "jp": "凄まじい切れ味と強度を誇る刀。",
-   "en": "",
+   "en": "Katana of fearsome edge and strength.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:22.2",
@@ -744,10 +744,10 @@
    ],
    "span": 4,
    "jp": "天下に名高い、名匠の手によって\n作刀された最上大業物。\nその刀身は、折れず曲がらず良く\n斬れると言われている。",
-   "en": "",
+   "en": "A supreme masterpiece by a master\nsmith famed throughout the land.\nIts blade is said never to break\nor bend, and to cut superbly.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:23.0",
@@ -760,10 +760,10 @@
    ],
    "span": 2,
    "jp": "神話にも登場する伝説の刀。",
-   "en": "",
+   "en": "Legendary katana that appears in myth.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:23.2",
@@ -776,10 +776,10 @@
    ],
    "span": 4,
    "jp": "様々な名があり、たびたび神話に\n登場する。\n火の神を斬った血から、神を生み\n出したという伝承がある。",
-   "en": "",
+   "en": "It has many names and often\nappears in myth. Legend says\nthat gods were born from the\nblood of the fire god it cut down.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:24.0",
@@ -792,10 +792,10 @@
    ],
    "span": 2,
    "jp": "不幸を呼ぶとされる妖刀。",
-   "en": "",
+   "en": "Cursed katana said to bring misfortune.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:24.2",
@@ -808,10 +808,10 @@
    ],
    "span": 4,
    "jp": "意志があるとされ、切れ味がその\n時々によって変化する。\n過去の持ち主には非業の死を遂げ\nている者が多数存在する。",
-   "en": "",
+   "en": "Said to have a will of its own,\nits sharpness changes from\nmoment to moment. Many of its\npast owners met a tragic death.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:25.0",
@@ -824,10 +824,10 @@
    ],
    "span": 2,
    "jp": "輪の外側に刃の付いた投擲武器。",
-   "en": "",
+   "en": "Thrown ring with a blade on the outside.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:25.2",
@@ -840,10 +840,10 @@
    ],
    "span": 4,
    "jp": "円盤を指で挟むようにして投擲す\nる。\n極薄の鉄製のため、切れ味に優れ\nる。",
-   "en": "",
+   "en": "The disc is held between the fingers\nand thrown. Made of extremely\nthin iron, it cuts very well.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:26.0",
@@ -856,10 +856,10 @@
    ],
    "span": 2,
    "jp": "円に近く、切れ味を増した戦輪。",
-   "en": "",
+   "en": "Rounder chakram with a keener edge.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:26.2",
@@ -872,10 +872,10 @@
    ],
    "span": 4,
    "jp": "満月を模した、真円の形に加工さ\nれている。\n鋼鉄製で飛輪に比べて強度、威力\n共に勝る。",
-   "en": "",
+   "en": "Worked into a perfect circle\nmodeled on the full moon. Made\nof steel, it beats the Flying Ring\nin both strength and power.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:27.0",
@@ -888,10 +888,10 @@
    ],
    "span": 2,
    "jp": "刃が分かれ、使いやすい戦輪。",
-   "en": "",
+   "en": "Easy-to-use chakram with split blades.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:27.2",
@@ -904,10 +904,10 @@
    ],
    "span": 4,
    "jp": "その形状から、握りこんで扱うこ\nとが出来る。\n他に比べて重量があるが、その分\n強度と威力も高い。",
-   "en": "",
+   "en": "Its shape lets you hold it in your fist.\nIt weighs more than others, but it is\nstronger and more powerful for it.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:28.0",
@@ -920,10 +920,10 @@
    ],
    "span": 2,
    "jp": "炎を模した戦輪。殺傷力が高い。",
-   "en": "",
+   "en": "Flame-shaped chakram. Highly lethal.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:28.2",
@@ -936,10 +936,10 @@
    ],
    "span": 4,
    "jp": "拝火教の暗殺者が使用したと言わ\nれるが、儀式用という説もある。\n傷が治りにくいことは、最近まで\n呪いだとされていた。",
-   "en": "",
+   "en": "Said to be used by fire-worshipping\nassassins, though some say it was for\nrituals. Until recently, its slow-healing\nwounds were thought a curse.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:29.0",
@@ -952,10 +952,10 @@
    ],
    "span": 2,
    "jp": "刃が回転するように作られた戦輪。",
-   "en": "",
+   "en": "Chakram made so that its blades spin.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:29.2",
@@ -968,10 +968,10 @@
    ],
    "span": 4,
    "jp": "回転する刃は空気を切り裂き、遠\nくまで投げることが可能。\n一説によると武器ではなく、競技\n用の道具だったとされる。",
-   "en": "",
+   "en": "The spinning blades slice through\nthe air, so it can be thrown far.\nOne theory says it was not a\nweapon but sports equipment.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:30.0",
@@ -984,10 +984,10 @@
    ],
    "span": 2,
    "jp": "薄く加工された三日月型の戦輪。",
-   "en": "",
+   "en": "Thin, crescent-shaped chakram.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:30.2",
@@ -1000,10 +1000,10 @@
    ],
    "span": 4,
    "jp": "風を掴みやすい加工がなされてお\nり、安定感のある飛び方をする。\n特殊な獣の骨を利用していて、\n軽量だが硬度が高い。",
-   "en": "",
+   "en": "Shaped to catch the wind easily,\nit flies with great stability.\nMade with the bone of a special\nbeast, it is light but very hard.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:31.0",
@@ -1016,10 +1016,10 @@
    ],
    "span": 2,
    "jp": "限界まで薄く作られた戦輪。",
-   "en": "",
+   "en": "Chakram made as thin as possible.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:31.2",
@@ -1032,10 +1032,10 @@
    ],
    "span": 4,
    "jp": "本来、戦輪は投射され楕円軌道で\n飛ぶのだが、室内は空間不足。\n殴るように剣のように使われてい\nるが、結構具合がいいらしい。",
-   "en": "",
+   "en": "Chakrams are meant to fly in an\nellipse, but there is no room indoors.\nThis one is swung like a fist or\na sword, and it works quite well.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:32.0",
@@ -1048,10 +1048,10 @@
    ],
    "span": 2,
    "jp": "命を吸い、刃が赤く染まった戦輪。",
-   "en": "",
+   "en": "Life-drinking chakram, its blade dyed red.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:32.2",
@@ -1064,10 +1064,10 @@
    ],
    "span": 4,
    "jp": "暗殺者の一族に伝わる一族の当主\nの証。\n使用者の心に合わせて鋭さが変化\nすると言われている。",
-   "en": "",
+   "en": "Mark of the clan head, handed down\nin a clan of assassins. Its sharpness\nis said to change with its user's heart.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:33.0",
@@ -1080,10 +1080,10 @@
    ],
    "span": 2,
    "jp": "刺突に向いた、小型の短剣。",
-   "en": "",
+   "en": "Small dagger suited to thrusting.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:33.2",
@@ -1096,10 +1096,10 @@
    ],
    "span": 4,
    "jp": "１０ｃｍ～３０ｃｍ程度の長さが\nあり、両刃。\n威力は低く、的確に急所を狙う\n必要がある。",
-   "en": "",
+   "en": "Double-edged, about 10 to 30 cm\nlong. Its power is low, so you need\nto aim precisely for the vitals.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:34.0",
@@ -1112,10 +1112,10 @@
    ],
    "span": 2,
    "jp": "一般的にも広く利用される短剣。",
-   "en": "",
+   "en": "Dagger in wide general use.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:34.2",
@@ -1128,10 +1128,10 @@
    ],
    "span": 4,
    "jp": "凹状に湾曲した刀身を持ち、汎用\n性の高い大型の刃物。\n刃の重みが刃先にくるように計算\nされている為、殺傷力が高い。",
-   "en": "",
+   "en": "A large, versatile blade that curves\ninward. Its weight is calculated to\nfall on the edge, so it is highly lethal.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:35.0",
@@ -1144,10 +1144,10 @@
    ],
    "span": 2,
    "jp": "刺すことに特化した短剣。",
-   "en": "",
+   "en": "Dagger specialized for stabbing.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:35.2",
@@ -1160,10 +1160,10 @@
    ],
    "span": 4,
    "jp": "握りが鍔と平行になっていて、拳\nで殴りつけるように使用する。\nその握り形から、鎧を貫通しやす\nくなっている。",
-   "en": "",
+   "en": "The grip is parallel to the guard, and\nit is used like throwing a punch. That\ngrip makes it good at piercing armor.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:36.0",
@@ -1176,10 +1176,10 @@
    ],
    "span": 2,
    "jp": "十字架の様な形状をした短剣。",
-   "en": "",
+   "en": "Dagger shaped like a cross.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:36.2",
@@ -1192,10 +1192,10 @@
    ],
    "span": 4,
    "jp": "３０ｃｍ程度の長さがあり、鎧の\n隙間を狙う為の武器。\nリーチが短いため、主にとどめ用\nの武器とされる。",
-   "en": "",
+   "en": "About 30 cm long, a weapon\nfor the gaps in armor. Because\nof its short reach, it is mainly\nused for the finishing blow.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:37.0",
@@ -1208,10 +1208,10 @@
    ],
    "span": 2,
    "jp": "ガードが湾曲している短剣。",
-   "en": "",
+   "en": "Dagger with a curved guard.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:37.2",
@@ -1224,10 +1224,10 @@
    ],
    "span": 4,
    "jp": "３０ｃｍ～５０ｃｍ程度の長さを\n持つ。\n使い勝手が良く、広く普及してい\nる。",
-   "en": "",
+   "en": "About 30 to 50 cm long.\nEasy to use and widespread.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:38.0",
@@ -1240,10 +1240,10 @@
    ],
    "span": 2,
    "jp": "過酷な状況でも耐える硬さの短剣。",
-   "en": "",
+   "en": "Dagger built to endure harsh conditions.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:38.2",
@@ -1256,10 +1256,10 @@
    ],
    "span": 4,
    "jp": "３０ｃｍ～４０ｃｍ程度の長さを\n持つ武器。\n相手の攻撃を受けやすく、\n攻撃よりも防御に向いている。",
-   "en": "",
+   "en": "About 30 to 40 cm long. It is good for\ncatching an opponent's attacks, and\nbetter suited to defense than offense.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:39.0",
@@ -1272,10 +1272,10 @@
    ],
    "span": 2,
    "jp": "『突き刺すもの』と呼ばれる短剣。",
-   "en": "",
+   "en": "Dagger called 'That Which Pierces'.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:39.2",
@@ -1288,10 +1288,10 @@
    ],
    "span": 4,
    "jp": "神話で竜が所持していたと言われ\nている。\nどんなものも突き刺すことができ\nるという伝承がある。",
-   "en": "",
+   "en": "Said to have belonged to a\ndragon in myth. Legend has\nit that it can pierce anything.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:40.0",
@@ -1304,10 +1304,10 @@
    ],
    "span": 2,
    "jp": "神話にも登場する謎多き短剣。",
-   "en": "",
+   "en": "Mysterious dagger that appears in myth.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:40.2",
@@ -1320,10 +1320,10 @@
    ],
    "span": 4,
    "jp": "野生の鹿を一撃で刺し貫いたとい\nう短剣。\n古代のとある英雄が用いたという\n伝承がある。",
-   "en": "",
+   "en": "A dagger said to have run through\na wild deer in one blow. Legend\nsays a certain ancient hero used it.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:41.0",
@@ -1336,10 +1336,10 @@
    ],
    "span": 2,
    "jp": "拳を保護する帯状の布。",
-   "en": "",
+   "en": "Strips of cloth that protect the fists.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:41.2",
@@ -1352,10 +1352,10 @@
    ],
    "span": 4,
    "jp": "伸縮性の高い布素材で作られてい\nる。\n主に自らの攻撃による負傷を防ぐ\n目的で使用される。",
-   "en": "",
+   "en": "Made of very stretchy cloth.\nMainly used to keep your own\nattacks from injuring you.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:42.0",
@@ -1368,10 +1368,10 @@
    ],
    "span": 2,
    "jp": "拳に巻き付ける堅い帯状の革紐。",
-   "en": "",
+   "en": "Hard leather straps wound on the fists.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:42.2",
@@ -1384,10 +1384,10 @@
    ],
    "span": 4,
    "jp": "堅い革により相手にダメージを与\nえる目的で使用される。\n古代の戦士たちが好んで使用した\nという。",
-   "en": "",
+   "en": "The hard leather is there to hurt\nyour opponent. Said to have been\na favorite of ancient warriors.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:43.0",
@@ -1400,10 +1400,10 @@
    ],
    "span": 2,
    "jp": "連なった輪に指を通し使用する。",
-   "en": "",
+   "en": "Linked rings worn on the fingers.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:43.2",
@@ -1416,10 +1416,10 @@
    ],
    "span": 4,
    "jp": "金属の輪により、拳の強化と保護\nの両方を目的として使用される。\n硬い目標などを殴る際にも利用さ\nれる。",
-   "en": "",
+   "en": "The metal rings serve both to\nstrengthen and to protect the fists.\nAlso used for punching hard targets.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:44.0",
@@ -1432,10 +1432,10 @@
    ],
    "span": 2,
    "jp": "手で握り持つ、鉄の輪状の武器。",
-   "en": "",
+   "en": "Iron ring weapon gripped in the hand.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:44.2",
@@ -1448,10 +1448,10 @@
    ],
    "span": 4,
    "jp": "刃物のような突起が外側に付いて\nいる。\n古来より、武芸者が好んで使用し\nている武器。",
-   "en": "",
+   "en": "Blade-like spikes stick out on the\noutside. A weapon martial artists\nhave favored since ancient times.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:45.0",
@@ -1464,10 +1464,10 @@
    ],
    "span": 2,
    "jp": "腕から指先までを鉄で覆った装備。",
-   "en": "",
+   "en": "Covers arm to fingertips in iron.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:45.2",
@@ -1480,10 +1480,10 @@
    ],
    "span": 4,
    "jp": "拳部分に相手を殴るためのスパイ\nクが付けられている。\n丈夫である分、かなり重い為、\nかなり動きが制限される。",
-   "en": "",
+   "en": "The fist has spikes for punching\nopponents. It is sturdy, but so heavy\nthat it greatly restricts movement.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:46.0",
@@ -1496,10 +1496,10 @@
    ],
    "span": 2,
    "jp": "魔物の皮で作ったバンテージ。",
-   "en": "",
+   "en": "Bandages made from monster hide.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:46.2",
@@ -1512,10 +1512,10 @@
    ],
    "span": 4,
    "jp": "厚く強靱な魔物の皮を原料とし、\n軽量でありながら威力が高い。\n元が毛皮の為、かなり暖かい。",
-   "en": "",
+   "en": "Made from thick, tough monster\nhide, they are light yet powerful.\nSince they are made from furred\npelts, they are quite warm.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:47.0",
@@ -1528,10 +1528,10 @@
    ],
    "span": 2,
    "jp": "獰猛な獣の爪と同様の傷を与える。",
-   "en": "",
+   "en": "Wounds like the claws of a fierce beast.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:47.2",
@@ -1544,10 +1544,10 @@
    ],
    "span": 4,
    "jp": "実際に獰猛な獣の爪や牙を素材に\n作られている。\nこの爪の傷は治ることがなく、\n血が流れ続けるといわれている。",
-   "en": "",
+   "en": "Made from the actual claws and fangs\nof fierce beasts. Its wounds are said\nnever to heal, and to go on bleeding.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:48.0",
@@ -1560,10 +1560,10 @@
    ],
    "span": 2,
    "jp": "金属で拳の周りを固めた武器。",
-   "en": "",
+   "en": "Weapon that encases the fist in metal.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:48.2",
@@ -1576,10 +1576,10 @@
    ],
    "span": 4,
    "jp": "失われた古代の魔法金属で作られ\nている。\n凄まじい硬度を誇り、殴ったもの\nを確実に砕くとされている。",
-   "en": "",
+   "en": "Made of a lost ancient Magic Metal.\nIt is tremendously hard, and is said to\nshatter without fail whatever it hits.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:49.0",
@@ -1592,10 +1592,10 @@
    ],
    "span": 2,
    "jp": "小旅行用のカバン。",
-   "en": "",
+   "en": "Bag for short trips.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:49.2",
@@ -1608,10 +1608,10 @@
    ],
    "span": 4,
    "jp": "ポーターの基礎と呼ばれる詰め込\nみ技術は不便から生まれた。\n詰め込みと重荷移送の技術は\n全てここから始まる",
-   "en": "",
+   "en": "The packing technique called the\nfoundation of the Porter was born\nof inconvenience. All the arts of\npacking and hauling start here.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:50.0",
@@ -1624,10 +1624,10 @@
    ],
    "span": 2,
    "jp": "台車クルクル大荷物用カート。",
-   "en": "",
+   "en": "Roly-rolling cart for big loads.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:50.2",
@@ -1640,10 +1640,10 @@
    ],
    "span": 4,
    "jp": "台車は重厚な鋼と木により作られ\nている。\n台車がついたことでより軽くなる\nのか、否。より多く持てるのだ。",
-   "en": "",
+   "en": "The cart is made of solid\nsteel and wood. So do wheels\nmake the load lighter? No.\nThey let you carry even more.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:51.0",
@@ -1656,10 +1656,10 @@
    ],
    "span": 2,
    "jp": "軽量化された大荷物用カート。",
-   "en": "",
+   "en": "Lightened cart for big loads.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:51.2",
@@ -1672,10 +1672,10 @@
    ],
    "span": 4,
    "jp": "カーゴの素材を削り、軽量化した\n結果、強度がやや落ちている。\n軽量化に伴い、カート以上の荷物\nは詰めなくなってしまった。",
-   "en": "",
+   "en": "The Cargo's materials were shaved\ndown to cut weight, leaving it a\nbit weaker. Being lighter, it can\nno longer hold more than a cart.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:52.0",
@@ -1688,10 +1688,10 @@
    ],
    "span": 2,
    "jp": "重荷物用骨組み強化型カート。",
-   "en": "",
+   "en": "Stronger-framed cart for heavy loads.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:52.2",
@@ -1704,10 +1704,10 @@
    ],
    "span": 4,
    "jp": "方向はより多くへ。枠組みを新素\n材を利用し強化。\n重くはなったが、より多くの荷物\nを安全に運べるようになった。",
-   "en": "",
+   "en": "The aim: to carry more. The\nframe was reinforced with new\nmaterials. It got heavier, but it can\nnow carry more baggage safely.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:53.0",
@@ -1720,10 +1720,10 @@
    ],
    "span": 2,
    "jp": "大容量の強大な強化型カート",
-   "en": "",
+   "en": "Mighty reinforced cart, huge capacity.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:53.2",
@@ -1736,10 +1736,10 @@
    ],
    "span": 4,
    "jp": "遺失金属により各部を補われた重\n厚なカート。強度も最強\n人の持ちうる量を超えていると思\nわれるが、ポーターは易々と運ぶ。",
-   "en": "",
+   "en": "A massive cart reinforced throughout\nwith lost metals. The strongest, too.\nIt looks like more than a person can\ncarry, but a Porter hauls it with ease.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:54.0",
@@ -1752,10 +1752,10 @@
    ],
    "span": 2,
    "jp": "空気を抜き、容量を減らすカバン。",
-   "en": "",
+   "en": "Bag that removes air to reduce volume.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:54.2",
@@ -1768,10 +1768,10 @@
    ],
    "span": 4,
    "jp": "旧世界の魔法であり、詰め込み技\n術をさらに生かせる逸品\n作動の際の音がうるさい事と、詰\nめ込みすぎると破綻するのに注意。",
-   "en": "",
+   "en": "Old world magic, a gem that\ntakes packing skills even further.\nBeware: it's noisy when it runs,\nand it bursts if you overstuff it.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:55.0",
@@ -1784,10 +1784,10 @@
    ],
    "span": 2,
    "jp": "希少な浮遊石を使用した輸送装備。",
-   "en": "",
+   "en": "Hauling gear made with rare floatstone.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:55.2",
@@ -1800,10 +1800,10 @@
    ],
    "span": 4,
    "jp": "強力な軽量化の魔法とも言えるが、\n重荷を乗せるとさすがに落ちる。\n浮遊石は周囲に空気障壁を張って\nおり、衝撃吸収性も高い。",
-   "en": "",
+   "en": "It's like strong weight-reduction\nmagic, yet a heavy load still sinks\nit. Floatstone puts up a wall of\nair, so it absorbs impacts well.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:56.0",
@@ -1816,10 +1816,10 @@
    ],
    "span": 2,
    "jp": "異界に物を入れる、超容量カバン。",
-   "en": "",
+   "en": "A bag with vast space in another world.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:56.2",
@@ -1832,10 +1832,10 @@
    ],
    "span": 4,
    "jp": "異界が広すぎ、どこに入れたか分\nからなくなるので、限界量はある。\n異界には王がおり、時折道具を奪\nわれることがあるという。",
-   "en": "",
+   "en": "That world is so vast that\nyou'd lose track of things, so\nthere's a limit. It has a king, who\nis said to steal items at times.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:57.0",
@@ -1848,10 +1848,10 @@
    ],
    "span": 2,
    "jp": "学者を目指す者に、人気のノート。",
-   "en": "",
+   "en": "A notebook favored by aspiring scholars.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:57.2",
@@ -1864,10 +1864,10 @@
    ],
    "span": 4,
    "jp": "これを一杯に埋め尽くしてようや\nく半人前、と言ったところ。\n一角の学者は年に１００冊を超え\nるほど書き尽くすという。",
-   "en": "",
+   "en": "Fill this to the last page and you're\nfinally half a scholar. A real one is\nsaid to fill over 100 books a year.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:58.0",
@@ -1880,10 +1880,10 @@
    ],
    "span": 2,
    "jp": "まとめ直された歴戦の学者の手記。",
-   "en": "",
+   "en": "Notes compiled by a veteran scholar.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:58.2",
@@ -1896,10 +1896,10 @@
    ],
    "span": 4,
    "jp": "情報の悪用を防ぐため、意図的に\n難解に書かれており、読み辛い。\n学者は主にこれらの書の出版によ\nり得られる利益で生活をする。",
-   "en": "",
+   "en": "Written to be hard to read on\npurpose, to prevent misuse.\nScholars live mainly on the profits\nfrom publishing books like these.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:59.0",
@@ -1912,10 +1912,10 @@
    ],
    "span": 2,
    "jp": "魔物に対する諸注意の書かれた書。",
-   "en": "",
+   "en": "A book of warnings about monsters.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:59.2",
@@ -1928,10 +1928,10 @@
    ],
    "span": 4,
    "jp": "元は魔物根絶を教義に掲げた異教\nの教典。\n教徒は魔物との徹底した戦争によ\nり完全に滅び、教典のみが残った。",
-   "en": "",
+   "en": "Scripture of a heathen sect\nsworn to wipe out monsters. Its\nfollowers died out in all-out war with\nthem, and only the book remains.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:60.0",
@@ -1944,10 +1944,10 @@
    ],
    "span": 2,
    "jp": "魔法構築物の製法が書かれた書物。",
-   "en": "",
+   "en": "A book on making magical constructs.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:60.2",
@@ -1960,10 +1960,10 @@
    ],
    "span": 4,
    "jp": "魔術を学ぶことの出来る書の中で\n唯一世界レベルで流通している。\n書の収益により、著者の魔術士は\n魔術士ギルドを作った。",
-   "en": "",
+   "en": "The only book for learning magic\nthat is sold worldwide. With the\nprofits, the mage who wrote\nit founded the mages' guild.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:61.0",
@@ -1976,10 +1976,10 @@
    ],
    "span": 2,
    "jp": "異国の魔道士が書いた魔物図説。",
-   "en": "",
+   "en": "A foreign mage's guide to monsters.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:61.2",
@@ -1992,10 +1992,10 @@
    ],
    "span": 4,
    "jp": "あらゆる魔物が極彩色で描かれて\nおり、美術品としても取引される。\n図説ながら物語形式で綴られてお\nり、それは天使の成長物語である。",
-   "en": "",
+   "en": "Every monster is painted in vivid\ncolor, so it sells as art too.\nThough a guide, it's told as a\nstory: an angel's coming of age.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:62.0",
@@ -2008,10 +2008,10 @@
    ],
    "span": 2,
    "jp": "異界の魔物について記された書物。",
-   "en": "",
+   "en": "A book on monsters from another world.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:62.2",
@@ -2024,10 +2024,10 @@
    ],
    "span": 4,
    "jp": "自らを魔と同義に置いて得られる\n知識はあらゆる魔物を従えるが、\nそれはそもそも自身の魔物化であ\nり、正気のまま成すことは不可能",
-   "en": "",
+   "en": "Knowledge gained by becoming one\nwith evil commands all monsters.\nBut that is to turn into a monster,\nwhich no sane mind can do.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:63.0",
@@ -2040,10 +2040,10 @@
    ],
    "span": 2,
    "jp": "主に死霊魔術が書かれた書物。",
-   "en": "",
+   "en": "A book mainly about necromancy.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:63.2",
@@ -2056,10 +2056,10 @@
    ],
    "span": 4,
    "jp": "死霊術は禁じられており、対処の\nための研究のみが許されている。\n死霊術士たちも非公式に協会があ\nり、摘発も難しいのが現状である。",
-   "en": "",
+   "en": "Necromancy is banned; only\nresearch to counter it is allowed.\nNecromancers have a secret society\ntoo, so they're hard to catch.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:64.0",
@@ -2072,10 +2072,10 @@
    ],
    "span": 2,
    "jp": "水棲生物について書かれた書物。",
-   "en": "",
+   "en": "A book about creatures of the water.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:64.2",
@@ -2088,10 +2088,10 @@
    ],
    "span": 4,
    "jp": "『蒼の王』つまり水の魔物を従え\nる存在について書かれており、\n太古に信仰された旧海神教の教典\nと思われる。",
-   "en": "",
+   "en": "It tells of the 'Azure King', the being\nthat commands water monsters.\nIt's thought to be scripture\nof an ancient sea god faith.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:65.0",
@@ -2104,10 +2104,10 @@
    ],
    "span": 2,
    "jp": "短く軽い、一般的な弓。",
-   "en": "",
+   "en": "A short, light, ordinary bow.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:65.2",
@@ -2120,10 +2120,10 @@
    ],
    "span": 4,
    "jp": "長さは１００ｃｍ以下とされ、\n元々狩猟に使われていた。\n射程、威力共に低いが、使いやす\nい弓。",
-   "en": "",
+   "en": "It's 100 cm long at most, and\nwas first used for hunting. Its\nrange and power are both low,\nbut it's an easy bow to use.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:66.0",
@@ -2136,10 +2136,10 @@
    ],
    "span": 2,
    "jp": "狩りに用いられる、長尺の弓。",
-   "en": "",
+   "en": "A long bow used for hunting.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:66.2",
@@ -2152,10 +2152,10 @@
    ],
    "span": 4,
    "jp": "長さは最低でも１２０ｃｍ以上と\nされている。\n射程、威力共にショートボウを凌\n駕するが、習熟は難しい。",
-   "en": "",
+   "en": "It's at least 120 cm long. It beats\nthe Short Bow in both range and\npower, but it's hard to master.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:67.0",
@@ -2168,10 +2168,10 @@
    ],
    "span": 2,
    "jp": "伸縮する鉄を利用し、矢を放つ弓。",
-   "en": "",
+   "en": "A bow that shoots with springy iron.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:67.2",
@@ -2184,10 +2184,10 @@
    ],
    "span": 4,
    "jp": "金属がベースでできている為、\nかなりの重量がある。\n鉄の伸縮を利用しているため、\n高威力な矢を放つことが出来る。",
-   "en": "",
+   "en": "Its metal base makes it very\nheavy. The spring of the iron lets\nit shoot arrows with great power.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:68.0",
@@ -2200,10 +2200,10 @@
    ],
    "span": 2,
    "jp": "ロングボウより長い、超長尺の弓。",
-   "en": "",
+   "en": "An extra-long bow, beyond a Longbow.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:68.2",
@@ -2216,10 +2216,10 @@
    ],
    "span": 4,
    "jp": "全長が２２１ｃｍ近くもあり、\n緩やかな曲線の形状をしている。\nかなりの威力を誇るが、長尺な為\n扱いが極端に難しい。",
-   "en": "",
+   "en": "It's nearly 221 cm long, with a gentle\ncurve. It has great power, but its length\nmakes it extremely hard to handle.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:69.0",
@@ -2232,10 +2232,10 @@
    ],
    "span": 2,
    "jp": "熟練のハンターが好む弓。",
-   "en": "",
+   "en": "A bow favored by expert hunters.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:69.2",
@@ -2248,10 +2248,10 @@
    ],
    "span": 4,
    "jp": "扱いやすさが最大の特徴で、軽い\n素材で作られている。\n重量の割に威力は高い。",
-   "en": "",
+   "en": "Easy handling is its best feature,\nand it's made of light materials.\nIts power is high for its weight.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:70.0",
@@ -2264,10 +2264,10 @@
    ],
    "span": 2,
    "jp": "古木を使い特殊な力を持った和弓。",
-   "en": "",
+   "en": "An old-wood Wakyu with strange power.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:70.2",
@@ -2280,10 +2280,10 @@
    ],
    "span": 4,
    "jp": "魔力を帯びた古木から削りだして\n作られる。\n放たれる矢には魔力が宿り、\n通常よりも威力が増すとされる。",
-   "en": "",
+   "en": "Carved from an old tree full\nof magic. Magic dwells in the\narrows it shoots, which is said to\nmake them stronger than usual.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:71.0",
@@ -2296,10 +2296,10 @@
    ],
    "span": 2,
    "jp": "射られた者には死が訪れる魔弓。",
-   "en": "",
+   "en": "A demon bow. Those it hits will die.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:71.2",
@@ -2312,10 +2312,10 @@
    ],
    "span": 4,
    "jp": "古代種族に伝わる、英雄譚に登場\nする。\n射られたものに死を与えるとされ\nている。",
-   "en": "",
+   "en": "It appears in a heroic epic handed\ndown by an ancient race. It's said\nto bring death to whoever it hits.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:72.0",
@@ -2328,10 +2328,10 @@
    ],
    "span": 2,
    "jp": "妖物を討つために作られた神弓。",
-   "en": "",
+   "en": "A divine bow made to slay fiends.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:72.2",
@@ -2344,10 +2344,10 @@
    ],
    "span": 4,
    "jp": "人ならざるものが作ったとされて\nいる。\n放たれた矢は雷のごとき速度で\n相手に向かって突き進む。",
-   "en": "",
+   "en": "It's said to be the work of something\nnot human. Its arrows race toward\ntheir target with the speed of lightning.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:73.0",
@@ -2360,10 +2360,10 @@
    ],
    "span": 2,
    "jp": "一般的なツルハシ。",
-   "en": "",
+   "en": "An ordinary Pickaxe.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:73.2",
@@ -2376,10 +2376,10 @@
    ],
    "span": 4,
    "jp": "先端のみに鉄が使われている。\n\n対物攻撃力はかなり高い",
-   "en": "",
+   "en": "Only the tip is made of iron. Its\nattack against objects is very high.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:74.0",
@@ -2392,10 +2392,10 @@
    ],
    "span": 2,
    "jp": "鋼鉄で、強度を上げたツルハシ。",
-   "en": "",
+   "en": "A Pickaxe made stronger with steel.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:74.2",
@@ -2408,10 +2408,10 @@
    ],
    "span": 4,
    "jp": "強度が上昇したことにより、より\n硬い部分でも容易に採掘が可能\n鉱山では１年目クラスの持ち物。",
-   "en": "",
+   "en": "Its added strength makes it easy to dig\nthrough even harder rock. In the mines,\nit's what first-year workers carry.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:75.0",
@@ -2424,10 +2424,10 @@
    ],
    "span": 2,
    "jp": "重さで破壊力を上げたツルハシ。",
-   "en": "",
+   "en": "A Pickaxe with weight behind its blows.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:75.2",
@@ -2440,10 +2440,10 @@
    ],
    "span": 4,
    "jp": "鋼鉄の先端強度はそのままに、\n戦闘も主眼に置かれた品\n鉱山では２年目クラスの持ち物",
-   "en": "",
+   "en": "It keeps its strong steel tip, but is made\nwith battle in mind too. In the mines,\nit's what second-year workers carry.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:76.0",
@@ -2456,10 +2456,10 @@
    ],
    "span": 2,
    "jp": "美しさを追求した装飾ツルハシ。",
-   "en": "",
+   "en": "An ornate Pickaxe made for beauty.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:76.2",
@@ -2472,10 +2472,10 @@
    ],
    "span": 4,
    "jp": "装飾性を上げたことで、使い易さ\nが落ちないよう注意された\n鉱山では実際に使われなかった。",
-   "en": "",
+   "en": "Care was taken so that the added\nornament didn't make it harder to use.\nIt was never actually used in the mines.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:77.0",
@@ -2488,10 +2488,10 @@
    ],
    "span": 2,
    "jp": "高価な合金製のツルハシ。",
-   "en": "",
+   "en": "A Pickaxe made of a costly alloy.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:77.2",
@@ -2504,10 +2504,10 @@
    ],
    "span": 4,
    "jp": "銀を含む合金で作られ、地金の美\nしさが見て取れる。\n鉱山では部長クラスの持ち物。",
-   "en": "",
+   "en": "Its alloy contains silver, and shows the\nbeauty of the bare metal. In the mines,\nit's what department heads carry.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:78.0",
@@ -2520,10 +2520,10 @@
    ],
    "span": 2,
    "jp": "ミスリルを使用したツルハシ。",
-   "en": "",
+   "en": "A Pickaxe made with mithril.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:78.2",
@@ -2536,10 +2536,10 @@
    ],
    "span": 4,
    "jp": "ミスリルは軽く、魔法以外では壊\nれない、希少な金属である。\n研究により魔法以外で壊れにくい、\nまでの再現ができた。",
-   "en": "",
+   "en": "Mithril is a rare, light metal that\nonly magic can break. Research\nhas recreated it as far as\n'hard to break without magic'.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:79.0",
@@ -2552,10 +2552,10 @@
    ],
    "span": 2,
    "jp": "先端部が回転する削岩ツルハシ。",
-   "en": "",
+   "en": "A rock-cutting Pickaxe with a drill tip.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:79.2",
@@ -2568,10 +2568,10 @@
    ],
    "span": 4,
    "jp": "掘削性能に特化した魔法技術だが\nある技術者に目を付けられた。\nやがて、この技術は応用されてい\nく、槍に、矢に、銃弾に。",
-   "en": "",
+   "en": "Magic technology made purely\nfor digging, until an engineer took\nnote. In time it found its way\ninto spears, arrows and bullets.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:80.0",
@@ -2584,10 +2584,10 @@
    ],
    "span": 2,
    "jp": "伝説の金属を掘り当てたツルハシ。",
-   "en": "",
+   "en": "The Pickaxe that dug up a fabled metal.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:80.2",
@@ -2600,10 +2600,10 @@
    ],
    "span": 4,
    "jp": "オーソドックスな形状のツルハシ\nだが、改造っぷりは狂気\n鋼鉄の板をまるで木のように穿つ\n性能を持っている。",
-   "en": "",
+   "en": "In shape it's a standard Pickaxe,\nbut the modifications are sheer\nmadness. It bores through\nsteel plate as if it were wood.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:81.0",
@@ -2616,10 +2616,10 @@
    ],
    "span": 2,
    "jp": "地の加護がある鉄製の杖。",
-   "en": "",
+   "en": "An iron staff blessed by the earth.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:81.2",
@@ -2632,10 +2632,10 @@
    ],
    "span": 4,
    "jp": "魔術士の魔力を高めるために作ら\nれた。\nかなりの重量があり、魔術士用だ\nが魔術士には重過ぎる装備。",
-   "en": "",
+   "en": "Made to raise a mage's magic\npower. It's very heavy: a staff for\nmages that is too heavy for mages.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:82.0",
@@ -2648,10 +2648,10 @@
    ],
    "span": 2,
    "jp": "地の加護がある硬い木製の杖。",
-   "en": "",
+   "en": "A hardwood staff blessed by the earth.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:82.2",
@@ -2664,10 +2664,10 @@
    ],
    "span": 4,
    "jp": "木製の為、鉄杖よりは軽いが、\nそれでもそこそこの重さがある。\n装備者の魔力が少し上昇する。",
-   "en": "",
+   "en": "Being wood, it's lighter than the Iron\nStaff, but it's still fairly heavy. It\nraises the user's magic power a little.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:83.0",
@@ -2680,10 +2680,10 @@
    ],
    "span": 2,
    "jp": "水の加護がある魔法に適した杖。",
-   "en": "",
+   "en": "A water-blessed staff suited to magic.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:83.2",
@@ -2696,10 +2696,10 @@
    ],
    "span": 4,
    "jp": "軽い素材に魔物素材を合わせ、\n魔力上昇効果を高めている。\n重量が軽く、どんな魔術士にも\n扱いやすく作られている。",
-   "en": "",
+   "en": "Light materials are joined with\nmonster materials to raise magic\npower further. It's light, and made\nto be easy for any mage to handle.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:84.0",
@@ -2712,10 +2712,10 @@
    ],
    "span": 2,
    "jp": "火の獣の爪が埋まった杖。",
-   "en": "",
+   "en": "A staff set with a fire beast's claw.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:84.2",
@@ -2728,10 +2728,10 @@
    ],
    "span": 4,
    "jp": "埋め込まれた魔獣の爪により、\n防御にも使えるようになっている。\n装備者の魔力をそこそこ上昇させ\nる効果がある。",
-   "en": "",
+   "en": "The beast claw set in it lets you\nuse it for defense too. It raises the\nuser's magic power by a fair amount.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:85.0",
@@ -2744,10 +2744,10 @@
    ],
    "span": 2,
    "jp": "水の精霊と契約がなされている杖。",
-   "en": "",
+   "en": "A staff in a pact with a water spirit.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:85.2",
@@ -2760,10 +2760,10 @@
    ],
    "span": 4,
    "jp": "杖に洗礼の儀式を施すことで、\n精霊の加護を付けたもの。\n洗礼の効果により、魔力を高める\n強い効果がある。",
-   "en": "",
+   "en": "A rite of baptism gave this staff the\nblessing of a spirit. The baptism has a\nstrong effect that raises magic power.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:86.0",
@@ -2776,10 +2776,10 @@
    ],
    "span": 2,
    "jp": "風の古代文字が彫り込まれた杖。",
-   "en": "",
+   "en": "A staff carved with ancient wind runes.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:86.2",
@@ -2792,10 +2792,10 @@
    ],
    "span": 4,
    "jp": "古代文字により、高い魔力上昇\n効果が付与されている。\n高位の魔術士たちが好んで使用し\nている。",
-   "en": "",
+   "en": "Its ancient runes give a large\nboost to magic power. High-ranking\nmages are fond of using it.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:87.0",
@@ -2808,10 +2808,10 @@
    ],
    "span": 2,
    "jp": "風の加護がある古代種族の杖。",
-   "en": "",
+   "en": "An ancient race's wind-blessed staff.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:87.2",
@@ -2824,10 +2824,10 @@
    ],
    "span": 4,
    "jp": "太古から生き続ける霊木から作ら\nれている。\n持つものの魔力を最大まで引き出\nす効果がある。",
-   "en": "",
+   "en": "Made from a sacred tree that has lived\nsince ancient times. It draws out its\nholder's magic power to the fullest.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:88.0",
@@ -2840,10 +2840,10 @@
    ],
    "span": 2,
    "jp": "火の力を秘めた『傷つける魔杖』",
-   "en": "",
+   "en": "The 'wounding wand' with fire within.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:88.2",
@@ -2856,10 +2856,10 @@
    ],
    "span": 4,
    "jp": "神話に登場し、先に刃がある為、\n槍のようにも扱われる。\nこの杖を通して魔法を唱えると、\nその威力が飛躍的に上昇する。",
-   "en": "",
+   "en": "It appears in myth, and the\nblade at its tip lets it serve as\na spear too. Spells cast through\nit grow dramatically in power.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:89.0",
@@ -2872,10 +2872,10 @@
    ],
    "span": 2,
    "jp": "骨の塊を先端に使用したハンマー。",
-   "en": "",
+   "en": "A hammer headed with a lump of bone.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:89.2",
@@ -2888,10 +2888,10 @@
    ],
    "span": 4,
    "jp": "骨で作られるため一点ものである。\n\n戦闘用特化型のハンマーであり、\n大工仕事にはあまり適さない。",
-   "en": "",
+   "en": "It's made of bone, so each one is\nunique. A hammer specialized for battle,\nit isn't much good for carpentry.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:90.0",
@@ -2904,10 +2904,10 @@
    ],
    "span": 2,
    "jp": "一般的に使用される鉄のハンマー。",
-   "en": "",
+   "en": "An ordinary iron hammer.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:90.2",
@@ -2920,10 +2920,10 @@
    ],
    "span": 4,
    "jp": "職人はこれで釘を打つ\n\n達人になると釘は一打ちである。",
-   "en": "",
+   "en": "Craftsmen drive nails with this. A true\nmaster needs only one blow per nail.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:91.0",
@@ -2936,10 +2936,10 @@
    ],
    "span": 2,
    "jp": "戦闘用よりに強化されたハンマー。",
-   "en": "",
+   "en": "A hammer reinforced for battle.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:91.2",
@@ -2952,10 +2952,10 @@
    ],
    "span": 4,
    "jp": "対象を打ち伏せるためや\n地ならしをするために用いられる。\n使用には先端部の重さに振り回さ\nない強靱な足腰が必要。",
-   "en": "",
+   "en": "Used to strike down a target or\nto level the ground. You need a\nstrong lower body, or the weight\nof its head will swing you around.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:92.0",
@@ -2968,10 +2968,10 @@
    ],
    "span": 2,
    "jp": "殺傷力を追い求めたハンマー。",
-   "en": "",
+   "en": "A hammer built for pure killing power.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:92.2",
@@ -2984,10 +2984,10 @@
    ],
    "span": 4,
    "jp": "振り回し易いよう設計されており、\n打撃は軽いが充分な威力を持つ。\n簡素な造りに強い威力といかに\n武器に適しているかが分かる",
-   "en": "",
+   "en": "It's designed to swing easily, with\nlight blows that are still strong\nenough. Such power in so simple a\nbuild shows how fine a weapon it is.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:93.0",
@@ -3000,10 +3000,10 @@
    ],
    "span": 2,
    "jp": "高価な合金製のハンマー。",
-   "en": "",
+   "en": "A hammer made of a costly alloy.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:93.2",
@@ -3016,10 +3016,10 @@
    ],
    "span": 4,
    "jp": "先端部の合金は鋼鉄を超える強度\nを持つ。\n扱いやすさから世界的に普及して\nいる。",
-   "en": "",
+   "en": "The alloy of its head is stronger\nthan steel. It's so easy to handle\nthat it's in use all over the world.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:94.0",
@@ -3032,10 +3032,10 @@
    ],
    "span": 2,
    "jp": "ミスリルを使用したハンマー。",
-   "en": "",
+   "en": "A hammer made with mithril.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:94.2",
@@ -3048,10 +3048,10 @@
    ],
    "span": 4,
    "jp": "ミスリルの特質、魔法以外で破壊\n不能により、強力な硬度を持つ。\n逆に軽いという特性が威力を下げ\nるため、使用は先端のみである。",
-   "en": "",
+   "en": "Only magic can break mithril,\nso it's extremely hard. But\nbeing light lowers its power,\nso only the head is made of it.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:95.0",
@@ -3064,10 +3064,10 @@
    ],
    "span": 2,
    "jp": "雷を呼ぶと言われる、伝説の槌。",
-   "en": "",
+   "en": "A legendary hammer said to call thunder.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:95.2",
@@ -3080,10 +3080,10 @@
    ],
    "span": 4,
    "jp": "古代種族が作り上げ、比類無き魔\n力が宿っている。\n古代語で「打ち砕くもの」という\n意味を持っている。",
-   "en": "",
+   "en": "Made by an ancient race, it\nholds matchless magic power.\nIts name means \"that which\ncrushes\" in an ancient tongue.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:96.0",
@@ -3096,10 +3096,10 @@
    ],
    "span": 2,
    "jp": "魔法で先端を加速させる戦槌。",
-   "en": "",
+   "en": "A war hammer with a magic-driven head.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:96.2",
@@ -3112,10 +3112,10 @@
    ],
    "span": 4,
    "jp": "先端部には超重金属オリハルコン\nが使用されており、非常に強力。\n魔法効果のため、力のない者でも\n強力な打撃が可能となっている。",
-   "en": "",
+   "en": "Its head uses the super-heavy\nmetal orichalcum, so it's very\npowerful. Thanks to its magic, even\nthe weak can strike mighty blows.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:97.0",
@@ -3128,10 +3128,10 @@
    ],
    "span": 2,
    "jp": "鉄で出来た鍋。鉄分補給に最適。",
-   "en": "",
+   "en": "An iron pot. A great source of iron.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:97.2",
@@ -3144,10 +3144,10 @@
    ],
    "span": 4,
    "jp": "丈夫で熱に強く、油のなじみが良\nい。\nただし、錆びやすく重いことが\n欠点。",
-   "en": "",
+   "en": "It's sturdy, stands up to heat\nand takes oil well. Its faults are\nthat it rusts easily and is heavy.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:98.0",
@@ -3160,10 +3160,10 @@
    ],
    "span": 2,
    "jp": "戦闘に持ち歩くための鋼鉄鍋。",
-   "en": "",
+   "en": "A steel pan to carry into battle.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:98.2",
@@ -3176,10 +3176,10 @@
    ],
    "span": 4,
    "jp": "鉄鍋よりもさらに丈夫にできてい\nる。\nしかし熱が伝わりにくく、かなり\nの重量がある。",
-   "en": "",
+   "en": "It's built even sturdier than the\nIron Pot. However, it conducts\nheat poorly, and it's very heavy.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:99.0",
@@ -3192,10 +3192,10 @@
    ],
    "span": 2,
    "jp": "銅で出来た鍋。",
-   "en": "",
+   "en": "A pan made of copper.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:99.2",
@@ -3208,10 +3208,10 @@
    ],
    "span": 4,
    "jp": "材質的には柔らかいが、熱伝導率\nが高い。\n傷つきやすく、錆びやすいのが\n難点で、手入れが大変。",
-   "en": "",
+   "en": "The material is soft, but it\nconducts heat well. The trouble\nis that it scratches and rusts\neasily, so it takes a lot of care.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:100.0",
@@ -3224,10 +3224,10 @@
    ],
    "span": 2,
    "jp": "ミルクを暖めるのに最適の鍋。",
-   "en": "",
+   "en": "The perfect pan for warming milk.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:100.2",
@@ -3240,10 +3240,10 @@
    ],
    "span": 4,
    "jp": "銅の利点を生かしつつ、それに\nコーティングすることで長所強化。\n銅よりも硬く、錆びにくいので\n使いやすい。",
-   "en": "",
+   "en": "It keeps the merits of copper,\nand a coating makes them even\nbetter. It's harder than copper\nand rusts less, so it's easy to use.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:101.0",
@@ -3256,10 +3256,10 @@
    ],
    "span": 2,
    "jp": "銀で出来た鍋。高価。",
-   "en": "",
+   "en": "A pan made of silver. Expensive.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:101.2",
@@ -3272,10 +3272,10 @@
    ],
    "span": 4,
    "jp": "硬い材質で熱伝導率、抗菌性に\n優れている。\nかなりの重さがあり、扱うには力\nが必要。",
-   "en": "",
+   "en": "A hard material that conducts heat\nwell and resists germs. It's very heavy,\nso you need strength to handle it.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:102.0",
@@ -3288,10 +3288,10 @@
    ],
    "span": 2,
    "jp": "ミスリルを惜しげなく使用した鍋。",
-   "en": "",
+   "en": "A pan made lavishly with mithril.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:102.2",
@@ -3304,10 +3304,10 @@
    ],
    "span": 4,
    "jp": "抗菌性、高い熱伝導率、そして\n脅威の軽さと良いことずくめ。\n超軽金属ミスリルは研究用金属で\nあり、転用には政府の許可が必要",
-   "en": "",
+   "en": "Germ-resistant, heats well and\nshockingly light: all upsides. Mithril\nis a research metal, so other\nuses need a government permit.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:103.0",
@@ -3320,10 +3320,10 @@
    ],
    "span": 2,
    "jp": "超金属オリハルコンを使用した鍋。",
-   "en": "",
+   "en": "A pot of the supermetal orichalcum.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:103.2",
@@ -3336,10 +3336,10 @@
    ],
    "span": 4,
    "jp": "古代世界にあった魔力を帯びた\n遺失金属を現代技術で再現\n最強の硬度、高い熱量維持を特徴\nとするが、見た目以上に重い。",
-   "en": "",
+   "en": "Modern technology recreated this\nancient, magical lost metal. It's\nthe hardest of all and holds heat\nwell, yet it's heavier than it looks.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:104.0",
@@ -3352,10 +3352,10 @@
    ],
    "span": 2,
    "jp": "全ての調理をこなす伝説の鍋。",
-   "en": "",
+   "en": "The legendary pot that cooks anything.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:104.2",
@@ -3368,10 +3368,10 @@
    ],
    "span": 4,
    "jp": "伝説にはこうある。”万能”\nまさしく幅広く使われた。\nナベによる戦闘法の記録まで存在\nしていたのだった。",
-   "en": "",
+   "en": "Legend calls it \"all-purpose\", and\nit truly was used for everything.\nThere were even records\nof a way to fight with pots.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:105.0",
@@ -3384,10 +3384,10 @@
    ],
    "span": 2,
    "jp": "鉄の穂先を持つ槍。",
-   "en": "",
+   "en": "A spear with an iron head.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:105.2",
@@ -3400,10 +3400,10 @@
    ],
    "span": 4,
    "jp": "柄は木製、穂先が鉄製で、リーチ\nの長さが特徴。\n長さがある為、取り回しが難しく、\nまた重い。",
-   "en": "",
+   "en": "With a wooden shaft and an\niron head, it's noted for its long\nreach. That length makes it hard\nto handle, and it's heavy too.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:106.0",
@@ -3416,10 +3416,10 @@
    ],
    "span": 2,
    "jp": "鋼鉄の穂先を持つ槍。",
-   "en": "",
+   "en": "A spear with a steel head.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:106.2",
@@ -3432,10 +3432,10 @@
    ],
    "span": 4,
    "jp": "穂先が鋼鉄でできており、強度と\n鋭さに優れる。\nしかし鉄槍よりも重く、扱うには\nかなりの力が必要。",
-   "en": "",
+   "en": "Its steel head is superior in\nstrength and sharpness. But it's\nheavier than the Iron Spear, and\ntakes a lot of strength to use.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:107.0",
@@ -3448,10 +3448,10 @@
    ],
    "span": 2,
    "jp": "凶暴性を引き出すという槍。",
-   "en": "",
+   "en": "A spear said to bring out ferocity.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:107.2",
@@ -3464,10 +3464,10 @@
    ],
    "span": 4,
    "jp": "南方の亜人たちの巫女によって、\n呪術的な加護を得ている。\n月齢によってその効果は変わる\nと言われている。",
-   "en": "",
+   "en": "Priestesses of the southern\ndemihumans gave it a shamanic\nblessing. Its effect is said to\nchange with the phase of the moon.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:108.0",
@@ -3480,10 +3480,10 @@
    ],
    "span": 2,
    "jp": "貫くことのみに特化した槍。",
-   "en": "",
+   "en": "A spear made for nothing but piercing.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:108.2",
@@ -3496,10 +3496,10 @@
    ],
    "span": 4,
    "jp": "刺突に特化しているため、斬るこ\nとには向いていない。\n穂先の頂点を極限まで細く強く\n加工し、刺さりやすくしている。",
-   "en": "",
+   "en": "It's specialized for thrusting,\nso it isn't suited to slashing. Its\npoint is made as thin and strong\nas can be, to pierce easily.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:109.0",
@@ -3512,10 +3512,10 @@
    ],
    "span": 2,
    "jp": "長尺の柄と切れ味を誇る名槍。",
-   "en": "",
+   "en": "A famed spear: long shaft, keen edge.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:109.2",
@@ -3528,10 +3528,10 @@
    ],
    "span": 4,
    "jp": "穂先に止まった蜻蛉が真っ二つに\nなったという逸話がある。\n通常の槍と比べてかなり長尺で、\n重量もある。",
-   "en": "",
+   "en": "It's said that a dragonfly landed on its\ntip and was cut clean in two. It's much\nlonger than most spears, and heavy too.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:110.0",
@@ -3544,10 +3544,10 @@
    ],
    "span": 2,
    "jp": "比類無き大きさを誇る剛槍。",
-   "en": "",
+   "en": "A mighty spear of matchless size.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:110.2",
@@ -3560,10 +3560,10 @@
    ],
    "span": 4,
    "jp": "巨槍でありながら、その大きさに\n見合わない軽さを誇る。\n過去の伝聞にも登場し、切れ味、\n鋭さ共に最高クラス。",
-   "en": "",
+   "en": "It's a giant spear, yet surprisingly\nlight for its size. It appears in\ntales of the past, and its edge\nand sharpness are top class.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:111.0",
@@ -3576,10 +3576,10 @@
    ],
    "span": 2,
    "jp": "伝説の魔槍。稲妻を模している。",
-   "en": "",
+   "en": "Legendary lightning-shaped magic spear.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:111.2",
@@ -3592,10 +3592,10 @@
    ],
    "span": 4,
    "jp": "古代種族の秘宝であり、神話にも\n登場する魔法の槍。\n古代語で「貫くもの」という意味\nがある。",
-   "en": "",
+   "en": "A treasure of an ancient race,\nand a magic spear that appears in\nmyth. Its name means \"that which\npierces\" in an ancient tongue.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:112.0",
@@ -3608,10 +3608,10 @@
    ],
    "span": 2,
    "jp": "嵐を切り開く、竜殺しの魔槍。",
-   "en": "",
+   "en": "A storm-parting, dragon-slaying spear.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:112.2",
@@ -3624,10 +3624,10 @@
    ],
    "span": 4,
    "jp": "海と雷の神により加護を受けたと\nされる。\n真の力を発揮するときには、輝く\n光の槍となる。",
-   "en": "",
+   "en": "It's said to be blessed by the\ngod of sea and thunder. When\nit shows its true power, it\nbecomes a spear of shining light.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:113.0",
@@ -3640,10 +3640,10 @@
    ],
    "span": 2,
    "jp": "鉄製の一般的な剣。",
-   "en": "",
+   "en": "An ordinary sword made of iron.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:113.2",
@@ -3656,10 +3656,10 @@
    ],
    "span": 4,
    "jp": "細身で斬るよりも突く方に向いて\nいる。\n広く一般にも普及している、\n刀身の長い剣。",
-   "en": "",
+   "en": "It's slender, and better for thrusting\nthan for slashing. A sword with a long\nblade, widely used by the general public.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:114.0",
@@ -3672,10 +3672,10 @@
    ],
    "span": 2,
    "jp": "鋼鉄製の剣。",
-   "en": "",
+   "en": "A sword made of steel.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:114.2",
@@ -3688,10 +3688,10 @@
    ],
    "span": 4,
    "jp": "ロングソードよりも刀身が長く、\n剣の中でも特に大きい。\n戦闘よりも儀礼用や処刑などに\n使われることが多い。",
-   "en": "",
+   "en": "Its blade is longer than a Longsword's,\nand it's especially large for a sword.\nIt sees more use in ceremonies\nand executions than in battle.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:115.0",
@@ -3704,10 +3704,10 @@
    ],
    "span": 2,
    "jp": "肉厚・幅広なやや短い剣。",
-   "en": "",
+   "en": "A thick, wide and rather short sword.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:115.2",
@@ -3720,10 +3720,10 @@
    ],
    "span": 4,
    "jp": "刃渡り７０ｃｍほどで、他の剣に\n比べて短い。\n先端が鋭角な為、刺すにも斬るに\nも向いている。",
-   "en": "",
+   "en": "Its blade is about 70 cm long, short\ncompared with other swords. Its\ntip is sharply angled, so it's good\nfor both stabbing and slashing.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:116.0",
@@ -3736,10 +3736,10 @@
    ],
    "span": 2,
    "jp": "刀身が波打ち、炎を模した剣。",
-   "en": "",
+   "en": "A sword with a wavy, flame-like blade.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:116.2",
@@ -3752,10 +3752,10 @@
    ],
    "span": 4,
    "jp": "波打つ刀身が相手に止血しにくい\n傷を与える。\n「死よりも苦痛を与える剣」とも\n言われている。",
-   "en": "",
+   "en": "Its wavy blade leaves wounds\nthat are hard to stanch. It's\nalso called \"the sword that\ngives pain worse than death\".",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:117.0",
@@ -3768,10 +3768,10 @@
    ],
    "span": 2,
    "jp": "大きさと強度にこだわった剣。",
-   "en": "",
+   "en": "A sword built for size and strength.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:117.2",
@@ -3784,10 +3784,10 @@
    ],
    "span": 4,
    "jp": "１メートルを超える刀身を持ち、\nかなりの強度がある。\n「大きな剣」という意味のある\n古代語が語源。",
-   "en": "",
+   "en": "It has a blade over a meter long, and it's\nvery strong. Its name comes from an\nancient word that means \"large sword\".",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:118.0",
@@ -3800,10 +3800,10 @@
    ],
    "span": 2,
    "jp": "刃こぼれしないと言われる名剣。",
-   "en": "",
+   "en": "A famed sword said never to chip.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:118.2",
@@ -3816,10 +3816,10 @@
    ],
    "span": 4,
    "jp": "他の剣とは比べられないほどの\n凄まじい強度と硬度を誇る。\n古代の有名な騎士が携えていたと\n言われる。",
-   "en": "",
+   "en": "Its tremendous strength and\nhardness are beyond compare with\nother swords. A famous knight\nof old is said to have carried it.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:119.0",
@@ -3832,10 +3832,10 @@
    ],
    "span": 2,
    "jp": "伝説の宝剣。柄に宝玉が埋まる。",
-   "en": "",
+   "en": "A legendary sword with a jeweled hilt.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:119.2",
@@ -3848,10 +3848,10 @@
    ],
    "span": 4,
    "jp": "巨大な長剣だが、宝玉の力により\n使い手に重さを感じさせない。\n「勝利を呼ぶ剣」という異名があ\nる。",
-   "en": "",
+   "en": "It's a huge longsword, but the power\nof its jewel keeps the user from\nfeeling its weight. It's also known\nas \"the sword that calls victory\".",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:120.0",
@@ -3864,10 +3864,10 @@
    ],
    "span": 2,
    "jp": "持ち主を破滅させるという魔剣。",
-   "en": "",
+   "en": "A demon sword said to ruin its owner.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:120.2",
@@ -3880,10 +3880,10 @@
    ],
    "span": 4,
    "jp": "伝説の古代種族の名匠が作ったさ\nれている。\n錆びず斬れぬものはなく、狙った\nものは外さないと言われている。",
-   "en": "",
+   "en": "Said to be the work of a master\nsmith of a legendary ancient race.\nThey say it never rusts, cuts\nanything and never misses its mark.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:121.0",
@@ -3896,10 +3896,10 @@
    ],
    "span": 2,
    "jp": "銅で出来た金属鏡。",
-   "en": "",
+   "en": "A metal mirror made of copper.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:121.2",
@@ -3912,10 +3912,10 @@
    ],
    "span": 4,
    "jp": "鋳型で鋳造したのち、研磨して作\nり上げたもの。\n物を映し出す以外にも、祭祀や呪\n術にも使われている。",
-   "en": "",
+   "en": "It was cast in a mold, then polished.\nBesides reflecting things, it's used\nin religious rites and sorcery.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:122.0",
@@ -3928,10 +3928,10 @@
    ],
    "span": 2,
    "jp": "持ち運びに適した鏡。",
-   "en": "",
+   "en": "A mirror that is easy to carry.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:122.2",
@@ -3944,10 +3944,10 @@
    ],
    "span": 4,
    "jp": "一般にも広く普及している鏡で、\n携帯性が高い。\nこれが割れると不吉と古くから\n伝えられている。",
-   "en": "",
+   "en": "A mirror in wide use among the public,\nand very portable. It has long been\nsaid that breaking one brings bad luck.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:123.0",
@@ -3960,10 +3960,10 @@
    ],
    "span": 2,
    "jp": "鏡面が水面のように透き通った鏡。",
-   "en": "",
+   "en": "A mirror clear as the water's surface.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:123.2",
@@ -3976,10 +3976,10 @@
    ],
    "span": 4,
    "jp": "表面の反射率が高く、澄んだ湖面\nのように透き通っている。\n目に見えない、魔力までもを映し\n出すと言われている。",
-   "en": "",
+   "en": "Its surface reflects well, and is\nas clear as the face of a limpid\nlake. It's said to reflect even\nmagic power, which no eye can see.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:124.0",
@@ -3992,10 +3992,10 @@
    ],
    "span": 2,
    "jp": "鏡面が水晶で出来た鏡。",
-   "en": "",
+   "en": "A mirror with a face of crystal.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:124.2",
@@ -4008,10 +4008,10 @@
    ],
    "span": 4,
    "jp": "反射率の高い、光沢のある水晶を\n重ねて作られた。\n魔力に反応して、表面の水晶の色\nが変化する。",
-   "en": "",
+   "en": "Made of layers of glossy, highly\nreflective crystal. The crystal\non its surface changes color\nin response to magic power.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:125.0",
@@ -4024,10 +4024,10 @@
    ],
    "span": 2,
    "jp": "目に見えないものを映し出す魔鏡。",
-   "en": "",
+   "en": "A magic mirror that shows the unseen.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:125.2",
@@ -4040,10 +4040,10 @@
    ],
    "span": 4,
    "jp": "魔法だけでなく、精霊なども映し\n出すとされている。\n魔除けや魔力増幅などにも用いら\nれる。",
-   "en": "",
+   "en": "It's said to reflect not only\nmagic, but spirits and the like as\nwell. It's also used to ward off\nevil and to amplify magic power.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:126.0",
@@ -4056,10 +4056,10 @@
    ],
    "span": 2,
    "jp": "暗黒を映し狂気を呼ぶ古代の魔鏡。",
-   "en": "",
+   "en": "Ancient mirror of darkness and madness.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:126.2",
@@ -4072,10 +4072,10 @@
    ],
    "span": 4,
    "jp": "自分の内の狂気と対峙し、正気を\n保った者のみが所有を認められる。\nかつての所有者は対象を狂わせ、\n狂気の支配により、国を築いた。",
-   "en": "",
+   "en": "Only those who face the madness\nwithin and stay sane may own it. A\npast owner drove others mad, and\nbuilt a country on the rule of madness.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:127.0",
@@ -4088,10 +4088,10 @@
    ],
    "span": 2,
    "jp": "漆黒を照らすという、伝説の魔鏡。",
-   "en": "",
+   "en": "A legendary mirror that lights the dark.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:127.2",
@@ -4104,10 +4104,10 @@
    ],
    "span": 4,
    "jp": "光を強く反射し、元よりも強い光\nに変える力がある。\nまたこの鏡自体も発光しており、\n常に光を生み出している。",
-   "en": "",
+   "en": "It reflects light strongly, and\ncan turn it into even stronger\nlight. The mirror itself glows too,\nso it's always giving off light.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:128.0",
@@ -4120,10 +4120,10 @@
    ],
    "span": 2,
    "jp": "映った者の罪を暴く、常世の魔鏡。",
-   "en": "",
+   "en": "An underworld mirror that bares sins.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:128.2",
@@ -4136,10 +4136,10 @@
    ],
    "span": 4,
    "jp": "強い魔力があり、常に真の姿を映\nし出すとされている。\n死後の世界で罪を暴き出す時に\n使われているという逸話もある。",
-   "en": "",
+   "en": "Its magic power is strong, and\nit's said to always show one's\ntrue form. One tale says it's used\nin the afterlife to expose sins.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:129.0",
@@ -4152,10 +4152,10 @@
    ],
    "span": 2,
    "jp": "携帯用のルーペ。",
-   "en": "",
+   "en": "A portable Loupe.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:129.2",
@@ -4168,10 +4168,10 @@
    ],
    "span": 4,
    "jp": "小型で持ちやすく、全世界で利用\nされている。\n衝撃には弱いので持ち歩きには\n注意。",
-   "en": "",
+   "en": "It's small and easy to hold, and\nused all over the world. It's\nweak against impacts, so take\ncare when you carry it around.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:130.0",
@@ -4184,10 +4184,10 @@
    ],
    "span": 2,
    "jp": "宝石の傷を見る高倍率のスコープ。",
-   "en": "",
+   "en": "A strong scope to find flaws in gems.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:130.2",
@@ -4200,10 +4200,10 @@
    ],
    "span": 4,
    "jp": "緻密な図形や傷跡を確認するため\n高倍率だが対物距離が近い。\n高精度なガラス加工技術が必要\nで高価な品である。",
-   "en": "",
+   "en": "For checking fine patterns and\nscratches. It magnifies a lot, but\nonly up close. It takes precise\nglasswork, so it's expensive.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:131.0",
@@ -4216,10 +4216,10 @@
    ],
    "span": 2,
    "jp": "最新技術で作られた板型のルーペ。",
-   "en": "",
+   "en": "A flat Loupe of the latest technology.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:131.2",
@@ -4232,10 +4232,10 @@
    ],
    "span": 4,
    "jp": "ガラスではなく、魔法加工された\n水、氷でできている。\n魔法加工のため、壊れにくいが、\n魔法でしか修理ができない。",
-   "en": "",
+   "en": "It's made not of glass, but of\nmagically treated water and ice.\nThe magic makes it hard to break,\nbut only magic can repair it.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:132.0",
@@ -4248,10 +4248,10 @@
    ],
    "span": 2,
    "jp": "白く縁取られた大型のルーペ。",
-   "en": "",
+   "en": "A large Loupe with a white rim.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:132.2",
@@ -4264,10 +4264,10 @@
    ],
    "span": 4,
    "jp": "普及技術であるガラス加工で造ら\nれたルーペ\n大きめのものは需要が少なく、\n品自体が少ない。",
-   "en": "",
+   "en": "A Loupe made with common glassworking.\nThere is little demand for the\nlarger ones, so few of them exist.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:133.0",
@@ -4280,10 +4280,10 @@
    ],
    "span": 2,
    "jp": "ミスリルが使用されたルーペ。",
-   "en": "",
+   "en": "A Loupe made with mithril.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:133.2",
@@ -4296,10 +4296,10 @@
    ],
    "span": 4,
    "jp": "フレームにミスリルを使ったこと\nで、レンズ部も魔法のかかった。\n軽く、壊れにくいと冒険用には\n最適である。",
-   "en": "",
+   "en": "With mithril in its frame, even the lens\nbecame enchanted. It's light and hard\nto break, so it's ideal for adventuring.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:134.0",
@@ -4312,10 +4312,10 @@
    ],
    "span": 2,
    "jp": "魔法により映像補正を行うルーペ。",
-   "en": "",
+   "en": "A Loupe that corrects images by magic.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:134.2",
@@ -4328,10 +4328,10 @@
    ],
    "span": 4,
    "jp": "遠距離のもの、近距離のもの、\n全てを拡大しノイズを除去する\n写像が映像のため、太陽光で火を\nつけるような利用は不可能",
-   "en": "",
+   "en": "It magnifies everything, near or\nfar, and removes the noise. It\nshows only an image, so you can't\nuse it to light a fire with sunlight.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:135.0",
@@ -4344,10 +4344,10 @@
    ],
    "span": 2,
    "jp": "拡大率が自由自在な古代のルーペ。",
-   "en": "",
+   "en": "An ancient Loupe with adjustable zoom.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:135.2",
@@ -4360,10 +4360,10 @@
    ],
    "span": 4,
    "jp": "古代遺跡で発掘された拡大率を手\n元で変えられるマジックアイテム\n暗視機能もついており、非常に\n高値で取引される。",
-   "en": "",
+   "en": "A magic item dug up in ancient\nruins. You can change its zoom by\nhand, and it has night vision too,\nso it sells at a very high price.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:136.0",
@@ -4376,10 +4376,10 @@
    ],
    "span": 2,
    "jp": "なんでも見通せる、伝説のルーペ。",
-   "en": "",
+   "en": "A legendary Loupe that sees anything.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:136.2",
@@ -4392,10 +4392,10 @@
    ],
    "span": 4,
    "jp": "その場に居ながら、遠くの事象\nまで見通すことが出来るという。\n古の神の眼を模して作られたとさ\nれている。",
-   "en": "",
+   "en": "It's said to let you see even\nfar-off events without leaving\nthe spot. It's said to be modeled\non the eye of an ancient god.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:137.0",
@@ -4408,10 +4408,10 @@
    ],
    "span": 2,
    "jp": "火薬と金属粉の爆弾。",
-   "en": "",
+   "en": "A bomb of gunpowder and metal powder.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:137.2",
@@ -4424,10 +4424,10 @@
    ],
    "span": 4,
    "jp": "魔法により気体操作した空間内で\nのみ強力な爆発力を得る。\n爆発後は制限範囲内に火花を降ら\nせる効果がある。",
-   "en": "",
+   "en": "It's only powerful in a space\nwhere magic controls the\ngas. After it explodes, it rains\nsparks within the set area.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:138.0",
@@ -4440,10 +4440,10 @@
    ],
    "span": 2,
    "jp": "１号爆弾を束ねた爆弾。",
-   "en": "",
+   "en": "A bomb made of bundled No. 1 bombs.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:138.2",
@@ -4456,10 +4456,10 @@
    ],
    "span": 4,
    "jp": "単純に束ねた分だけ威力は上がる\nが、気体の操作難度が上昇する。\n気体操作では範囲内の不燃粒子を\n除外し、酸素濃度を上げている。",
-   "en": "",
+   "en": "Each one bundled adds power, but\ngas control gets harder. It clears\nnonflammable particles in the area\nto raise the oxygen concentration.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:139.0",
@@ -4472,10 +4472,10 @@
    ],
    "span": 2,
    "jp": "中型の爆弾。",
-   "en": "",
+   "en": "A medium-sized bomb.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:139.2",
@@ -4488,10 +4488,10 @@
    ],
    "span": 4,
    "jp": "中型化した爆弾は中の火薬自体の\n構成に不燃性が上がっている。\n燃えにくい分、爆発力は高く、気\n体操作が完璧なら威力は絶大。",
-   "en": "",
+   "en": "At this size, the gunpowder itself\nis made harder to burn. That makes\nfor a stronger blast, and with\nperfect gas control, a colossal one.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:140.0",
@@ -4504,10 +4504,10 @@
    ],
    "span": 2,
    "jp": "中型の爆弾を束ねた強力な爆弾。",
-   "en": "",
+   "en": "A strong bomb of bundled midsize bombs.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:140.2",
@@ -4520,10 +4520,10 @@
    ],
    "span": 4,
    "jp": "威力がここまで上がると効果範囲\nを制限する必要が出てくる。\n無範囲で気体操作を行うと自分ま\nで爆破される恐れがある。",
-   "en": "",
+   "en": "With power this high, the area of\neffect has to be limited. Control\nthe gas without a limit and you\nmight blow yourself up too.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:141.0",
@@ -4536,10 +4536,10 @@
    ],
    "span": 2,
    "jp": "広範囲に火薬玉を散らせる爆弾。",
-   "en": "",
+   "en": "A bomb that scatters gunpowder balls.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:141.2",
@@ -4552,10 +4552,10 @@
    ],
    "span": 4,
    "jp": "より広範囲に火薬の塊をばらまき\nつつ爆破する\n火薬を散らす爆発、火薬玉の爆発\nと２段階で対象を破壊する。",
-   "en": "",
+   "en": "It spreads lumps of gunpowder\nover a wider area as it explodes. It\ndestroys in two stages: the scatter\nblast, then the gunpowder balls.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:142.0",
@@ -4568,10 +4568,10 @@
    ],
    "span": 2,
    "jp": "限定範囲の爆発力を増強した爆弾。",
-   "en": "",
+   "en": "A bomb with a stronger, confined blast.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:142.2",
@@ -4584,10 +4584,10 @@
    ],
    "span": 4,
    "jp": "気体操作の難度が上がるが、油分\nを操作し、より強力に爆破する。\n完璧に操作できた際は鋼鉄をも溶\n解させるという。",
-   "en": "",
+   "en": "Gas control gets harder, but oil\nis controlled too, for a stronger\nblast. Controlled perfectly,\nit's said to melt even steel.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:143.0",
@@ -4600,10 +4600,10 @@
    ],
    "span": 2,
    "jp": "限界まで巨大化した爆弾。",
-   "en": "",
+   "en": "A bomb enlarged to the very limit.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:143.2",
@@ -4616,10 +4616,10 @@
    ],
    "span": 4,
    "jp": "自分の火傷を恐れることはできな\nい。なぜなら巻き込まれるから。\n強力すぎる爆発力に、気体操作の\n難度は高く、味方に恐怖を与える。",
-   "en": "",
+   "en": "No use fearing burns: you will\nbe caught in it. The blast is too\nstrong and gas control is hard,\nso it strikes fear into your allies.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:144.0",
@@ -4632,10 +4632,10 @@
    ],
    "span": 2,
    "jp": "火薬玉を組み合わせた、複合爆弾。",
-   "en": "",
+   "en": "A compound bomb of gunpowder balls.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:144.2",
@@ -4648,10 +4648,10 @@
    ],
    "span": 4,
    "jp": "様々な火薬玉が連鎖爆発する為、\n広い範囲に効果を発揮する。\n爆破タイミングが個々にズレるた\nめ、星が瞬くように見える。",
-   "en": "",
+   "en": "Many gunpowder balls explode\nin a chain, so it covers a wide\narea. Each one goes off at a\ndifferent time, like twinkling stars.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:145.0",
@@ -4664,10 +4664,10 @@
    ],
    "span": 2,
    "jp": "羽毛が付いた大型の一対の大盾。",
-   "en": "",
+   "en": "A pair of large, feathered greatshields.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:145.2",
@@ -4680,10 +4680,10 @@
    ],
    "span": 4,
    "jp": "攻撃を受け止めることを主眼に置\nかれ、作られた盾。\n衝撃を吸収する素材で作られ、\n軽量を維持してある。",
-   "en": "",
+   "en": "Shields made with blocking attacks\nas their main purpose. They're\nmade of materials that absorb\nimpacts, yet they stay light.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:146.0",
@@ -4696,10 +4696,10 @@
    ],
    "span": 2,
    "jp": "鋼鉄で出来た一対の盾。",
-   "en": "",
+   "en": "A pair of shields made of steel.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:146.2",
@@ -4712,10 +4712,10 @@
    ],
    "span": 4,
    "jp": "一つ一つ重さが微妙に異なる盾を\n熟練工が重さを合わせた。\n硬度を維持し薄くすることもでき\nたが、信頼感から厚く重くなった。",
-   "en": "",
+   "en": "An expert matched the weights of\nshields that vary slightly. They could\nbe thinner and as hard, but were made\nthick and heavy for reassurance.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:147.0",
@@ -4728,10 +4728,10 @@
    ],
    "span": 2,
    "jp": "ギザギザに加工した一対の大盾。",
-   "en": "",
+   "en": "A pair of jagged greatshields.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:147.2",
@@ -4744,10 +4744,10 @@
    ],
    "span": 4,
    "jp": "表面を棘状に加工することにより\n弾くより受け止める想定の盾。\n殴ることで相手を削り、守ること\nで武器を削る。攻防一体である。",
-   "en": "",
+   "en": "Their spikes are meant to catch\nblows, not deflect them. Strike to\ngrind down foes, guard to grind down\nweapons: attack and defense in one.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:148.0",
@@ -4760,10 +4760,10 @@
    ],
    "span": 2,
    "jp": "強度の高い骨で作った一対の大盾。",
-   "en": "",
+   "en": "A pair of greatshields of strong bone.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:148.2",
@@ -4776,10 +4776,10 @@
    ],
    "span": 4,
    "jp": "硬質の骨は大型の魔獣のものが多\nく、比較的高価な盾である。\n骨には呪いでもかかっていそうと\n使用を嫌がる迷信深い者もいる。",
-   "en": "",
+   "en": "Hard bone mostly comes from large\nbeasts, so they're rather pricey.\nSome superstitious folk won't use\nthem, sure the bones are cursed.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:149.0",
@@ -4792,10 +4792,10 @@
    ],
    "span": 2,
    "jp": "硬い魔獣の殻を使った一対の大盾。",
-   "en": "",
+   "en": "A pair of hard beast shell greatshields.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:149.2",
@@ -4808,10 +4808,10 @@
    ],
    "span": 4,
    "jp": "硬質の殻を厳選して作られたが、\n自然素材のため、硬度が安定しない。\n不均質の殻が思わぬ攻撃力を得、\n武器職人を唖然とさせた。",
-   "en": "",
+   "en": "The hard shells are handpicked, but\nnatural material varies in hardness.\nThat gave unexpected attack power,\nleaving weaponsmiths stunned.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:150.0",
@@ -4824,10 +4824,10 @@
    ],
    "span": 2,
    "jp": "退魔の力を内に封じた一対の大盾。",
-   "en": "",
+   "en": "A pair of evil-warding greatshields.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:150.2",
@@ -4840,10 +4840,10 @@
    ],
    "span": 4,
    "jp": "退魔法は神官や巫女に伝わる呪法\nで、彼らの強力により生まれた。\n大量生産向きではないので、いず\nれは希少製品となるだろう",
-   "en": "",
+   "en": "Evil-warding is an art of priests and\npriestesses, whose help made these.\nThey don't suit mass production,\nso they'll likely be rare one day.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:151.0",
@@ -4856,10 +4856,10 @@
    ],
    "span": 2,
    "jp": "古代獣の牙を使用した一対の大盾。",
-   "en": "",
+   "en": "Pair of ancient beast-fang greatshields.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:151.2",
@@ -4872,10 +4872,10 @@
    ],
    "span": 4,
    "jp": "牙を前面に押し出したことにより\n威圧感を生んでいる。\n盾を武器に使う部族にとっては\n戦闘的な盾として重宝されてきた。",
-   "en": "",
+   "en": "The fangs jut out in front, which\nmakes them menacing. Tribes that\nuse shields as weapons have long\nprized them as shields for battle.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:152.0",
@@ -4888,10 +4888,10 @@
    ],
    "span": 2,
    "jp": "邪悪を払う伝説の盾のレプリカ。",
-   "en": "",
+   "en": "Replicas of a fabled evil-banishing shield.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:152.2",
@@ -4904,10 +4904,10 @@
    ],
    "span": 4,
    "jp": "硬質化の魔法を常時維持するとい\nう概念から生まれた。\n結果的に、完全な維持はできず、\n定期的な重ねがけが必要となった。",
-   "en": "",
+   "en": "Born from the idea of keeping\na hardening spell active at all\ntimes. In the end it couldn't last,\nso it has to be recast regularly.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:153.0",
@@ -5040,10 +5040,10 @@
    ],
    "span": 2,
    "jp": "薬や道具が詰まった医療セット。",
-   "en": "",
+   "en": "A medical kit with medicine and tools.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:154.2",
@@ -5068,10 +5068,10 @@
    ],
    "span": 4,
    "jp": "包帯や塗り薬などの簡易的な治療\n道具が入っている。\n薬草などをその場で加工する為の\n道具なども含まれる。",
-   "en": "",
+   "en": "It holds simple treatment supplies\nsuch as bandages and ointments.\nIt also has tools for preparing\nherbs and such on the spot.",
    "max": 0,
    "box": "myu0_expl_000_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:158.0",
@@ -5084,10 +5084,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの銃",
-   "en": "",
+   "en": "A gun, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:159.0",
@@ -5100,10 +5100,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの大砲",
-   "en": "",
+   "en": "A cannon, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:160.0",
@@ -5116,10 +5116,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの刀",
-   "en": "",
+   "en": "A katana, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:161.0",
@@ -5132,10 +5132,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの戦輪",
-   "en": "",
+   "en": "A chakram, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:162.0",
@@ -5148,10 +5148,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの短剣",
-   "en": "",
+   "en": "A dagger, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:163.0",
@@ -5164,10 +5164,10 @@
    ],
    "span": 2,
    "jp": "とりあえずのナックル",
-   "en": "",
+   "en": "Knuckles, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:164.0",
@@ -5180,10 +5180,10 @@
    ],
    "span": 2,
    "jp": "とりあえずのカバン",
-   "en": "",
+   "en": "A bag, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:165.0",
@@ -5196,10 +5196,10 @@
    ],
    "span": 2,
    "jp": "とりあえずのノート",
-   "en": "",
+   "en": "A notebook, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:166.0",
@@ -5212,10 +5212,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの弓",
-   "en": "",
+   "en": "A bow, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:167.0",
@@ -5228,10 +5228,10 @@
    ],
    "span": 2,
    "jp": "とりあえずのツルハシ",
-   "en": "",
+   "en": "A Pickaxe, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:168.0",
@@ -5244,10 +5244,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの杖",
-   "en": "",
+   "en": "A staff, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:169.0",
@@ -5260,10 +5260,10 @@
    ],
    "span": 2,
    "jp": "とりあえずのハンマー",
-   "en": "",
+   "en": "A hammer, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:170.0",
@@ -5276,10 +5276,10 @@
    ],
    "span": 2,
    "jp": "とりあえずのナベ",
-   "en": "",
+   "en": "A pot, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:171.0",
@@ -5292,10 +5292,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの槍",
-   "en": "",
+   "en": "A spear, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:172.0",
@@ -5308,10 +5308,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの長剣",
-   "en": "",
+   "en": "A longsword, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:173.0",
@@ -5324,10 +5324,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの鏡",
-   "en": "",
+   "en": "A mirror, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:174.0",
@@ -5340,10 +5340,10 @@
    ],
    "span": 2,
    "jp": "とりあえずのルーペ",
-   "en": "",
+   "en": "A Loupe, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:175.0",
@@ -5356,10 +5356,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの爆弾",
-   "en": "",
+   "en": "A bomb, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/000:176.0",
@@ -5372,10 +5372,10 @@
    ],
    "span": 2,
    "jp": "とりあえずの盾",
-   "en": "",
+   "en": "A shield, for now.",
    "max": 0,
    "box": "myu0_expl_000",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

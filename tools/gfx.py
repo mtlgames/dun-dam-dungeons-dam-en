@@ -7,10 +7,9 @@ import struct
 import sys
 from pathlib import Path
 
-import ndspy.rom
 from PIL import Image, ImageDraw
 
-import fbe
+import leafcache
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom" / "Dun-Dam - Dungeons & Dam.nds"
@@ -51,6 +50,24 @@ def cells(ncer):
                          8 if a0 & 0x2000 else 4, not affine and a1 & 0x1000, not affine and a1 & 0x2000))
         out.append(objs)
     return 5 + mapping, out
+
+
+def transfers(ncer):
+    """[(byte offset, size) in the tile leaf] per cell when the cells take turns in one piece of VRAM (each cell's tile
+    numbers then count from its own offset), else None."""
+    at = struct.unpack_from("<I", ncer, 0x24)[0]
+    if not at:
+        return None
+    count, at = struct.unpack_from("<H", ncer, 0x18)[0], at + 0x18
+    at += struct.unpack_from("<I", ncer, at + 4)[0]
+    return [struct.unpack_from("<II", ncer, at + 8 * i) for i in range(count)]
+
+
+def cell_images(ncer, tiles):
+    """[image of colour indices or None] of every cell."""
+    shift, table = cells(ncer)
+    moved = transfers(ncer) or [(0, len(tiles))] * len(table)
+    return [draw_cell(objs, shift, tiles[off:off + size]) for objs, (off, size) in zip(table, moved)]
 
 
 def draw_cell(objs, shift, tiles):
@@ -135,9 +152,8 @@ def textures(data):
         yield name, Image.frombytes("L", (w, h), raw)
 
 
-def images(name, data):
-    """(label, image) of everything drawable under one NitroFS file."""
-    leaves = list(fbe.walk(name, data))
+def images(leaves):
+    """(label, image) of everything drawable among the leaves of one NitroFS file."""
     for path, d in leaves:
         if d[:4] in (b"BMD0", b"BTX0"):
             for tex, img in textures(d):
@@ -146,11 +162,8 @@ def images(name, data):
     for i, (path, d) in enumerate(leaves):
         if d[:4] != b"RECN" or i + 1 >= len(leaves):
             continue
-        shift, table = cells(d)
-        tiles = leaves[i + 1][1]
         used.add(i + 1)
-        for c, objs in enumerate(table):
-            img = draw_cell(objs, shift, tiles)
+        for c, img in enumerate(cell_images(d, leaves[i + 1][1])):
             if img:
                 yield f"{path.split('/', 1)[-1]}:{c}", img
     for i, (path, d) in enumerate(leaves):
@@ -198,9 +211,8 @@ def main(argv):
         return 2
     out = Path(argv[1])
     out.mkdir(parents=True, exist_ok=True)
-    rom = ndspy.rom.NintendoDSRom.fromFile(ROM)
     for name in argv[2:]:
-        n, total = sheets(images(name, rom.files[rom.filenames.idOf(name)]), out, name.split(".")[0])
+        n, total = sheets(images(leafcache.leaves(name)), out, name.split(".")[0])
         print(f"{name}: {total} images, {n} sheets")
     return 0
 

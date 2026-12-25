@@ -6,10 +6,10 @@
    "id": "EventScriptPack.fbe/001/102~11/001:0",
    "ptr": 0,
    "jp": "窓から朝の日差しが差し込む。",
-   "en": "",
+   "en": "Morning sunlight streamed\nin through the window.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/102~11/001:1",
@@ -24,20 +24,20 @@
    "id": "EventScriptPack.fbe/001/102~11/001:2",
    "ptr": 2,
    "jp": "「全てが決まる……」",
-   "en": "",
+   "en": "\"Everything will be decided today...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/102~11/001:3",
    "ptr": 3,
    "jp": "よしっ！　と、{var:04}は\n気合いを入れ直すと、\n部屋を出るのだった。",
-   "en": "",
+   "en": "All right! {var:04} fired himself\nup once more and left the room.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     3,
     4,
@@ -48,10 +48,10 @@
    "id": "EventScriptPack.fbe/001/102~11/001:6",
    "ptr": 6,
    "jp": "侵攻任務に『魔力源討伐』が\n追加された。",
-   "en": "",
+   "en": "New invasion mission: Mana Source Hunt.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     6,
     7

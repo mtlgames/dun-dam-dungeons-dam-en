@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:1",
    "ptr": 1,
    "jp": "「…………」",
-   "en": "",
+   "en": "\"......\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア"
   },
   {
@@ -34,10 +34,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:3",
    "ptr": 3,
    "jp": "「本当に、姉さんには\n危険はないんでしょうね？」",
-   "en": "",
+   "en": "\"You're certain that my sister\nwon't be in any danger?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     3,
@@ -57,10 +57,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:6",
    "ptr": 6,
    "jp": "「任せてください～。\n私の計算は完璧です～。",
-   "en": "",
+   "en": "\"Leave it to meee~ My\ncalculations are perfeeect~",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マリア",
    "lines": [
     6,
@@ -80,10 +80,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:9",
    "ptr": 9,
    "jp": "この転送陣を発動させれば、\n確実に避難させることができる\nはずです～」",
-   "en": "",
+   "en": "Once I activate this transfer\ncircle, it should whisk her\nto safety without faaail~\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マリア",
    "lines": [
     9,
@@ -104,10 +104,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:13",
    "ptr": 13,
    "jp": "「……お願いしますよ」",
-   "en": "",
+   "en": "\"...I'm counting on you.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -123,10 +123,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:15",
    "ptr": 15,
    "jp": "「大丈夫じゃ！　{var:04}君！\n心配はいらんよ！」",
-   "en": "",
+   "en": "\"It'll be fine, {var:04}-kun! Not\na thing to worry about, m'boy!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "カーマット",
    "lines": [
     15,
@@ -146,10 +146,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:18",
    "ptr": 18,
    "jp": "「そこまで言うからには、\nうまく行かなかった時には……\nわかってますよね、市長？」",
-   "en": "",
+   "en": "\"Since you put it so strongly,\nshould this fail to go well... you do\nknow what that means, Mayor?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マクサ",
    "lines": [
     18,
@@ -170,10 +170,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:22",
    "ptr": 22,
    "jp": "「ひっ！」",
-   "en": "",
+   "en": "\"Eek!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "カーマット"
   },
   {
@@ -189,10 +189,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:24",
    "ptr": 24,
    "jp": "「おい！　来たみたいだぞ！」",
-   "en": "",
+   "en": "\"Hey! Looks like they're here!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "冒険者Ａ"
   },
   {
@@ -208,10 +208,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:26",
    "ptr": 26,
    "jp": "「や、やだ！　何で！\n何でこんなに\nたくさん来るのよ！」",
-   "en": "",
+   "en": "\"N-No! Why!? Why are\nthere so many of them!?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア",
    "lines": [
     26,
@@ -232,10 +232,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:30",
    "ptr": 30,
    "jp": "「助けて、{var:04}ーーっ！！」",
-   "en": "",
+   "en": "\"Help me, {var:04}--!!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア"
   },
   {
@@ -251,10 +251,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:32",
    "ptr": 32,
    "jp": "「助け――って、あれ……？」",
-   "en": "",
+   "en": "\"Hel-- Wait, huh...?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア"
   },
   {
@@ -270,10 +270,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:34",
    "ptr": 34,
    "jp": "「計算通り！」",
-   "en": "",
+   "en": "\"Just as I calculated!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マリア"
   },
   {
@@ -289,10 +289,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:36",
    "ptr": 36,
    "jp": "「姉さんっ！」",
-   "en": "",
+   "en": "\"Sis!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -308,10 +308,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:38",
    "ptr": 38,
    "jp": "「{var:04}……？」",
-   "en": "",
+   "en": "\"{var:04}...?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア"
   },
   {
@@ -327,10 +327,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:40",
    "ptr": 40,
    "jp": "「大丈夫ですか！？」",
-   "en": "",
+   "en": "\"Are you all right!?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -346,10 +346,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:42",
    "ptr": 42,
    "jp": "「はぁ……\nふぅ……」",
-   "en": "",
+   "en": "\"Haah... Whew...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア",
    "lines": [
     42,
@@ -369,10 +369,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:45",
    "ptr": 45,
    "jp": "「姉さん！」",
-   "en": "",
+   "en": "\"Sis!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -388,10 +388,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:47",
    "ptr": 47,
    "jp": "「やったのう！　{var:04}君！\n作戦は成功じゃ！",
-   "en": "",
+   "en": "\"We did it, {var:04}-kun!\nThe plan is a success, it is!",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "カーマット",
    "lines": [
     47,
@@ -411,10 +411,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:50",
    "ptr": 50,
    "jp": "みたまえ！　あんなにいた魔物が\n一気に押し流されて\nしまったワイ！」",
-   "en": "",
+   "en": "Just look at that! All those\nmonsters, washed away in\none fell swoop, they were!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "カーマット",
    "lines": [
     50,
@@ -435,10 +435,10 @@
    "id": "EventScriptPack.fbe/001/055~11/001:54",
    "ptr": 54,
    "jp": "「え、ええ……」",
-   "en": "",
+   "en": "\"Y-Yes...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {

@@ -15,20 +15,20 @@
    "id": "EventScriptPack.fbe/001/202~11/001:1",
    "ptr": 1,
    "jp": "「ふう……」",
-   "en": "",
+   "en": "\"Phew...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/202~11/001:2",
    "ptr": 2,
    "jp": "迷宮の魔力源となっていた\n魔物を撃破したのを確認し、\n{var:04}は安堵のため息をつく。",
-   "en": "",
+   "en": "Seeing the monster serving as the\ndungeon's mana source was defeated,\n{var:04} sighed with relief.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     2,
@@ -49,20 +49,20 @@
    "id": "EventScriptPack.fbe/001/202~11/001:6",
    "ptr": 6,
    "jp": "「……これで大丈夫かな？」",
-   "en": "",
+   "en": "\"...That should do it, right?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/202~11/001:7",
    "ptr": 7,
    "jp": "水晶玉には迷宮内に残るゲートの\n消失と、魔物たちの撤退の様子が\n映っていた……。",
-   "en": "",
+   "en": "The crystal ball showed the last\ngates in the dungeon vanishing\nand the monsters withdrawing...",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     7,
@@ -74,10 +74,10 @@
    "id": "EventScriptPack.fbe/001/202~11/001:10",
    "ptr": 10,
    "jp": "『吸魔穴』を攻略した。",
-   "en": "",
+   "en": "'Mana-Drain Pit' was cleared.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/202~11/001:11",

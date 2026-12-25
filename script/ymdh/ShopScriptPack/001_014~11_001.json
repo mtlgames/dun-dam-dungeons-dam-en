@@ -15,10 +15,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:1",
    "ptr": 1,
    "jp": "今日からダンジョンへ送った部隊\nへの指示が必要になるな。\n一度確認しておこう",
-   "en": "",
+   "en": "From today, I'll need to give orders to\nthe squads I send into the dungeon.\nI'd better check how that works.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     1,
@@ -30,10 +30,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:4",
    "ptr": 4,
    "jp": "迷宮へ侵攻が可能となると迷宮の\nマップが開放されます。",
-   "en": "",
+   "en": "When a dungeon can be\ninvaded, its map is opened up.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     4,
     5
@@ -43,10 +43,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:6",
    "ptr": 6,
    "jp": "マップの切り替えには、画面下の\nエリアボタンをタッチするか、",
-   "en": "",
+   "en": "To switch maps, touch an area\nbutton at the bottom of the screen,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     6,
     7
@@ -56,10 +56,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:8",
    "ptr": 8,
    "jp": "見たい側の部隊にＬ・Ｒボタンで\n変更すると切り替わります。",
-   "en": "",
+   "en": "or use the L and R Buttons to change\nto a squad on the side you want to see.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     8,
     9
@@ -69,10 +69,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:10",
    "ptr": 10,
    "jp": "迷宮内はタッチペンか十字ボタン\nで視点を変えることができます。",
-   "en": "",
+   "en": "In the dungeon, you can move the view\nwith the stylus or the +Control Pad.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     10,
     11
@@ -82,10 +82,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:12",
    "ptr": 12,
    "jp": "また、注目する部隊や敵をタッチ\nするか、カーソルを合わせてＡボ\nタンを押すことで、",
-   "en": "",
+   "en": "Also, touch the squad or enemy\nyou want to focus on, or put the\ncursor on it and press the A Button,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     12,
     13,
@@ -96,10 +96,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:15",
    "ptr": 15,
    "jp": "上画面を切り替え、下画面で注目\nすることができます。",
-   "en": "",
+   "en": "to switch the upper screen to it and\nfocus on it on the lower screen.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     15,
     16
@@ -109,46 +109,46 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:17",
    "ptr": 17,
    "jp": "もう一度確認しておく？",
-   "en": "",
+   "en": "Check it one more time?",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/014~11/001:18",
    "ptr": 18,
    "jp": "しておいた方がいいかも……",
-   "en": "",
+   "en": "Maybe I'd better...",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/014~11/001:19",
    "ptr": 19,
    "jp": "もう大丈夫",
-   "en": "",
+   "en": "I'm fine now",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/014~11/001:20",
    "ptr": 20,
    "jp": "じゃあ一度確認してみよう。",
-   "en": "",
+   "en": "Then let's go ahead and check it.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/014~11/001:21",
    "ptr": 21,
    "jp": "迷宮内のどこかにいる敵部隊を\n注目してみよう",
-   "en": "",
+   "en": "Let's focus on one of the enemy\nparties somewhere in the dungeon.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     21,
     22
@@ -158,10 +158,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:23",
    "ptr": 23,
    "jp": "迷宮へ侵攻が可能となると迷宮の\nマップが開放されます。",
-   "en": "",
+   "en": "When a dungeon can be\ninvaded, its map is opened up.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     23,
     24
@@ -171,10 +171,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:25",
    "ptr": 25,
    "jp": "マップの切り替えには、画面下の\nエリアボタンをタッチするか、",
-   "en": "",
+   "en": "To switch maps, touch an area\nbutton at the bottom of the screen,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     25,
     26
@@ -184,10 +184,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:27",
    "ptr": 27,
    "jp": "見たい側の部隊にＬ・Ｒボタンで\n変更すると切り替わります。",
-   "en": "",
+   "en": "or use the L and R Buttons to change\nto a squad on the side you want to see.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     27,
     28
@@ -197,10 +197,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:29",
    "ptr": 29,
    "jp": "迷宮内はタッチペンか十字ボタン\nで視点を変えることができます。",
-   "en": "",
+   "en": "In the dungeon, you can move the view\nwith the stylus or the +Control Pad.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     29,
     30
@@ -210,10 +210,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:31",
    "ptr": 31,
    "jp": "また、注目する部隊や敵をタッチ\nするか、カーソルを合わせてＡボ\nタンを押すことで、",
-   "en": "",
+   "en": "Also, touch the squad or enemy\nyou want to focus on, or put the\ncursor on it and press the A Button,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     31,
     32,
@@ -224,10 +224,10 @@
    "id": "ShopScriptPack.fbe/001/014~11/001:34",
    "ptr": 34,
    "jp": "上画面を切り替え、下画面で注目\nすることができます。",
-   "en": "",
+   "en": "to switch the upper screen to it and\nfocus on it on the lower screen.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     34,
     35

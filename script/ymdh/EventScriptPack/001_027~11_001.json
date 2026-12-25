@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/027~11/001:1",
    "ptr": 1,
    "jp": "「やったね、{var:04}！\n放水ってすごいんだねっ！」",
-   "en": "",
+   "en": "\"We did it, {var:04}! Releasing\nthe water is amaaazing!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルア",
    "lines": [
     1,
@@ -38,10 +38,10 @@
    "id": "EventScriptPack.fbe/001/027~11/001:4",
    "ptr": 4,
    "jp": "「……僕も驚いたよ」",
-   "en": "",
+   "en": "\"...It surprised me, too.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -57,10 +57,10 @@
    "id": "EventScriptPack.fbe/001/027~11/001:6",
    "ptr": 6,
    "jp": "「……大勝利？」",
-   "en": "",
+   "en": "\"...Big win?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -76,10 +76,10 @@
    "id": "EventScriptPack.fbe/001/027~11/001:8",
    "ptr": 8,
    "jp": "「うん。これで作戦を立てるのが、\n少し楽になりそうだよ」",
-   "en": "",
+   "en": "\"Yeah. This should make planning\nour battles a little easier.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     8,

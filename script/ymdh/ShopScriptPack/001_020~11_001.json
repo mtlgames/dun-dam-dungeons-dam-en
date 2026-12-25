@@ -15,10 +15,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:1",
    "ptr": 1,
    "jp": "「……今日も来るかも知れない」",
-   "en": "",
+   "en": "\"...They might come again today.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -34,10 +34,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:3",
    "ptr": 3,
    "jp": "「え？\n昨日の魔物たちのこと？」",
-   "en": "",
+   "en": "\"Huh? You mean the\nmonsters from yesterday?\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     3,
@@ -57,10 +57,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:6",
    "ptr": 6,
    "jp": "「……まだ、終わってない。\nそんな感じがするの……」",
-   "en": "",
+   "en": "\"...It's not over yet. I\njust get that feeling...\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     6,
@@ -80,10 +80,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:9",
    "ptr": 9,
    "jp": "「分かりました。\n今夜から夜警を厳にします。\n後で準備をしておきますよ」",
-   "en": "",
+   "en": "\"Understood. The night watch will\nbe stricter from tonight. I shall\nmake the preparations later.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マクサ",
    "lines": [
     9,
@@ -104,29 +104,29 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:13",
    "ptr": 13,
    "jp": "僕は……",
-   "en": "",
+   "en": "I'll go...",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:14",
    "ptr": 14,
    "jp": "マクサと一緒に",
-   "en": "",
+   "en": "With Macsa",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:15",
    "ptr": 15,
    "jp": "エルカと一緒に",
-   "en": "",
+   "en": "With Elca",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:16",
@@ -141,10 +141,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:17",
    "ptr": 17,
    "jp": "「マクサさん。\n僕も準備、手伝いますよ」",
-   "en": "",
+   "en": "\"Macsa-san. I'll help with\nthe preparations, too.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     17,
@@ -164,10 +164,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:20",
    "ptr": 20,
    "jp": "「……だめ。\n{var:04}はこっち」",
-   "en": "",
+   "en": "\"...No. {var:04}, over here.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     20,
@@ -187,10 +187,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:23",
    "ptr": 23,
    "jp": "「エルカ？」",
-   "en": "",
+   "en": "\"Elca?\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -206,10 +206,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:25",
    "ptr": 25,
    "jp": "「そうですね。\n坊ちゃんは巫女様の方を手伝って\nあげて下さい」",
-   "en": "",
+   "en": "\"Quite so. Young master, please go\nand help the Lady Priestess instead.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マクサ",
    "lines": [
     25,
@@ -230,10 +230,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:29",
    "ptr": 29,
    "jp": "「わかりました。\nそれじゃエルカ、\n僕は何をすればいいのかな？」",
-   "en": "",
+   "en": "\"All right. So, Elca, what should I be doing?\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     29,
@@ -254,10 +254,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:33",
    "ptr": 33,
    "jp": "「エルカ。\n何かすることってあるかな？」",
-   "en": "",
+   "en": "\"Elca. Is there anything I can do?\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     33,
@@ -277,10 +277,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:36",
    "ptr": 36,
    "jp": "「{var:04}には防衛の人たちに\n任務の指示をして欲しい」",
-   "en": "",
+   "en": "\"{var:04}. Want you to give\nmissions. To the defenders.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     36,
@@ -300,10 +300,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:39",
    "ptr": 39,
    "jp": "「任務の指示？」",
-   "en": "",
+   "en": "\"Give them missions?\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -319,29 +319,29 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:41",
    "ptr": 41,
    "jp": "「そう。これから説明する」",
-   "en": "",
+   "en": "\"Right. I'll explain now.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:42",
    "ptr": 42,
    "jp": "任務の指示",
-   "en": "",
+   "en": "Giving Missions",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:43",
    "ptr": 43,
    "jp": "神殿でエルカに話しかけると、\nこのような画面になります。",
-   "en": "",
+   "en": "When you talk to Elca at the Temple,\na screen like this one appears.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     43,
     44
@@ -351,10 +351,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:45",
    "ptr": 45,
    "jp": "下画面のこの部分は編成箇所の\n選択ボタンです。",
-   "en": "",
+   "en": "The buttons in this part of the lower\nscreen let you choose what to edit.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     45,
     46
@@ -364,10 +364,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:47",
    "ptr": 47,
    "jp": "それぞれ、\n編成　：部隊メンバーの変更\n支給薬：持たせる薬品の変更",
-   "en": "",
+   "en": "They are:\nFormation: change squad members\nIssued Medicine: change medicine carried",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     47,
     48,
@@ -378,10 +378,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:50",
    "ptr": 50,
    "jp": "任務　：部隊に与える任務の変更\nと、なります。\n今回は任務について説明します。",
-   "en": "",
+   "en": "Mission: change a squad's mission\nThis time, we will explain missions.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     50,
     51,
@@ -392,10 +392,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:53",
    "ptr": 53,
    "jp": "任務を選択するとこの画面に切り\n替わります。",
-   "en": "",
+   "en": "Choose Mission to switch to this screen.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     53,
     54
@@ -405,10 +405,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:55",
    "ptr": 55,
    "jp": "上画面には現在の任務の割り振り\n状況が表示されます。",
-   "en": "",
+   "en": "The upper screen shows how\nmissions are assigned at the moment.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     55,
     56
@@ -418,10 +418,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:57",
    "ptr": 57,
    "jp": "割り振り状況はＬ・Ｒボタンで任\n務詳細に切り替えることができま\nす。",
-   "en": "",
+   "en": "The L and R Buttons switch between\nthese assignments and the Mission Details.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     57,
     58,
@@ -432,10 +432,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:60",
    "ptr": 60,
    "jp": "任務詳細では任務の細かい内容を\n確認できます。",
-   "en": "",
+   "en": "The Mission Details let you check\nthe finer points of a mission.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     60,
     61
@@ -445,10 +445,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:62",
    "ptr": 62,
    "jp": "下画面は、部隊の情報と現在の\n任務が表示されます。",
-   "en": "",
+   "en": "The lower screen shows the squad's\ndetails and its current mission.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     62,
     63
@@ -458,10 +458,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:64",
    "ptr": 64,
    "jp": "部隊上のウィンドウには現在の\n任務種別、左ウィンドウには部隊\nの情報が表示されます。",
-   "en": "",
+   "en": "The window above the squad shows\nthe current mission type, and the left\nwindow shows the squad's details.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     64,
     65,
@@ -472,10 +472,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:67",
    "ptr": 67,
    "jp": "休息、防衛、補修、侵攻、探索。\n以上の５つが、割り振ることの\n出来る任務の種別です。",
-   "en": "",
+   "en": "Rest, Defense, Repair, Invasion\nand Exploration: these are the 5\ntypes of mission you can assign.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     67,
     68,
@@ -486,10 +486,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:70",
    "ptr": 70,
    "jp": "それぞれの内容は、\n休息：１日休ませて体調を回復する\n防衛：市街地の防衛",
-   "en": "",
+   "en": "Here is what each one means:\nRest: take a day off to recover health\nDefense: defend the town",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     70,
     71,
@@ -500,10 +500,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:73",
    "ptr": 73,
    "jp": "補修：壊れた施設の補修\n侵攻：迷宮へ攻め込む\n探索：迷宮へ何かを探しに行く",
-   "en": "",
+   "en": "Repair: repair damaged facilities\nInvasion: attack a dungeon\nExploration: look for things in a dungeon",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     73,
     74,
@@ -514,19 +514,19 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:76",
    "ptr": 76,
    "jp": "と、なります。",
-   "en": "",
+   "en": "Those are the types.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:77",
    "ptr": 77,
    "jp": "任務の指定は、まず左の種別を選\n択し、Ａボタンかタッチすると、",
-   "en": "",
+   "en": "To set a mission, first choose a type on\nthe left. Press the A Button or touch it,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     77,
     78
@@ -536,19 +536,19 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:79",
    "ptr": 79,
    "jp": "詳細目標が表示されます。",
-   "en": "",
+   "en": "and the detailed objectives are shown.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:80",
    "ptr": 80,
    "jp": "内容を確認してＡボタンか、\nタッチすることで、任務を指定\nします。",
-   "en": "",
+   "en": "Check the details, then press the A Button\nor touch an objective to set the mission.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     80,
     81,
@@ -559,10 +559,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:83",
    "ptr": 83,
    "jp": "任務の指定が終わったら、\nＢボタンか、右上の戻るボタンを\nタッチして編成メニューへ戻り、",
-   "en": "",
+   "en": "When you're done, press the B Button\nor touch the Back button at the top\nright to return to the Formation menu,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     83,
     84,
@@ -573,10 +573,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:86",
    "ptr": 86,
    "jp": "さらにＢボタンか、戻るボタンを\nタッチして神殿へ戻ります。",
-   "en": "",
+   "en": "then press the B Button or touch the Back\nbutton once more to return to the Temple.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     86,
     87
@@ -595,29 +595,29 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:89",
    "ptr": 89,
    "jp": "「……もう一度確認する？」",
-   "en": "",
+   "en": "\"...Check one more time?\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:90",
    "ptr": 90,
    "jp": "お願い",
-   "en": "",
+   "en": "Yes, please",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:91",
    "ptr": 91,
    "jp": "もう大丈夫",
-   "en": "",
+   "en": "I'm fine now",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:92",
@@ -632,10 +632,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:93",
    "ptr": 93,
    "jp": "「……実際にやってみよう。\nカージィの部隊に市街防衛を\n指示してみて」",
-   "en": "",
+   "en": "\"...Let's try it for real. Give\nCarzii's squad Town Defense.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ",
    "lines": [
     93,
@@ -647,19 +647,19 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:96",
    "ptr": 96,
    "jp": "任務の指示",
-   "en": "",
+   "en": "Giving Missions",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:97",
    "ptr": 97,
    "jp": "神殿でエルカに話しかけると、\nこのような画面になります。",
-   "en": "",
+   "en": "When you talk to Elca at the Temple,\na screen like this one appears.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     97,
     98
@@ -669,10 +669,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:99",
    "ptr": 99,
    "jp": "下画面のこの部分は編成箇所の\n選択ボタンです。",
-   "en": "",
+   "en": "The buttons in this part of the lower\nscreen let you choose what to edit.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     99,
     100
@@ -682,10 +682,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:101",
    "ptr": 101,
    "jp": "それぞれ、\n編成　：部隊メンバーの変更\n支給薬：持たせる薬品の変更",
-   "en": "",
+   "en": "They are:\nFormation: change squad members\nIssued Medicine: change medicine carried",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     101,
     102,
@@ -696,10 +696,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:104",
    "ptr": 104,
    "jp": "任務　：部隊に与える任務の変更\nと、なります。",
-   "en": "",
+   "en": "Mission: change a squad's mission",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     104,
     105
@@ -709,10 +709,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:106",
    "ptr": 106,
    "jp": "任務を選択するとこの画面に切り\n替わります。",
-   "en": "",
+   "en": "Choose Mission to switch to this screen.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     106,
     107
@@ -722,10 +722,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:108",
    "ptr": 108,
    "jp": "上画面には現在の任務の割り振り\n状況が表示されます。",
-   "en": "",
+   "en": "The upper screen shows how\nmissions are assigned at the moment.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     108,
     109
@@ -735,10 +735,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:110",
    "ptr": 110,
    "jp": "割り振り状況はＬ・Ｒボタンで任\n務詳細に切り替えることができま\nす。",
-   "en": "",
+   "en": "The L and R Buttons switch between\nthese assignments and the Mission Details.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     110,
     111,
@@ -749,10 +749,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:113",
    "ptr": 113,
    "jp": "任務詳細では任務の細かい内容を\n確認できます。",
-   "en": "",
+   "en": "The Mission Details let you check\nthe finer points of a mission.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     113,
     114
@@ -762,10 +762,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:115",
    "ptr": 115,
    "jp": "下画面は、部隊の情報と現在の\n任務が表示されます。",
-   "en": "",
+   "en": "The lower screen shows the squad's\ndetails and its current mission.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     115,
     116
@@ -775,10 +775,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:117",
    "ptr": 117,
    "jp": "部隊上のウィンドウには現在の\n任務種別、左ウィンドウには部隊\nの情報が表示されます。",
-   "en": "",
+   "en": "The window above the squad shows\nthe current mission type, and the left\nwindow shows the squad's details.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     117,
     118,
@@ -789,10 +789,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:120",
    "ptr": 120,
    "jp": "休息、防衛、補修、侵攻、探索。\n以上の５つが、割り振ることの\n出来る任務の種別です。",
-   "en": "",
+   "en": "Rest, Defense, Repair, Invasion\nand Exploration: these are the 5\ntypes of mission you can assign.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     120,
     121,
@@ -803,10 +803,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:123",
    "ptr": 123,
    "jp": "それぞれの内容は、\n休息：１日休ませて体調を回復する\n防衛：市街地の防衛",
-   "en": "",
+   "en": "Here is what each one means:\nRest: take a day off to recover health\nDefense: defend the town",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     123,
     124,
@@ -817,10 +817,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:126",
    "ptr": 126,
    "jp": "補修：壊れた施設の補修\n侵攻：迷宮へ攻め込む\n探索：迷宮へ何かを探しに行く",
-   "en": "",
+   "en": "Repair: repair damaged facilities\nInvasion: attack a dungeon\nExploration: look for things in a dungeon",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     126,
     127,
@@ -831,19 +831,19 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:129",
    "ptr": 129,
    "jp": "と、なります。",
-   "en": "",
+   "en": "Those are the types.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:130",
    "ptr": 130,
    "jp": "任務の指定は、まず左の種別を選\n択し、Ａボタンかタッチすると、",
-   "en": "",
+   "en": "To set a mission, first choose a type on\nthe left. Press the A Button or touch it,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     130,
     131
@@ -853,19 +853,19 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:132",
    "ptr": 132,
    "jp": "詳細目標が表示されます。",
-   "en": "",
+   "en": "and the detailed objectives are shown.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/020~11/001:133",
    "ptr": 133,
    "jp": "内容を確認してＡボタンか、\nタッチすることで、任務を指定\nします。",
-   "en": "",
+   "en": "Check the details, then press the A Button\nor touch an objective to set the mission.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     133,
     134,
@@ -876,10 +876,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:136",
    "ptr": 136,
    "jp": "任務の指定が終わったら、\nＢボタンか、右上の戻るボタンを\nタッチして編成メニューへ戻り、",
-   "en": "",
+   "en": "When you're done, press the B Button\nor touch the Back button at the top\nright to return to the Formation menu,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     136,
     137,
@@ -890,10 +890,10 @@
    "id": "ShopScriptPack.fbe/001/020~11/001:139",
    "ptr": 139,
    "jp": "さらにＢボタンか、戻るボタンを\nタッチして神殿へ戻ります。",
-   "en": "",
+   "en": "then press the B Button or touch the Back\nbutton once more to return to the Temple.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     139,
     140

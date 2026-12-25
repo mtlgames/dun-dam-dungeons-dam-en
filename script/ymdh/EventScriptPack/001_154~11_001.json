@@ -6,10 +6,10 @@
    "id": "EventScriptPack.fbe/001/154~11/001:0",
    "ptr": 0,
    "jp": "{var:04}は一人、ゴーチのこと\nを考えていた。",
-   "en": "",
+   "en": "All alone, {var:04} was\nthinking about Gorch.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     0,
     1
@@ -28,10 +28,10 @@
    "id": "EventScriptPack.fbe/001/154~11/001:3",
    "ptr": 3,
    "jp": "「おう、{var:04}」",
-   "en": "",
+   "en": "\"Hey there, {var:04}!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ゴーチ"
   },
   {
@@ -47,10 +47,10 @@
    "id": "EventScriptPack.fbe/001/154~11/001:5",
    "ptr": 5,
    "jp": "「どうした、{var:04}？」",
-   "en": "",
+   "en": "\"What's eatin' ya, {var:04}?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ゴーチ"
   },
   {
@@ -66,10 +66,10 @@
    "id": "EventScriptPack.fbe/001/154~11/001:7",
    "ptr": 7,
    "jp": "「頑張ったな、{var:04}……」",
-   "en": "",
+   "en": "\"Ya did good, {var:04}...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ゴーチ"
   },
   {
@@ -85,10 +85,10 @@
    "id": "EventScriptPack.fbe/001/154~11/001:9",
    "ptr": 9,
    "jp": "「……待ってて。\n必ず……助けに行くからね」",
-   "en": "",
+   "en": "\"...Wait for me. I'll come\nand save you... I promise.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     9,
@@ -99,10 +99,10 @@
    "id": "EventScriptPack.fbe/001/154~11/001:11",
    "ptr": 11,
    "jp": "{var:04}は改めてゴーチを救う\n決意を固めるのだった……。",
-   "en": "",
+   "en": "Once more, {var:04} steeled\nhis resolve to rescue Gorch...",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     11,

@@ -6,10 +6,10 @@
    "id": "DataBase.fbe/038:0",
    "ptr": 0,
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:1",
@@ -105,10 +105,10 @@
    "id": "DataBase.fbe/038:11",
    "ptr": 11,
    "jp": "やや命中率が低い",
-   "en": "",
+   "en": "Slightly low accuracy",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:12",
@@ -150,10 +150,10 @@
    "id": "DataBase.fbe/038:16",
    "ptr": 16,
    "jp": "火薬、ＭＰがないとそれぞれ威力半減",
-   "en": "",
+   "en": "No gunpowder: half power. No MP: half power",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:17",
@@ -168,10 +168,10 @@
    "id": "DataBase.fbe/038:18",
    "ptr": 18,
    "jp": "ＭＰ不足時は効果低",
-   "en": "",
+   "en": "Weak effect if short on MP",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:19",
@@ -195,37 +195,37 @@
    "id": "DataBase.fbe/038:21",
    "ptr": 21,
    "jp": "薬品はなくても一定量回復する。",
-   "en": "",
+   "en": "Heals a set amount even without medicine",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:22",
    "ptr": 22,
    "jp": "薬品はなくても一定量回復する。",
-   "en": "",
+   "en": "Heals a set amount even without medicine",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:23",
    "ptr": 23,
    "jp": "のＨＰを回復する。ＭＰ不足時は殴りのみ",
-   "en": "",
+   "en": "damage heals the ally. Only strikes if low on MP",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:24",
    "ptr": 24,
    "jp": "メージを引き受ける。ＭＰ不足時は効果低",
-   "en": "",
+   "en": "user's max HP. Weak effect if short on MP",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:25",
@@ -258,10 +258,10 @@
    "id": "DataBase.fbe/038:28",
    "ptr": 28,
    "jp": "回復する。効果は５０％ずつ",
-   "en": "",
+   "en": "to heal both. Each gets 50% of the effect",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:29",
@@ -321,19 +321,19 @@
    "id": "DataBase.fbe/038:35",
    "ptr": 35,
    "jp": "火薬、ＭＰがないとそれぞれ威力半減",
-   "en": "",
+   "en": "No gunpowder: half power. No MP: half power",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:36",
    "ptr": 36,
    "jp": "火薬、ＭＰがないとそれぞれ威力半減",
-   "en": "",
+   "en": "No gunpowder: half power. No MP: half power",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:37",
@@ -483,19 +483,19 @@
    "id": "DataBase.fbe/038:53",
    "ptr": 53,
    "jp": "火薬、ＭＰがないとそれぞれ威力半減",
-   "en": "",
+   "en": "No gunpowder: half power. No MP: half power",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:54",
    "ptr": 54,
    "jp": "火薬、ＭＰがないとそれぞれ威力半減",
-   "en": "",
+   "en": "No gunpowder: half power. No MP: half power",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:55",
@@ -519,19 +519,19 @@
    "id": "DataBase.fbe/038:57",
    "ptr": 57,
    "jp": "ＭＰ不足時は効果低",
-   "en": "",
+   "en": "Weak effect if short on MP",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:58",
    "ptr": 58,
    "jp": "ＭＰ不足時は効果低",
-   "en": "",
+   "en": "Weak effect if short on MP",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:59",
@@ -600,19 +600,19 @@
    "id": "DataBase.fbe/038:66",
    "ptr": 66,
    "jp": "なくても一定量回復。",
-   "en": "",
+   "en": "Heals a set amount even without it",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:67",
    "ptr": 67,
    "jp": "防御力一定量無視",
-   "en": "",
+   "en": "Ignores a set amount of Defense",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:68",
@@ -645,37 +645,37 @@
    "id": "DataBase.fbe/038:71",
    "ptr": 71,
    "jp": "火薬、ＭＰがないとそれぞれ威力半減",
-   "en": "",
+   "en": "No gunpowder: half power. No MP: half power",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:72",
    "ptr": 72,
    "jp": "火薬、ＭＰがないとそれぞれ威力半減",
-   "en": "",
+   "en": "No gunpowder: half power. No MP: half power",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:73",
    "ptr": 73,
    "jp": "のＨＰを回復する。ＭＰ不足時は殴りのみ",
-   "en": "",
+   "en": "damage heals the ally. Only strikes if low on MP",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "DataBase.fbe/038:74",
    "ptr": 74,
    "jp": "メージを引き受ける。ＭＰ不足時は効果低",
-   "en": "",
+   "en": "user's max HP. Weak effect if short on MP",
    "max": 0,
    "box": "ymdh_db_038",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

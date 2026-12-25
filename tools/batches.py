@@ -202,7 +202,7 @@ def width(line, entry):
     for m in list(TOKEN.finditer(line)) + list(PRINTF.finditer(line)):
         digits = re.search(r"\d+", m[0]) if m[0][0] == "%" else None
         one = next((v for k, v in DRAWN.items() if m[0].startswith(k) or m[0][0] == "%" and m[0][-1] == k[-1]), 0)
-        drawn += max(one, int(digits[0]) * font_en.DIGIT if digits else 0)
+        drawn += int(digits[0]) * font_en.DIGIT if digits else one  # "%8s", "%2d": a number in a fixed field
     return drawn + font().width(PRINTF.sub("", TOKEN.sub("", line)))
 
 
@@ -326,6 +326,8 @@ def problems(entry, en, terms):
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
+        if side == "trailing" and entry.get("box", "").endswith(("_line", "_narration")):
+            continue  # a stray blank at the end of a message shows nothing
         if cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
             out.append(f"{side} blank differs from the JP")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
@@ -344,10 +346,15 @@ def problems(entry, en, terms):
         out.append('ordinal suffix after a variable (write "No. {ctl:03000000}")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
-    for jps, ens, avoid in terms:
-        hit = any(has_term(jp_plain, j) for j in jps)
+    rest = jp_plain  # without the longer terms the English has: 部隊編成 "Formation" needs no "squad" for 部隊
+    for jps, ens, avoid in sorted(terms, key=lambda t: -max(map(len, t[0]), default=0)):
+        found = [j for j in jps if has_term(rest, j)]
+        hit = bool(found)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
+        elif ens:
+            for j in found:
+                rest = rest.replace(j, "\n")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
         if not jps:  # a Phrasing rule from play: any case, phrases that start or end in punctuation too
             out += [f"phrasing Avoid: {a}" + (f" (prefer {ens[0]})" if ens else "") for a in avoid
@@ -487,6 +494,8 @@ def merge(new, overwrite):
     for path, doc, entries in docs():
         touched = False
         for e in entries:
+            if e.get("status") == "keep":  # stays Japanese; marker numbers (and the draw logs) count on the status
+                continue
             if entry_key(e) in new and e.get("en") != new[entry_key(e)]:
                 if "_row" in e:
                     e["_row"][COLUMNS["en"]] = new[entry_key(e)]
@@ -526,7 +535,8 @@ def overflow(path, rows, entries):
 
 
 def digest(en):
-    return hashlib.sha1(en.encode("utf-8")).hexdigest()[:10]
+    words = " ".join(en.replace("\\n", " ").split())  # merging re-breaks lines (wrap): not an edit
+    return hashlib.sha1(words.encode("utf-8")).hexdigest()[:10]
 
 
 def stale(rows, since):

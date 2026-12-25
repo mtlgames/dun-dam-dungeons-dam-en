@@ -6,10 +6,10 @@
    "id": "EventScriptPack.fbe/001/109~11/001:0",
    "ptr": 0,
    "jp": "幾度となく攻め寄せてくる、\n魔物たちの大攻勢。",
-   "en": "",
+   "en": "Again and again, the monsters\ncame at the town in full force.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     0,
     1
@@ -19,10 +19,10 @@
    "id": "EventScriptPack.fbe/001/109~11/001:2",
    "ptr": 2,
    "jp": "連日続いている激しい戦いに、\n{var:04}たちは\n疲れ切っていた……。",
-   "en": "",
+   "en": "After day upon day of fierce\nfighting, {var:04} and\nthe others were worn out...",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     2,
     3,

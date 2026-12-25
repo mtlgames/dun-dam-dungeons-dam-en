@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/190~11/001:1",
    "ptr": 1,
    "jp": "「悩んで立ち止まってちゃ\n前には進めないんだよ？」",
-   "en": "",
+   "en": "\"If you stand around fretting, you'll\nnever move forward, you know?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "お姉ストライカー",
    "lines": [
     1,
@@ -38,10 +38,10 @@
    "id": "EventScriptPack.fbe/001/190~11/001:4",
    "ptr": 4,
    "jp": "「は、はぁ……」",
-   "en": "",
+   "en": "\"Uh, r-right...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -57,10 +57,10 @@
    "id": "EventScriptPack.fbe/001/190~11/001:6",
    "ptr": 6,
    "jp": "「たまには思うがままに\n突撃する事も男には必要なのよね」",
-   "en": "",
+   "en": "\"Sometimes a man needs to follow\nhis heart and just charge right in.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "お姉ストライカー",
    "lines": [
     6,
@@ -80,10 +80,10 @@
    "id": "EventScriptPack.fbe/001/190~11/001:9",
    "ptr": 9,
    "jp": "「そ、そういうものですか？」",
-   "en": "",
+   "en": "\"I-is that how it works?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -99,10 +99,10 @@
    "id": "EventScriptPack.fbe/001/190~11/001:11",
    "ptr": 11,
    "jp": "「そういうものよ。だからいじい\nじしてないで早く吸魔穴くらい\n攻略しちゃいなさい」",
-   "en": "",
+   "en": "\"That's how it works. So quit\nmoping and hurry up and clear a\nlittle thing like the Mana-Drain Pit.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "お姉ストライカー",
    "lines": [
     11,
@@ -123,10 +123,10 @@
    "id": "EventScriptPack.fbe/001/190~11/001:15",
    "ptr": 15,
    "jp": "「は、はい。わかりました」",
-   "en": "",
+   "en": "\"Y-yes. Understood.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -142,10 +142,10 @@
    "id": "EventScriptPack.fbe/001/190~11/001:17",
    "ptr": 17,
    "jp": "「ふふ。わかればいいのよ。\nじゃあ、ごちそうさま……」",
-   "en": "",
+   "en": "\"Hee hee. As long as you understand.\nWell then, thanks for the treat...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "お姉ストライカー",
    "lines": [
     17,
@@ -165,10 +165,10 @@
    "id": "EventScriptPack.fbe/001/190~11/001:20",
    "ptr": 20,
    "jp": "「……あ。お、お金……」",
-   "en": "",
+   "en": "\"...Ah. Th-the bill...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {

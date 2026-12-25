@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/096~11/001:1",
    "ptr": 1,
    "jp": "「……！」",
-   "en": "",
+   "en": "\"...!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -34,20 +34,20 @@
    "id": "EventScriptPack.fbe/001/096~11/001:3",
    "ptr": 3,
    "jp": "「姉さん！？　来るの！？」",
-   "en": "",
+   "en": "\"Sis!? Is it coming!?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/096~11/001:4",
    "ptr": 4,
    "jp": "エルカはこくりとうなずいて、\n水晶玉を指さした。",
-   "en": "",
+   "en": "Elca gave a small nod and\npointed at the crystal ball.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルア",
    "lines": [
     4,
@@ -58,10 +58,10 @@
    "id": "EventScriptPack.fbe/001/096~11/001:6",
    "ptr": 6,
    "jp": "水晶玉には街に向けて砂漠を泳ぐ、\nテレードの姿がある。",
-   "en": "",
+   "en": "The crystal ball showed Teredo, swimming\nthrough the desert toward the town.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     6,
     7
@@ -80,10 +80,10 @@
    "id": "EventScriptPack.fbe/001/096~11/001:9",
    "ptr": 9,
    "jp": "「うわっ！！！\nな、なんなのさ！　この大きさ！」",
-   "en": "",
+   "en": "\"Whoa!!! Wh-what is that!? It's huuuge!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルア",
    "lines": [
     9,
@@ -103,10 +103,10 @@
    "id": "EventScriptPack.fbe/001/096~11/001:12",
    "ptr": 12,
    "jp": "「明日には街に着く」",
-   "en": "",
+   "en": "\"Reaches town tomorrow.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -122,10 +122,10 @@
    "id": "EventScriptPack.fbe/001/096~11/001:14",
    "ptr": 14,
    "jp": "「わ、わかった！\n{var:04}に知らせてくる！」",
-   "en": "",
+   "en": "\"G-got it! I'll go tell {var:04}!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルア",
    "lines": [
     14,
@@ -145,10 +145,10 @@
    "id": "EventScriptPack.fbe/001/096~11/001:17",
    "ptr": 17,
    "jp": "「……いよいよ、決戦」",
-   "en": "",
+   "en": "\"...At last. The final battle.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {

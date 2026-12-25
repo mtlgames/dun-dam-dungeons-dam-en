@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/194~11/001:1",
    "ptr": 1,
    "jp": "「なにしてるんですか？」",
-   "en": "",
+   "en": "\"What are you doing?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -34,10 +34,10 @@
    "id": "EventScriptPack.fbe/001/194~11/001:3",
    "ptr": 3,
    "jp": "「なにって、\nこの街から出て行くのよ」",
-   "en": "",
+   "en": "\"What does it look like?\nI'm leaving this town.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "お急ぎポーター",
    "lines": [
     3,
@@ -57,10 +57,10 @@
    "id": "EventScriptPack.fbe/001/194~11/001:6",
    "ptr": 6,
    "jp": "「ええっ！？　なんでですか！？」",
-   "en": "",
+   "en": "\"What!? But why!?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -76,10 +76,10 @@
    "id": "EventScriptPack.fbe/001/194~11/001:8",
    "ptr": 8,
    "jp": "「そりゃ近くにあんなのが\nいたらねぇ……」",
-   "en": "",
+   "en": "\"Well, with a thing like that so close by...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "お急ぎポーター",
    "lines": [
     8,
@@ -99,10 +99,10 @@
    "id": "EventScriptPack.fbe/001/194~11/001:11",
    "ptr": 11,
    "jp": "（……テレードか）",
-   "en": "",
+   "en": "(...She means Teredo.)",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -118,10 +118,10 @@
    "id": "EventScriptPack.fbe/001/194~11/001:13",
    "ptr": 13,
    "jp": "「それじゃあね」",
-   "en": "",
+   "en": "\"Bye, then.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "お急ぎポーター"
   },
   {
@@ -137,10 +137,10 @@
    "id": "EventScriptPack.fbe/001/194~11/001:15",
    "ptr": 15,
    "jp": "（みんなの不安も限界だ。\n早く現状を打破しないと……）",
-   "en": "",
+   "en": "(Everyone's fears are at the breaking\npoint. We have to turn this around soon...)",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     15,

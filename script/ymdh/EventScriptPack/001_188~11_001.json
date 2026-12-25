@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/188~11/001:1",
    "ptr": 1,
    "jp": "「ゲートの破壊や魔力源の\n魔物討伐は順調かい？」",
-   "en": "",
+   "en": "\"So, how's it going? Smashing\nthe gates, hunting the monster\nthat's the mana source?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "常連ウォリアーＡ",
    "lines": [
     1,
@@ -38,10 +38,10 @@
    "id": "EventScriptPack.fbe/001/188~11/001:4",
    "ptr": 4,
    "jp": "「いえ、それが……」",
-   "en": "",
+   "en": "\"Well, about that...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -57,10 +57,10 @@
    "id": "EventScriptPack.fbe/001/188~11/001:6",
    "ptr": 6,
    "jp": "「なーに、初めは慣れるまで\n挑戦すればいいって」",
-   "en": "",
+   "en": "\"Aw, don't sweat it. At first, just\nkeep at it till you get the hang of it.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "常連ウォリアーＢ",
    "lines": [
     6,
@@ -80,10 +80,10 @@
    "id": "EventScriptPack.fbe/001/188~11/001:9",
    "ptr": 9,
    "jp": "「はい」",
-   "en": "",
+   "en": "\"Right.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -99,10 +99,10 @@
    "id": "EventScriptPack.fbe/001/188~11/001:11",
    "ptr": 11,
    "jp": "「ただ、俺はそろそろ\n第１３坑道も飽きたけど」",
-   "en": "",
+   "en": "\"Thing is, I'm getting\nkinda sick of Tunnel 13.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "常連ウォリアーＣ",
    "lines": [
     11,
@@ -122,10 +122,10 @@
    "id": "EventScriptPack.fbe/001/188~11/001:14",
    "ptr": 14,
    "jp": "「……」",
-   "en": "",
+   "en": "\"...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -141,10 +141,10 @@
    "id": "EventScriptPack.fbe/001/188~11/001:16",
    "ptr": 16,
    "jp": "（確かにいつまでも時間をかけて\nいるわけにはいかないな",
-   "en": "",
+   "en": "(He's right, we can't go on taking\nour time with this forever.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     16,
@@ -164,10 +164,10 @@
    "id": "EventScriptPack.fbe/001/188~11/001:19",
    "ptr": 19,
    "jp": "早く攻略しないと……）",
-   "en": "",
+   "en": "We need to clear it soon...)",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {

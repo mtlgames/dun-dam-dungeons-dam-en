@@ -15,20 +15,20 @@
    "id": "CharaScriptPack.fbe/001/012~11/001:1",
    "ptr": 1,
    "jp": "「ほれ、さっきの新薬じゃよ」",
-   "en": "",
+   "en": "\"Here you are, my boy. That\nnew medicine from before.\"",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ダイド"
   },
   {
    "id": "CharaScriptPack.fbe/001/012~11/001:2",
    "ptr": 2,
    "jp": "ライフポーションＬを５個、\nマナポーションＬを５個、\nタスカールを１個手に入れた。",
-   "en": "",
+   "en": "Got 5 Life Potion L, 5 Mana\nPotion L and 1 Lifesava!",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     2,
     3,
@@ -39,10 +39,10 @@
    "id": "CharaScriptPack.fbe/001/012~11/001:5",
    "ptr": 5,
    "jp": "しかし倉庫は一杯だ。",
-   "en": "",
+   "en": "But the Depot is full.",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "CharaScriptPack.fbe/001/012~11/001:6",
@@ -57,10 +57,10 @@
    "id": "CharaScriptPack.fbe/001/012~11/001:7",
    "ptr": 7,
    "jp": "「なんじゃ、まだ持てんのか。\nいらんのなら処分しておくから\n構わんよ？」",
-   "en": "",
+   "en": "\"What, you still can't carry it? If\nyou don't need it, I'll get rid of\nit for you. It's no trouble, eh?\"",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ダイド",
    "lines": [
     7,
@@ -81,10 +81,10 @@
    "id": "CharaScriptPack.fbe/001/012~11/001:11",
    "ptr": 11,
    "jp": "「薬は見ていくかね？」",
-   "en": "",
+   "en": "\"Care to have a look at\nthe medicines, my boy?\"",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ダイド"
   },
   {
@@ -100,10 +100,10 @@
    "id": "CharaScriptPack.fbe/001/012~11/001:13",
    "ptr": 13,
    "jp": "「もう充分じゃよ」",
-   "en": "",
+   "en": "\"That's plenty already, my boy.\"",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ダイド"
   },
   {

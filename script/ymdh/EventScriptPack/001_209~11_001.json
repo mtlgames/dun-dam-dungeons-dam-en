@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/209~11/001:1",
    "ptr": 1,
    "jp": "「見つけた」",
-   "en": "",
+   "en": "\"Found it.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルカ"
   },
   {
@@ -34,10 +34,10 @@
    "id": "EventScriptPack.fbe/001/209~11/001:3",
    "ptr": 3,
    "jp": "「これが……」",
-   "en": "",
+   "en": "\"So this is...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -53,10 +53,10 @@
    "id": "EventScriptPack.fbe/001/209~11/001:5",
    "ptr": 5,
    "jp": "「……コアね」",
-   "en": "",
+   "en": "\"...The core.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア"
   },
   {
@@ -72,20 +72,20 @@
    "id": "EventScriptPack.fbe/001/209~11/001:7",
    "ptr": 7,
    "jp": "「何かイヤな感じだよ～っ」",
-   "en": "",
+   "en": "\"It's giving me the creeeeps!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "エルア"
   },
   {
    "id": "EventScriptPack.fbe/001/209~11/001:8",
    "ptr": 8,
    "jp": "目の前の水晶玉には、まがまがし\nい気を放つ、テレードのコアが映\nし出されているのだった……。",
-   "en": "",
+   "en": "The crystal ball before them showed the\ncore of Teredo, giving off a sinister aura...",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     8,
     9,
@@ -96,10 +96,10 @@
    "id": "EventScriptPack.fbe/001/209~11/001:11",
    "ptr": 11,
    "jp": "侵攻任務に『魔力源討伐』が\n追加された。",
-   "en": "",
+   "en": "New invasion mission: Mana Source Hunt.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     11,
     12

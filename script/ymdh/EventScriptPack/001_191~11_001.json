@@ -15,10 +15,10 @@
    "id": "EventScriptPack.fbe/001/191~11/001:1",
    "ptr": 1,
    "jp": "「そんな端っこで\n何してるんですか？」",
-   "en": "",
+   "en": "\"What are you doing way\nover there in the corner?\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     1,
@@ -38,10 +38,10 @@
    "id": "EventScriptPack.fbe/001/191~11/001:4",
    "ptr": 4,
    "jp": "「コ、コホー！！！」",
-   "en": "",
+   "en": "\"K-kshhhhh!!!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "マスク付き鉱山士"
   },
   {
@@ -57,10 +57,10 @@
    "id": "EventScriptPack.fbe/001/191~11/001:6",
    "ptr": 6,
    "jp": "「……行っちゃった」",
-   "en": "",
+   "en": "\"...And off he goes.\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -76,20 +76,20 @@
    "id": "EventScriptPack.fbe/001/191~11/001:8",
    "ptr": 8,
    "jp": "「あ、なにか落書きされてる！」",
-   "en": "",
+   "en": "\"Hey, there's something scribbled here!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/191~11/001:9",
    "ptr": 9,
    "jp": "『早く炎の迷宮攻略しろよ！\n熱いんだよ！』",
-   "en": "",
+   "en": "'Hurry up and clear the Flame\nLabyrinth! It's too damn hot!'",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     9,
@@ -109,10 +109,10 @@
    "id": "EventScriptPack.fbe/001/191~11/001:12",
    "ptr": 12,
    "jp": "「……」",
-   "en": "",
+   "en": "\"...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
@@ -128,10 +128,10 @@
    "id": "EventScriptPack.fbe/001/191~11/001:14",
    "ptr": 14,
    "jp": "（とりあえず消しておこう）",
-   "en": "",
+   "en": "(I'll just wipe that off for now.)",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {

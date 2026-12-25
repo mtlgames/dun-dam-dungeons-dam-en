@@ -24,10 +24,10 @@
    ],
    "span": 2,
    "jp": "なし\nなし",
-   "en": "",
+   "en": "None",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:0.2",
@@ -40,10 +40,10 @@
    ],
    "span": 4,
    "jp": "なし\nなし\nなし\nなし",
-   "en": "",
+   "en": "None",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:1.0",
@@ -56,10 +56,10 @@
    ],
    "span": 2,
    "jp": "少しだけライフが回復する薬。\nＨＰ回復　20",
-   "en": "",
+   "en": "A potion that restores a little life.\nHP recovery: 20",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:1.2",
@@ -72,10 +72,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n使用者に活力を与える。\n内容量は２００ＭＬと手軽に飲\nめるサイズ。",
-   "en": "",
+   "en": "Takes effect when consumed\nand gives the user vitality. At\n200 ml, it's a handy size to drink.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:2.0",
@@ -88,10 +88,10 @@
    ],
    "span": 2,
    "jp": "そこそこライフが回復する薬。\nＨＰ回復　60",
-   "en": "",
+   "en": "A potion that restores a fair bit of life.\nHP recovery: 60",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:2.2",
@@ -104,10 +104,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n使用者に活力を与える。\n内容量は３５０ＭＬと結構な量\nがある。",
-   "en": "",
+   "en": "Takes effect when consumed\nand gives the user vitality. At\n350 ml, there's quite a lot of it.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:3.0",
@@ -120,10 +120,10 @@
    ],
    "span": 2,
    "jp": "かなりライフが回復する薬。\nＨＰ回復　300",
-   "en": "",
+   "en": "A potion that restores a lot of life.\nHP recovery: 300",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:3.2",
@@ -136,10 +136,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n使用者に活力を与える。\n内容量が５００ＭＬもあるので、\n飲むのが大変。",
-   "en": "",
+   "en": "Takes effect when consumed and\ngives the user vitality. At a full\n500 ml, it's hard work to drink.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:4.0",
@@ -152,10 +152,10 @@
    ],
    "span": 2,
    "jp": "少しだけマナが回復する薬。\nＭＰ回復　10",
-   "en": "",
+   "en": "A potion that restores a little mana.\nMP recovery: 10",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:4.2",
@@ -168,10 +168,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n使用者に気力を与える。\n内容量は２００ＭＬと手軽に飲\nめるサイズ。",
-   "en": "",
+   "en": "Takes effect when consumed\nand gives the user energy. At\n200 ml, it's a handy size to drink.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:5.0",
@@ -184,10 +184,10 @@
    ],
    "span": 2,
    "jp": "そこそこマナが回復する薬。\nＭＰ回復　30",
-   "en": "",
+   "en": "A potion that restores a fair\nbit of mana. MP recovery: 30",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:5.2",
@@ -200,10 +200,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n使用者に気力を与える。\n内容量は３５０ＭＬと結構な量\nがある。",
-   "en": "",
+   "en": "Takes effect when consumed\nand gives the user energy. At\n350 ml, there's quite a lot of it.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:6.0",
@@ -216,10 +216,10 @@
    ],
    "span": 2,
    "jp": "かなりマナが回復する薬。\nＭＰ回復　100",
-   "en": "",
+   "en": "A potion that restores a lot of mana.\nMP recovery: 100",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:6.2",
@@ -232,10 +232,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n使用者に気力を与える。\n内容量は５００ＭＬもあるので、\n飲むのが大変。",
-   "en": "",
+   "en": "Takes effect when consumed and\ngives the user energy. At a full\n500 ml, it's hard work to drink.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:7.0",
@@ -248,10 +248,10 @@
    ],
    "span": 2,
    "jp": "ライフとマナの両方が少し回復\nする薬。ＨＰ、ＭＰ20％回復",
-   "en": "",
+   "en": "Restores a little of both life and mana.\nHP and MP recovery: 20%",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:7.2",
@@ -264,10 +264,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n使用者に活力と気力を与える。\nライフ／マナポーションを混ぜた\nもので、内容量３５０ＭＬ。",
-   "en": "",
+   "en": "Takes effect when consumed\nand gives the user vitality and\nenergy. A mix of Life and Mana\nPotions that comes to 350 ml.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:8.0",
@@ -280,10 +280,10 @@
    ],
    "span": 2,
    "jp": "ライフとマナの両方がそこそこ\n回復する薬。ＨＰ、ＭＰ50％回復",
-   "en": "",
+   "en": "Restores a fair bit of life and mana.\nHP and MP recovery: 50%",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:8.2",
@@ -296,10 +296,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n使用者に活力と気力を与える。\nライフ／マナポーションを混ぜた\nもので、内容量５００ＭＬ。",
-   "en": "",
+   "en": "Takes effect when consumed\nand gives the user vitality and\nenergy. A mix of Life and Mana\nPotions that comes to 500 ml.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:9.0",
@@ -312,10 +312,10 @@
    ],
    "span": 2,
    "jp": "毒素を無効化する薬\nパラメータ下降効果を回復する。",
-   "en": "",
+   "en": "A medicine that neutralizes toxins.\nCures lowered stats.",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:9.2",
@@ -328,10 +328,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n体内の毒素を根こそぎ排除する。\n毒は皮膚から排出するので、使用\n後は体臭に難が出る。",
-   "en": "",
+   "en": "Takes effect when consumed and\npurges every last toxin in the body.\nThe poison leaves through the skin,\nso the user smells bad afterward.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:10.0",
@@ -344,10 +344,10 @@
    ],
    "span": 2,
    "jp": "呪いを無効化する薬\n属性耐性減少を回復する。",
-   "en": "",
+   "en": "A medicine that neutralizes curses.\nCures lowered elemental resistance.",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:10.2",
@@ -360,10 +360,10 @@
    ],
    "span": 4,
    "jp": "飲むことによって効力を発揮し、\n魔法効果を解呪する。\n抗体機能の促進により魔法効果を\n解呪するので、使用後は疲れる。",
-   "en": "",
+   "en": "Takes effect when consumed\nand dispels magic effects. It\ndoes so by boosting antibodies,\nso the user is tired afterward.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:11.0",
@@ -376,10 +376,10 @@
    ],
    "span": 2,
    "jp": "戦闘不能になっても一度だけ\n全快復活する薬。",
-   "en": "",
+   "en": "A medicine that fully revives\nsomeone knocked out, but only once.",
    "max": 0,
    "box": "myu0_expl_008",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ExplanationData.fbe/008:11.2",
@@ -392,10 +392,10 @@
    ],
    "span": 4,
    "jp": "戦闘不能の者に飲ませることで\n効力を発揮し、生命力を与える。\n回復効果が強すぎるため、戦闘不\n能の者以外に使うことはできない。",
-   "en": "",
+   "en": "Give it to someone knocked out to\nfill them with life force. Its healing\nis too strong to use on anyone else.",
    "max": 0,
    "box": "myu0_expl_008_detail",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

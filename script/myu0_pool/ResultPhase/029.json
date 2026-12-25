@@ -175,10 +175,10 @@
     ]
    ],
    "jp": "選択数残り  まで",
-   "en": "",
+   "en": "Remaining:   max",
    "max": 0,
    "box": "myu0_result_029",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ResultPhase.fbe/029@0x3e7",
@@ -190,10 +190,10 @@
     ]
    ],
    "jp": "取得アイテムの選択。LRで部隊切替",
-   "en": "",
+   "en": "Choose items to keep. LR: switch squad",
    "max": 0,
    "box": "myu0_result_029",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ResultPhase.fbe/029@0x408",

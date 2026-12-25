@@ -6,397 +6,397 @@
    "id": "NPhaseDgnGrpRes.fbe/019:0",
    "ptr": 0,
    "jp": "！！　WARNING　！！　水流が接近中です",
-   "en": "",
+   "en": "!! WARNING !! Water flow approaching",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:1",
    "ptr": 1,
    "jp": "決定：ルート上を選択",
-   "en": "",
+   "en": "OK: Select a spot on the route",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:2",
    "ptr": 2,
    "jp": "放水量を決定すると放水を開始します",
-   "en": "",
+   "en": "Set the amount to start the water release",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:3",
    "ptr": 3,
    "jp": "移動先を決定してください。",
-   "en": "",
+   "en": "Choose a destination.",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:4",
    "ptr": 4,
    "jp": "貯水量",
-   "en": "",
+   "en": "Water Level",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:5",
    "ptr": 5,
    "jp": "閉じる",
-   "en": "",
+   "en": "Close",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:6",
    "ptr": 6,
    "jp": "放水",
-   "en": "",
+   "en": "Release",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:7",
    "ptr": 7,
    "jp": "{ctl:03000000}、防衛戦開始！",
-   "en": "",
+   "en": "{ctl:03000000}: Defense battle begins!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:8",
    "ptr": 8,
    "jp": "{ctl:03000000}、敗北。",
-   "en": "",
+   "en": "{ctl:03000000}: Defeat.",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:9",
    "ptr": 9,
    "jp": "{ctl:03000000}、敵から逃亡しました。",
-   "en": "",
+   "en": "{ctl:03000000}: Fled from the enemy.",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:10",
    "ptr": 10,
    "jp": "{ctl:03000000}、勝利！",
-   "en": "",
+   "en": "{ctl:03000000}: Victory!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:11",
    "ptr": 11,
    "jp": "{ctl:03000000}、敵に遭遇！",
-   "en": "",
+   "en": "{ctl:03000000}: Enemy encountered!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:12",
    "ptr": 12,
    "jp": "{ctl:03000000}、ゲートを発見！",
-   "en": "",
+   "en": "{ctl:03000000}: Gate found!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:13",
    "ptr": 13,
    "jp": "{ctl:03000000}、抜け穴を発見！",
-   "en": "",
+   "en": "{ctl:03000000}: Burrow found!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:14",
    "ptr": 14,
    "jp": "{ctl:03000000}、ボスに遭遇！",
-   "en": "",
+   "en": "{ctl:03000000}: Boss encountered!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:15",
    "ptr": 15,
    "jp": "{ctl:03000000}、罠解除成功！",
-   "en": "",
+   "en": "{ctl:03000000}: Trap disarmed!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:16",
    "ptr": 16,
    "jp": "{ctl:03000000}、罠にかかりました。",
-   "en": "",
+   "en": "{ctl:03000000}: Caught in a trap.",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:17",
    "ptr": 17,
    "jp": "{ctl:03000000}、宝箱発見！",
-   "en": "",
+   "en": "{ctl:03000000}: Chest found!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:18",
    "ptr": 18,
    "jp": "{ctl:03000000}、アイテム獲得！",
-   "en": "",
+   "en": "{ctl:03000000}: Item obtained!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:19",
    "ptr": 19,
    "jp": "{ctl:03000000}、鉱脈に到達！",
-   "en": "",
+   "en": "{ctl:03000000}: Ore vein reached!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:20",
    "ptr": 20,
    "jp": "敵部隊、{ctl:03000000}に侵入！",
-   "en": "",
+   "en": "Enemy squad has entered {ctl:03000000}!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:21",
    "ptr": 21,
    "jp": "{ctl:03000000}が破壊されました。",
-   "en": "",
+   "en": "{ctl:03000000} was destroyed.",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:22",
    "ptr": 22,
    "jp": "敵パーティ",
-   "en": "",
+   "en": "Enemy Party",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:23",
    "ptr": 23,
    "jp": "ボス",
-   "en": "",
+   "en": "Boss",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:24",
    "ptr": 24,
    "jp": "ボスパーティ",
-   "en": "",
+   "en": "Boss Party",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:25",
    "ptr": 25,
    "jp": "ゲート",
-   "en": "",
+   "en": "Gate",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:26",
    "ptr": 26,
    "jp": "抜け穴",
-   "en": "",
+   "en": "Burrow",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:27",
    "ptr": 27,
    "jp": "罠を発見！",
-   "en": "",
+   "en": "Trap found!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:28",
    "ptr": 28,
    "jp": "解除に挑戦　　",
-   "en": "",
+   "en": "Disarming      ",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:29",
    "ptr": 29,
    "jp": "解除に挑戦…　",
-   "en": "",
+   "en": "Disarming...   ",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:30",
    "ptr": 30,
    "jp": "解除に挑戦……",
-   "en": "",
+   "en": "Disarming......",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:31",
    "ptr": 31,
    "jp": "解除に成功！",
-   "en": "",
+   "en": "Trap disarmed!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:32",
    "ptr": 32,
    "jp": "解除に失敗……",
-   "en": "",
+   "en": "Disarm failed...",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:33",
    "ptr": 33,
    "jp": "罠に引っかかった……",
-   "en": "",
+   "en": "Caught in a trap...",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:34",
    "ptr": 34,
    "jp": "宝箱を発見！",
-   "en": "",
+   "en": "Chest found!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:35",
    "ptr": 35,
    "jp": "解錠に成功！",
-   "en": "",
+   "en": "Chest unlocked!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:36",
    "ptr": 36,
    "jp": "{ctl:03000000}を入手！",
-   "en": "",
+   "en": "Got {ctl:03000000}!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:37",
    "ptr": 37,
    "jp": "宝箱に罠が！",
-   "en": "",
+   "en": "Chest is trapped!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:38",
    "ptr": 38,
    "jp": "鉱脈を発見！",
-   "en": "",
+   "en": "Ore vein found!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:39",
    "ptr": 39,
    "jp": "採掘中　　",
-   "en": "",
+   "en": "Mining      ",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:40",
    "ptr": 40,
    "jp": "採掘中…　",
-   "en": "",
+   "en": "Mining...   ",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:41",
    "ptr": 41,
    "jp": "採掘中……",
-   "en": "",
+   "en": "Mining......",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:42",
    "ptr": 42,
    "jp": "{ctl:03000000}を{ctl:03000100}個入手！",
-   "en": "",
+   "en": "Got {ctl:03000000} x{ctl:03000100}!",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "NPhaseDgnGrpRes.fbe/019:43",
    "ptr": 43,
    "jp": "薬品使用",
-   "en": "",
+   "en": "Medicine Used",
    "max": 0,
    "box": "ymdh_night_dgn",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

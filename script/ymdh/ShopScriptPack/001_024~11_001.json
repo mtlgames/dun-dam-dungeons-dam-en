@@ -6,10 +6,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:0",
    "ptr": 0,
    "jp": "今日は探索に部隊を派遣した。\n一度確認しておこう。",
-   "en": "",
+   "en": "Today I sent a squad out\nexploring. I'd better check on it.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     0,
     1
@@ -19,10 +19,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:2",
    "ptr": 2,
    "jp": "探索に派遣した部隊は\nこのような表記になります。",
-   "en": "",
+   "en": "A squad that has been sent\nexploring is displayed like this.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     2,
     3
@@ -32,10 +32,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:4",
    "ptr": 4,
    "jp": "部隊を選択すると探索状況が上画\n面に表示されます。",
-   "en": "",
+   "en": "Select the squad to show its\nexploration status on the upper screen.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     4,
     5
@@ -45,10 +45,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:6",
    "ptr": 6,
    "jp": "上画面は探索中の部隊アイコンに\nタッチするか、Ｌ・Ｒボタンを押\nすことで順に切り替わります。",
-   "en": "",
+   "en": "Touch the icon of an exploring squad,\nor press the L and R Buttons, to switch\nthe upper screen from squad to squad.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     6,
     7,
@@ -59,10 +59,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:9",
    "ptr": 9,
    "jp": "探索中も何かあれば『！』アイコン\nが表示されます。",
-   "en": "",
+   "en": "If anything happens during an\nexploration, a '!' icon is displayed.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     9,
     10
@@ -72,10 +72,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:11",
    "ptr": 11,
    "jp": "気になれば、チェックするのも良\nいでしょう。",
-   "en": "",
+   "en": "If you're curious, it's worth checking out.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     11,
     12
@@ -85,10 +85,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:13",
    "ptr": 13,
    "jp": "なお、行動指示は通常と同様に\n行うことができます。",
-   "en": "",
+   "en": "Note that you can give these\nsquads orders in the usual way.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     13,
     14
@@ -98,10 +98,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:15",
    "ptr": 15,
    "jp": "待機を指示すればその場で回復し、\n撤退を指示すればすぐ撤退します。\n危険そうなら指示してみましょう。",
-   "en": "",
+   "en": "Order a halt and they'll recover on the\nspot, or a retreat and they'll pull out at\nonce. Try it if they seem to be in danger.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     15,
     16,
@@ -112,37 +112,37 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:18",
    "ptr": 18,
    "jp": "……もう一度確認しておく？",
-   "en": "",
+   "en": "...Check it one more time?",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:19",
    "ptr": 19,
    "jp": "しておいた方がいいかも……",
-   "en": "",
+   "en": "Maybe I'd better...",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:20",
    "ptr": 20,
    "jp": "もう大丈夫",
-   "en": "",
+   "en": "I'm fine now",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/024~11/001:21",
    "ptr": 21,
    "jp": "では試しに探索状況を確認してみ\nてください。",
-   "en": "",
+   "en": "Then please try checking\nhow the exploration is going.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     21,
     22
@@ -152,10 +152,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:23",
    "ptr": 23,
    "jp": "探索に派遣した部隊は\nこのような表記になります。",
-   "en": "",
+   "en": "A squad that has been sent\nexploring is displayed like this.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     23,
     24
@@ -165,10 +165,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:25",
    "ptr": 25,
    "jp": "部隊を選択すると探索状況が上画\n面に表示されます。",
-   "en": "",
+   "en": "Select the squad to show its\nexploration status on the upper screen.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     25,
     26
@@ -178,10 +178,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:27",
    "ptr": 27,
    "jp": "上画面は探索中の部隊アイコンに\nタッチするか、Ｌ・Ｒボタンを押\nすことで順に切り替わります。",
-   "en": "",
+   "en": "Touch the icon of an exploring squad,\nor press the L and R Buttons, to switch\nthe upper screen from squad to squad.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     27,
     28,
@@ -192,10 +192,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:30",
    "ptr": 30,
    "jp": "探索中も何かあれば『！』アイコン\nが表示されます。",
-   "en": "",
+   "en": "If anything happens during an\nexploration, a '!' icon is displayed.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     30,
     31
@@ -205,10 +205,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:32",
    "ptr": 32,
    "jp": "気になれば、チェックするのも良\nいでしょう。",
-   "en": "",
+   "en": "If you're curious, it's worth checking out.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     32,
     33
@@ -218,10 +218,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:34",
    "ptr": 34,
    "jp": "なお、行動指示は通常と同様に\n行うことができます。",
-   "en": "",
+   "en": "Note that you can give these\nsquads orders in the usual way.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     34,
     35
@@ -231,10 +231,10 @@
    "id": "ShopScriptPack.fbe/001/024~11/001:36",
    "ptr": 36,
    "jp": "待機を指示すればその場で回復し、\n撤退を指示すればすぐ撤退します。\n危険そうなら指示してみましょう。",
-   "en": "",
+   "en": "Order a halt and they'll recover on the\nspot, or a retreat and they'll pull out at\nonce. Try it if they seem to be in danger.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     36,
     37,

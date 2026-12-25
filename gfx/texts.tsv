@@ -1,0 +1,119 @@
+WMode.fbe/012	0	最初から	New Game	button
+WMode.fbe/012	1	最初から	New Game	button
+WMode.fbe/012	2	最初から	New Game	button
+WMode.fbe/012	3	続きから	Continue	button
+WMode.fbe/012	4	続きから	Continue	button
+WMode.fbe/012	5	続きから	Continue	button
+WMode.fbe/012	6	設定	Options	button
+WMode.fbe/012	7	設定	Options	button
+WMode.fbe/012	8	設定	Options	button
+WMode.fbe/012	9	通信	Wireless	button
+WMode.fbe/012	10	通信	Wireless	button
+WMode.fbe/012	11	通信	Wireless	button
+WMode.fbe/012	12	相手を募集する	Host a Session	button
+WMode.fbe/012	13	相手を募集する	Host a Session	button
+WMode.fbe/012	14	相手を募集する	Host a Session	button
+WMode.fbe/012	15	相手を探す	Find a Session	button
+WMode.fbe/012	16	相手を探す	Find a Session	button
+WMode.fbe/012	17	相手を探す	Find a Session	button
+WMode.fbe/012	18	戻る	Back	button
+WMode.fbe/012	19	戻る	Back	button
+WMode.fbe/012	20	戻る	Back	button
+CommonInterface.fbe/019	0	所持金	Funds	money
+CommonInterface.fbe/039	0	右手	Right Hand	label
+CommonInterface.fbe/039	1	左手	Left Hand	label
+CommonInterface.fbe/039	2	頭	Head	label
+CommonInterface.fbe/039	3	体	Body	label
+CommonInterface.fbe/039	4	足	Feet	label
+CommonInterface.fbe/039	5	装飾	Accessory	label
+CommonInterface.fbe/041	0	築ダム中	Dam Works	marker
+CommonInterface.fbe/044	0	銃	Gun	label
+CommonInterface.fbe/044	1	大砲	Cannon	label
+CommonInterface.fbe/044	2	刀	Katana	label
+CommonInterface.fbe/044	3	チャクラム	Chakram	label
+CommonInterface.fbe/044	4	短剣	Dagger	label
+CommonInterface.fbe/044	5	格闘	Fist	label
+CommonInterface.fbe/044	6	かご	Basket	label
+CommonInterface.fbe/044	7	本	Book	label
+CommonInterface.fbe/044	8	弓	Bow	label
+CommonInterface.fbe/044	9	ツルハシ	Pickaxe	label
+CommonInterface.fbe/044	10	杖	Staff	label
+CommonInterface.fbe/044	11	ハンマー	Hammer	label
+CommonInterface.fbe/044	12	ナベ	Pot	label
+CommonInterface.fbe/044	13	槍	Spear	label
+CommonInterface.fbe/044	14	長剣	Longsword	label
+CommonInterface.fbe/044	15	鏡	Mirror	label
+CommonInterface.fbe/044	16	ルーペ	Loupe	label
+CommonInterface.fbe/044	17	花火	Fireworks	label
+CommonInterface.fbe/044	18	医療キット	Medical Kit	label
+CommonInterface.fbe/044	19	盾	Shield	label
+CommonInterface.fbe/044	20	頭	Head	label
+CommonInterface.fbe/044	21	体	Body	label
+CommonInterface.fbe/044	22	足	Feet	label
+CommonInterface.fbe/044	23	装飾	Accessory	label
+CommonInterface.fbe/044	24	素材	Material	label
+CommonInterface.fbe/044	25	加工素材	Processed|Material	label
+CommonInterface.fbe/044	26	回復アイテム	Recovery Item	label
+CommonInterface.fbe/044	27	双盾	Dual Shields	label
+CommonInterface.fbe/045	0	ダム	Dam	title
+CommonInterface.fbe/045	1	研究所	Laboratory	title
+CommonInterface.fbe/045	3	アイテム	Items	title
+CommonInterface.fbe/045	4	鍛冶	Smithing	title
+CommonInterface.fbe/045	5	養生所	Clinic	title
+CommonInterface.fbe/045	6	倉庫	Depot	title
+CommonInterface.fbe/045	7	名前	Name	title
+CommonInterface.fbe/045	8	成長	Growth	title
+CommonInterface.fbe/045	9	精錬	Refine	title
+CommonInterface.fbe/045	10	酒場	Tavern	title
+CommonInterface.fbe/045	12	装備	Equipment	title
+CommonInterface.fbe/045	13	報酬	Reward	title
+CommonInterface.fbe/045	14	合成	Combine	title
+CommonInterface.fbe/045	15	鍛冶屋	Smithy	title
+CommonInterface.fbe/045	16	神殿	Temple	title
+CommonInterface.fbe/045	18	捜索願	Missing Notice	title
+CommonInterface.fbe/045	19	収穫	Haul	title
+CommonInterface.fbe/045	20	ダム高延長	Raise Dam	title
+CommonInterface.fbe/045	21	流入路探索	Survey Inflow	title
+CommonInterface.fbe/045	22	放水口開発	Improve Outlet	title
+CommonInterface.fbe/045	23	水路整備	Improve Channel	title
+CommonInterface.fbe/045	24	築ダム	Dam Works	title
+CommonInterface.fbe/045	25	ダム内部	Inside the Dam	title
+CommonInterface.fbe/045	26	雇用	Hire	title
+CommonInterface.fbe/045	27	購入	Buy	title
+CommonInterface.fbe/045	28	除籍	Dismiss	title
+CommonInterface.fbe/045	29	生産	Forge	title
+CommonInterface.fbe/045	30	隊員一覧	Members	title
+CommonInterface.fbe/045	31	通信選択	Wireless	title
+CommonInterface.fbe/045	32	転職	Change Jobs	title
+CommonInterface.fbe/045	33	投資	Invest	title
+CommonInterface.fbe/045	34	売却	Sell	title
+CommonInterface.fbe/045	35	百科事典	Encyclopedia	title
+CommonInterface.fbe/045	36	品質回復	Restore Quality	title
+CommonInterface.fbe/045	37	魔物録	Bestiary	title
+CommonInterface.fbe/045	38	隊員情報	Member Info	title
+ResultPhase.fbe/012	0	負傷	Hurt	badge
+ResultPhase.fbe/012	1	疲労	Tired	badge
+ResultPhase.fbe/012	2	重体	Critical	badge
+ResultPhase.fbe/012	3	衰弱	Weak	badge
+ResultPhase.fbe/012	4	不満	Upset	badge
+ResultPhase.fbe/012	5	行方不明	Missing	badge
+ResultPhase.fbe/014	0	取得アイテム名/種類/入手数	Item Name;Type;Amount	headers
+ResultPhase.fbe/015	0	取得	Keep	badge
+ResultPhase.fbe/015	1	破棄	Drop	badge
+TownObject.fbe/043/000	2	フィア	Vier	nameplate
+TownObject.fbe/043/000	3	ゴーチ	Gorch	nameplate
+TownObject.fbe/043/000	4	エルカ	Elca	nameplate
+TownObject.fbe/043/000	5	エルア	Ela	nameplate
+TownObject.fbe/043/000	6	アリサ	Alisa	nameplate
+TownObject.fbe/043/000	7	マリア	Maria	nameplate
+TownObject.fbe/043/000	8	ダイド	Did	nameplate
+TownObject.fbe/043/000	9	クロヴェ	Crove	nameplate
+TownObject.fbe/043/000	10	カーマット	Carmatt	nameplate
+TownObject.fbe/043/000	11	マクサ	Macsa	nameplate
+TownObject.fbe/043/000	12	カージィ	Carzii	nameplate
+TownObject.fbe/043/000	13	グレン	Glen	nameplate
+TownObject.fbe/043/000	14	メーネ	Mohne	nameplate
+TownObject.fbe/043/000	15	エーデル	Eder	nameplate
+TownObject.fbe/043/000	16	オブリ	Obre	nameplate
+TownObject.fbe/043/000	17	トリニティ	Trinity	nameplate
+TownObject.fbe/043/000	18	サヤノ	Sayano	nameplate

@@ -6,10 +6,10 @@
    "id": "EventScriptPack.fbe/001/157~11/001:0",
    "ptr": 0,
    "jp": "広場の中央に樽があった。",
-   "en": "",
+   "en": "In the middle of the plaza stood a barrel.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "EventScriptPack.fbe/001/157~11/001:1",
@@ -24,20 +24,20 @@
    "id": "EventScriptPack.fbe/001/157~11/001:2",
    "ptr": 2,
    "jp": "「……」",
-   "en": "",
+   "en": "\"...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/157~11/001:3",
    "ptr": 3,
    "jp": "{var:04}が近づいて樽の表面を\n叩くと、中から声が聞こえてきた。",
-   "en": "",
+   "en": "{var:04} went up and knocked on the\nside of it, and a voice came from within.",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     3,
     4
@@ -56,10 +56,10 @@
    "id": "EventScriptPack.fbe/001/157~11/001:6",
    "ptr": 6,
    "jp": "「な、中に人なんかいませんよ？」",
-   "en": "",
+   "en": "\"Th-there's nobody in here!\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "カーマット"
   },
   {
@@ -75,20 +75,20 @@
    "id": "EventScriptPack.fbe/001/157~11/001:8",
    "ptr": 8,
    "jp": "「はあ……」",
-   "en": "",
+   "en": "\"Sigh...\"",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "EventScriptPack.fbe/001/157~11/001:9",
    "ptr": 9,
    "jp": "{var:04}はため息をつくと、\n中のカーマットへと呼びかけるの\nだった……。",
-   "en": "",
+   "en": "With a sigh, {var:04}\ncalled out to Carmatt inside...",
    "max": 0,
    "box": "ymdh_event_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     9,

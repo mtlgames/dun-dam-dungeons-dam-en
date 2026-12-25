@@ -15,10 +15,10 @@
    "id": "CharaScriptPack.fbe/001/147~11/001:1",
    "ptr": 1,
    "jp": "「冒険者は最大４８人。",
-   "en": "",
+   "en": "\"You can have up to 48 adventurers.",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ヘルメシール"
   },
   {
@@ -34,10 +34,10 @@
    "id": "CharaScriptPack.fbe/001/147~11/001:3",
    "ptr": 3,
    "jp": "要る時になって居ない職業のない\nようにしないとね」",
-   "en": "",
+   "en": "Make sure you're never missing\na job right when you need it.\"",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ヘルメシール",
    "lines": [
     3,

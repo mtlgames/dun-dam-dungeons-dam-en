@@ -15,10 +15,10 @@
    "id": "CharaScriptPack.fbe/001/001~11/001:1",
    "ptr": 1,
    "jp": "日誌？\n手伝ってあげても良いわよ",
-   "en": "",
+   "en": "The journal?\nI suppose I could lend you a hand with it.",
    "max": 0,
    "box": "ymdh_chara_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "フィア",
    "lines": [
     1,
@@ -29,19 +29,19 @@
    "id": "CharaScriptPack.fbe/001/001~11/001:3",
    "ptr": 3,
    "jp": "手伝って（記録）",
-   "en": "",
+   "en": "Help me out (record)",
    "max": 0,
    "box": "ymdh_chara_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "CharaScriptPack.fbe/001/001~11/001:4",
    "ptr": 4,
    "jp": "やめておく",
-   "en": "",
+   "en": "Never mind",
    "max": 0,
    "box": "ymdh_chara_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "CharaScriptPack.fbe/001/001~11/001:5",

@@ -15,20 +15,20 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:1",
    "ptr": 1,
    "jp": "部隊への指示も確認しておこう",
-   "en": "",
+   "en": "I'd better check how to give\norders to the squads, too.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:2",
    "ptr": 2,
    "jp": "迷宮内の部隊へは画面上部の指示\nボタンから指示を出すことができ\nます。",
-   "en": "",
+   "en": "You can give orders to squads\nin the dungeon with the order\nbutton at the top of the screen.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     2,
     3,
@@ -39,10 +39,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:5",
    "ptr": 5,
    "jp": "部隊を選択した状態で、表示さ\nれる指示ボタンは、タッチする\nか、Ｘボタンを押すことで",
-   "en": "",
+   "en": "With a squad selected, touch\nthe order button that appears,\nor press the X Button,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     5,
     6,
@@ -53,19 +53,19 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:8",
    "ptr": 8,
    "jp": "指示の状態が変更できます。",
-   "en": "",
+   "en": "to change the current order.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:9",
    "ptr": 9,
    "jp": "迷宮部隊へは前進、停止、後退\nの３種の指示を出すことができ\nます。",
-   "en": "",
+   "en": "There are 3 orders you can\ngive to a squad in the dungeon:\nAdvance, Halt and Fall Back.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     9,
     10,
@@ -76,10 +76,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:12",
    "ptr": 12,
    "jp": "前進時は編成時の任務目標に向\nけて移動します。",
-   "en": "",
+   "en": "On Advance, it moves toward the mission\nobjective you set in the Formation menu.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     12,
     13
@@ -89,10 +89,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:14",
    "ptr": 14,
    "jp": "停止時はその場にとどまり、\nＨＰを少しずつ回復します。",
-   "en": "",
+   "en": "On Halt, it stays where it is\nand recovers HP little by little.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     14,
     15
@@ -102,10 +102,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:16",
    "ptr": 16,
    "jp": "後退時は入り口方向へ戻り、\n最終的には撤退します。",
-   "en": "",
+   "en": "On Fall Back, it heads back toward the\nentrance, and in the end it retreats.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     16,
     17
@@ -115,10 +115,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:18",
    "ptr": 18,
    "jp": "状況を見て指示を変えるのも\n良いでしょう。",
-   "en": "",
+   "en": "It's also a good idea to change your\norders as the situation demands.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     18,
     19
@@ -137,29 +137,29 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:21",
    "ptr": 21,
    "jp": "大体理解できたような……。",
-   "en": "",
+   "en": "I think I've mostly got it...",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:22",
    "ptr": 22,
    "jp": "もう一回見とこうかな",
-   "en": "",
+   "en": "Maybe I'll look one more time",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:23",
    "ptr": 23,
    "jp": "もう大丈夫",
-   "en": "",
+   "en": "I'm good",
    "max": 0,
    "box": "ymdh_shop_choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:24",
@@ -174,10 +174,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:25",
    "ptr": 25,
    "jp": "試しに部隊にゲートの前、この辺\nりで待機してもらおう",
-   "en": "",
+   "en": "As a test, let's have a squad wait\naround here, in front of the gate.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "{var:04}",
    "lines": [
     25,
@@ -188,10 +188,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:27",
    "ptr": 27,
    "jp": "迷宮内の部隊へは画面上部の指示\nボタンから指示を出すことができ\nます。",
-   "en": "",
+   "en": "You can give orders to squads\nin the dungeon with the order\nbutton at the top of the screen.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     27,
     28,
@@ -202,10 +202,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:30",
    "ptr": 30,
    "jp": "部隊を選択した状態で、表示さ\nれる指示ボタンは、タッチする\nか、Ｘボタンを押すことで",
-   "en": "",
+   "en": "With a squad selected, touch\nthe order button that appears,\nor press the X Button,",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     30,
     31,
@@ -216,19 +216,19 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:33",
    "ptr": 33,
    "jp": "指示の状態が変更できます。",
-   "en": "",
+   "en": "to change the current order.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "ShopScriptPack.fbe/001/016~11/001:34",
    "ptr": 34,
    "jp": "迷宮部隊へは前進、停止、後退\nの３種の指示を出すことができ\nます。",
-   "en": "",
+   "en": "There are 3 orders you can\ngive to a squad in the dungeon:\nAdvance, Halt and Fall Back.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     34,
     35,
@@ -239,10 +239,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:37",
    "ptr": 37,
    "jp": "前進時は編成時の任務目標に向\nけて移動します。",
-   "en": "",
+   "en": "On Advance, it moves toward the mission\nobjective you set in the Formation menu.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     37,
     38
@@ -252,10 +252,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:39",
    "ptr": 39,
    "jp": "停止時はその場にとどまり、\nＨＰを少しずつ回復します。",
-   "en": "",
+   "en": "On Halt, it stays where it is\nand recovers HP little by little.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     39,
     40
@@ -265,10 +265,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:41",
    "ptr": 41,
    "jp": "後退時は入り口方向へ戻り、\n最終的には撤退します。",
-   "en": "",
+   "en": "On Fall Back, it heads back toward the\nentrance, and in the end it retreats.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     41,
     42
@@ -278,10 +278,10 @@
    "id": "ShopScriptPack.fbe/001/016~11/001:43",
    "ptr": 43,
    "jp": "状況を見て指示を変えるのも\n良いでしょう。",
-   "en": "",
+   "en": "It's also a good idea to change your\norders as the situation demands.",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "lines": [
     43,
     44

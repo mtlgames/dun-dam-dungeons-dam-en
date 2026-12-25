@@ -15,10 +15,10 @@
    "id": "ShopScriptPack.fbe/001/055~11/001:1",
    "ptr": 1,
    "jp": "「うむ、{var:04}坊か\nよく来たのう」",
-   "en": "",
+   "en": "\"Mm, {var:04}, my boy.\nGood of you to come.\"",
    "max": 0,
    "box": "ymdh_shop_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "クロヴェ",
    "lines": [
     1,
