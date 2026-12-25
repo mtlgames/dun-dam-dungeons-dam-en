@@ -335,6 +335,8 @@ def problems(entry, en, terms):
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
         if side == "trailing" and entry.get("box", "").endswith(("_line", "_narration")):
             continue  # a stray blank at the end of a message shows nothing
+        if len(jp.strip(BLANK)) == 1 and jp[0] in BLANK and jp[-1] in BLANK:
+            continue  # one kanji centred under longer labels: the English word starts where the others do
         if cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
             out.append(f"{side} blank differs from the JP")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:

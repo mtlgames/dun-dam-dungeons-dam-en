@@ -387,6 +387,15 @@ STATUS_WIPES = [(0x02068C1C, 0xE3A01030, 0xE3A0103E), (0x02068C28, 0xE1A03001, 0
                 (0x02068C40, 0xE3A01037, 0xE3A0103E), (0x02068C48, 0xE3A03040, 0xE3A03039),    # x 62, width 57
                 (0x02068C60, 0xE3A010B7, 0xE3A010BE), (0x02068C68, 0xE3A03040, 0xE3A03039),    # x 190, width 57
                 (0x02069AC0, 0xE3A01038, 0xE3A0103E)]                                          # x 62
+# Status page: the original's own ASCII label "cost", with a capital like its neighbours.
+COST_LABEL = [(0x0209B808, *struct.unpack("<2I", b"costCost"))]
+# Message boxes: a page is wiped 220 px wide, but the box holds 224 (its canvas is 232 wide, the text starts at 8) and
+# about 170 English lines use the last pixels, which stayed on the next page.
+MESSAGE_WIPE = [(0x0204A8D0, 0xE3A030DC, 0xE3A030E0)]
+# Bestiary: a description is wiped 210 px (lines 1-2) and 200 px wide, from 8; English lines have up to 239. The
+# column of resistances at 192 is wiped 32 px wide; "Vulnerable" has 53.
+BESTIARY_WIPES = [(0x02053AA0, 0xE3A03020, 0xE3A03040),
+(0x02053CD8, 0xE3A030D2, 0xE3A030F8), (0x02053DE0, 0xE3A030C8, 0xE3A030F8)]
 
 # Daily report, building rows: three digits go behind the 6-letter label (tools/insert.py, REPORT_TEMPLATE).
 REPORT_DIGITS = [(0x020B9AE8, 0xE2800004, 0xE2800006)]  # add r0, r0, #4 -> #6
@@ -432,7 +441,7 @@ EQUIP_NAME = [(at, 0xE28D1020, 0xE28D1000) for at in (0x020B6EA0, 0x020B6EAC)]  
 MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 = 0xE1A00004, 0xE1A00006, 0xE284000C
 LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000, 0xE7C43000)
 PATCHES = {  # module (overlay number): [(address, old word, new word)]
-    "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS + STATUS_WIPES
+    "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS + STATUS_WIPES + BESTIARY_WIPES + MESSAGE_WIPE + COST_LABEL
     + [(0x0206E39C, 0xEB00069A, branch_link(0x0206E39C, RESIDENT + 16)),            # the one call of DRAW_TEXT
        (PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT)),
        (0x020341FC, 0x059F1028, branch(0x020341FC, RESIDENT + 8))]           # the hero's setter: set_name

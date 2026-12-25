@@ -9,6 +9,7 @@ anew for each ROM. OUT/NAME/ holds log.txt with every string drawn (tools/debug/
 already run on this ROM is skipped. Exit 0 when every scene was reached and every route ran to its end."""
 import argparse
 import hashlib
+import re
 import shutil
 import subprocess
 import sys
@@ -20,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 sys.path.append(str(ROOT / "tools/debug"))
 import explore  # noqa: E402
+import insert  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 sys.path.append(SKILL + "/scripts")
@@ -67,6 +69,23 @@ def states(rom, stamp, folder, scenes, jobs):
     return [s for s in scenes if not state(folder, s).is_file()]
 
 
+def show_texts(group, japanese):
+    """The strings of a group ("GROUP" or "GROUP@PART", PART in the id) as the game would draw them, with a name and
+    a number in the place of %s and %d, for tools/debug/show.lua."""
+    group, _, part = group.partition("@")
+    out = []
+    for document in insert.docs():
+        for e in document["entries"]:
+            if e["box"] == group and part in e["id"] and e.get("en") and e["status"] == "done":
+                text = e["jp"] if japanese else insert.stored(e, e["en"])
+                text = re.sub(r"%-?\d*s", "マクサ" if japanese else "Macsa", text)
+                text = re.sub(r"%-?\d*[dD]", "12", text).replace("%%", "%")
+                data = insert.raw(text, e["id"]).replace(b"\xff\x00\x00\x00", b"\n")
+                if b"\xff" not in data and data:
+                    out.append(data)
+    return out
+
+
 def sheets(folder, shots):
     """Contact sheets of the shots that show something new on this route."""
     kept, seen = [], set()
@@ -98,7 +117,7 @@ def main():
     if unknown:
         sys.exit(f"menutour.py: not in {MENUS.name}: {' '.join(unknown)}")
     names, out = a.names or list(routes), a.out.resolve()
-    stamp = hashlib.sha1(a.rom.read_bytes()).hexdigest()
+    stamp, japanese = hashlib.sha1(a.rom.read_bytes()).hexdigest(), a.rom.name == ORIGINAL
     unreached = states(a.rom, stamp, out / "_states", sorted({routes[n][0] for n in names}), a.jobs)
 
     def run(name):
@@ -117,10 +136,17 @@ def main():
                                       encoding="ascii", newline="\n")
         parts = [h for h in helpers.split("+") if h != "-"]
         swap = [h for h in parts if h != "loot"]
-        load = "dofile(ROOT .. 'tools/debug/{}.lua')\n"
+        load, shows = "dofile(ROOT .. 'tools/debug/{}.lua')\n", ""
+        for i, s in enumerate([s for s in swap if s.startswith("show:")]):
+            swap.remove(s)
+            _, group, x, ys = s.split(":")
+            y1, _, y2 = ys.partition("-")
+            text = folder / f"show{i}.txt"
+            text.write_text("".join(f"{t.hex()}\n" for t in show_texts(group, japanese)), encoding="ascii", newline="\n")
+            shows += (f"SHOW = {{ file = [[{text}]], x = {x}, y1 = {y1}, y2 = {y2 or y1} }}\n" + load.format("show"))
         lua = folder / "route.lua"
-        lua.write_text(load.format("drawlog") + load.format("loot") * ("loot" in parts) +
-                       "".join(f"SWAP = '{s}'\n" + load.format("swap") for s in swap), encoding="ascii", newline="\n")
+        lua.write_text(shows + load.format("drawlog") + load.format("loot") * ("loot" in parts) +
+                       "".join(f"SWAP = '{s}'\n" + load.format("swap") for s in swap), encoding="utf-8", newline="\n")
         code = pool.run_cmd([*EMU, str(a.rom), "--out", str(folder), "--debugger", "--state-in",
                              str(state(out / "_states", scene)), "--route", str(folder / "route.txt"), "--script",
                              str(lua), "--frames", str(frame), "--shots", ",".join(map(str, ends)), "--timeout",
@@ -134,8 +160,10 @@ def main():
         return 0
 
     def key(name):
+        parts = [h for h in routes[name][1].split("+") if h != "-"]
+        used = {"drawlog", "warp"} | {h if h == "loot" else "show" if h.startswith("show:") else "swap" for h in parts}
         text = "\t".join(routes[name]) + "".join((ROOT / f"tools/debug/{f}.lua").read_text(encoding="utf-8")
-                                                 for f in ("drawlog", "loot", "swap", "warp"))
+                                                 for f in sorted(used))
         return hashlib.sha1((stamp + text).encode()).hexdigest()
 
     ready = [n for n in names if routes[n][0] not in unreached]

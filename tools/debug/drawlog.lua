@@ -2,7 +2,6 @@
 --   loaded by warp.lua with --var DRAWLOG=1; tools/debug/measure.py reads the lines:
 --   DRAW <frame> <canvas> <width px> <height px> <x> <y> <flags> <char spacing> <line spacing> <string in hex>
 local DRAW = 0x0206fe0c      -- arm9: r1 = text layer, r2 = text item (string +4, flags +0x12, x +0x14, y +0x16)
-local CLEAR_RECT = 0x0206f778   -- arm9: r0 = text layer, r1 = x, r2 = y, r3 = width, [sp] = height
 local LOAD_TABLE = 0x020496c0  -- arm9: r0 = archive name, r1 = file number; logged as TABLE <name> <number>
 local AGAIN = 10             -- frames after which the same text at the same place counts as drawn anew
 local seen = {}
@@ -23,18 +22,20 @@ end)
 
 local function signed(v) return v >= 0x8000 and v - 0x10000 or v end
 
--- CLEAR <frame> <canvas> <x> <y> <w> <h>: a rectangle wiped before a redraw (tools/cut_labels.py)
-L.on_exec(CLEAR_RECT, function()
-  local rect = string.format("%08x %d %d %d %d", memory.getregister("arm9.r0"), signed(memory.getregister("arm9.r1") % 0x10000),
-                             signed(memory.getregister("arm9.r2") % 0x10000), memory.getregister("arm9.r3") % 0x10000,
-                             memory.readdword(memory.getregister("arm9.r13")) % 0x10000)
+-- CLEAR <frame> <canvas> <x> <y> <w> <h>: a rectangle wiped before a redraw (tools/cut_labels.py); y < 0 is the whole page
+local function clear(layer, item)
+  local x, y = signed(memory.readword(item + 0x14)), signed(memory.readword(item + 0x16))
+  local w, h = memory.readword(item + 0x1e), memory.readword(item + 0x20)
+  if y < 0 then x, y, w, h = 0, 0, 512, 512 end
+  local rect = string.format("%08x %d %d %d %d", layer, x, y, w, h)
   local last = seen[rect]
   seen[rect] = L.frame
   if not last or L.frame - last >= AGAIN then L.log("CLEAR " .. L.frame .. " " .. rect) end
-end)
+end
 
 L.on_exec(DRAW, function()
   local layer, item = memory.getregister("arm9.r1"), memory.getregister("arm9.r2")
+  if math.floor(memory.readword(item + 0xc) / 2) % 4 == 2 then return clear(layer, item) end
   local str = memory.readdword(item + 4)
   if str < 0x02000000 or str >= 0x02400000 then return end
   local bytes = {}

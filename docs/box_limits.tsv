@@ -65,12 +65,15 @@ arm9@0x0209b8a8	56	1
 arm9@0x0209b8b0	56	1
 arm9@0x0209b8b8	56	1
 arm9@0x0209b8c0	56	1
+arm9@0x0209b8c8	56	1
+arm9@0x0209b8d0	56	1
 arm9@0x0209b8e0	56	1
 arm9@0x0209b8e8	56	1
 arm9@0x0209b8f0	81	1
 arm9@0x0209b8f8	56	1
 arm9@0x0209b900	56	1
 arm9@0x0209b908	56	1
+arm9@0x0209b910	56	1
 arm9@0x0209b918	72	1
 arm9@0x0209b924	72	1
 arm9@0x0209b930	96	1
@@ -521,7 +524,7 @@ ResultPhase.fbe/026@0x4c0	128	1
 ResultPhase.fbe/026@0x4c9	112	1
 ResultPhase.fbe/026@0x4d7	128	1
 ResultPhase.fbe/026@0x4e6	128	1
-ResultPhase.fbe/026@0x4f1	128	1
+ResultPhase.fbe/026@0x4f1	78	1
 ResultPhase.fbe/026@0x4fc	128	1
 ResultPhase.fbe/026@0x503	65	1
 ResultPhase.fbe/026@0x50e	128	1
