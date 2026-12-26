@@ -179,7 +179,7 @@ overlay06@0x020ee924	72	1
 overlay06@0x020ee92c	38	1
 overlay06@0x020ee934	60	1
 overlay06@0x020ee93c	60	1
-overlay06@0x020ee944	72	1
+overlay06@0x020ee944	42	1
 overlay06@0x020ee94c	38	1
 overlay06@0x020ee954	42	1
 overlay06@0x020ee95c	72	1
@@ -296,7 +296,7 @@ overlay06@0x020eeea0	143	1
 overlay06@0x020eeeb8	143	1
 overlay06@0x020eeed0	143	1
 overlay06@0x020eeee8	143	1
-overlay06@0x020eef00	220	2
+overlay06@0x020eef00	252	1
 overlay06@0x020eef18	143	1
 overlay06@0x020eef30	156	1
 overlay06@0x020eef4c	224	3
@@ -588,6 +588,7 @@ ResultPhase.fbe/036:27	130	1
 ResultPhase.fbe/036:28	221	1
 ResultPhase.fbe/036:29	13	1
 ResultPhase.fbe/036:30	13	1
+ResultPhase.fbe/036:31	13	1
 CharaScriptPack.fbe/000/013@0x180	44	1
 CharaScriptPack.fbe/000/013@0x187	44	1
 CharaScriptPack.fbe/000/013@0x18e	44	1

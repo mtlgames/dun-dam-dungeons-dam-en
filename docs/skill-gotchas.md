@@ -24,3 +24,14 @@ One line each: the skill reference file it belongs in, then the fact.
 - translation.md §Story pass: a verdict file can be written by hand after the fixes; keep the hash of the text each report was written about and let the phase check compare it with the chapter as it stands.
 - pipeline.md §Width gate: lists can pad a name to a byte count with two-byte blanks (strcpy-and-fill, or an inline loop); after a one-byte name of odd length the last blank is cut in half and drawn as stray signs. Search for references to the full-width space and pad by pixels instead.
 - emulator-qa.md §Debug tool: a savestate holds the old ARM9 code, so after an engine patch regenerate the state before exploring from it.
+- pipeline.md §Checks: a "%" the English adds to a string that goes through the game's printf eats the letter behind it ("50% of" drew garbage); store a look-alike glyph under another code.
+- pipeline.md §Width gate: screens wipe a line with a rectangle sized for the original text, so a longer English line leaves its end on the next page, or the wipe cuts the label beside it. Log the fills and compare them with the drawn widths (this repo's `tools/cut_labels.py`).
+- graphics.md §Survey: tutorials can show screenshots of the original game stored as whole background pictures; a sprite sweep misses them. Render every background archive too.
+- pipeline.md §Extract: short pieces ("Next", "last seen here") are glued by the code around a number or a name; find the format string and translate the pieces as one sentence.
+- pipeline.md §Extract: digits marked "keep" (skill levels "１".."５") are glued behind an English name without a space; they need an entry too.
+- emulator-qa.md §Stress saves: use the level the list really writes ("+N" only up to +5 there), or the widest case never shows.
+- emulator-qa.md §Text coverage: a hook that swaps table rows must start after the screen has filtered its list, or the list comes up empty.
+- emulator-qa.md §Debug tool: a dialogue tour that hosts every script in one scene never draws the pictures of the real scene; run tutorials in their own scenes as well.
+- platform-nds.md §Engine patching: keystone encodes an out-of-range `adr` silently wrong; use a literal (`ldr r7, widths_at`) once the block grows.
+- pipeline.md §Extract: a string of one full-width space can be a two-byte spacer the code writes digits behind; an English " " shorter by a byte swallowed the number. Compare the item list with the original after any change to a blank string.
+- graphics.md §Survey: prove sprites no scene shows by hooking the animation setter (hand out sequence after sequence), or by a test ROM with the set in the archive slot of one that is shown.

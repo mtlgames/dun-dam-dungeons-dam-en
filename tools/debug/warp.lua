@@ -182,7 +182,11 @@ local function stress()
     return true
   end
   rename(PLAYER)
-  for m = 0, 9 do rename(PLAYER + MEMBERS + MEMBER * m) end
+  -- level 28 and every job known: Change Jobs lists members of level 20-39 (0x020c3db8, 0x020371ac)
+  for m = 0, 9 do
+    if rename(PLAYER + MEMBERS + MEMBER * m) then memory.writebyte(PLAYER + MEMBERS + MEMBER * m + 0x2b, 28) end
+  end
+  memory.writedword(PLAYER + 0x1900, bit.bor(memory.readdword(PLAYER + 0x1900), 0x01ffffff))
 end
 
 -- The daily report (ov5) shows its pages from story steps 2 (level up, town funds), 4, 8 (items to take home) and 18 on.

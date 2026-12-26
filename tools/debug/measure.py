@@ -49,7 +49,7 @@ SMALLER = [
 # Menu strings no draw log reached have only their Japanese width; these take the box of the labels of the same kind that
 # were seen (pixels, lines). To confirm on screen in phase 8.
 KIN = {
-    72: ((r"arm9@0x0209b(788|7c8|860|880|888|924)|overlay06@0x020ee(944|a6c|c08)|overlay12@0x020b(cfac|cfcc|d004)"), 1),      # key tags (128x16)
+    72: ((r"arm9@0x0209b(788|7c8|860|880|888|924)|overlay06@0x020ee(a6c|c08)|overlay12@0x020b(cfac|cfcc|d004)"), 1),      # key tags (128x16)
     96: ((r"arm9@0x0209b930"), 1),                                                         # like <Cloth Gear>
     38: ((r"overlay06@0x020ee(92c|94c|9c4|9fc)"), 1),                                       # actions, party panel
     64: ((r"overlay06@0x020ee(a5c|b30)"), 1),                                               # item kinds (128x16 at 64)
@@ -63,11 +63,13 @@ KIN = {
     210: ((r"arm9@0x0209b580"), 1),   # item name with prefix and "+N"
     132: ((r"arm9@0x0209a4c0"), 1),
     224: ((r"arm9@0x0209bb90|overlay06@0x020ee(c38|f4c)|overlay06@0x020ef158|overlay12@0x020bd(6ac|728)"), 3),
-    220: ((r"overlay06@0x020ee(f00)|overlay06@0x020ef584"), 2),  # the same message box; the source has at most two lines
+    220: ((r"overlay06@0x020ef584"), 2),  # the same message box; the source has at most two lines
 }
 KIN[16] = (r"arm9@0x0209b6(ac|b0|b4|b8|bc)", 1)      # " 1" to " 5" behind a skill's name (80 px) in a column of 112
 # The missing-persons board joins "Raid " + number + " defense" + ": went missing" on a line of 224 px, or a dungeon's
 # name + ": went missing" ("%s%d%s%s", "%s%s" at overlay 6 0x020f1558).
+KIN[42] = (r"overlay06@0x020ee944", 1)         # the button of Change Jobs: "Cancel" stands 60 px to its right
+KIN[252] = (r"overlay06@0x020eef00", 1)        # the help bar below that list
 KIN[50] = (r"overlay06@0x020ee(908|b18)", 1)
 KIN[90] = (r"overlay06@0x020eeca4", 1)
 # Mission names stand in the mission list's second column, x = 89 to 181 (tools/engine.py, MISSION_LIST).

@@ -34,16 +34,46 @@ phase (r0 = number); the current one is at `0x020ae4f0`, the next one's paramete
 - Shop tutorials ask "seen this already?" with a choice once their flag is set.
 
 ## Player data (verified by reading and poking RAM) at `0x020acb78`
-Hero's name at `+0` (12 bytes, flags after it); 64 members of `0x34` bytes at `+0x10` (name 16 bytes, u16 character id at
-`+0x10`, equipment after it); 12 parties of `0x10` at `+0xd10`; items owned (u16 each) at `+0xe7c`; encyclopedia bits
-`+0x185a`; percent known per monster `+0x18c5`; money u32 `+0x1938`. `warp.lua --var RICH=1` fills items, money and both books, so
-that no list is empty.
+| Offset | What |
+|---|---|
+| `+0` | hero's name (12 bytes, flags after it) |
+| `+0x10` | 64 members of `0x34` bytes: name 16 bytes; `+0x10` u16 job; `+0x12`-`+0x1c` u16 slots of worn gear in the arrays below; `+0x2b` level; `+0x2c` not 0 = missing; `+0x2f` dungeon where lost (0 = in a raid); `+0x30` number of that raid |
+| `+0xd10` | 12 squads of `0x10` bytes: `+0xd` mission kind (0 rest, 1 defend, 2 repair, 3 invade, 4 explore), `+0xe` which one, `+0xf` dungeon or building |
+| `+0xdd0` | buildings, 16 bytes each |
+| `+0xe7c` | items owned (u16 each) |
+| `+0xefa` | gear: 6 arrays of 100 records of 4 bytes {kind + 16 * N of "+N", row, prefix, quality}: weapons (table 032, kind 3), `+0x108a` shields (029, kind 4), `+0x121a` heads (011), `+0x13aa` bodies (003), `+0x153a` feet (010), `+0x16ca` accessories (000); medicine is table 012, kind 9 |
+| `+0x185a` | encyclopedia bits |
+| `+0x18c5` | percent known per monster |
+| `+0x1914`, `+0x1920`, `+0x1930` | flags; the last is a bit array tested by `0x0203819c` |
+| `+0x1938` | money, u32 |
+
+`warp.lua --var RICH=1` fills items, money and both books, so that no list is empty; `STRESS=1` fills members, squads and gear
+with the widest names at "+9", `STRESS=5` with "+5" to "+1".
 
 ## Progress (verified by poking RAM; accessors at `0x0205e5e4`-`0x0205e72c`)
 Story step u16 `0x020ae9a8`; buildings, one signed byte each, `0x020ae9bc`-`0x020ae9c5`; counters, signed bytes, from
 `0x020ae9c6`; event flags, bits, from `0x020aea34` and `0x020aea44`. A menu looks at them when it opens, so set them during
-the warp: `warp.lua --var PROGRESS=N` (1 story step 200, 2 all flags, 4 all buildings). At step 200 the town has no
-tutorial: give a small `TOWN_PRESSES`.
+the warp: `warp.lua --var PROGRESS=1 --var TOWN_PRESSES=0` is a late game (story step, buildings, a dungeon with every room
+seen) whose town plays no tutorial; the `late:`, `full:` and `plus5:` routes of `tools/debug/menus.tsv` use it.
+
+## Tables (verified: `tools/debug/swap.lua` changes the row on screen)
+The block at `0x020ae5a4` holds the loaded DataBase tables. Each has a getter in ARM9 (r0 = row) that every screen calls:
+the list `GETTER` in `swap.lua`. A hook that changes r0 there shows any row in a real menu (`sweep:TABLE:FROM-TO`). A tab of
+the books picks its rows by kind when it opens, so start such a sweep after that (`@95`).
+
+## Facilities (overlay 6)
+Phase 4 with the facility and its mode in the parameter at `0x020ae504`. The menu of a facility is built by `0x020e5464`
+(r1 = facility) from the table `0x020f1168`, `0x60` bytes each, which the static initialiser `0x020ee4c4` fills; `0x020e53d8`
+tests whether a row is shown. The town list greys out Smithy, Lab and Clinic in a poked late game; `swap.lua`
+`shopmenu:N` opens their menus from another facility.
+
+## Missing persons (overlay 6, verified on screen)
+Town list, Outside, Notice Board: `0x020e5db4`, `0x020e59b8`, `0x020e58e8`. The line about where somebody was lost is glued from
+pieces: `%s%d%s%s` (`0x020f1558`) for a raid, `%s%s` (`0x020f1564`) for a dungeon.
+
+## Ending (verified on screen up to the save)
+The prompts after the credits come from the string table `0x020f1938`. The code reads only `+0x4c`, `+0x50`, `+0x60` and
+`+0x64`; the three strings at `+0x54`-`+0x5c` are never read (`docs/text_unshown.tsv`).
 
 ## Script interpreter (verified: `tools/tour.py` plays every script with it)
 `0x0203de90` runs a script: state = {code, .., depth u16 `+4`, pc u16 `+6` from the start of the AI33 file, handler table
@@ -67,7 +97,9 @@ DeSmuME's JIT misses exec hooks: every warp runs with `--debugger` (about 1.5x t
 ## Save (verified: edited saves load)
 8 KB EEPROM. `DDSH` header, then an `RCWB` block: u32 checksum at `0x24` = XOR of the u32 words of its
 `0x1700` bytes from `0x28`. A wrong checksum shows "バックアップメモリが破損していたので…" (ARM9 `0x0209a3dc` and `0x0209c178`). The first member's name is 8 u16 Shift-JIS codes at `0x28`, padded with 1; money is a u32 at
-`0x1510`. The game writes a save from the temple menu's フィア (record).
+`0x1510`. The game writes a save from the temple menu's フィア (record). A bad save at boot sets bits 2-5 of the u16
+`0x020ae4ec`; the screen `0x02032ab8` picks its message from the table `0x02099e84`. Saving in the game (overlay 6
+`0x020c96e4`) uses entries 0 and 1 of the table `0x0209c088`.
 
 ## String viewer
 `view.py` loads event 150 and, right after the load, points every slot of its string table at the requested strings:

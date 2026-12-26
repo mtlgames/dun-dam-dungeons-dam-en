@@ -106,6 +106,9 @@ def verdict(name):
     done = subprocess.run([sys.executable, "-X", "utf8", str(SCRIPTS / "qa_gate.py"), "verdict",
                            str(STORY / "reports" / f"{name}.md"), str(STORY / "verdicts" / f"{name}.tsv")],
                           cwd=ROOT, encoding="utf-8", capture_output=True, stdin=subprocess.DEVNULL)
+    if not done.returncode:     # the gate dates a verdict by its content: a second plain "ok" would count as the old one
+        with (STORY / "verdicts" / f"{name}.tsv").open("a", encoding="utf-8", newline="\n") as f:
+            f.write(f"# text {(STORY / 'reports' / f'{name}.sha1').read_text(encoding='utf-8')}\n")
     return (done.stdout + done.stderr).strip()
 
 

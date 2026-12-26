@@ -14,7 +14,7 @@ import insert  # noqa: E402
 BUF, SRC, STACK, END = 0x02100000, 0x02101000, 0x02110000, 0x02120000
 HERO = 0x020ACB78    # the hero's name
 ADVANCE = 6          # every ASCII glyph of the made-up font
-PAD_NAME, FIX_NAME, SET_NAME, LEADER_NAME, TIGHT_TEXT, FIT_SQUAD, WORN_NAME = 0, 4, 8, 12, 16, 20, 24
+PAD_NAME, FIX_NAME, SET_NAME, LEADER_NAME, TIGHT_TEXT, FIT_SQUAD, WORN_NAME, BUTTON_PLATE, PAD_FORMAT = range(0, 36, 4)
 Z = 1 << 30
 
 
@@ -33,6 +33,10 @@ def call(entry, *args, name=b"", flags=0):
     stub = "copy: ldrb r2, [r0], #1; strb r2, [r1], #1; cmp r2, #0; bne copy; bx lr"
     for at in (engine.SQUAD_NAME_FUNC, engine.SQUAD_NAME, engine.GEAR_NAME):
         mu.mem_write(at, bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(stub, at)[0]))
+    # the menu functions behind button_plate: the label's x goes to BUF, the plate comes back as its size (99: by bytes)
+    for at, code in ((engine.LABEL_AT, f"mov r3, #{BUF}; str r1, [r3]; mov r0, #1; bx lr"), (engine.PLATE, "bx lr"),
+                     (engine.PLATE_BY_BYTES, "mov r0, #99; bx lr")):
+        mu.mem_write(at, bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(code, at)[0]))
     mu.mem_write(SRC, name + b"\0")
     mu.mem_write(BUF, name + b"\0" if entry == FIX_NAME else b"\xee" * 64)
     mu.mem_write(HERO, b"\xee" * 16)
@@ -133,6 +137,27 @@ def test_worn_gear_that_is_too_wide_goes_tight():
         assert cstr(call(WORN_NAME, SRC, BUF, name=name)[0]) == bytes([engine.TIGHT]) + name
 
 
+def test_button_label_is_centred_on_the_smallest_plate_that_holds_it():
+    for name in (b"", b"OK", b"Back", b"Repair", b"Confirm", b"Select All", b"W" * 12, "ウウ".encode("cp932")):
+        out, size = call(BUTTON_PLATE, SRC, 1, name=name)
+        ink, plate = width(name) - 1, 26 + 16 * size      # the plate without its frame
+        left = int.from_bytes(out[:4], "little") - engine.LABEL_X
+        assert ink <= plate and (size == 0 or ink > plate - 16)
+        assert 0 <= plate - ink - 2 * left <= 1
+    assert call(BUTTON_PLATE, SRC, 1, name=b"W" * 20)[1] == 3 and call(BUTTON_PLATE, SRC, 0, name=b"OK")[1] == 99
+    assert call(BUTTON_PLATE, SRC, 9, name=b"OK")[1] == 99
+
+
+def test_sprintf_pads_a_name_in_pixels():
+    for name in (b"", b"Swif", b"Macsa", b"Meralda", b"Wide Names", b"Longer than all", "ウ".encode("cp932") * 3):
+        for left in (100, 2):
+            stream = name.ljust(32, b"\0") + left.to_bytes(4, "little") + BUF.to_bytes(4, "little")
+            blanks = call(PAD_FORMAT, SRC + 32, SRC, 10, name=stream)[0].split(b"\xee")[0]
+            assert all(0xB0 < c <= 0xBC for c in blanks) and len(blanks) <= left
+            assert len(name + blanks) <= max(10, len(name) + 1)
+            assert left == 2 or width(name + blanks) == max(65, width(name))
+
+
 def test_marked_strings_are_drawn_tighter():
     """tight_text lowers the canvas's letter spacing while DRAW_TEXT runs, for a string that starts with TIGHT only."""
     layer, item = 0x02102000, 0x02103000
@@ -161,12 +186,17 @@ def test_squad_names_fit_their_16_byte_buffers():
     assert insert.NAME_LENGTH <= engine.NAME_BYTES
 
 
+def test_the_reports_spacer_keeps_two_bytes():
+    entry = next(e for d in insert.docs() for e in d["entries"] if e["id"] == insert.SPACER)
+    assert len(insert.raw(insert.stored(entry, entry["en"]), entry["id"])) == 2
+
+
 def test_no_percent_sign_becomes_a_printf_code():
-    """Panels draw strings as printf formats: "10% of" was drawn as "100f"."""
+    """Panels draw strings as printf formats: "10% of" was drawn as "100f". A number's width may change ("%2D" to "%D")."""
     code = re.compile(r"%[-+ #0]*\d*(?:\.\d+)?[A-Za-z%]?")
+    codes = lambda text: sorted(c[0] + c[-1] for c in code.findall(text.strip()))
     for e in (e for d in insert.docs() for e in d["entries"] if e.get("en")):
-        assert sorted(code.findall(insert.stored(e, e["en"]).strip())) == sorted(code.findall(e["jp"].strip())) \
-            or e["id"] == insert.REPORT_TEMPLATE, e["id"]
+        assert codes(insert.stored(e, e["en"])) == codes(e["jp"]) or e["id"] == insert.REPORT_TEMPLATE, e["id"]
 
 
 def test_item_names_with_prefix_fit_their_field():

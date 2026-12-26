@@ -110,14 +110,19 @@ SQUAD_ROOM = 41                      # px a name may have before "'s Squad" (41 
 DRAW_TEXT, TIGHT = 0x0206FE0C, 0xB0
 GEAR_NAME = 0x0205091C               # r0 gear record, r1 buffer: prefix, name and, up to +5, the level
 WORN_ROOM = 164                      # px of a row in the list of worn gear, x 84 to 248 (WORN_GEAR)
+PLATE_BY_BYTES = 0x0204E95C          # r0 label, r1 key icon (1-4 A, B, X, Y; 0 none) -> plate for its length in bytes
+PLATE = 0x0204E974                   # r0 size 0-3, r1 key icon -> plate
+LABEL_AT, LABEL_X = 0x0204E684, 19   # r0 menu item, r1 x, r2 y of its label; the x behind the key icon
 PAD = f"""
-    b pad_name                  @ RESIDENT
+    b pad_name                 @ RESIDENT
     b fix_name                  @ RESIDENT + 4: r0 NUL-terminated buffer, r1 = N, r2 = px; returns max(N, length)
     b set_name                  @ RESIDENT + 8: r0 name, r1 record or 0 (flags of cmp r1, #0 still set)
     b leader_name               @ RESIDENT + 12: r0 squad, r1 buffer
     b tight_text                @ RESIDENT + 16: r1 text layer, r2 text item: DRAW_TEXT, tighter after a TIGHT byte
     b fit_squad                 @ RESIDENT + 20: r0 squad, r1 buffer, r2 name source: SQUAD_NAME, bare if too wide
     b worn_name                 @ RESIDENT + 24: r0 gear, r1 buffer: GEAR_NAME, tight if too wide
+    b button_plate              @ RESIDENT + 28: r0 menu item + 0x10 (its label), r1 key icon -> its plate; centres the label
+    b pad_format                @ RESIDENT + 32: r0 output [bytes left, pointer], r1 text just written there, r2 bytes
 pad_name:
     push {{r4, r5, r6, r7, r8, lr}}
     cmp r0, #0
@@ -135,7 +140,7 @@ pad_name:
     moveq r8, #{NAME_FIELD}
     mov r4, #0                  @ bytes
     mov r5, #0                  @ px
-    adr r7, widths
+    ldr r7, widths_at           @ too far for adr, which keystone then encodes wrong without a word
 copy:
     cmp r4, r8
     bge pad
@@ -190,7 +195,7 @@ fix_name:
     mov r3, r2                  @ target px
     mov r4, #0                  @ bytes
     mov r5, #0                  @ px
-    adr r7, widths
+    ldr r7, widths_at
 measure:
     ldrb r6, [r0, r4]
     cmp r6, #0
@@ -312,7 +317,7 @@ fit_squad:
     mov r4, r1
     bl {SQUAD_NAME}
     mov r5, #0                  @ px of the name
-    adr r7, widths
+    ldr r7, widths_at
 squad_char:
     ldrb r6, [r4]
     cmp r6, #0
@@ -349,7 +354,7 @@ worn_name:
     bl {GEAR_NAME}
     mov r4, r8
     mov r5, #0                  @ px of the name
-    adr r7, widths
+    ldr r7, widths_at
 worn_char:
     ldrb r6, [r4], #1
     cmp r6, #0
@@ -381,7 +386,108 @@ worn_shift:                   @ r4 = behind the NUL: everything one byte on, TIG
     mov r6, #{TIGHT}
     strb r6, [r8]
     pop {{r4, r5, r6, r7, r8, pc}}
-wide_px:                      @ r6, r12 = a two-byte character -> r12 = its advance
+button_plate:
+    sub r12, r1, #1
+    cmp r12, #4
+    bhs {PLATE_BY_BYTES}        @ no A, B, X or Y on it: as the original
+    push {{r4, r5, r6, r7, r8, lr}}
+    mov r4, r0
+    mov r8, r1
+    mov r5, #0                  @ px of the label
+    ldr r7, widths_at
+button_char:
+    ldrb r6, [r0], #1
+    cmp r6, #0
+    beq button_end
+    cmp r6, #0x81
+    blo button_one
+    cmp r6, #0xa0
+    blo button_two
+    cmp r6, #0xe0
+    bhs button_two
+button_one:
+    sub r12, r6, #0x20
+    ldrb r12, [r7, r12]
+    b button_px
+button_two:
+    ldrb r12, [r0], #1
+    bl wide_px
+button_px:
+    add r5, r5, r12
+    b button_char
+button_end:
+    mov r6, #0                  @ plates 0-3: 28, 44, 60, 76 px
+    mov r7, #28
+button_wider:
+    cmp r5, r7
+    blt button_fits
+    cmp r6, #3
+    addlt r6, r6, #1
+    addlt r7, r7, #16
+    blt button_wider
+button_fits:
+    sub r1, r7, r5
+    sub r1, r1, #1              @ 1 px frame at each side, and the last letter's gap is not ink
+    cmp r1, #0
+    movlt r1, #0
+    mov r1, r1, asr #1
+    add r1, r1, #{LABEL_X}
+    sub r0, r4, #0x10
+    mov r2, #0
+    bl {LABEL_AT}
+    mov r0, r6
+    mov r1, r8
+    pop {{r4, r5, r6, r7, r8, lr}}
+    b {PLATE}
+pad_format:
+    push {{r4, r5, r6, r7, r8, lr}}
+    mov r8, r0
+    add r3, r2, r2, lsl #2
+    add r3, r3, r2, lsl #3
+    lsr r3, r3, #1              @ target px: 13 for every two bytes
+    mov r4, r1
+    mov r5, #0                  @ px
+    ldr r7, widths_at
+format_measure:
+    ldrb r6, [r4], #1
+    cmp r6, #0
+    beq format_fill
+    cmp r6, #0x81
+    blo format_narrow
+    cmp r6, #0xa0
+    blo format_wide
+    cmp r6, #0xe0
+    bhs format_wide
+format_narrow:
+    sub r12, r6, #0x20
+    cmp r12, #192
+    ldrblo r12, [r7, r12]
+    movhs r12, #7
+    add r5, r5, r12
+    b format_measure
+format_wide:
+    ldrb r12, [r4], #1
+    bl wide_px
+    add r5, r5, r12
+    b format_measure
+format_fill:
+    subs r12, r3, r5
+    pople {{r4, r5, r6, r7, r8, pc}}
+    cmp r12, #12
+    movgt r12, #12
+    ldr r6, [r8]
+    subs r6, r6, #1
+    poplt {{r4, r5, r6, r7, r8, pc}}
+    str r6, [r8]
+    ldr r6, [r8, #4]
+    add r1, r12, #0xb0
+    strb r1, [r6], #1
+    str r6, [r8, #4]
+    add r5, r5, r12
+    b format_fill
+widths_at:
+    .word widths
+wide_px:                    @ r6, r12 = a two-byte character -> r12 = its advance
     cmp r6, #0x82               @ 82 4f-9a: full-width digits and letters (an item's "+5"), drawn like ASCII
     bne kana
     cmp r12, #0x4f
@@ -397,6 +503,11 @@ kana:
     bx lr
 widths:
 """
+# The game's sprintf pads "%-5S" (member and level lists of the report: name, then "Lv") with two-byte blanks to 10 bytes,
+# so the next column moved with the letters of the name. It now pads to the same 65 px with pixel blanks.
+PAD_FORMAT = [(0x02060298, 0xE59F16E0, 0xE1A01007),     # mov r1, r7: the text
+              (0x0206029C, 0xE1A02006, 0xE0862004),     # add r2, r6, r4: the field's bytes
+              (0x020602A0, 0xEBFFFEE9, 0xEB000000 | (RESIDENT + 32 - 0x020602A0 - 8) // 4 & 0xFFFFFF)]
 # the item list cut the padded name at 18 bytes itself; PAD ends the string
 LIST_CUT = [(0x020C2BDC, 0xE5CD501A, 0xE1A00000)]  # strb r5, [sp, #0x1a] -> nop
 
@@ -470,6 +581,11 @@ STATUS_WIPES = [(0x02068C1C, 0xE3A01030, 0xE3A0103E), (0x02068C28, 0xE1A03001, 0
                 (0x020693FC, 0xE3A01030, 0xE3A01034), (0x02069408, 0xE1A03001, 0xE3A0302C)]    # x 52, width 44
 # The party panel (82 px) and the members list (95 px): "MWMWMWMW's Squad" is 105 px, so a wide name stands alone.
 FIT_SQUAD = [(at, branch_link(at, SQUAD_NAME), branch_link(at, RESIDENT + 20)) for at in (0x020DC560, 0x020BA9CC)]
+# Buttons with a key icon ("(A) Confirm"): the plate was chosen by the label's bytes (4, 6, 8, more), which left short English
+# labels at the left end of a wide plate. button_plate measures the label and centres it.
+BUTTONS = [(at, branch_link(at, PLATE_BY_BYTES), branch_link(at, RESIDENT + 28)) for at in (0x0204E4D4, 0x0204E5A4)]
+# Repair list, "Empty" (its only text): x was (5 - bytes / 2) * 16. The bar is 8-248, the word 31 px, its canvas begins at 80.
+EMPTY_LIST = [(0x020D6248, 0xE1A02202, 0xE3A02021)]     # lsl r2, r2, #4 -> mov r2, #33
 # Status page: the original's own ASCII label "cost", with a capital like its neighbours.
 COST_LABEL = [(0x0209B808, *struct.unpack("<2I", b"costCost"))]
 # Message boxes: a page is wiped 220 px wide, but the box holds 224 (its canvas is 232 wide, the text starts at 8) and
@@ -536,8 +652,8 @@ WORN_GEAR += [(at, branch_link(at, GEAR_NAME), branch_link(at, RESIDENT + 24))
 MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 =0xE1A00004, 0xE1A00006, 0xE284000C
 LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000, 0xE7C43000)
 PATCHES = {  # module (overlay number): [(address, old word, new word)]
-    "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS + STATUS_WIPES + BESTIARY_WIPES + MESSAGE_WIPE + COST_LABEL
-    + COMPARE
+    "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS + STATUS_WIPES + BESTIARY_WIPES + MESSAGE_WIPE + COST_LABEL + BUTTONS
+    + COMPARE + PAD_FORMAT
     + [(0x0206E39C, 0xEB00069A, branch_link(0x0206E39C, RESIDENT + 16)),            # the one call of DRAW_TEXT
        (PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT)),
        (0x020341FC, 0x059F1028, branch(0x020341FC, RESIDENT + 8))]           # the hero's setter: set_name
@@ -545,7 +661,7 @@ PATCHES = {  # module (overlay number): [(address, old word, new word)]
     + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000, 0xE7C43000), MOV_R0_R4, 195, 0x0206CA40)
     + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000, 0xE7C63000), MOV_R0_R6, 160, 0x0206CAAC),
     5: REPORT_DIGITS,
-    6: FIT_SQUAD + WORN_GEAR + MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
+    6: EMPTY_LIST + FIT_SQUAD + WORN_GEAR + MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
     + moved([(0x020B6EFC, 0xE350001C)], 0x1C)
     + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000, 0xE2800002), ADD_R0_R4_12, 182, 0x020B6F2C),
 }

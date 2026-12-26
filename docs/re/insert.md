@@ -70,3 +70,20 @@ keyboards, whose keys are not numbered.
 | Name screen: Latin keyboard first, symbol keys blank, 8 cells on the wall. | `name_screen.py` |
 | Daily report: building rows take 6-letter labels. | `engine.py` REPORT_DIGITS, `insert.py` REPORT_TEMPLATE |
 | "Name's Squad" is built in 16-byte buffers (mission list, `0x0207919c`, party panels, two structs of overlay 10): the suffix is stored in 4 bytes with ligature glyphs (`font_en.py` LIGATURES), its gap 3 px for the 80 px party panel. | `insert.py` SQUAD_SUFFIX, `font_en.py` |
+
+## Layout changes of phase 8 (verified on screen from cold boots)
+| What | Where |
+|---|---|
+| Tight text: a string that starts with the byte `0xB0` is drawn with its letters 1 px closer. Used where whole names don't fit: mission rows, worn gear with "+5". | `engine.py` TIGHT |
+| Wipe rectangles sized for the Japanese left ends of English lines behind, or cut labels: message box (224 px), bestiary (248 and 64 px), report, status and gear pages. `tools/cut_labels.py` finds labels cut by one. | `engine.py` MESSAGE_WIPE, BESTIARY_WIPES, STATUS_WIPES |
+| Mission rows are "dungeon mission" for explorations too; button text starts at 13. The squad's mission box shows the dungeon alone on its first line, since the mission names its own kind. | `engine.py` MISSION_ROWS, MISSION_BOX |
+| "Name's Squad" stands without "'s Squad" when the name is wider than 41 px (party panel) or the row (members list). | `engine.py` FIT_SQUAD |
+| Gear comparison "110 > 110": the two strings are padded with 4 px spaces; the wide blanks `0xB0`-`0xBC` count as 0 px when the game centres. | `engine.py` COMPARE |
+| Worn gear: the six rows of the gear page start at x 84 and go tight when wider than 164 px. | `engine.py` WORN_GEAR, GEAR_NAME |
+| The level behind a skill's name (table `0x0209b6c0`) is " 1" to " 5", with the space in the string. | `script/code/arm9.json` |
+| Missing-persons line: "Raid 1 defense: went missing", "Mana-Drain Pit: went missing", glued by the code from pieces. | `script/code/overlay06.json` |
+| Percent signs: the game's printf takes "%" and the letter behind it as a code. Write a plain "%" in `script/`; where the Japanese has no such code the build stores the glyph `ﾀ`, drawn as "%". | `insert.py` PERCENT, `font_en.py` |
+| Name columns of the report (`%-5S`): the game's sprintf pads to 13 px for every two bytes, with pixel blanks. | `engine.py` PAD_FORMAT, `pad_format` |
+| Menu buttons: the plate is picked by the label's width in pixels and the label centred on it. | `engine.py` BUTTONS, `button_plate` |
+| "Empty" in the party list and the Change Jobs list ("Change", one-line help). | `engine.py` EMPTY_LIST, `overlay06.json` |
+| Injury line of the report: "Hurt 2, Critical 1, / Tired 2, Weak 1, / Missing 1 today!". The code breaks the lines itself and puts the spacer `ResultPhase/036:31` between; digits are written behind the spacer's two bytes, so it stays two bytes long. | `insert.py` SPACER |

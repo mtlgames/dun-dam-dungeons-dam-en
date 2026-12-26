@@ -168,7 +168,7 @@
    "id": "ResultPhase.fbe/036:18",
    "ptr": 18,
    "jp": "負傷%2D名",
-   "en": "Hurt %2D",
+   "en": "Hurt %D",
    "max": 0,
    "box": "ymdh_result_036",
    "status": "done"
@@ -177,7 +177,7 @@
    "id": "ResultPhase.fbe/036:19",
    "ptr": 19,
    "jp": "重傷%2D名",
-   "en": "Critical %2D",
+   "en": "Critical %D",
    "max": 0,
    "box": "ymdh_result_036",
    "status": "done"
@@ -186,7 +186,7 @@
    "id": "ResultPhase.fbe/036:20",
    "ptr": 20,
    "jp": "疲労%2D名",
-   "en": "Tired %2D",
+   "en": "Tired %D",
    "max": 0,
    "box": "ymdh_result_036",
    "status": "done"
@@ -195,7 +195,7 @@
    "id": "ResultPhase.fbe/036:21",
    "ptr": 21,
    "jp": "衰弱%2D名",
-   "en": "Weak %2D",
+   "en": "Weak %D",
    "max": 0,
    "box": "ymdh_result_036",
    "status": "done"
@@ -204,7 +204,7 @@
    "id": "ResultPhase.fbe/036:22",
    "ptr": 22,
    "jp": "行方不明%2D名",
-   "en": "Missing %2D",
+   "en": "Missing %D",
    "max": 0,
    "box": "ymdh_result_036",
    "status": "done"
@@ -285,10 +285,10 @@
    "id": "ResultPhase.fbe/036:31",
    "ptr": 31,
    "jp": "　",
-   "en": "",
+   "en": " ",
    "max": 0,
    "box": "ymdh_result_036",
-   "status": "data"
+   "status": "done"
   }
  ]
 }

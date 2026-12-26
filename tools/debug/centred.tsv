@@ -1,0 +1,21 @@
+# Labels that stand centred in a plate (tools/ink_check.py): what, shot under work/qa, x,y,w,h of the plate's inside
+# (lower screen from y 192), text colour R,G,B, tolerance in px (3 where the original is off by as much).
+Formation button	menus/missions/s02.png	9,276,70,14	0,0,0	3
+Mission button	menus/missions/s01.png	9,324,70,14	0,0,0	3
+Back button	menus/missions/s01.png	9,348,70,14	0,0,0	3
+Mission List heading	menus/missions/s03.png	38,2,180,12	0,0,0	3
+Status heading	menus/formation/s03.png	38,2,180,12	0,0,0	3
+Yes button	menus/ending/s02.png	85,328,26,14	0,0,0	3
+No button	menus/ending/s02.png	163,328,26,14	0,0,0	2
+Confirm button	menus/dismiss/s04.png	116,273,42,12	0,0,0	2
+Repair button	menus/restore/s04.png	67,280,42,14	0,0,0	2
+Cancel button	menus/restore/s04.png	193,280,42,14	0,0,0	2
+Empty list	menus/restore/s04.png	10,320,236,12	255,255,255	2
+To Max button	menus/dam/s04.png	21,352,58,14	0,0,0	3
+Back button (dam)	menus/dam/s04.png	115,352,42,14	0,0,0	3
+OK button (dam)	menus/dam/s04.png	193,352,42,14	0,0,0	3
+Buy button	menus/potions/s05.png	123,312,42,14	0,0,0	3
+New Game	menus/title/s02.png	68,229,120,22	255,200,0	2
+Options	menus/title/s03.png	68,293,120,22	255,200,0	2
+Mana-Drain Pit	menus/bestiary/s02.png	18,260,92,12	0,0,0	2
+Material heading	menus/refining/s05.png	10,227,236,12	255,230,200	2

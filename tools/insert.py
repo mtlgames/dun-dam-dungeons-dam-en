@@ -40,6 +40,9 @@ SQUAD_SUFFIX = ("'s Squad", "ｽｾｿd")
 # Several panels draw a string as a printf format: "10% of" came out as "100f" ("% o"). The Japanese has a full-width
 # sign there, so a "%" the original does not have as a code is stored as the look-alike glyph of tools/font_en.py.
 PERCENT = "ﾀ"
+# The daily report copies this spacer (a full-width space) in front of a number and writes the digits behind its two
+# bytes, so its English space takes a 0 px blank along (tools/font_en.py, BLANKS).
+SPACER = "ResultPhase.fbe/036:31"
 FULL_WIDTH = {c: c + 0xFEE0 for c in range(0x21, 0x7F)} | {0x20: 0x3000}
 
 
@@ -57,6 +60,8 @@ def stored(entry, text):
         text = text.replace("%", "  %")
     if entry["id"] == SQUAD_NAME:
         text = text.replace(*SQUAD_SUFFIX)
+    if entry["id"] == SPACER:
+        text += "ｰ"
     if "%" not in entry["jp"]:
         text = text.replace("%", PERCENT)
     if entry["box"].startswith(BREAK_CODE):
