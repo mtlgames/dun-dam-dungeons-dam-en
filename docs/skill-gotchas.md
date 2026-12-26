@@ -35,3 +35,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - platform-nds.md §Engine patching: keystone encodes an out-of-range `adr` silently wrong; use a literal (`ldr r7, widths_at`) once the block grows.
 - pipeline.md §Extract: a string of one full-width space can be a two-byte spacer the code writes digits behind; an English " " shorter by a byte swallowed the number. Compare the item list with the original after any change to a blank string.
 - graphics.md §Survey: prove sprites no scene shows by hooking the animation setter (hand out sequence after sequence), or by a test ROM with the set in the archive slot of one that is shown.
+- platform-nds.md: moving where a window's lines start also moves every wipe computed from the same field (name plate, page); compare the DRAW and CLEAR logs of both ROMs after such a patch, the screenshots of the next frame look fine.
+- emulator-qa.md: names copied into small stack buffers lose their end or run into the next string only on the screens that copy them; scan the draw log for "starts like a known name but isn't one" (this repo's `tools/runon.py`).
+- emulator-qa.md: a wider hyphen or percent glyph changes line widths everywhere; rerun the text lint right after any font edit.

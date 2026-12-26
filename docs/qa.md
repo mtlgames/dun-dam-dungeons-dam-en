@@ -8,14 +8,16 @@ Everything goes to `work/qa/` (gitignored). `python -X utf8 tools/qa_check.py` p
 2. `python -X utf8 tools/menutour.py --jobs 6` runs every route of `tools/debug/menus.tsv` from cold-boot states
    (`work/qa/menus`). Routes on the original, for comparison: `--rom "rom/Dun-Dam - Dungeons & Dam.nds" --out
    work/qa/menus_jp`.
-3. `tools/qa_cover.py --missing`, `tools/cut_labels.py`, `tools/ink_check.py`, `tools/gfx_seen.py`: text coverage, labels cut
-   by a wipe, centred labels, redrawn sprites.
+3. `tools/qa_cover.py --missing`, `tools/cut_labels.py`, `tools/runon.py`, `tools/ink_check.py`, `tools/gfx_seen.py`: text
+   coverage, labels cut by a wipe, names cut or run together by a small buffer, centred labels, redrawn sprites.
 4. `python -X utf8 tools/qa_sheets.py`, then the reviewer:
-   - `qa_gate.py init work/qa/manifest.tsv work/qa/sheets work/qa/graphics --glob "*sheet*.png" --build build/dun-dam_en.nds
-     --text-src "script/**" --cover work/qa/cover --strings work/qa/cover/strings.tsv` with a text export as `--export`
-   - `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir work/qa/chunks`
+   - `qa_gate.py init work/qa/manifest.tsv work/qa/sheets work/qa/graphics --glob "*sheet*.png" --build build/dun-dam_en.nds`
+   - `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir work/qa/chunks --size 40`
    - `vqa.py antigravity:gemini-4-neon-high work/qa/chunks/chunk_*.txt --verdicts work/qa/verdicts --brief
-     docs/visual-qa-brief.md --glossary glossary.md --jp work/qa/sheets_jp`
+     docs/visual-qa-brief.md --glossary glossary.md --batch 8 --jobs 8` (about two hours for all sheets)
+   - Compare a flagged sheet with the same one in `work/qa/sheets_jp` before changing anything: most reports were the
+     original's own behaviour (listed in the brief). A false alarm gets an `ok` line with its reason in a verdict file that
+     sorts after the reviewer's.
 
 ## What was forced, not reached by playing
 A real string in a real box, but at a moment or in a place the game would not show it:

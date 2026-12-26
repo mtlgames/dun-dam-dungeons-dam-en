@@ -110,19 +110,31 @@ SQUAD_ROOM = 41                      # px a name may have before "'s Squad" (41 
 DRAW_TEXT, TIGHT = 0x0206FE0C, 0xB0
 GEAR_NAME = 0x0205091C               # r0 gear record, r1 buffer: prefix, name and, up to +5, the level
 WORN_ROOM = 164                      # px of a row in the list of worn gear, x 84 to 248 (WORN_GEAR)
+PANEL_ROOM = 171                     # px of the name on the item panel, x 64 to 235; the widest, 174, starts 3 px earlier
 PLATE_BY_BYTES = 0x0204E95C          # r0 label, r1 key icon (1-4 A, B, X, Y; 0 none) -> plate for its length in bytes
 PLATE = 0x0204E974                   # r0 size 0-3, r1 key icon -> plate
-LABEL_AT, LABEL_X = 0x0204E684, 19   # r0 menu item, r1 x, r2 y of its label; the x behind the key icon
+# Squad panel: the leader's squad traits stand in two columns 38 px apart on at most two rows (two traits of the job, two
+# of the one before), so "Attack Up" ran into the next one. The panel alone shows short names, as the original does (攻撃↑).
+TRAIT, LURE = 0x0203F3D0, 28         # r0 trait number -> its record: name pointer, job, kind, family (0-9 as below, 28)
+SHORT_TRAITS = ["ATK↑", "DEF↑", "HP↑", "MP↑", "MATK↑", "MDEF↑", "ACC↑", "AGI↑", "Luck↑", "EXP↑", "Lure"]
+MESSAGE_LINE = 0x0204A314            # r0 window, r1 string, r2 flag: types one line
+MESSAGE_NAME = 0x0204A35C            # r0 window, r1 string: the name plate's text, 8 px left of where the lines start
+SHOUT_IN = 3                         # px (SHOUT_LINE)
+LABEL_AT, LABEL_X = 0x0204E684, 19  # r0 menu item, r1 x, r2 y of its label; the x behind the key icon
 PAD = f"""
     b pad_name                 @ RESIDENT
     b fix_name                  @ RESIDENT + 4: r0 NUL-terminated buffer, r1 = N, r2 = px; returns max(N, length)
     b set_name                  @ RESIDENT + 8: r0 name, r1 record or 0 (flags of cmp r1, #0 still set)
     b leader_name               @ RESIDENT + 12: r0 squad, r1 buffer
-    b tight_text                @ RESIDENT + 16: r1 text layer, r2 text item: DRAW_TEXT, tighter after a TIGHT byte
+    b tight_text                @ RESIDENT + 16: r1 text layer, r2 text item: DRAW_TEXT; tighter after a TIGHT byte, item names in frame
     b fit_squad                 @ RESIDENT + 20: r0 squad, r1 buffer, r2 name source: SQUAD_NAME, bare if too wide
     b worn_name                 @ RESIDENT + 24: r0 gear, r1 buffer: GEAR_NAME, tight if too wide
     b button_plate              @ RESIDENT + 28: r0 menu item + 0x10 (its label), r1 key icon -> its plate; centres the label
     b pad_format                @ RESIDENT + 32: r0 output [bytes left, pointer], r1 text just written there, r2 bytes
+    b message_line              @ RESIDENT + 36: r0 window, r1 string, r2 flag, r6 message box -> MESSAGE_LINE, further in for a shout
+    b short_trait               @ RESIDENT + 40: r0 trait number -> pointer to a pointer to its short name
+    b message_name              @ RESIDENT + 44: r0 window, r1 name -> MESSAGE_NAME, its x not moved by a shout
+    b plate_x                   @ RESIDENT + 48: r1 where the window's lines start -> where its name plate does
 pad_name:
     push {{r4, r5, r6, r7, r8, lr}}
     cmp r0, #0
@@ -300,18 +312,68 @@ cut:
     strb r2, [r4]
     pop {{r4, pc}}
 tight_text:
-    push {{r4, r5, r6, lr}}
+    push {{r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}}
+    ldr r4, [r2, #4]
+    cmp r4, #0
+    beq tight_draw
+    ldrb r3, [r4]
+    cmp r3, #{TIGHT}
+    beq tight_set
+    ldr r3, [r2, #0x14]         @ x, y: the name on the item panel ends at the frame
+    ldr r12, panel_name
+    cmp r3, r12
+    bne tight_draw
+    bl text_px
+    subs r5, r5, #{PANEL_ROOM}
+    ble tight_draw
+    ldr r4, [sp, #8]            @ too wide by r5 px: that much further left, inside the frame's margin
+    rsb r3, r5, #64
+    strh r3, [r4, #0x14]
+    pop {{r0, r1, r2, r3}}
+    bl {DRAW_TEXT}
+    mov r3, #64
+    strh r3, [r4, #0x14]
+    pop {{r4, r5, r6, r7, r8, pc}}
+tight_set:
     mov r4, r1
     ldrsh r5, [r4, #0x3c]       @ letter spacing of text typed out letter by letter, as list rows are
-    ldr r3, [r2, #4]
-    cmp r3, #0
-    ldrbne r3, [r3]
-    cmp r3, #{TIGHT}
-    subeq r3, r5, #1
-    strheq r3, [r4, #0x3c]
+    sub r3, r5, #1
+    strh r3, [r4, #0x3c]
+    pop {{r0, r1, r2, r3}}
     bl {DRAW_TEXT}
     strh r5, [r4, #0x3c]
-    pop {{r4, r5, r6, pc}}
+    pop {{r4, r5, r6, r7, r8, pc}}
+tight_draw:
+    pop {{r0, r1, r2, r3}}
+    pop {{r4, r5, r6, r7, r8, lr}}
+    b {DRAW_TEXT:#x}
+panel_name:
+    .word {24 << 16 | 64:#x}
+text_px:                      @ r4 = string -> r5 = its px, r4 = behind its NUL; r6, r7, r12 change
+    push {{lr}}
+    mov r5, #0
+    ldr r7, widths_at
+text_char:
+    ldrb r6, [r4], #1
+    cmp r6, #0
+    popeq {{pc}}
+    cmp r6, #0x81
+    blo text_one
+    cmp r6, #0xa0
+    blo text_two
+    cmp r6, #0xe0
+    bhs text_two
+text_one:
+    subs r12, r6, #0x20
+    ldrbhs r12, [r7, r12]
+    movlo r12, #0
+    b text_add
+text_two:
+    ldrb r12, [r4], #1
+    bl wide_px
+text_add:
+    add r5, r5, r12
+    b text_char
 fit_squad:
     push {{r4, r5, r6, r7, r8, lr}}
     mov r4, r1
@@ -353,29 +415,7 @@ worn_name:
     mov r8, r1
     bl {GEAR_NAME}
     mov r4, r8
-    mov r5, #0                  @ px of the name
-    ldr r7, widths_at
-worn_char:
-    ldrb r6, [r4], #1
-    cmp r6, #0
-    beq worn_end
-    cmp r6, #0x81
-    blo worn_one
-    cmp r6, #0xa0
-    blo worn_two
-    cmp r6, #0xe0
-    bhs worn_two
-worn_one:
-    sub r12, r6, #0x20
-    ldrb r12, [r7, r12]
-    b worn_px
-worn_two:
-    ldrb r12, [r4], #1
-    bl wide_px
-worn_px:
-    add r5, r5, r12
-    b worn_char
-worn_end:
+    bl text_px
     cmp r5, #{WORN_ROOM}
     pople {{r4, r5, r6, r7, r8, pc}}
 worn_shift:                   @ r4 = behind the NUL: everything one byte on, TIGHT in front
@@ -485,9 +525,33 @@ format_fill:
     str r6, [r8, #4]
     add r5, r5, r12
     b format_fill
+message_line:
+    ldr r12, [r6, #8]           @ the box's window kind
+    cmp r12, #2
+    bne unshout_line
+    mov r3, #{8 + SHOUT_IN}
+    str r3, [r0, #0x38]         @ where the window's lines start: 8 in these boxes, other values in others
+    b {MESSAGE_LINE:#x}
+unshout_line:
+    ldr r3, [r0, #0x38]
+    cmp r3, #{8 + SHOUT_IN}
+    moveq r3, #8
+    str r3, [r0, #0x38]
+    b {MESSAGE_LINE:#x}
+message_name:
+    ldr r3, [r0, #0x38]
+    cmp r3, #{8 + SHOUT_IN}
+    moveq r3, #8
+    str r3, [r0, #0x38]
+    b {MESSAGE_NAME:#x}
+plate_x:
+    cmp r1, #{8 + SHOUT_IN}
+    moveq r1, #8
+    sub r1, r1, #8
+    bx lr
 widths_at:
     .word widths
-wide_px:                    @ r6, r12 = a two-byte character -> r12 = its advance
+wide_px:                   @ r6, r12 = a two-byte character -> r12 = its advance
     cmp r6, #0x82               @ 82 4f-9a: full-width digits and letters (an item's "+5"), drawn like ASCII
     bne kana
     cmp r12, #0x4f
@@ -501,6 +565,20 @@ wide_px:                    @ r6, r12 = a two-byte character -> r12 = its advanc
 kana:
     mov r12, #13
     bx lr
+short_trait:
+    push {{r3, lr}}
+    bl {TRAIT}
+    ldrb r12, [r0, #6]          @ the trait's family
+    cmp r12, #{LURE}
+    moveq r12, #10
+    cmp r12, #10
+    addls r0, pc, #4            @ -> short_names; pc is two instructions on
+    addls r0, r0, r12, lsl #2
+    pop {{r3, pc}}
+short_names:
+{chr(10).join(f"    .word short_text + {i * 8}" for i in range(11))}
+short_text:
+{chr(10).join("    .byte " + ", ".join(map(str, name.encode("cp932").ljust(8, bytes(1)))) for name in SHORT_TRAITS)}
 widths:
 """
 # The game's sprintf pads "%-5S" (member and level lists of the report: name, then "Lv") with two-byte blanks to 10 bytes,
@@ -590,11 +668,28 @@ EMPTY_LIST = [(0x020D6248, 0xE1A02202, 0xE3A02021)]     # lsl r2, r2, #4 -> mov 
 COST_LABEL = [(0x0209B808, *struct.unpack("<2I", b"costCost"))]
 # Message boxes: a page is wiped 220 px wide, but the box holds 224 (its canvas is 232 wide, the text starts at 8) and
 # about 170 English lines use the last pixels, which stayed on the next page.
-MESSAGE_WIPE = [(0x0204A8D0, 0xE3A030DC, 0xE3A030E0)]
+# The name plate is wiped from the lines' x - 8, which a shout moved too (SHOUT_LINE): plate_x wipes from its real edge.
+MESSAGE_WIPE = [(0x0204A8D0, 0xE3A030DC, 0xE3A030E0),
+                (0x0204A8F4, 0xE2411008, branch_link(0x0204A8F4, RESIDENT + 48))]     # sub r1, r1, #8; lr is saved
+# The first line of a spiky shout box (window kind 2) starts on its border, where a Japanese quote mark has blank pixels:
+# message_line starts it SHOUT_IN px further in. The name plate is drawn at that x - 8: message_name moves it back first.
+SHOUT_LINE = [(0x020CC2D0, branch_link(0x020CC2D0, MESSAGE_LINE), branch_link(0x020CC2D0, RESIDENT + 36)),
+              (0x020CC4B4, branch_link(0x020CC4B4, MESSAGE_NAME), branch_link(0x020CC4B4, RESIDENT + 44))]
+SQUAD_TRAITS = [(0x020DC670, branch_link(0x020DC670, TRAIT), branch_link(0x020DC670, RESIDENT + 40))]
 # Bestiary: a description is wiped 210 px (lines 1-2) and 200 px wide, from 8; English lines have up to 239. The
 # column of resistances at 192 is wiped 32 px wide; "Vulnerable" has 53.
 BESTIARY_WIPES = [(0x02053AA0, 0xE3A03020, 0xE3A03040),
                   (0x02053CD8, 0xE3A030D2, 0xE3A030F8), (0x02053DE0, 0xE3A030C8, 0xE3A030F8)]
+
+# Bestiary, items owned: three names in stack buffers 16 bytes apart, so "Heavy Clod of Dirt" ran into the next one. Now
+# 32 apart: the frame grows by 0x30, and the gear name and record behind the buffers move up as much.
+BESTIARY_ITEMS = [(at, word | old, word | new) for old, new, words in (
+    (0x64, 0x94, ((0x02053E68, 0xE24DD000), (0x02053E80, 0x028DD000), (0x02054074, 0x028DD000), (0x02054090, 0xE28DD000),
+                  (0x020540F0, 0x028DD000), (0x02054110, 0xE28DD000))),                  # sub/add sp
+    (0x50, 0x80, ((0x02053E88, 0xE28D0000),)), (0x34, 0x64, ((0x02053EE0, 0xE28D4000),)),  # record, gear name
+    (0x10, 0x20, ((0x02054010, 0xE2888000),)),                                            # next name
+    (0x14, 0x24, ((0x02054044, 0xE28D0000), (0x02054054, 0xE28D3000), (0x020540BC, 0xE28D0000))),
+    (0x24, 0x44, ((0x02054068, 0xE28D0000), (0x0205407C, 0xE28D3000), (0x020540E4, 0xE28D0000)))) for at, word in words]
 
 # Daily report, building rows: three digits go behind the 6-letter label (tools/insert.py, REPORT_TEMPLATE).
 REPORT_DIGITS = [(0x020B9AE8, 0xE2800004, 0xE2800006)]  # add r0, r0, #4 -> #6
@@ -652,7 +747,7 @@ WORN_GEAR += [(at, branch_link(at, GEAR_NAME), branch_link(at, RESIDENT + 24))
 MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 =0xE1A00004, 0xE1A00006, 0xE284000C
 LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000, 0xE7C43000)
 PATCHES = {  # module (overlay number): [(address, old word, new word)]
-    "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS + STATUS_WIPES + BESTIARY_WIPES + MESSAGE_WIPE + COST_LABEL + BUTTONS
+    "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS + STATUS_WIPES + BESTIARY_WIPES + BESTIARY_ITEMS + MESSAGE_WIPE +COST_LABEL + BUTTONS
     + COMPARE + PAD_FORMAT
     + [(0x0206E39C, 0xEB00069A, branch_link(0x0206E39C, RESIDENT + 16)),            # the one call of DRAW_TEXT
        (PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT)),
@@ -661,7 +756,7 @@ PATCHES = {  # module (overlay number): [(address, old word, new word)]
     + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000, 0xE7C43000), MOV_R0_R4, 195, 0x0206CA40)
     + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000, 0xE7C63000), MOV_R0_R6, 160, 0x0206CAAC),
     5: REPORT_DIGITS,
-    6: EMPTY_LIST + FIT_SQUAD + WORN_GEAR + MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
+    6: SHOUT_LINE + SQUAD_TRAITS + EMPTY_LIST + FIT_SQUAD + WORN_GEAR + MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
     + moved([(0x020B6EFC, 0xE350001C)], 0x1C)
     + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000, 0xE2800002), ADD_R0_R4_12, 182, 0x020B6F2C),
 }

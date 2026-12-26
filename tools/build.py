@@ -44,7 +44,7 @@ def build(orig, texts=None, documents=None, font=False):
 
 def graphics(rom):
     """The redrawn sprites (gfx/en) and tutorial pictures (gfx/pictures) into their files."""
-    new = gfx_en.leaves() | pictures.leaves() | {gfx_en.MISSION_ROW: gfx_en.move_lines}
+    new = gfx_en.leaves() | pictures.leaves() | gfx_en.MOVES
     for name in dict.fromkeys(path.split("/")[0].split("~")[0] for path in new):
         rom.setFileByName(name, insert.rebuild(name, rom.getFileByName(name), new))
     if new:  # rebuild takes out what it wrote

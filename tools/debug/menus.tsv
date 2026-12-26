@@ -110,7 +110,7 @@ show_jobs	facility_9	show:myu0_fixed_db_013:126:60-150	a/60,(down*18/14,r/40)*5
 show_npcs	facility_9	show:ymdh_db_044:126:60-150	a/60,(down*18/14,r/40)*5
 show_speakers	event_90	show:myu0_chara_000:0:0:64	(a/40,a/40)*110
 show_shop	full:facility_5_2	show:code_overlay06#104-238:18:139-140	(a/70,b/50)*60
-show_report	event_90	show:ymdh_result_035:8:21:64	(a/40,a/40)*90
+show_report	event_90	show:ymdh_result_035:8:21:64	(a/40,a/40)*96
 show_fieldskills	menu_organize	show:code_overlay06@(208|214|21c|22c|a44|9b4|a64|9ec)$:0:42:80x80+show:code_overlay06@(94c|9fc)$:38:42:80x80	(r/40,l/40)*6
 pages	menu_members	-	-/60,r*3/60,(down/60,r*3/60)*5
 sort	menu_members	-	y*9/60

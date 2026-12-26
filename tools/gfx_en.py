@@ -448,6 +448,27 @@ def move_lines(old):
     return bytes(data)
 
 
+# Cells of the message box frames (8bpp, then 4bpp; the spiky box needs no move): the "A" at the lower right is drawn as
+# three 16x16 frames at x 104, y 80 and covers the end of a full third line.
+KEY_CELLS = [f"CommonInterface.fbe/{n:03}/001" for n in (29, 31, 32, 33, 35, 36)]
+KEY_RIGHT = 6
+
+
+def move_key(old):
+    data, at = bytearray(old), []
+    for i in range(0, len(old) - 6, 2):
+        if (old[i], old[i + 2]) == (80, 104) and old[i + 1] >> 6 == 0 and old[i + 3] & 0xC1 == 0x40:  # square, 16x16
+            at.append(i)
+    if len(at) != 3:
+        raise ValueError(f"gfx_en.py: {len(at)} frames of the A sprite, not 3")
+    for i in at:
+        data[i + 2] += KEY_RIGHT
+    return bytes(data)
+
+
+MOVES = {MISSION_ROW: move_lines} | dict.fromkeys(KEY_CELLS, move_key)  # leaves changed without a drawing in gfx/en
+
+
 def leaves():
     """{tile leaf path: function(old bytes) -> new bytes} for tools/insert.py rebuild()."""
     return {split(key)[2]: (lambda old, key=key: write(key, images(key), old))

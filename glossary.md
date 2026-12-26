@@ -195,8 +195,8 @@ Official romaji spellings from the game's own staff roll (`Ending.fbe/003`).
 ## Game terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 侵攻任務 | invasion mission | | | |
-| 探索任務 | exploration mission | | | |
+| 侵攻任務 | invasion mission | | the kind of mission in running text | |
+| 探索任務 | exploration mission | | the kind of mission in running text | |
 | 魔力源討伐 | Mana Source Hunt | | mission | |
 | 魔物掃討 | Monster Sweep | | mission | |
 | ゲート破壊 | Gate Destruction | | mission | |
@@ -236,6 +236,9 @@ combine (materials) or fuse (gear), 生産 forge, 修理 repair, 品質 Quality,
 回避 Evasion, 幸運 Luck, 重量 Weight, 熱波 heat wave, ゲート gate, コア core, 記録 record / Records, 日誌 journal, 投資 invest, 雇用 hire,
 転職 change jobs, お父様 "Father", 父さん "Dad", 姉さん "Sis", おねえちゃん "Big Sis", おにいちゃん "Big Bro", 市長 "Mayor", 先生 "Doctor" (Did) or
 "Master" (Eder, Glen).
+A tutorial names an option or button as that screen draws it: the mission menu has 休息 "Rest", 防衛 "Defend", 補修 "Repair", 侵攻 "Invade",
+探索 "Explore" (invasion / exploration / defense are the kinds of mission in running text); the mission list has a "Cancel" button, also where
+the Japanese says 戻る, the Formation menu "Back".
 
 ## Items, jobs, monsters (made by the controller; the whole name tables are in script/myu0_fixed)
 | JP | EN | max | notes | Avoid |

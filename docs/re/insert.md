@@ -86,4 +86,9 @@ keyboards, whose keys are not numbered.
 | Name columns of the report (`%-5S`): the game's sprintf pads to 13 px for every two bytes, with pixel blanks. | `engine.py` PAD_FORMAT, `pad_format` |
 | Menu buttons: the plate is picked by the label's width in pixels and the label centred on it. | `engine.py` BUTTONS, `button_plate` |
 | "Empty" in the party list and the Change Jobs list ("Change", one-line help). | `engine.py` EMPTY_LIST, `overlay06.json` |
+| Message boxes: the script's box record holds the window kind at `+8` (2 = spiky shout box), the window the x of its lines at `+0x38` (8). A shout's lines start 3 px further in, its name plate and the plate's wipe stay (`tests/test_shout.py`: the lines must still end inside). The "A" mark is 6 px further right (cell data of CommonInterface 029-036, not the script). | `engine.py` SHOUT_LINE, `gfx_en.py` MOVES |
+| Squad panel: traits have short names there only ("ATK↑"); two stand 38 px apart on a line. | `engine.py` SQUAD_TRAITS |
+| Item panel (upper screen, x 64): a name wider than 171 px starts further left instead of leaving the frame. | `engine.py` TIGHT (`tight_text`) |
+| Bestiary, items owned: the three names lay in stack buffers 16 bytes apart; now 32. `tools/runon.py` finds names that ran into the next text. | `engine.py` BESTIARY_ITEMS |
+| Keyboard: the page label's box is two tiles wider ("ABC 123"); its green highlight still covers the old four. | `name_screen.py` TAB_ROWS |
 | Injury line of the report: "Hurt 2, Critical 1, / Tired 2, Weak 1, / Missing 1 today!". The code breaks the lines itself and puts the spacer `ResultPhase/036:31` between; digits are written behind the spacer's two bytes, so it stays two bytes long. | `insert.py` SPACER |

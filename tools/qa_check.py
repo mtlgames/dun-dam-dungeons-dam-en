@@ -4,7 +4,7 @@
 
 - the build boots (emu.py --smoke) and is the build the tours ran on (work/qa/manifest.tsv.build);
 - every string was seen in a tour or has a reason in docs/text_unshown.tsv (tools/qa_cover.py, textcover.py);
-- no label is cut by a wipe (tools/cut_labels.py), centred labels are centred (tools/ink_check.py);
+- no label is cut by a wipe (tools/cut_labels.py) or a small buffer (tools/runon.py), centred labels are centred (tools/ink_check.py);
 - every redrawn sprite was seen in English in a cold-boot shot (tools/gfx_seen.py);
 - every contact sheet (dialogue, menus, stress menus, graphics) has a passing verdict of the read-only reviewer
   (qa_gate.py check) and docs/polish.md is ticked.
@@ -28,6 +28,7 @@ STEPS = [
     ("text coverage", [f"{SCRIPTS}/textcover.py", "work/qa/cover", "work/qa/cover/strings.tsv", "--waive",
                        "docs/text_unshown.tsv"]),
     ("cut labels", ["tools/cut_labels.py"]),
+    ("whole names", ["tools/runon.py"]),
     ("centred labels", ["tools/ink_check.py"]),
     ("graphics", ["tools/gfx_seen.py"]),
     ("visual review", [f"{SCRIPTS}/qa_gate.py", "check", "work/qa/manifest.tsv", "work/qa/verdicts", "--polish",

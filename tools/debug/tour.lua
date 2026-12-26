@@ -142,7 +142,7 @@ local function marker()
   for i = 0x07000000, 0x070003f8, 8 do
     local a0, a1 = memory.readword(i), memory.readword(i + 2)
     local x = a1 % 512
-    if a0 % 256 == 176 and x >= 222 and x <= 234 and math.floor(a0 / 256) % 4 ~= 2 then return true end   -- 2: hidden
+    if a0 % 256 == 176 and x >= 222 and x <= 240 and math.floor(a0 / 256) % 4 ~= 2 then return true end   -- 2: hidden
   end
   return false
 end

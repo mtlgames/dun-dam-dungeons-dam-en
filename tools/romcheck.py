@@ -34,7 +34,7 @@ def base_name(path):
 
 def allowed_leaves(documents):
     paths = {d["source"] for d in documents if d["format"] != "code"}
-    return paths | set(gfx_en.leaves()) | set(pictures.leaves()) | {gfx_en.MISSION_ROW, name_screen.KANA, name_screen.LATIN, *name_screen.MAPS}
+    return paths | set(gfx_en.leaves()) | set(pictures.leaves()) | {*gfx_en.MOVES, name_screen.KANA, name_screen.LATIN, *name_screen.MAPS}
 
 
 def allowed_files(documents):

@@ -63,6 +63,13 @@ def test_the_mission_list_lines_move():
         gfx_en.move_lines(new)  # the lines are no longer where they were
 
 
+def test_the_a_sprite_moves_in_three_frames():
+    old = dict(leafcache.leaves(gfx_en.KEY_CELLS[0].split("/")[0]))
+    for path in gfx_en.KEY_CELLS:
+        new = gfx_en.move_key(old[path])
+        assert [b - a for a, b in zip(old[path], new) if a != b] == [gfx_en.KEY_RIGHT] * 3, path
+
+
 def test_title_buttons_have_no_japanese_pixels_left():
     """The lettering objects alone: a leftover pixel with the plate's index is hidden in a flattened cell, not in the game."""
     ncer, old, path = leaf(gfx_en.LAYERED)

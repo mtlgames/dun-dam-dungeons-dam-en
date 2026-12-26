@@ -58,6 +58,17 @@ Standing non-bugs, `ok`:
 - `menu_jobs`, `menu_dismiss` and `menu_full_*`: levels, points and lists filled in memory, impossible numbers are `ok`;
 - `menu_tutorial_*`: small screenshots inside the tutorial pictures are drawn at reduced size and hard to read. Japanese in
   them still counts;
+- compared with the original and the same there: dark speckles over the "Options / Members / Back" popup; the sword cursor
+  and its sparkle over the last letters of the chosen button; "Attack by 2." of a curse's description below the panel's
+  edge; "Quality100" without a gap; a skill's description box left empty, or "None" on every line; the tavern's menu with
+  "Buy"; " has developed!" without a building; a first list row that is blank; a loot type that crosses the column line
+  before the number; the name plate missing on the second box of a speech; one line of narration on the box's second row;
+- "Tired" and "Upset" side by side without a gap (three states at once are rare), "Processed Material" in two small lines,
+  the NEXT button over a tutorial picture, an item row without a real item ("Faber", "Base Max", "Display Max");
+- a one-word last line in a description, a name's honorific or a price on a line of its own;
+- a description's last letter close to the panel's right edge, as long as the whole letter can be read;
+- "*" or "Macsa" in place of a name, a number or a building in `menu_show_*`, and "%-6S" there: the strings are shown
+  without the values the game would put in;
 - the same shot twice in a row, and a key press that changed nothing.
 
 ## Verdicts

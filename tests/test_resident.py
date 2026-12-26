@@ -159,24 +159,62 @@ def test_sprintf_pads_a_name_in_pixels():
 
 
 def test_marked_strings_are_drawn_tighter():
-    """tight_text lowers the canvas's letter spacing while DRAW_TEXT runs, for a string that starts with TIGHT only."""
+    """tight_text lowers the canvas's letter spacing while DRAW_TEXT runs, for a string that starts with TIGHT only, and
+    starts a name too wide for the item panel (x 64, y 24) further left."""
     layer, item = 0x02102000, 0x02103000
-    for text, spacing in ((bytes([engine.TIGHT]) + b"Tunnel 13", 1), (b"Tunnel 13", 2), (None, 2)):
+    wide = b"M" * (engine.PANEL_ROOM // ADVANCE + 1)
+    over = width(wide) - engine.PANEL_ROOM
+    for text, y, spacing, x in ((bytes([engine.TIGHT]) + b"Tunnel 13", 40, 1, 64), (b"Tunnel 13", 24, 2, 64),
+                                (None, 24, 2, 64), (wide, 24, 2, 64 - over), (wide, 40, 2, 64)):
         mu = unicorn.Uc(unicorn.UC_ARCH_ARM, unicorn.UC_MODE_ARM)
         mu.mem_map(0x02000000, 0x200000)
         mu.mem_write(engine.RESIDENT, engine.resident(Font()))
-        stub = "ldrsh r0, [r1, #0x3c]; strh r0, [r1, #0x40]; mov r0, #7; mov r3, #0; bx lr"
+        stub = ("ldrsh r0, [r1, #0x3c]; strh r0, [r1, #0x40]; ldrsh r0, [r2, #0x14]; strh r0, [r1, #0x44]; mov r0, #7;"
+                "mov r3, #0; mov r2, #0; bx lr")
         mu.mem_write(engine.DRAW_TEXT, bytes(
             keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(stub, engine.DRAW_TEXT)[0]))
         mu.mem_write(SRC, (text or b"") + b"\0")
         mu.mem_write(layer + 0x3C, (2).to_bytes(2, "little"))
         mu.mem_write(item + 4, (SRC if text else 0).to_bytes(4, "little"))
+        mu.mem_write(item + 0x14, (y << 16 | 64).to_bytes(4, "little"))
         for reg, value in ((arm_const.UC_ARM_REG_R1, layer), (arm_const.UC_ARM_REG_R2, item),
                            (arm_const.UC_ARM_REG_SP, STACK), (arm_const.UC_ARM_REG_LR, END)):
             mu.reg_write(reg, value)
         mu.emu_start(engine.RESIDENT + TIGHT_TEXT, END, count=1000)
         half = lambda at: int.from_bytes(mu.mem_read(at, 2), "little")
         assert (half(layer + 0x40), half(layer + 0x3C), mu.reg_read(arm_const.UC_ARM_REG_R0)) == (spacing, 2, 7)
+        assert (half(layer + 0x44), half(item + 0x14)) == (x, 64)
+
+
+def test_the_squad_panel_shows_short_trait_names():
+    record = 0x02102000
+    for family, name in [*enumerate(engine.SHORT_TRAITS[:10]), (engine.LURE, "Lure"), (11, None)]:
+        mu = unicorn.Uc(unicorn.UC_ARCH_ARM, unicorn.UC_MODE_ARM)
+        mu.mem_map(0x02000000, 0x200000)
+        mu.mem_write(engine.RESIDENT, engine.resident(Font()))
+        mu.mem_write(engine.TRAIT, bytes(
+            keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(f"ldr r0, [pc]; bx lr; .word {record}", engine.TRAIT)[0]))
+        mu.mem_write(record + 6, bytes([family]))
+        mu.reg_write(arm_const.UC_ARM_REG_SP, STACK)
+        mu.reg_write(arm_const.UC_ARM_REG_LR, END)
+        mu.emu_start(engine.RESIDENT + 40, END, count=100)
+        got = mu.reg_read(arm_const.UC_ARM_REG_R0)
+        if name is None:
+            assert got == record
+        else:
+            at = int.from_bytes(mu.mem_read(got, 4), "little")
+            assert bytes(mu.mem_read(at, 8)).split(b"\0")[0].decode("cp932") == name
+
+
+def test_a_shout_does_not_move_the_wipe_of_the_name_plate():
+    for lines_at, plate in ((8, 0), (8 + engine.SHOUT_IN, 0), (40, 32)):
+        mu = unicorn.Uc(unicorn.UC_ARCH_ARM, unicorn.UC_MODE_ARM)
+        mu.mem_map(0x02000000, 0x200000)
+        mu.mem_write(engine.RESIDENT, engine.resident(Font()))
+        mu.reg_write(arm_const.UC_ARM_REG_R1, lines_at)
+        mu.reg_write(arm_const.UC_ARM_REG_LR, END)
+        mu.emu_start(engine.RESIDENT + 48, END, count=20)
+        assert mu.reg_read(arm_const.UC_ARM_REG_R1) == plate
 
 
 def test_squad_names_fit_their_16_byte_buffers():

@@ -3,7 +3,8 @@
 - The Latin keyboard (NameEntryData/006) comes up first: it changes places with the hiragana one (004), and so do the
   two tab labels (the pointers to them in overlay 6, both sets). Its symbol keys become blanks: a symbol takes two bytes
   of the stored name and cuts a long name short.
-- The wall tiles behind the name have room for 5 letters: the two screen maps (002, 003) get 8 cells, at tiles 8-23."""
+- The wall tiles behind the name have room for 5 letters: the two screen maps (002, 003) get 8 cells, at tiles 8-23.
+- The box of the page labels is 32 px wide, "Katakana" 47: it gets two tiles more."""
 import struct
 
 import insert
@@ -15,6 +16,7 @@ KANA, LATIN = LEAF + "004", LEAF + "006"
 MAPS = (LEAF + "002", LEAF + "003")
 BLANK = b"\x81\x40"          # the full-width space, the keyboard's own blank key
 ROWS, FIRST_CELL, OLD_FIRST, CELLS = (1, 2), 8, 11, 8
+TAB_ROWS, TAB_END = range(4, 11), 29     # the box of the page labels: its right edge is in column 29, moved to 31
 TAB_POINTERS = ((0x38C1C, 0x38C24), (0x395B0, 0x395B8))  # overlay 6 file offsets: first and third tab label
 # the labels they point at, "かな" and "英数"; the build may have moved a longer English one to the resident block
 TAB_LABELS = ((0x020F15C4, 0x020F15D4), (0x020F15E8, 0x020F15F8))
@@ -28,12 +30,15 @@ def latin_page(old):
 
 
 def widen(old):
-    """The screen map with the cell of columns 11-12 repeated over columns 8-23."""
+    """The screen map with the cell of columns 11-12 repeated over columns 8-23, and the tab box two tiles wider."""
     data = bytearray(old)
     for row in ROWS:
         cell = struct.unpack_from("<2H", data, (row * 32 + OLD_FIRST) * 2)
         for k in range(CELLS):
             struct.pack_into("<2H", data, (row * 32 + FIRST_CELL + 2 * k) * 2, *cell)
+    for row in TAB_ROWS:
+        end = struct.unpack_from("<3H", data, (row * 32 + TAB_END - 2) * 2)
+        struct.pack_into("<3H", data, (row * 32 + TAB_END) * 2, *end)
     return bytes(data)
 
 
