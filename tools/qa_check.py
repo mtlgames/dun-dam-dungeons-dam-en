@@ -22,7 +22,9 @@ PY = [sys.executable, "-X", "utf8"]
 STEPS = [
     ("smoke", [f"{SCRIPTS}/emu.py", "build/dun-dam_en.nds", "--out", "work/qa/smoke", "--route", "tools/routes/boot.txt",
                "--smoke"]),
-    ("text logs", ["tools/qa_cover.py"]),
+    ("dialogue tour", ["tools/tour.py"]),       # both skip what already ran on this build
+    ("menu tour", ["tools/menutour.py"]),
+    ("text logs",["tools/qa_cover.py"]),
     ("text coverage", [f"{SCRIPTS}/textcover.py", "work/qa/cover", "work/qa/cover/strings.tsv", "--waive",
                        "docs/text_unshown.tsv"]),
     ("cut labels", ["tools/cut_labels.py"]),

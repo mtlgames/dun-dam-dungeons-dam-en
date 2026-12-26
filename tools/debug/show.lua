@@ -27,6 +27,7 @@ L.on_exec(DRAW, function()
   local kind = math.floor(memory.readword(item + 0xc) / 2) % 4
   local x, y = memory.readword(item + 0x14), memory.readword(item + 0x16)
   if kind == 2 or x ~= SHOW.x or y < SHOW.y1 or y > SHOW.y2 then return end
+  if SHOW.step and (y - SHOW.y1) % SHOW.step ~= 0 then return end      -- one string per line, lines so many px apart
   -- layer +0x18: text canvas, its first word the character canvas {base, width, height in tiles}
   local canvas = memory.readdword(memory.getregister("arm9.r1") + 0x18)
   if SHOW.h and memory.readdword(canvas + 8) * 8 ~= SHOW.h then return end

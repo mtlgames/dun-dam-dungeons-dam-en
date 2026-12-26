@@ -5,10 +5,9 @@
 
 OUT/dialogue_PACK_NNN_sheet_K.png: message pages as text boxes at double size, each under its script and page (a page
 of a choice shows the window on the lower screen too). OUT/menu_NAME_sheet_K.png: the menu tour's sheets; OUT-JP holds
-the original's sheet of the same name. A sheet whose picture did not change keeps its file. Sheets of scripts or routes
-that are gone are deleted."""
+the original's sheet of the same name. Run it only after both tours ran on the build. Sheets of scripts or routes that
+are gone are deleted."""
 import argparse
-import io
 import re
 import sys
 from pathlib import Path
@@ -80,10 +79,7 @@ def pages(all_tiles):
 
 def save(sheet, path, written):
     written.add(path.name)
-    data = io.BytesIO()
-    sheet.save(data, "PNG")
-    if not path.is_file() or path.read_bytes() != data.getvalue():
-        path.write_bytes(data.getvalue())
+    sheet.save(path, "PNG")     # written even when nothing changed: qa_gate.py takes the file's date for the build it shows
 
 
 def main():

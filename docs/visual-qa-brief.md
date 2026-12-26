@@ -49,6 +49,15 @@ Standing non-bugs, `ok`:
   have "+9", the depot says a negative number is "In Depot" (it holds more than its size on purpose);
 - a wide squad leader's name stands alone where shorter ones read "Macsa's Squad";
 - letters set closer than usual in the skill lists and in long mission rows;
+- `menu_cell_*` hand a screen the wrong label on purpose (title buttons, the banner at the top left, name plates in the
+  town, "Medical Kit" over other items), so that every redrawn label is seen once: plates that stand in odd places or run
+  off the screen are `ok`. The lettering itself still counts;
+- `graphics_*` sheets are close-ups at three times the size of one redrawn label each, under its number and English: only
+  the label in the middle counts, whatever is cut at the edges of the close-up. The label may be the highlighted, dimmed or
+  greyed state;
+- `menu_jobs`, `menu_dismiss` and `menu_full_*`: levels, points and lists filled in memory, impossible numbers are `ok`;
+- `menu_tutorial_*`: small screenshots inside the tutorial pictures are drawn at reduced size and hard to read. Japanese in
+  them still counts;
 - the same shot twice in a row, and a key press that changed nothing.
 
 ## Verdicts

@@ -77,7 +77,9 @@ def states(rom, stamp, folder, scenes, jobs):
 
 def show_texts(group, japanese):
     """The strings of a group as the game would draw them, with a name and a number in the place of %s and %d, for
-    tools/debug/show.lua. "GROUP@PATTERN": found in the id;"GROUP#40" or "GROUP#100-224": the box is so many px wide."""
+    tools/debug/show.lua. "GROUP@PATTERN": found in the id;"GROUP#40" or "GROUP#100-224": the box is so many px wide.
+    "5/GROUP...": for a screen that draws every line on its own, five lines (the missing ones blank) for each string."""
+    rows, _, group = group.rpartition("/")
     group, _, size = group.partition("#")
     group, _, part = group.partition("@")
     low, _, high = size.partition("-")
@@ -95,7 +97,7 @@ def show_texts(group, japanese):
                 text = re.sub(r"%-?\d*[dD]", "12", text).replace("%%", "%")
                 data = insert.raw(text, e["id"]).replace(b"\xff\x00\x00\x00", b"\n")
                 if b"\xff" not in data and data:
-                    out.append(data)
+                    out += [*data.split(b"\n"), *[b" "] * 5][:int(rows)] if rows else [data]
     return out
 
 
@@ -163,7 +165,8 @@ def main():
             text = folder / f"show{i}.txt"
             text.write_text("".join(f"{t.hex()}\n" for t in show_texts(group, japanese)), encoding="ascii", newline="\n")
             shows += (f"SHOW = {{ file = [[{text}]], x = {x}, y1 = {y1}, y2 = {y2 or y1}, "
-                      f"w = {width or 'nil'}, h = {height or 'nil'} }}\n" + load.format("show"))
+                      f"w = {width or 'nil'}, h = {height or 'nil'}, step = {16 if '/' in group else 'nil'} }}\n"
+                      + load.format("show"))
         lua = folder / "route.lua"
         lua.write_text(shows + load.format("drawlog") + load.format("loot") * ("loot" in parts) +
                        "".join(f"SWAP = '{s}'\n" + load.format("swap") for s in swap), encoding="utf-8", newline="\n")

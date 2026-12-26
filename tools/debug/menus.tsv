@@ -144,7 +144,6 @@ sweep_skills4	menu_members	sweep:015:120-142+sweep:attack:0-49	a/60,r*2/60,(r/28
 sweep_skills5	menu_members	sweep:015:142-164+sweep:attack:0-49	a/60,r*2/60,(r/28,l/28)*30
 sweep_skills6	menu_members	sweep:015:164-190+sweep:attack:0-49	a/60,r*2/60,(r/28,l/28)*36
 show_effects	full:facility_3_4	show:myu0_DataBase_028@(cbe|d58|db1)$:24:144:192	x/60,(down/20,up/20)*4
-show_bosses	facility_9	show:myu0_db_009_desc@1[567]\.9$:24:80:192	down*3,a/60,r*2/50,(down/20,up/20)*4
 show_parties	facility_9	show:myu0_fixed_db_031:126:60-150	a/60,(down*18/14,r/40)*2
 show_code6	event_90	show:code_overlay06@(ee90c|ee914|ee918|ee94c|ee984|ee9b4|ee9ec|ee9fc|eea64|eeacc|eeb9c|eec08|eec44|eecb4|eecc4|eece4|ef022|f0d28|f0d30|f0d34)$:8:21:64	(a/40,a/40)*24
 show_code9	event_90	show:code_arm9@(9b760|9b7f8|9b858|9bd9c|9b31[4c])$:8:21:64	(a/40,a/40)*10
@@ -153,6 +152,7 @@ show_wireless	event_90	show:code_overlay12:8:21:64	(a/40,a/40)*90
 sweep_skills8	menu_members	sweep:015:198-220+sweep:attack:0-49	a/60,r*2/60,(r/28,l/28)*30
 sweep_skills9	menu_members	sweep:015:218-240+sweep:attack:0-49	a/60,r*2/60,(r/28,l/28)*30
 sweep_skills99	menu_members	sweep:015:233-255+sweep:attack:0-49	a/60,r*2/60,(r/28,l/28)*30
+show_bosses	facility_8	show:5/myu0_db_009_desc@1[567]\.9$:8:102-170	a*2/60,(r/60,l/60)*3
 cell_plates	menu_town	plates	b/138,down,a/138,a*3/90,(b/138,a/160)*20
 cell_class	facility_9	cells:28:18-18	down*3,a/60,down*3/30
 cell_title	screen_title	cells:22:0-20	(down/30,up/30)*24

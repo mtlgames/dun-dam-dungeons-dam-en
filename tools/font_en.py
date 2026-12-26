@@ -40,8 +40,8 @@ ADDED = dict(zip("$*+`", "ｦｧｨｩ"))
 BLANKS = "ｰｱｲｳｴｵｶｷｸｹｺｻｼ"
 # Several characters in one glyph, drawn as the characters would be: "'s Squad" is 5 bytes as "ｽｾｿd", so a squad name
 # fits the 16-byte buffers made for a Japanese one (tools/insert.py, SQUAD_NAME). "ﾀ" is a "%" that the game's printf
-# leaves alone (tools/insert.py, PERCENT).
-LIGATURES = {"ｽ": "'sｳ", "ｾ": "Sq", "ｿ": "ua", "ﾀ": "%"}
+# leaves alone (tools/insert.py, PERCENT). "ﾁﾂﾃ" make room for a blank in the report's labels (REPORT_LABELS there).
+LIGATURES = {"ｽ": "'sｳ", "ｾ": "Sq", "ｿ": "ua", "ﾀ": "%", "ﾁ": "ct", "ﾂ": "ir", "ﾃ": "ag"}
 
 
 def with_shadow(rows, font):

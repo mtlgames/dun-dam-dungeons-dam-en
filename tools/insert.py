@@ -32,6 +32,9 @@ NAME_LENGTH = 8
 # The daily report's building rows: the game writes a label ("Damage" or "Repair", ResultPhase 036) over the start of this
 # template, then three digits at byte 6 (tools/engine.py, REPORT_DIGITS): two more blanks keep the "%" behind them.
 REPORT_TEMPLATE = "ResultPhase.fbe/021@0x4d7"
+# "100%" would touch the label, so each label ends in a 2 px blank and saves its byte with a two-letter glyph.
+REPORT_LABELS = {"ResultPhase.fbe/036:1": ("Damage", "Damﾃeｲ"), "ResultPhase.fbe/036:2": ("Repair", "Repaﾂｲ"),
+                 "ResultPhase.fbe/021@0x4e1": ("Intact", "Intaﾁｲ")}
 # "%s's Squad" goes into 16-byte buffers, with a name of up to 10 bytes (tools/engine.py, NAME_BYTES): the suffix is
 # written with the ligatures of tools/font_en.py, 4 bytes. Their 3 px blank also keeps "Meralda's Squad" in the 80 px
 # party panel; names of 8 wide letters still run over.
@@ -60,6 +63,8 @@ def stored(entry, text):
         text = text.replace("%", "  %")
     if entry["id"] == SQUAD_NAME:
         text = text.replace(*SQUAD_SUFFIX)
+    if entry["id"] in REPORT_LABELS:
+        text = text.replace(*REPORT_LABELS[entry["id"]])
     if entry["id"] == SPACER:
         text += "ｰ"
     if "%" not in entry["jp"]:

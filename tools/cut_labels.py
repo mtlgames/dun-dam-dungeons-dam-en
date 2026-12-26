@@ -36,8 +36,8 @@ def font_of(rom):
 
 
 def width(font, data, spacing):
-    """(advance, last inked column + 1) of a line."""
-    px, at, ink = 0, 0, 0
+    """(advance, first inked column, last inked column + 1) of a line."""
+    px, at, first, ink = 0, 0, 0, 0
     spacing -= data[:1] == bytes([engine.TIGHT])
     while at < len(data):
         two = 0x81 <= data[at] < 0xA0 or data[at] >= 0xE0
@@ -45,12 +45,13 @@ def width(font, data, spacing):
         glyph = font.cmap.get(code)
         if glyph is not None:
             bearing, inked, advance = font.widths(glyph)
-            if data[at:at + 1] != b" " and inked:
+            if data[at:at + 1] != b" " and code != 0x8140 and inked:
+                first = first if ink else px + bearing
                 ink = px + bearing + inked
             px += advance
         px += spacing
         at += 2 if two else 1
-    return px, ink
+    return px, first, ink
 
 
 def cuts(log, font):
@@ -68,7 +69,7 @@ def cuts(log, font):
             for n, data in enumerate(bytes.fromhex(text).split(b"\n")):
                 if b"\xff" in data:
                     continue
-                advance, ink = width(font, data, int(spacing))
+                advance, first, ink = width(font, data, int(spacing))
                 start = x - (advance if flags & RIGHT else advance // 2 if flags & CENTRE else 0)
                 key = layer, x, int(y) + n * (CELL + int(leading))
                 old, wiped = alive.pop(key, None), left.pop(key, None)
@@ -78,7 +79,7 @@ def cuts(log, font):
                     out.add((old[0], x, key[2], rect))
                 pending = [p for p in pending if p[0] != key]
                 if ink:
-                    alive[key] = data, start, ink
+                    alive[key] = data, start + first, ink - first
         else:
             rx, ry, rw, rh = map(int, parts)
             for key, (data, start, ink) in list(alive.items()):
