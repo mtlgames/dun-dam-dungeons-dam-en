@@ -159,7 +159,7 @@
    "id": "DataBase.fbe/037:17",
    "ptr": 17,
    "jp": "ＭＰ不足時は殴りのみ",
-   "en": "Only strikes if short on MP",
+   "en": "If short on MP, just strikes",
    "max": 0,
    "box": "ymdh_db_037",
    "status": "done"
@@ -555,7 +555,7 @@
    "id": "DataBase.fbe/037:61",
    "ptr": 61,
    "jp": "殴る。　ＭＰ不足時は殴りのみ",
-   "en": "strikes. Only strikes if short on MP",
+   "en": "strikes. If short on MP, just strikes",
    "max": 0,
    "box": "ymdh_db_037",
    "status": "done"

@@ -22,7 +22,7 @@ from pathlib import Path
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
-AGENT = "antigravity:gemini-4-neon-high"
+AGENT = "codex"                  # D19
 REVIEW, STORY = ROOT / "work/review", ROOT / "work/qa/story"
 SCRIPTS = Path(SKILL) / "scripts"
 WORKERS = 4

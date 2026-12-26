@@ -12,6 +12,7 @@ from pathlib import Path
 
 import ndspy.rom
 
+import banner
 import check_rom
 import engine
 import font_en
@@ -39,6 +40,7 @@ def build(orig, texts=None, documents=None, font=False):
         engine.apply(rom)
         graphics(rom)
         name_screen.apply(rom)
+        banner.apply(rom)
     return ndsrom.save(rom, orig)
 
 

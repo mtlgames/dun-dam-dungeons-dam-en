@@ -213,7 +213,7 @@
    "id": "DataBase.fbe/038:23",
    "ptr": 23,
    "jp": "のＨＰを回復する。ＭＰ不足時は殴りのみ",
-   "en": "damage heals the ally. Only hits if short on MP",
+   "en": "damage heals the ally. Only strikes if low on MP",
    "max": 0,
    "box": "ymdh_db_038",
    "status": "done"
@@ -663,7 +663,7 @@
    "id": "DataBase.fbe/038:73",
    "ptr": 73,
    "jp": "のＨＰを回復する。ＭＰ不足時は殴りのみ",
-   "en": "damage heals the ally. Only hits if short on MP",
+   "en": "damage heals the ally. Only strikes if low on MP",
    "max": 0,
    "box": "ymdh_db_038",
    "status": "done"

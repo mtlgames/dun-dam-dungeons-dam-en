@@ -348,7 +348,7 @@
    "id": "ResultPhase.fbe/035:38",
    "ptr": 38,
    "jp": "しばらく過ごしやすそう･･･。",
-   "en": "Nice for a while, probably...",
+   "en": "Mild for a while...",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"
@@ -357,7 +357,7 @@
    "id": "ResultPhase.fbe/035:39",
    "ptr": 39,
    "jp": "この暑さはしばらく続きそう･･･。",
-   "en": "Heat will last a while, probably...",
+   "en": "More heat ahead...",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"
@@ -366,7 +366,7 @@
    "id": "ResultPhase.fbe/035:40",
    "ptr": 40,
    "jp": "水にはしばらく困らなそう･･･。",
-   "en": "Enough water for a while, probably...",
+   "en": "Enough water for now...",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"
@@ -411,7 +411,7 @@
    "id": "ResultPhase.fbe/035:45",
    "ptr": 45,
    "jp": "負傷も疲労もゼロだって！",
-   "en": "Zero wounded and zero tired, they say!",
+   "en": "They say nobody's hurt or tired!",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"
@@ -519,7 +519,7 @@
    "id": "ResultPhase.fbe/035:57",
    "ptr": 57,
    "jp": "{ctl:03000000}　が{var:00}使用不能だよ。",
-   "en": "{ctl:03000000}\nis out of service!",
+   "en": "Out of service:\n{ctl:03000000}!",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"
@@ -681,7 +681,7 @@
    "id": "ResultPhase.fbe/035:75",
    "ptr": 75,
    "jp": "経験値を{ctl:03000000}pt使って{var:00}{ctl:03000100}さんのレベルをあげるけど{var:00}それでいい？",
-   "en": "I'll use {ctl:03000000} pt of EXP to raise\n{ctl:03000100}-san's level. Is that okay?",
+   "en": "I'll use {ctl:03000000} training\npoints to raise {ctl:03000100}-san's\nlevel. Is that okay?",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"

@@ -650,7 +650,7 @@
     ]
    ],
    "jp": "所持",
-   "en": "Have",
+   "en": "Owned",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -1116,7 +1116,7 @@
     ]
    ],
    "jp": "倉庫残り",
-   "en": "In Depot",
+   "en": "Space",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -1601,7 +1601,7 @@
     ]
    ],
    "jp": "匹の魔物を倒し、",
-   "en": "monsters slain,",
+   "en": " monsters slain,",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -1691,7 +1691,7 @@
     ]
    ],
    "jp": "回施設を破壊された",
-   "en": "facilities destroyed",
+   "en": " facilities destroyed",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -1721,7 +1721,7 @@
     ]
    ],
    "jp": "人の冒険者を失い、",
-   "en": "adventurers lost,",
+   "en": " adventurers lost,",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -2098,7 +2098,7 @@
     ]
    ],
    "jp": "マクサはそばに居てほしいな",
-   "en": "I want Macsa to stay close by me.",
+   "en": "I'd like Macsa-san to stay close by.",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -2281,7 +2281,7 @@
     ]
    ],
    "jp": "%5S総数 %-3d 　倉庫残り %-3d",
-   "en": "%5S Total %-3d In Depot %-3d",
+   "en": "%5S Total %-3d Space %-3d",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -2656,7 +2656,7 @@
     ]
    ],
    "jp": "マクサとカージィは\nそばに居てほしいな",
-   "en": "I want Macsa and\nCarzii close by me.",
+   "en": "I want Macsa-san and\nCarzii close by me.",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"
@@ -3377,7 +3377,7 @@
     ]
    ],
    "jp": "ダムからの放水路を整備して\n迷宮への到着を早める計画じゃ\n大工や職人がいると効率的だの。",
-   "en": "A plan to improve the dam's channel\nto reach the dungeon sooner, lad. A\nCarpenter or Artisan speeds it up.",
+   "en": "A plan to fix the Dam's channel so\nwater gets to the dungeon sooner.\nCarpenters or Artisans speed it up.",
    "max": 0,
    "box": "code_overlay06",
    "status": "done"

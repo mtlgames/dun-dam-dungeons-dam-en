@@ -42,7 +42,7 @@
    "id": "NPhaseDgnGrpRes.fbe/019:4",
    "ptr": 4,
    "jp": "貯水量",
-   "en": "Water Level",
+   "en": "Stored Water",
    "max": 0,
    "box": "ymdh_night_dgn",
    "status": "done"
@@ -186,7 +186,7 @@
    "id": "NPhaseDgnGrpRes.fbe/019:20",
    "ptr": 20,
    "jp": "敵部隊、{ctl:03000000}に侵入！",
-   "en": "Enemy squad has entered {ctl:03000000}!",
+   "en": "Enemy squad has entered the {ctl:03000000}!",
    "max": 0,
    "box": "ymdh_night_dgn",
    "status": "done"
