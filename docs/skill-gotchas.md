@@ -38,3 +38,7 @@ One line each: the skill reference file it belongs in, then the fact.
 - platform-nds.md: moving where a window's lines start also moves every wipe computed from the same field (name plate, page); compare the DRAW and CLEAR logs of both ROMs after such a patch, the screenshots of the next frame look fine.
 - emulator-qa.md: names copied into small stack buffers lose their end or run into the next string only on the screens that copy them; scan the draw log for "starts like a known name but isn't one" (this repo's `tools/runon.py`).
 - emulator-qa.md: a wider hyphen or percent glyph changes line widths everywhere; rerun the text lint right after any font edit.
+- assets/release.py: a harness that re-runs the phase check needs `--force` (the version's files exist after the first
+  run) and `stdin=subprocess.DEVNULL` in every subprocess call, hooks/guard_bash.py's page_shots included.
+- references/translation.md §Review: a different review agent on an already passed game reopens many findings; budget
+  several rounds, and after the chapter passes, rule the rest as waived so its text stops changing.

@@ -89,10 +89,13 @@ def tour(scripts):
             return f"qa_gate.py check fails on {os.path.relpath(m, ROOT)}"
 
 
-def pages(scripts):
-    sys.path.insert(0, os.path.join(scripts, "hooks"))
-    from guard_bash import page_shots
-    return page_shots(ROOT)
+def pages(_):
+    """The 4 committed screenshots mtlgames.org shows (guard_bash.page_shots, which leaves stdin to the harness)."""
+    r = subprocess.run(["git", "ls-tree", "--name-only", "HEAD", "docs/screenshots/"], cwd=ROOT,
+                       stdin=subprocess.DEVNULL, capture_output=True, text=True)
+    n = len(re.findall(r"(?im)\.(?:png|jpe?g|gif|webp)$", r.stdout))
+    if n < 4:
+        return f"docs/screenshots/ has {n} of 4 page screenshots committed"
 
 
 def polish(_):

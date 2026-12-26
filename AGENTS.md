@@ -11,7 +11,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dun-dam_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (not written yet, phase 9: copy it from the skill's `assets/release.py`; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (`--force` to rebuild a version; never publish without the user)
 - Warp:     `python -X utf8 tools/debug/regen.py` (every scene from a cold boot, states in work/states; scene names
   in tools/debug/warp.lua); strings: `python -X utf8 tools/debug/view.py ID`; never ask the user to play to a scene
 

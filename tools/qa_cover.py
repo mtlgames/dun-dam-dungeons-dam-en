@@ -35,7 +35,7 @@ BOARD = rb"Raid \d+ defense: went missing"                   # "%s%d%s%s", the m
 GLUED = {
     "overlay06@0x020ee908": BOARD, "overlay06@0x020eeb18": BOARD, "overlay06@0x020eeca4": BOARD,
     "arm9@0x0209b580": rb"[A-Za-z' ]+\+" + DIGIT + rb"$",    # "%s%s+%D": prefix, item and level
-    "ResultPhase.fbe/036:23": rb"Got: \w+ x" + DIGIT,        # "%s x%D"
+    "ResultPhase.fbe/036:23": rb"Got \w+ x" + DIGIT,         # "%s x%D"
     **{f"arm9@0x0209b0{at:x}": rb"[A-Za-z' ]+\+%d$" % n for n, at in enumerate(range(0x60, 0x81, 8), 1)},  # worn gear
 }
 

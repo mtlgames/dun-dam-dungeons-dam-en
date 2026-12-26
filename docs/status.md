@@ -2,15 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release is next (phases 0-8 done, 2026-12-26). Last build: `build/dun-dam_en.nds`, smoke ok.
+- **Phase:** 9. Done: all phases passed (2026-12-26). `release/DunDam_EN_v1.0.zip` (xdelta patch + README, patched ROM
+  SHA-1 0e0465b37e784701b4cb29ed5dc2f86716a36968) is built and verified; publishing is the owner's call. Last build:
+  `build/dun-dam_en.nds`, smoke ok.
 - **Done:** repo wired; recon in `docs/re/`; debug tool `tools/debug/` (warps to every scene, string viewer `view.py`,
   save editor `save.py`, `explore.py` for keys and touches from a state); identity build; extraction to `script/`;
   insertion, engine patches, English font, all text boxes measured; the whole script translated (20,850 entries),
   batch-reviewed, story-reviewed in 18 chapters; 120 sprites and 63 tutorial pictures redrawn and built in; the whole game
   toured and reviewed on screen, its layout bugs fixed (`docs/re/insert.md`, Layout changes of phases 7 and 8).
-- **Next, phase 9:** copy the skill's `assets/release.py` to `tools/release.py` and fill it in; agent playtesters on the
-  release candidate; README and base ROM hashes. The run ends at a built and verified zip: no `gh release create`, no
-  change of the repo's visibility.
+- **How phase 9 was proven:** `python -X utf8 tools/release.py --version 1.0 --force` (needs `work/`: verdicts, coverage
+  logs). Agent playtests of the candidate and their rulings: `docs/bugs.md`; the wording fixes that came out of them and
+  of the last reviews were checked by the tours and reviewers, not replayed by a playtester. No `gh release create`, no
+  change of the repo's visibility without the owner.
+- **Review agent:** `codex` (D19). `work/tl/own.tsv` overrides a reviewer's English by id (last line wins) in
+  `review.py fixes`; look there when a fix doesn't take.
 - **How phase 6 was proven:** `python -X utf8 tools/translate_check.py`. The reports and verdicts are in `work/`
   (gitignored), so the check runs only on this machine. **Any script edit needs** `batches.py chapters`, `qa_gate.py
   init`, `review.py story` and `review.py verdict` again for the chapters it changed. The reviewer always finds more Minor
