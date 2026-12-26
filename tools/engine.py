@@ -595,9 +595,10 @@ def branch(at, to):
 
 
 # The member list is "%s            " (name, then the squad behind the portrait): 12 spaces of 7 px in the original, 4 px
-# in the English font, which put the squad under the portrait. Seven blanks of 12 px (byte 0xBC) are the same 84 px.
+# in the English font, which put the squad under the portrait. Seven blanks of 12 px (byte 0xBC) are the same 84 px,
+# and 3 px more keep "Macsa's Squad" off the level in front of it (82 px at most: it ends inside the row).
 SQUAD_COLUMN = [(0x020F058C + 4 * i, old, new) for i, (old, new) in enumerate(zip(
-    struct.unpack("<4I", b"%s            \0\0"), struct.unpack("<4I", b"%s" + b"\xbc" * 7 + bytes(7))))]
+    struct.unpack("<4I", b"%s            \0\0"), struct.unpack("<4I", b"%s" + b"\xbc" * 7 + b"\xb3" + bytes(6))))]
 
 
 def branch_link(at, to):
@@ -657,6 +658,8 @@ STATUS_WIPES = [(0x02068C1C, 0xE3A01030, 0xE3A0103E), (0x02068C28, 0xE1A03001, 0
                 (0x02068C60, 0xE3A010B7, 0xE3A010BE), (0x02068C68, 0xE3A03040, 0xE3A03039),    # x 190, width 57
                 (0x02069AC0, 0xE3A01038, 0xE3A0103E),                                          # x 62
                 (0x020693FC, 0xE3A01030, 0xE3A01034), (0x02069408, 0xE1A03001, 0xE3A0302C)]    # x 52, width 44
+# The right column's labels (Defense, Toughness, Spirit, Agility) start 4 px further left: "Toughness" touched "108".
+STATUS_WIPES += [(at, 0xE3A01088, 0xE3A01084) for at in (0x02068CDC, 0x02068D0C, 0x02068D3C, 0x02068D6C)]
 # The party panel (82 px) and the members list (95 px): "MWMWMWMW's Squad" is 105 px, so a wide name stands alone.
 FIT_SQUAD = [(at, branch_link(at, SQUAD_NAME), branch_link(at, RESIDENT + 20)) for at in (0x020DC560, 0x020BA9CC)]
 # Buttons with a key icon ("(A) Confirm"): the plate was chosen by the label's bytes (4, 6, 8, more), which left short English
