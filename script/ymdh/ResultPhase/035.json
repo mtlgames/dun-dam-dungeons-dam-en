@@ -24,7 +24,7 @@
    "id": "ResultPhase.fbe/035:2",
    "ptr": 2,
    "jp": "おつかれー。正式に報告係に{var:00}なったからよろしくね♪",
-   "en": "Good wooork! I'm officially in charge of\nreports now, so nice working with you~!",
+   "en": "Good wooork! I'm officially on\nreport duty now! Count on me~!",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"
@@ -123,7 +123,7 @@
    "id": "ResultPhase.fbe/035:13",
    "ptr": 13,
    "jp": "{ctl:03000000}が発展したよ。",
-   "en": "{ctl:03000000} has developed!",
+   "en": "Look! {ctl:03000000} leveled up!",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"
@@ -564,7 +564,7 @@
    "id": "ResultPhase.fbe/035:62",
    "ptr": 62,
    "jp": "{ctl:03000000}{ctl:03000100}手に入れたよ。",
-   "en": "Got: {ctl:03000000}{ctl:03000100}",
+   "en": "Got {ctl:03000000}{ctl:03000100}!",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"

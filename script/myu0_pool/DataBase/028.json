@@ -521,7 +521,7 @@
     ]
    ],
    "jp": "耐久アップ",
-   "en": "Durability up",
+   "en": "Quality up",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"
@@ -551,7 +551,7 @@
     ]
    ],
    "jp": "耐久アップ大",
-   "en": "Durability up+",
+   "en": "Quality up+",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"
@@ -641,7 +641,7 @@
     ]
    ],
    "jp": "重量軽減、耐久ダウン",
-   "en": "Weight down, Durability down",
+   "en": "Weight down, Quality down",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"
@@ -671,7 +671,7 @@
     ]
    ],
    "jp": "重量軽減大、耐久ダウン大",
-   "en": "Weight down+, Durability down+",
+   "en": "Weight down+, Quality down+",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"
@@ -761,7 +761,7 @@
     ]
    ],
    "jp": "耐久アップ、攻撃ダウン",
-   "en": "Durability up, Attack down",
+   "en": "Quality up, Attack down",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"
@@ -791,7 +791,7 @@
     ]
    ],
    "jp": "耐久アップ大、攻撃ダウン大",
-   "en": "Durability up+, Attack down+",
+   "en": "Quality up+, Attack down+",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"
@@ -1061,7 +1061,7 @@
     ]
    ],
    "jp": "耐久アップ、命中アップ",
-   "en": "Durability up, Accuracy up",
+   "en": "Quality up, Accuracy up",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"
@@ -1076,7 +1076,7 @@
     ]
    ],
    "jp": "耐久アップ、防御アップ",
-   "en": "Durability up, Defense up",
+   "en": "Quality up, Defense up",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"
@@ -1256,7 +1256,7 @@
     ]
    ],
    "jp": "地属性アップ、耐久アップ",
-   "en": "Earth element up, Durability up",
+   "en": "Earth element up, Quality up",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"
@@ -1346,7 +1346,7 @@
     ]
    ],
    "jp": "被クリティカル率ダウン",
-   "en": "Critical-hit chance taken down",
+   "en": "Incoming critical hit rate down",
    "max": 0,
    "box": "myu0_DataBase_028",
    "status": "done"

@@ -798,7 +798,7 @@
     ]
    ],
    "jp": "前衛時、後衛対象確率ゼロ",
-   "en": "In front: can't target back",
+   "en": "In front: rear untargetable",
    "max": 0,
    "box": "myu0_DataBase_015",
    "status": "done"
@@ -1393,7 +1393,7 @@
     ]
    ],
    "jp": "ＭＰアップ",
-   "en": "MP Up",
+   "en": "Max MP Up",
    "max": 0,
    "box": "myu0_DataBase_015",
    "status": "done"
@@ -1550,7 +1550,7 @@
     ]
    ],
    "jp": "高確率でダメージをＭＰ化",
-   "en": "Often shifts damage to MP",
+   "en": "Often turns damage to MP",
    "max": 0,
    "box": "myu0_DataBase_015",
    "status": "done"
