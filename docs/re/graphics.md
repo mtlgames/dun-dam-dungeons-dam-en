@@ -23,6 +23,17 @@ ScriptResource, MiniMapData, ItemIconData, TestData.
 | G11 | `ResultPhase.fbe/015` :0-:1 | 取得, 破棄 | item keep/discard badges |
 | G12 | `TownObject.fbe/043/000` :2-:18 | フィア, ゴーチ, エルカ, エルア, アリサ, マリア, ダイド, クロヴェ, カーマット, マクサ, カージィ, グレン, メーネ, エーデル, オブリ, トリニティ, サヤノ | town name plates |
 | G13 | `DayPhaseData.fbe/004~11/000` | 達成度 | completion bar of the Bestiary (seen in a cold-boot shot on 2026-12-26; the first survey missed it, the file's other sprites hold no Japanese) |
+| G14 | `TownBg.fbe/135`-`223` (63 of the pictures 131-223) | マクサ隊, 敵パーティ, 鍛冶屋, 編成, 支給薬, 任務, 市街防衛, ステータス ... | screenshots of the Japanese game in the tutorials (night, organizing, medicine, water release, exploration), found on 2026-12-26 when a tutorial was played |
+
+## Tutorial pictures (G14)
+Whole screens stored as backgrounds: `TownBg.fbe/NNN/` holds a map, tiles and a palette of 512 bytes.
+- Lower screen: 24,576 bytes of 4-bit tiles, a 32-wide map whose entries give the palette bank of each cell.
+- Upper screen: 49,152 bytes of 8-bit tiles; cell n of the picture is tile n (the map is 64 wide, the same for all).
+- Every cell has its own tile, so a patch never moves another part of a picture.
+
+`gfx/pictures.tsv` lists what is drawn where, `tools/pictures.py draw` makes the patches `gfx/pictures/NNN.png` from it (the
+menus from the English build's own screens, the shots of `tools/menutour.py`; the battle names in the game's font) and the
+build puts them in. `tools/pictures.py show DIR --rom build/dun-dam_en.nds` writes all 93 pictures of a ROM as PNG.
 
 ## Kept as they are
 - Title logo ダン←ダム (title screen and opening movie): it carries the official English "DUNGEONS & DAM" (D8).

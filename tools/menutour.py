@@ -20,8 +20,10 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 sys.path.append(str(ROOT / "tools/debug"))
+import batches  # noqa: E402
 import explore  # noqa: E402
 import insert  # noqa: E402
+import textcodec  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 sys.path.append(SKILL + "/scripts")
@@ -29,7 +31,9 @@ import pool  # noqa: E402
 
 MENUS, SCENES = ROOT / "tools/debug/menus.tsv", ROOT / "tools/debug/scenes.tsv"
 ORIGINAL = "Dun-Dam - Dungeons & Dam.nds"
-LATE = "late:"             # start scenes with every building, mission and event unlocked (warp.lua, PROGRESS)
+# start scenes "late:SCENE": every building, mission and event unlocked; "full:SCENE": also full gear lists, the widest
+# names and the most money (warp.lua, PROGRESS and STRESS)
+KINDS = {"": [], "late": ["PROGRESS=1", "TOWN_PRESSES=0"], "full": ["PROGRESS=1", "TOWN_PRESSES=0", "STRESS=1"]}
 WAIT, HOLD = 40, 8
 COLUMNS, TILES = 4, 12     # a sheet: whole frames at full size, 1030 px wide
 EMU = [sys.executable, "-X", "utf8", SKILL + "/scripts/emu.py"]
@@ -40,8 +44,9 @@ def table(path):
 
 
 def state(folder, scene):
-    """The savestate of a start scene; "late:SCENE" is the same scene at the end of the story."""
-    return folder / "late" / f"{scene[len(LATE):]}.dst" if scene.startswith(LATE) else folder / f"{scene}.dst"
+    """The savestate of a start scene (KINDS)."""
+    kind, _, name = scene.rpartition(":")
+    return folder / kind / f"{name}.dst"
 
 
 def states(rom, stamp, folder, scenes, jobs):
@@ -51,16 +56,16 @@ def states(rom, stamp, folder, scenes, jobs):
         folder.mkdir(parents=True)
         pool.mark(folder / "rom", stamp)
     rows = {r[0]: r for r in table(SCENES)}
-    for late in (False, True):
-        some = [s for s in scenes if s.startswith(LATE) == late and not state(folder, s).is_file()]
+    for kind, extra in KINDS.items():
+        some = [s for s in scenes if s.rpartition(":")[0] == kind and not state(folder, s).is_file()]
         if not some:
             continue
-        out = folder / "late" if late else folder
+        out = folder / kind
         out.mkdir(exist_ok=True)
         listing = out / "scenes.tsv"
-        listing.write_text("".join("\t".join(rows[s.removeprefix(LATE)]) + "\n" for s in some), encoding="utf-8",
+        listing.write_text("".join("\t".join(rows[s.rpartition(":")[2]]) + "\n" for s in some), encoding="utf-8",
                            newline="\n")
-        extra = ["--var", "PROGRESS=1", "--var", "TOWN_PRESSES=0"] if late else []
+        extra = [x for v in extra for x in ("--var", v)]
         with open(out / "regen.log", "w", encoding="utf-8") as log:
             subprocess.run([sys.executable, "-X", "utf8", "tools/debug/regen.py", "regen", str(listing), "--rom",
                             str(rom), "--warp", "tools/debug/warp.lua", "--out", str(out), "--jobs", str(jobs),
@@ -70,14 +75,21 @@ def states(rom, stamp, folder, scenes, jobs):
 
 
 def show_texts(group, japanese):
-    """The strings of a group ("GROUP" or "GROUP@PART", PART in the id) as the game would draw them, with a name and
-    a number in the place of %s and %d, for tools/debug/show.lua."""
+    """The strings of a group as the game would draw them, with a name and a number in the place of %s and %d, for
+    tools/debug/show.lua. "GROUP@PATTERN": found in the id;"GROUP#40" or "GROUP#100-224": the box is so many px wide."""
+    group, _, size = group.partition("#")
     group, _, part = group.partition("@")
+    low, _, high = size.partition("-")
+    sizes = range(int(low or 0), int(high or low or 999) + 1)
     out = []
     for document in insert.docs():
         for e in document["entries"]:
-            if e["box"] == group and part in e["id"] and e.get("en") and e["status"] == "done":
+            if (e["box"] == group and re.search(part, e["id"]) and e.get("en") and e["status"] == "done"
+                    and batches.limit(e)[0] in sizes):
                 text = e["jp"] if japanese else insert.stored(e, e["en"])
+                if group.startswith(insert.BREAK_CODE):
+                    text = text.replace("{var:00}", "\n")
+                text = textcodec.TOKEN.sub("マクサ" if japanese else "Macsa", text)
                 text = re.sub(r"%-?\d*s", "マクサ" if japanese else "Macsa", text)
                 text = re.sub(r"%-?\d*[dD]", "12", text).replace("%%", "%")
                 data = insert.raw(text, e["id"]).replace(b"\xff\x00\x00\x00", b"\n")
@@ -137,13 +149,19 @@ def main():
         parts = [h for h in helpers.split("+") if h != "-"]
         swap = [h for h in parts if h != "loot"]
         load, shows = "dofile(ROOT .. 'tools/debug/{}.lua')\n", ""
+        for s in [s for s in swap if s.startswith("poke:")]:      # poke:ADDRESS=BITS, both hex
+            swap.remove(s)
+            address, _, bits = s.partition(":")[2].partition("=")
+            shows += f"POKE = {{ 0x{address}, 0x{bits} }}\n" + load.format("poke")
         for i, s in enumerate([s for s in swap if s.startswith("show:")]):
             swap.remove(s)
-            _, group, x, ys = s.split(":")
+            _, group, x, ys, *size = s.split(":")                # show:GROUP:X:Y[-Y][:[WIDTHx]HEIGHT of the canvas]
+            width, _, height = "".join(size).rpartition("x")
             y1, _, y2 = ys.partition("-")
             text = folder / f"show{i}.txt"
             text.write_text("".join(f"{t.hex()}\n" for t in show_texts(group, japanese)), encoding="ascii", newline="\n")
-            shows += (f"SHOW = {{ file = [[{text}]], x = {x}, y1 = {y1}, y2 = {y2 or y1} }}\n" + load.format("show"))
+            shows += (f"SHOW = {{ file = [[{text}]], x = {x}, y1 = {y1}, y2 = {y2 or y1}, "
+                      f"w = {width or 'nil'}, h = {height or 'nil'} }}\n" + load.format("show"))
         lua = folder / "route.lua"
         lua.write_text(shows + load.format("drawlog") + load.format("loot") * ("loot" in parts) +
                        "".join(f"SWAP = '{s}'\n" + load.format("swap") for s in swap), encoding="utf-8", newline="\n")
@@ -161,7 +179,8 @@ def main():
 
     def key(name):
         parts = [h for h in routes[name][1].split("+") if h != "-"]
-        used = {"drawlog", "warp"} | {h if h == "loot" else "show" if h.startswith("show:") else "swap" for h in parts}
+        kinds = {h.partition(":")[0] for h in parts}
+        used = {"drawlog", "warp"} | {k if k in ("loot", "show", "poke") else "swap" for k in kinds}
         text = "\t".join(routes[name]) + "".join((ROOT / f"tools/debug/{f}.lua").read_text(encoding="utf-8")
                                                  for f in sorted(used))
         return hashlib.sha1((stamp + text).encode()).hexdigest()

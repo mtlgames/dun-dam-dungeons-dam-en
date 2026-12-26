@@ -104,6 +104,8 @@ MIN_CUT, LONG_NAMES, NAME_FIELD = 14, 18, 36
 # FIX instead: the blanks fill exactly N bytes, up to a width in pixels; a longer name pushes the columns right.
 SQUAD_CUT = "ｽ".encode("cp932")[0]   # "'s " in the squad name (tools/font_en.py, LIGATURES)
 SQUAD_NAME_FUNC = 0x02035FF0         # r0 squad, r1 buffer, r2 name source
+SQUAD_NAME = 0x02035FA8              # the same with the squad's number in r0
+SQUAD_ROOM = 41                      # px a name may have before "'s Squad" (41 px) in the party panel (82 px, FIT_SQUAD)
 # A string that starts with TIGHT (the font's 0 px blank) is drawn with its letters 1 px closer (MISSION_ROWS).
 DRAW_TEXT, TIGHT = 0x0206FE0C, 0xB0
 PAD = f"""
@@ -112,6 +114,7 @@ PAD = f"""
     b set_name                  @ RESIDENT + 8: r0 name, r1 record or 0 (flags of cmp r1, #0 still set)
     b leader_name               @ RESIDENT + 12: r0 squad, r1 buffer
     b tight_text                @ RESIDENT + 16: r1 text layer, r2 text item: DRAW_TEXT, tighter after a TIGHT byte
+    b fit_squad                 @ RESIDENT + 20: r0 squad, r1 buffer, r2 name source: SQUAD_NAME, bare if too wide
 pad_name:
     push {{r4, r5, r6, r7, r8, lr}}
     cmp r0, #0
@@ -301,7 +304,43 @@ tight_text:
     bl {DRAW_TEXT}
     strh r5, [r4, #0x3c]
     pop {{r4, r5, r6, pc}}
-wide_px:                       @ r6, r12 = a two-byte character -> r12 = its advance
+fit_squad:
+    push {{r4, r5, r6, r7, r8, lr}}
+    mov r4, r1
+    bl {SQUAD_NAME}
+    mov r5, #0                  @ px of the name
+    adr r7, widths
+squad_char:
+    ldrb r6, [r4]
+    cmp r6, #0
+    popeq {{r4, r5, r6, r7, r8, pc}}
+    cmp r6, #{SQUAD_CUT}
+    beq squad_end
+    mov r8, #1
+    cmp r6, #0x81
+    blo squad_one
+    cmp r6, #0xa0
+    blo squad_two
+    cmp r6, #0xe0
+    bhs squad_two
+squad_one:
+    sub r12, r6, #0x20
+    ldrb r12, [r7, r12]
+    b squad_px
+squad_two:
+    ldrb r12, [r4, #1]
+    mov r8, #2
+    bl wide_px
+squad_px:
+    add r5, r5, r12
+    add r4, r4, r8
+    b squad_char
+squad_end:
+    cmp r5, #{SQUAD_ROOM}
+    movgt r6, #0
+    strbgt r6, [r4]
+    pop {{r4, r5, r6, r7, r8, pc}}
+wide_px:                      @ r6, r12 = a two-byte character -> r12 = its advance
     cmp r6, #0x82               @ 82 4f-9a: full-width digits and letters (an item's "+5"), drawn like ASCII
     bne kana
     cmp r12, #0x4f
@@ -382,11 +421,14 @@ MISSION_BOX = [(at + 4 * i, old, new) for at in (0x020F0FC8, 0x020F0FD0) for i, 
 
 # Status pages: a change of member wipes the numbers with rectangles that began at 48, 55, 183 and 56, over the end of
 # "Discontent", "Knowledge", "Toughness" and "Leader Skill". They begin behind the labels now (62 or 190), and end where
-# they did. tools/cut_labels.py finds labels cut like this.
+# they did; so does the one of the gear page (48, now 52), which cut "Defense". tools/cut_labels.py finds such labels.
 STATUS_WIPES = [(0x02068C1C, 0xE3A01030, 0xE3A0103E), (0x02068C28, 0xE1A03001, 0xE3A03022),    # x 62, width 34
                 (0x02068C40, 0xE3A01037, 0xE3A0103E), (0x02068C48, 0xE3A03040, 0xE3A03039),    # x 62, width 57
                 (0x02068C60, 0xE3A010B7, 0xE3A010BE), (0x02068C68, 0xE3A03040, 0xE3A03039),    # x 190, width 57
-                (0x02069AC0, 0xE3A01038, 0xE3A0103E)]                                          # x 62
+                (0x02069AC0, 0xE3A01038, 0xE3A0103E),                                          # x 62
+                (0x020693FC, 0xE3A01030, 0xE3A01034), (0x02069408, 0xE1A03001, 0xE3A0302C)]    # x 52, width 44
+# The party panel (82 px) and the members list (95 px): "MWMWMWMW's Squad" is 105 px, so a wide name stands alone.
+FIT_SQUAD = [(at, branch_link(at, SQUAD_NAME), branch_link(at, RESIDENT + 20)) for at in (0x020DC560, 0x020BA9CC)]
 # Status page: the original's own ASCII label "cost", with a capital like its neighbours.
 COST_LABEL = [(0x0209B808, *struct.unpack("<2I", b"costCost"))]
 # Message boxes: a page is wiped 220 px wide, but the box holds 224 (its canvas is 232 wide, the text starts at 8) and
@@ -395,7 +437,7 @@ MESSAGE_WIPE = [(0x0204A8D0, 0xE3A030DC, 0xE3A030E0)]
 # Bestiary: a description is wiped 210 px (lines 1-2) and 200 px wide, from 8; English lines have up to 239. The
 # column of resistances at 192 is wiped 32 px wide; "Vulnerable" has 53.
 BESTIARY_WIPES = [(0x02053AA0, 0xE3A03020, 0xE3A03040),
-(0x02053CD8, 0xE3A030D2, 0xE3A030F8), (0x02053DE0, 0xE3A030C8, 0xE3A030F8)]
+                  (0x02053CD8, 0xE3A030D2, 0xE3A030F8), (0x02053DE0, 0xE3A030C8, 0xE3A030F8)]
 
 # Daily report, building rows: three digits go behind the 6-letter label (tools/insert.py, REPORT_TEMPLATE).
 REPORT_DIGITS = [(0x020B9AE8, 0xE2800004, 0xE2800006)]  # add r0, r0, #4 -> #6
@@ -438,10 +480,20 @@ PAD_CUTS = ([(at, old, 0xE1A00000) for at, old in (
 # use the whole 64-byte frame.
 EQUIP_NAME = [(at, 0xE28D1020, 0xE28D1000) for at in (0x020B6EA0, 0x020B6EAC)]   # add r1, sp, #0
 
-MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 = 0xE1A00004, 0xE1A00006, 0xE284000C
+# Status page while choosing gear, "110 > 110": two centred strings, "   　%3d" and "%3d　   ", whose three spaces are as wide
+# as three digits in the original (21 px). English spaces are 4 px: six for the right number. The left one keeps its three
+# and so stands 4 px further from its label: "Toughness" ends where three digits begin. (The wide blanks, bytes 0xB0-0xBC,
+# won't do: the game's centring counts them as 0 px.)
+COMPARE = [(0x0209B710 + 4 * i, old, new) for i, (old, new) in enumerate(zip(
+    struct.unpack("<3I", b"   \x81\x40%3d\0\0\0\0"), struct.unpack("<3I", b"      \x81\x40%3d\0")))]
+# The worn gear is written from x 88 (128 - 40) in a cell of 68-248: "Unbowed Fangbeast Greatshield" is 162 px. From 84.
+WORN_GEAR = [(0x020B625C, 0xE3E01027, 0xE3E0102B), (0x020B6264, 0xE2812022, 0xE2812026)]  # mvn r1, #43; add r2, r1, #38
+
+MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 =0xE1A00004, 0xE1A00006, 0xE284000C
 LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000, 0xE7C43000)
 PATCHES = {  # module (overlay number): [(address, old word, new word)]
     "arm9": UNALIGNED_CODES + MISSION_LIST + ITEM_COLUMNS + STATUS_WIPES + BESTIARY_WIPES + MESSAGE_WIPE + COST_LABEL
+    + COMPARE
     + [(0x0206E39C, 0xEB00069A, branch_link(0x0206E39C, RESIDENT + 16)),            # the one call of DRAW_TEXT
        (PAD_FUNC, 0xE92D4010, branch(PAD_FUNC, RESIDENT)),
        (0x020341FC, 0x059F1028, branch(0x020341FC, RESIDENT + 8))]           # the hero's setter: set_name
@@ -449,7 +501,7 @@ PATCHES = {  # module (overlay number): [(address, old word, new word)]
     + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000, 0xE7C43000), MOV_R0_R4, 195, 0x0206CA40)
     + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000, 0xE7C63000), MOV_R0_R6, 160, 0x0206CAAC),
     5: REPORT_DIGITS,
-    6: MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
+    6: FIT_SQUAD + WORN_GEAR + MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
     + moved([(0x020B6EFC, 0xE350001C)], 0x1C)
     + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000, 0xE2800002), ADD_R0_R4_12, 182, 0x020B6F2C),
 }

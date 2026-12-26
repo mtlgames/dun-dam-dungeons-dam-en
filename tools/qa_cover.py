@@ -26,6 +26,8 @@ DRAW = re.compile(r"DRAW \S+ (\S+) \S+ \S+ (\S+) (\S+) (?:\S+ ){3}([0-9a-f]+)$",
 LINES = 8
 WILD = re.compile(rb"\xff[\x00\x01]\x04\x00|\xff\x01\x03\x00..|\xff\xff\x00\x00\x00|%-?\d*[sSdD]", re.S)
 BREAK = b"\xff\x00\x00\x00"
+NUMBER = re.compile(rb"[ \xb0-\xbc]*-?\d+$")                 # "Quality 35": the label and its number in one text
+COLUMNS = re.compile(rb"[ \xb0-\xbc]{2,}")                  # a row with its columns in one text: name, blanks, "Free"
 BLANKS = re.compile(rb"^[ \xb0-\xbc]+|[ \xb0-\xbc]+$")     # padding (tools/engine.py, PAD)
 
 
@@ -98,6 +100,8 @@ def main():
             for line in blocks(text):
                 if line not in drawn_by:
                     pieces = {line} | set(line.split(b"\n"))
+                    pieces |= {c for p in pieces for c in COLUMNS.split(p) if c}
+                    pieces |= {NUMBER.sub(b"", p) for p in pieces}
                     hits = set().union(*(plain.get(BLANKS.sub(b"", p), set()) for p in pieces))
                     drawn_by[line] = hits | {i for i, rule in wild if any(rule.match(p) for p in pieces)}
                 got |= drawn_by[line]

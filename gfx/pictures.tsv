@@ -1,0 +1,246 @@
+# The tutorial pictures (TownBg.fbe 131-223): number, box, what is drawn there (tools/pictures.py explains the verbs)
+135	8,6,96,12	light |Macsa's Squad
+135	0,178,256,13	light Macsa's Squad: Defense battle begins!
+136	8,6,96,12	light |Macsa's Squad
+136	0,178,256,13	light Macsa's Squad: Victory!
+139	8,6,96,12	light |Macsa's Squad
+140	144,144,84,13	outline Macsa's Squad
+141	144,144,84,13	outline Macsa's Squad
+142	144,144,84,13	outline Macsa's Squad
+142	0,0,44,14	outline Dam
+142	60,26,136,13	light |Slash
+142	16,144,84,13	outline Enemy Party
+143	0,0,44,14	outline Smithy
+143	16,144,84,13	outline Enemy Party
+144	3,3,80,58	dark =late_assign/s02
+144	10,86,68,13	dark =late_assign/s02
+144	10,110,68,13	dark =late_assign/s02
+144	10,134,68,13	dark =late_assign/s02
+144	10,158,68,13	dark =late_assign/s02
+144	122,106,96,13	dark =late_assign/s02
+144	210,0,46,18	shot late_assign/s02
+145	3,3,80,58	dark =late_assign/s02
+145	10,90,42,13	dark =late_assign/s06
+145	10,106,42,13	dark =late_details1/s08
+145	10,122,42,13	dark =late_details1/s08
+145	10,138,42,13	dark =late_details1/s08
+145	10,154,42,13	dark =late_details1/s08
+145	91,8,98,13	dark =late_details1/s08
+145	194,0,62,18	shot late_details1/s08
+146	3,3,80,58	dark =late_assign/s02
+146	10,90,42,13	dark =late_assign/s06
+146	10,106,42,13	dark =late_details1/s08
+146	10,122,42,13	dark =late_details1/s08
+146	10,138,42,13	dark =late_details1/s08
+146	10,154,42,13	dark =late_details1/s08
+146	91,8,98,13	dark =late_details1/s08
+146	194,0,62,18	shot late_details1/s08
+146	82,98,138,13	dark =late_details1/s08
+147	0,0,256,16	shot organize/s08
+147	0,16,256,16	shot late_missions/s06@0,16
+148	0,0,256,16	shot organize/s08
+148	64,67,150,13	dark Town Defense
+148	24,96,206,14	dark Hold the town and fight off attacking
+148	24,110,206,14	dark monsters. Needs combat power.
+148	24,124,206,13	dark Town Defense: 1
+149	3,3,80,58	dark =late_assign/s02
+149	10,86,68,13	dark =late_assign/s00
+149	10,110,68,13	dark =late_assign/s00
+149	10,134,68,13	dark =late_assign/s00
+149	10,158,68,13	dark =late_assign/s00
+149	122,106,96,13	dark =late_assign/s02
+149	210,0,46,18	shot late_assign/s02
+150	3,3,80,58	dark =late_assign/s02
+150	92,0,164,18	shot formation/s02
+150	64,102,48,12	light ATK
+151	194,0,62,18	shot late_details1/s08
+151	64,102,48,12	light ATK
+152	3,3,80,58	dark =late_assign/s02
+152	92,0,164,18	shot formation2/s05
+152	64,102,48,12	light ATK
+153	3,3,80,58	dark =late_assign/s02
+153	10,86,68,13	dark =late_assign/s00
+153	10,110,68,13	dark =late_assign/s00
+153	10,134,68,13	dark =late_assign/s00
+153	10,158,68,13	dark =late_assign/s00
+153	122,106,96,13	dark =late_assign/s02
+153	210,0,46,18	shot late_assign/s02
+154	0,0,256,192	shot pages/s00
+155	0,0,256,192	shot pages/s16
+156	0,0,256,192	shot pages/s13
+157	0,0,256,192	shot pages/s15
+158	0,0,256,192	shot pages/s03
+159	0,0,256,192	shot pages/s14
+160	0,0,256,192	shot pages/s11
+160	8,18,90,13	light Natana
+162	3,3,80,58	dark =late_assign/s02
+162	10,90,42,13	dark =late_assign/s06
+162	10,106,42,13	dark =late_details1/s08
+162	10,122,42,13	dark =late_details1/s08
+162	10,138,42,13	dark =late_details1/s08
+162	10,154,42,13	dark =late_details1/s08
+162	91,8,98,13	dark =late_details1/s08
+162	210,0,46,18	shot late_assign/s02
+163	3,3,80,58	dark =late_assign/s02
+163	10,90,42,13	dark =late_assign/s06
+163	10,106,42,13	dark =late_details1/s08
+163	10,122,42,13	dark =late_details1/s08
+163	10,138,42,13	dark =late_details1/s08
+163	10,154,42,13	dark =late_details1/s08
+163	91,8,98,13	dark =late_details1/s08
+163	194,0,62,18	shot late_details1/s08
+163	82,98,138,13	dark ~Tunnel 13 Monster Sweep
+163	82,114,138,13	dark ~Tunnel 13 Gate Destruction
+163	82,130,138,13	dark ~Tunnel 13 Mana Source Hunt
+163	82,146,138,13	dark ~Tunnel 13 Burrow Survey
+164	3,3,80,58	dark =late_assign/s02
+164	10,90,42,13	dark =late_assign/s06
+164	10,106,42,13	dark =late_details1/s08
+164	10,122,42,13	dark =late_details1/s08
+164	10,138,42,13	dark =late_details1/s08
+164	10,154,42,13	dark =late_details1/s08
+164	91,8,98,13	dark =late_details1/s08
+164	194,0,62,18	shot late_details1/s08
+164	82,98,138,13	dark ~Tunnel 13 Monster Sweep
+164	82,114,138,13	dark ~Tunnel 13 Gate Destruction
+164	82,130,138,13	dark ~Tunnel 13 Mana Source Hunt
+164	82,146,138,13	dark ~Tunnel 13 Burrow Survey
+165	3,3,80,58	dark =late_assign/s02
+165	10,90,42,13	dark =late_assign/s06
+165	10,106,42,13	dark =late_details1/s08
+165	10,122,42,13	dark =late_details1/s08
+165	10,138,42,13	dark =late_details1/s08
+165	10,154,42,13	dark =late_details1/s08
+165	91,5,98,30	dark =late_assign2/s11
+165	210,0,46,18	shot late_assign/s02
+166	3,3,80,58	dark =late_assign/s02
+166	10,86,68,13	dark =late_assign/s02
+166	10,110,68,13	dark =late_assign/s02
+166	10,134,68,13	dark =late_assign/s02
+166	10,158,68,13	dark |Temple
+166	122,106,96,13	dark =late_assign/s02
+166	210,0,46,18	shot late_assign/s02
+167	0,0,256,16	shot organize/s08
+167	0,16,256,16	shot late_missions/s06@0,16
+168	0,0,256,16	shot organize/s08
+168	0,16,256,16	shot late_assign2/s10@0,16
+169	0,0,256,16	shot organize/s08
+169	64,67,150,13	dark Tunnel 13 Gate Destruction
+169	24,96,206,14	dark Destroy the gate that summons
+169	24,110,206,14	dark monsters. Needs combat power.
+169	24,124,206,13	dark Invading: 1
+170	0,0,256,16	shot organize/s08
+170	64,67,150,13	dark Tunnel 13 Monster Sweep
+170	24,96,206,14	dark Clear the dungeon of monsters.
+170	24,110,206,14	dark Needs combat power.
+170	24,124,206,13	dark Invading: 1
+171	3,3,80,58	dark =late_assign/s02
+171	10,90,42,13	dark =late_assign/s06
+171	10,106,42,13	dark =late_details1/s08
+171	10,122,42,13	dark =late_details1/s08
+171	10,138,42,13	dark =late_details1/s08
+171	10,154,42,13	dark =late_details1/s08
+171	91,8,98,13	dark =late_details1/s08
+171	210,0,46,18	shot late_assign/s02
+172	3,3,80,58	dark =late_assign/s02
+172	10,90,42,13	dark =late_assign/s06
+172	10,106,42,13	dark =late_details1/s08
+172	10,122,42,13	dark =late_details1/s08
+172	10,138,42,13	dark =late_details1/s08
+172	10,154,42,13	dark =late_details1/s08
+172	91,8,98,13	dark =late_details1/s08
+172	194,0,62,18	shot late_details1/s08
+172	82,98,138,13	dark ~Tunnel 13 Mine
+172	82,114,138,13	dark ~Tunnel 13 Treasure Hunt
+172	82,130,138,13	dark ~Tunnel 13 Combat Training
+172	82,146,138,13	dark ~Tunnel 21 Mine
+173	3,3,80,58	dark =late_assign/s02
+173	10,90,42,13	dark =late_assign/s06
+173	10,106,42,13	dark =late_details1/s08
+173	10,122,42,13	dark =late_details1/s08
+173	10,138,42,13	dark =late_details1/s08
+173	10,154,42,13	dark =late_details1/s08
+173	91,8,98,13	dark =late_details1/s08
+173	194,0,62,18	shot late_details1/s08
+173	82,98,138,13	dark ~Tunnel 13 Mine
+173	82,114,138,13	dark ~Tunnel 13 Treasure Hunt
+173	82,130,138,13	dark ~Tunnel 13 Combat Training
+173	82,146,138,13	dark ~Tunnel 21 Mine
+174	3,3,80,58	dark =late_assign/s02
+174	10,90,42,13	dark =late_assign/s06
+174	10,106,42,13	dark =late_details1/s08
+174	10,122,42,13	dark =late_details1/s08
+174	10,138,42,13	dark =late_details1/s08
+174	10,154,42,13	dark =late_details1/s08
+174	91,8,98,13	dark =late_details1/s08
+174	194,0,62,18	shot late_details1/s08
+174	82,98,138,13	dark ~Tunnel 13 Mine
+174	82,114,138,13	dark ~Tunnel 13 Treasure Hunt
+174	82,130,138,13	dark ~Tunnel 13 Combat Training
+174	82,146,138,13	dark ~Tunnel 21 Mine
+175	0,0,256,16	shot organize/s08
+175	0,16,256,16	shot late_missions/s06@0,16
+176	0,0,256,16	shot organize/s08
+176	64,67,150,13	dark Tunnel 13 Combat Training
+176	24,96,206,14	dark Live combat drills to build up
+176	24,110,206,14	dark strength. Best: Lv 3+
+176	24,124,206,13	dark Exploring: 1
+177	0,0,256,16	shot organize/s08
+177	64,67,150,13	dark Tunnel 13 Treasure Hunt
+177	24,96,206,14	dark Seek monster relics and riches.
+177	24,110,206,14	dark Best: Explorer, Lv 3+
+177	24,124,206,13	dark Exploring: 1
+178	0,0,256,16	shot organize/s08
+178	64,67,150,13	dark Tunnel 13 Mine
+178	24,96,206,14	dark Mine for ore.
+178	24,110,206,14	dark Best: Miner, Artisan, Lv 3+
+178	24,124,206,13	dark Exploring: 1
+181	0,178,256,13	light Macsa's Squad: Chest found!
+182	8,6,96,12	light |Macsa's Squad
+182	0,178,256,13	light Macsa's Squad: Chest found!
+184	144,144,84,13	outline Macsa's Squad
+185	144,144,84,13	outline Macsa's Squad
+185	60,26,136,13	light |Chest found!
+186	3,3,80,58	dark =late_assign/s02
+186	10,86,68,13	dark =late_assign/s01
+186	10,110,68,13	dark =late_assign/s01
+186	10,134,68,13	dark =late_assign/s01
+186	10,158,68,13	dark =late_assign/s01
+186	122,106,96,13	dark =late_assign/s02
+186	210,0,46,18	shot late_assign/s02
+187	3,3,80,58	dark =late_assign/s02
+187	210,0,46,18	shot late_assign/s02
+188	3,3,80,54	dark =late_assign/s02
+188	20,64,118,12	dark Life Potion S
+188	20,83,60,12	dark Left
+188	148,143,43,12	dark
+188	102,143,26,12	copy 48,0
+188	102,143,26,12	dark |OK
+188	148,143,43,12	dark |Cancel
+189	64,24,150,13	dark Life Potion S
+189	64,40,28,13	dark +Owned
+189	24,64,206,14	dark A potion that restores a little life.
+192	20,158,70,12	light |Close
+192	115,158,40,12	light Water
+192	150,178,106,13	light
+192	222,178,34,13	light +OK: Select a spot on the route
+194	20,158,70,12	light |Close
+194	115,158,40,12	light Water
+194	150,178,106,13	light
+194	210,178,46,13	light +Set the amount to start the water release
+195	20,158,70,12	light |Close
+195	115,158,40,12	light Water
+195	60,178,196,13	light
+195	107,178,149,13	light +Set the amount to start the water release
+196	0,178,256,13	light
+196	4,178,252,13	light !! WARNING !! Water flow approaching
+203	144,144,84,13	outline Enemy Party
+205	8,6,96,12	light |Macsa's Squad
+206	8,6,96,12	light |Macsa's Squad
+207	8,6,96,12	light |Macsa's Squad
+208	8,6,96,12	light |Macsa's Squad
+209	8,6,96,12	light |Macsa's Squad
+211	144,144,84,13	outline Macsa's Squad
+212	144,144,84,13	outline Macsa's Squad
+214	8,6,96,12	light |Macsa's Squad
+223	144,144,84,13	outline Macsa's Squad

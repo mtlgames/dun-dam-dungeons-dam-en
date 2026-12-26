@@ -41,6 +41,11 @@ local kind, num = (SCENE or ""):match("^(%a+)_(%d+)$")
 local name = (SCENE or ""):match("^%a+_(%a+)$")
 kind = kind or (SCENE or ""):match("^(%a+)_") or SCENE
 num = tonumber(num)
+local mode                       -- facility_N_M: facility N opened in its mode M (docs/re/flow.md, Facilities)
+if kind == "facility" and not num then
+  num, mode = SCENE:match("^facility_(%d+)_(%d+)$")
+  num, mode = tonumber(num), tonumber(mode)
+end
 
 if kind == "event" then
   event = num
@@ -146,6 +151,39 @@ local function rich()
   memory.writedword(PLAYER + 0x1920, progress + (10 - math.floor(progress / 0x2000) % 16) * 0x2000)
 end
 
+-- --var STRESS=1 (with RICH): the widest of everything. All 6 x 100 gear slots of the depot full, the items with the
+-- longest names first, the widest prefixes, +9, some worn; every member named with eight wide letters; the most money.
+-- Gear: 4 bytes {kind + 16 * N of "+N", row, prefix, quality}, an array of 100 for each kind (docs/re/flow.md).
+local GEAR = { { 3, 0xefa, 178, { 145, 22, 56, 147 } }, { 4, 0x108a, 32, { 29, 26, 13, 14 } },
+               { 5, 0x121a, 64, { 60, 63, 59, 41 } }, { 6, 0x13aa, 64, { 60, 63, 59 } },
+               { 7, 0x153a, 64, { 60, 63, 41, 59 } }, { 8, 0x16ca, 27, { 23, 24, 14, 15 } } }
+local PREFIXES = { 48, 37, 30, 64, 55 }
+local MEMBERS, MEMBER, NAME_BYTES = 0x10, 0x34, 16      -- ten records that start with the name; the hero's name is at 0
+local stress_done = false
+local function stress()
+  memory.writedword(PLAYER + 0x1938, 9999999)
+  if stress_done then return end
+  stress_done = true
+  for _, g in ipairs(GEAR) do
+    local kind, at, rows, widest = g[1], g[2], g[3], g[4]
+    for i = 0, 99 do
+      local row = widest[i + 1] or math.floor(i * rows / 100) + 1
+      local a = PLAYER + at + 4 * i
+      memory.writebyte(a, kind + 16 * 9)
+      memory.writebyte(a + 1, row)
+      memory.writebyte(a + 2, PREFIXES[i % #PREFIXES + 1])
+      memory.writebyte(a + 3, i % 3 == 0 and 35 or 100)
+    end
+  end
+  local function rename(a)
+    if memory.readbyte(a) == 0 then return false end
+    for i = 0, NAME_BYTES - 1 do memory.writebyte(a + i, i < 8 and (i % 2 == 0 and 0x4d or 0x57) or 0) end
+    return true
+  end
+  rename(PLAYER)
+  for m = 0, 9 do rename(PLAYER + MEMBERS + MEMBER * m) end
+end
+
 -- The daily report (ov5) shows its pages from story steps 2 (level up, town funds), 4, 8 (items to take home) and 18 on.
 local STORY_STEP = 0x020ae9a8
 
@@ -172,15 +210,24 @@ end
 
 -- The bestiary and the encyclopedia are one screen with a mode word (0, 1); facility 9 of the scene list is mode 1.
 local BESTIARY, ENCYCLOPEDIA = 8, 9
-local OPEN_BOOK = 0x020bb788      -- ov6: r1 = {owner, mode, ...}
-if facility == ENCYCLOPEDIA then
-  L.on_exec(OPEN_BOOK, function() memory.writedword(r(1) + 4, 1) end)
+-- The other facilities have one too (docs/re/flow.md, Facilities). Opener (ov6) = offset of the mode in the struct at r1.
+local OPEN = { [0x020bb788] = 4, [0x020bb00c] = 4, [0x020bb9ec] = 4, [0x020bb368] = 4, [0x020b7eac] = 0,
+               [0x020b9c4c] = 0 }
+if facility == ENCYCLOPEDIA then mode = 1 end
+if mode then
+  for open, at in pairs(OPEN) do
+    L.on_exec(open, function()
+      L.log(string.format("FACILITY %08x mode %d", open, memory.readdword(r(1) + at)))
+      memory.writedword(r(1) + at, mode)
+    end)
+  end
 end
 
 local swapped = false
 L.on_exec(CHANGE_PHASE, function()
   local p = r(0)
   if RICH and p ~= PHASE.title then rich() end
+  if STRESS and (p == PHASE.town or p == PHASE.organize or p == PHASE.night) then stress() end
   if PROGRESS and (p == PHASE.town or p == PHASE.organize or p == PHASE.night) then
     progress()
     if kind == "menu" then reached = true end   -- no tutorial at the late step, so its hook does not run

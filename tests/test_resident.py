@@ -14,7 +14,7 @@ import insert  # noqa: E402
 BUF, SRC, STACK, END = 0x02100000, 0x02101000, 0x02110000, 0x02120000
 HERO = 0x020ACB78    # the hero's name
 ADVANCE = 6          # every ASCII glyph of the made-up font
-PAD_NAME, FIX_NAME, SET_NAME, LEADER_NAME, TIGHT_TEXT = 0, 4, 8, 12, 16
+PAD_NAME, FIX_NAME, SET_NAME, LEADER_NAME, TIGHT_TEXT, FIT_SQUAD = 0, 4, 8, 12, 16, 20
 Z = 1 << 30
 
 
@@ -31,8 +31,8 @@ def call(entry, *args, name=b"", flags=0):
     mu.mem_write(engine.RESIDENT, engine.resident(Font()))
     # the game's squad name function, as far as leader_name cares: a string at r0 into r1
     stub = "copy: ldrb r2, [r0], #1; strb r2, [r1], #1; cmp r2, #0; bne copy; bx lr"
-    mu.mem_write(engine.SQUAD_NAME_FUNC, bytes(
-        keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(stub, engine.SQUAD_NAME_FUNC)[0]))
+    for at in (engine.SQUAD_NAME_FUNC, engine.SQUAD_NAME):
+        mu.mem_write(at, bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(stub, at)[0]))
     mu.mem_write(SRC, name + b"\0")
     mu.mem_write(BUF, name + b"\0" if entry == FIX_NAME else b"\xee" * 64)
     mu.mem_write(HERO, b"\xee" * 16)
@@ -115,6 +115,14 @@ def test_leader_name_cuts_the_squad_suffix():
         assert cstr(call(LEADER_NAME, SRC, BUF, name=name + suffix)[0]) == name
     assert suffix[0] == engine.SQUAD_CUT
     assert cstr(call(LEADER_NAME, SRC, BUF, name=b"none")[0]) == b"none"
+
+
+def test_fit_squad_drops_the_suffix_behind_wide_names_only():
+    suffix = insert.SQUAD_SUFFIX[1].encode("cp932")
+    for name in (b"", b"Carzii", b"MWMWMWMW", "ソあ".encode("cp932"), "ソあいう".encode("cp932"), "Ａｂ".encode("cp932")):
+        fits = width(name) <= engine.SQUAD_ROOM
+        assert cstr(call(FIT_SQUAD, SRC, BUF, name=name + suffix)[0]) == name + suffix * fits
+    assert cstr(call(FIT_SQUAD, SRC, BUF, name=b"none")[0]) == b"none"
 
 
 def test_marked_strings_are_drawn_tighter():

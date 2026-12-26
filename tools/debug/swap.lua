@@ -33,10 +33,13 @@ local swaps = {
 -- sweep:TABLE:FROM-TO hands the screen the table's next rows at every redraw: each row it asks for becomes the next one
 -- not shown yet, the same one until the screen has been quiet for 10 frames. The getters take the row in r0
 -- (docs/re/flow.md, Tables).
-local GETTER = { ["013"] = 0x0203ee18, ["032"] = 0x0203ee30, ["000"] = 0x0203ee64, ["011"] = 0x0203ee7c,
-                 ["029"] = 0x0203ee94, ["003"] = 0x0203eeac, ["010"] = 0x0203eec4, ["015"] = 0x0203f3d0,
-                 ["028"] = 0x0203f248, ["044"] = 0x0203f7c8, ["045"] = 0x0203f800, ["046"] = 0x0203f7e4,
-                 ["047"] = 0x0203f81c, attack = 0x0203f838, attack_help = 0x0203f854 }
+local GETTER = { ["013"] = 0x0203ee18, ["032"] = 0x0203ee30, ["029"] = 0x0203ee64, ["011"] = 0x0203ee7c,
+                 ["003"] = 0x0203ee94, ["010"] = 0x0203eeac, ["000"] = 0x0203eec4, ["015"] = 0x0203f3d0,
+                 ["028"] = 0x0203f230, ["012"] = 0x0203eedc, ["044"] = 0x0203f7c8, ["045"] = 0x0203f800, ["046"] = 0x0203f7e4,
+                 ["047"] = 0x0203f81c, attack = 0x0203f838, attack_help = 0x0203f854,
+                 -- ExplanationData by file: name the item table beside it and both get the same row
+                 expl0 = 0x0203fa64, expl1 = 0x0203fa78, expl2 = 0x0203fa8c, expl3 = 0x0203faa0, expl4 = 0x0203fab4,
+                 expl5 = 0x0203fac8, expl8 = 0x0203fadc, expl9 = 0x0203fb18 }
 local function sweep(tables, from, to)
   local rows, next_row, last = {}, from, -100
   local function give()

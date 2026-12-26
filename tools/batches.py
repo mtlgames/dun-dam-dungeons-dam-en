@@ -71,9 +71,9 @@ ENTRIES = "entries"  # script/*.json: a list of entries, or an object holding it
 BREAKS = re.compile(r"\n|\{var:00\}|\{end:000000\}")
 LITERAL_BREAKS = {"myu0_turitest_038", "myu0_turitest_039"}
 
-# Widest text a code draws, in px: the hero's or a recruit's name (8 letters on the name screen), an inserted unit or
-# mission name, a number per digit.
-DRAWN = {"{var:04}": 56, "{ctl:0": 90, "%s": 90, "%S": 56, "%d": 24, "%D": 24}
+# Widest text a code draws, in px: the hero's or a recruit's name (8 letters on the name screen, W and M are 8 wide), an
+# inserted unit or mission name, a number per digit.
+DRAWN = {"{var:04}": 64, "{ctl:0": 90, "%s": 90, "%S": 64,"%d": 24, "%D": 24}
 # "Height %8s", "Inflow %8s": filled with a database string that is always shorter than its field ("30m", "5 lines")
 SHORT_FIELDS = {"overlay06@0x020eec20", "overlay06@0x020eec2c"}
 BOXES = ROOT / "docs/boxes.tsv"

@@ -59,6 +59,9 @@ def cuts(log, font):
     alive, left, pending, out = {}, {}, [], set()
     for kind, frame, layer, rest in LINE.findall(log):
         frame, parts = int(frame), rest.split()
+        for key, _, data, rect in [p for p in pending if frame - p[1] > SOON]:
+            out.add((data, key[1], key[2], rect))
+        pending = [p for p in pending if frame - p[1] <= SOON]
         if kind == "DRAW":
             _, _, x, y, flags, spacing, leading, text = parts
             x, flags = int(x), int(flags, 16)
@@ -89,9 +92,6 @@ def cuts(log, font):
                     pending = [p for p in pending if p[0] != key]
                 elif len(rest_of) < before:
                     pending.append((key, frame, data, (rx, ry, rw, rh)))
-        for key, since, data, rect in [p for p in pending if frame - p[1] > SOON]:
-            out.add((data, key[1], key[2], rect))
-        pending = [p for p in pending if frame - p[1] <= SOON]
     return out
 
 
