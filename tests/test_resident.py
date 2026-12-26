@@ -32,11 +32,11 @@ def call(entry, *args, name=b"", flags=0):
     # the game's squad name function, as far as leader_name cares: a string at r0 into r1
     stub = "copy: ldrb r2, [r0], #1; strb r2, [r1], #1; cmp r2, #0; bne copy; bx lr"
     for at in (engine.SQUAD_NAME_FUNC, engine.SQUAD_NAME, engine.GEAR_NAME):
-        mu.mem_write(at, bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(stub, at)[0]))
+        mu.mem_write(at, engine.assemble(stub, at))
     # the menu functions behind button_plate: the label's x goes to BUF, the plate comes back as its size (99: by bytes)
     for at, code in ((engine.LABEL_AT, f"mov r3, #{BUF}; str r1, [r3]; mov r0, #1; bx lr"), (engine.PLATE, "bx lr"),
                      (engine.PLATE_BY_BYTES, "mov r0, #99; bx lr")):
-        mu.mem_write(at, bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(code, at)[0]))
+        mu.mem_write(at, engine.assemble(code, at))
     mu.mem_write(SRC, name + b"\0")
     mu.mem_write(BUF, name + b"\0" if entry == FIX_NAME else b"\xee" * 64)
     mu.mem_write(HERO, b"\xee" * 16)
@@ -171,8 +171,7 @@ def test_marked_strings_are_drawn_tighter():
         mu.mem_write(engine.RESIDENT, engine.resident(Font()))
         stub = ("ldrsh r0, [r1, #0x3c]; strh r0, [r1, #0x40]; ldrsh r0, [r2, #0x14]; strh r0, [r1, #0x44]; mov r0, #7;"
                 "mov r3, #0; mov r2, #0; bx lr")
-        mu.mem_write(engine.DRAW_TEXT, bytes(
-            keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(stub, engine.DRAW_TEXT)[0]))
+        mu.mem_write(engine.DRAW_TEXT, engine.assemble(stub, engine.DRAW_TEXT))
         mu.mem_write(SRC, (text or b"") + b"\0")
         mu.mem_write(layer + 0x3C, (2).to_bytes(2, "little"))
         mu.mem_write(item + 4, (SRC if text else 0).to_bytes(4, "little"))
@@ -193,7 +192,7 @@ def test_the_squad_panel_shows_short_trait_names():
         mu.mem_map(0x02000000, 0x200000)
         mu.mem_write(engine.RESIDENT, engine.resident(Font()))
         mu.mem_write(engine.TRAIT, bytes(
-            keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(f"ldr r0, [pc]; bx lr; .word {record}", engine.TRAIT)[0]))
+            engine.assemble(f"ldr r0, [pc]; bx lr; .word {record}", engine.TRAIT)))
         mu.mem_write(record + 6, bytes([family]))
         mu.reg_write(arm_const.UC_ARM_REG_SP, STACK)
         mu.reg_write(arm_const.UC_ARM_REG_LR, END)

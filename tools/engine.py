@@ -771,10 +771,21 @@ PATCHES = {  # module (overlay number): [(address, old word, new word)]
 }
 
 
+def assemble(code, at):
+    """ARM code at `at`. Keystone now and then raises on code it takes on the next call ("invalid operand", "missing CPU
+    feature"), so an error gets two more tries with a new assembler."""
+    for attempt in range(3):
+        try:
+            return bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(code, at)[0])
+        except keystone.KsError:
+            if attempt == 2:
+                raise
+
+
 def resident(font):
     """The code the patches jump to, with the advance of every one-byte glyph (ASCII, half-width kana: the blanks and
     ligatures) of the English font (nftr.Font) behind it."""
-    code = bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(PAD, RESIDENT)[0])
+    code = assemble(PAD, RESIDENT)
     widths = bytes(font.widths(font.cmap[c])[2] if c in font.cmap else 0 for c in range(0x20, 0xE0))
     return code + widths + bytes(-len(widths) % 4)
 

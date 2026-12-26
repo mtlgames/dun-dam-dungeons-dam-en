@@ -32,8 +32,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   build/dun-dam_en.nds --warp tools/debug/warp.lua --out DIR --jobs 10 --frames 1500 --var TOWN_PRESSES=26`; old states
   carry old code.
 - **`explore.py` reads files from `build/marker.nds` unless given `--rom`**; pass the ROM the state was made with.
-- **`tests/test_resident.py` failed once** inside the assembler library (keystone, "invalid operand") while other jobs ran;
-  it passed in every run since, and 60 builds of the same code were identical. Run it again before looking for a cause.
+- **Keystone raises now and then** on code it takes the next time ("invalid operand", "missing CPU feature"; seen twice
+  in `tests/test_resident.py`, 60 builds were identical): assemble through `engine.assemble`, which tries three times.
 - **Open bugs:** none known. Accepted: a typed name of 8 wide letters ("WWWWWWWW's Squad") loses its "'s Squad" in narrow
   lists; the name screen's green highlight is two tiles narrower than its page label; layout quirks of the original
   itself, listed in `docs/visual-qa-brief.md`.
