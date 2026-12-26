@@ -65,6 +65,9 @@ Standing non-bugs, `ok`:
   before the number; the name plate missing on the second box of a speech; one line of narration on the box's second row;
 - "Tired" and "Upset" side by side without a gap (three states at once are rare), "Processed Material" in two small lines,
   the NEXT button over a tutorial picture, an item row without a real item ("Faber", "Base Max", "Display Max");
+- a line half covered by the message box of a tutorial ("Exploring: 1" then looks like "Exploring* 1"), the header "Mission
+  Details" over the mission list, the ATK tab's place, "%5S" in menu_show_* sheets, a quote that begins or ends on another page,
+  the last tile of a route while a line is still being typed, "Heavy Synth Leather" (ruled), the Japanese in the company logo;
 - a one-word last line in a description, a name's honorific or a price on a line of its own;
 - a description's last letter close to the panel's right edge, as long as the whole letter can be read;
 - "*" or "Macsa" in place of a name, a number or a building in `menu_show_*`, and "%-6S" there: the strings are shown

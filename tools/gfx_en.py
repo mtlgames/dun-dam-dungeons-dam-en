@@ -174,7 +174,7 @@ def money(img, en, key, cell):
     img.paste(gfx.draw_cell(table[cell][len(objs):], shift, files(name)[tiles]), (0, 0))  # without the lettering
     room = max(o[0] + o[2] for o in objs) - min(o[0] for o in table[cell]) - 8  # from x 7 to the outline's end
     ink, w = fit(en, room, [dict(font=BIG, space=3), dict(font=SMALL)])
-    x, y = 6 + 1, 1
+    x, y = 6 + 1, 3                                # in the middle of the plate, on the line of the number beside it
     put(img, around(ink), x, y, 1)
     put(img, ink, x, y, 52)
     put(img, {(a, b) for a, b in ink if b >= 6}, x, y, 50)

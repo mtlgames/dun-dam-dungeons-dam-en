@@ -743,6 +743,12 @@ WORN_GEAR = [(0x020B625C, 0xE3E01027, 0xE3E0102B), (0x020B6264, 0xE2812022, 0xE2
 # With "+5" behind it that name is 174 px and left its end on the pages after it: the six rows (64-byte buffer) go TIGHT.
 WORN_GEAR += [(at, branch_link(at, GEAR_NAME), branch_link(at, RESIDENT + 24))
               for at in (0x020B6D18, 0x020B6D4C, 0x020B6D80, 0x020B6DB4, 0x020B6DE8, 0x020B6E1C)]
+# The last screen: "Fin." ends at the screen's edge (right-aligned, narrower letters), 4 px further left; the original
+# misspells the studio in "2009 AQUIRE" (D18). RIDEON stands under ACQUIRE: 28 px of blanks (two of 12 and a space).
+END_SCREEN = [(0x020ED8C8, 0xE3A02080, 0xE3A0207C)]                           # mov r2, #0x80: its right end
+END_SCREEN += [(0x020F1C10 + 4 * i, old, new) for i, (old, new) in enumerate(zip(
+    struct.unpack("<6I", b"2009 AQUIRE\n     RIDEON\0"),
+    struct.unpack("<6I", b"2009 ACQUIRE\n\xBC\xBC RIDEON\0\0")))]
 
 MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 =0xE1A00004, 0xE1A00006, 0xE284000C
 LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000, 0xE7C43000)
@@ -756,7 +762,7 @@ PATCHES = {  # module (overlay number): [(address, old word, new word)]
     + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000, 0xE7C43000), MOV_R0_R4, 195, 0x0206CA40)
     + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000, 0xE7C63000), MOV_R0_R6, 160, 0x0206CAAC),
     5: REPORT_DIGITS,
-    6: SHOUT_LINE + SQUAD_TRAITS + EMPTY_LIST + FIT_SQUAD + WORN_GEAR + MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
+    6: END_SCREEN + SHOUT_LINE +SQUAD_TRAITS + EMPTY_LIST + FIT_SQUAD + WORN_GEAR + MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
     + moved([(0x020B6EFC, 0xE350001C)], 0x1C)
     + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000, 0xE2800002), ADD_R0_R4_12, 182, 0x020B6F2C),
 }

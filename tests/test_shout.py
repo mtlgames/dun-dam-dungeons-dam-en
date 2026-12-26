@@ -13,6 +13,8 @@ import leafcache  # noqa: E402
 OPEN_WINDOW, CLOSE_WINDOW, SHOUT = 15, 16, 2
 WIDTH = 232 - 8 - engine.SHOUT_IN + 1      # the canvas from the first pixel on; a line's last px is letter spacing
 
+FIRST_ROW = 216                            # its right end is beside a notch of the border
+
 
 def shouted():
     entries = {e["id"]: e for d in insert.docs() for e in d["entries"]}
@@ -33,5 +35,6 @@ def shouted():
 def test_shout_lines_fit():
     entries = list(shouted())
     assert len(entries) > 300
-    wide = [(e["id"], line) for e in entries for line in e["en"].split("\n") if batches.width(line, e) > WIDTH]
+    wide = [(e["id"], line) for e in entries for row, line in enumerate(e["en"].split("\n"))
+            if batches.width(line, e) > (WIDTH if row else FIRST_ROW)]
     assert not wide
