@@ -3,8 +3,11 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Done: all phases passed (2026-12-26). `release/DunDam_EN_v1.0.zip` (xdelta patch + README, patched ROM
-  SHA-1 0e0465b37e784701b4cb29ed5dc2f86716a36968) is built and verified; publishing is the owner's call. Last build:
-  `build/dun-dam_en.nds`, smoke ok.
+  SHA-1 0e0465b37e784701b4cb29ed5dc2f86716a36968) is published (2026-12-27, D21):
+  https://github.com/mtlgames/dun-dam-dungeons-dam-en/releases/tag/v1.0, in a public repo.
+- **Cleaned after publishing** with `tools/clean.py --yes`: `build/`, `tools/xdelta3/` and most of `work/` are gone;
+  states, saves, translator batches and QA records stay. Run `tools/build.py` before anything that needs the ROM,
+  `fetch_emu.py xdelta3` before a release, and the tours again (`docs/qa.md`) before the phase 8 and 9 checks.
 - **Done:** repo wired; recon in `docs/re/`; debug tool `tools/debug/` (warps to every scene, string viewer `view.py`,
   save editor `save.py`, `explore.py` for keys and touches from a state); identity build; extraction to `script/`;
   insertion, engine patches, English font, all text boxes measured; the whole script translated (20,850 entries),
@@ -12,8 +15,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   toured and reviewed on screen, its layout bugs fixed (`docs/re/insert.md`, Layout changes of phases 7 and 8).
 - **How phase 9 was proven:** `python -X utf8 tools/release.py --version 1.0 --force` (needs `work/`: verdicts, coverage
   logs). Agent playtests of the candidate and their rulings: `docs/bugs.md`; the wording fixes that came out of them and
-  of the last reviews were checked by the tours and reviewers, not replayed by a playtester. No `gh release create`, no
-  change of the repo's visibility without the owner.
+  of the last reviews were checked by the tours and reviewers, not replayed by a playtester. No further
+  `gh release create` without the owner.
 - **Review agent:** `codex` (D19). `work/tl/own.tsv` overrides a reviewer's English by id (last line wins) in
   `review.py fixes`; look there when a fix doesn't take.
 - **How phase 6 was proven:** `python -X utf8 tools/translate_check.py`. The reports and verdicts are in `work/`

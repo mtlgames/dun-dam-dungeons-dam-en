@@ -28,3 +28,4 @@ D1-D7 come from the owner's standing answers for unattended runs (2026-12-25).
 | D18 | 2026-12-26 | Last screen: the original writes "2009 AQUIRE" | as printed, corrected | "2009 ACQUIRE" (unattended default): the staff roll itself ends with ACQUIRE; same rule as D11. |
 | D19 | 2026-12-26 | Review agent from phase 9 on (replaces D7's review agent) | antigravity, codex | `codex`: the harness names it for this run, and it wins over D7. |
 | D20 | 2026-12-26 | Title in the console's menu (NDS banner) | stay Japanese, English | "Dun-Dam / Dungeons & Dam / ACQUIRE" in all six language slots, the Japanese one included (unattended default under D5). |
+| D21 | 2026-12-27 | Publish v1.0 | - | The owner asked to publish, then clean up: repo public, GitHub release v1.0. Lifts D6's ban for v1.0 only; ask before any later release. |
