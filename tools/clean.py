@@ -1,6 +1,6 @@
 """clean.py: free disk space in a published project by deleting what can be rebuilt or downloaded again.
 
-Deletes build/, out/, output*/, work/ except KEEP (states, translator batches, decrypted EBOOT, QA gate records and the
+Deletes build/, out/, output*/, work/ except KEEP (states, translator batches, review reports, decrypted EBOOT, QA gate records and the
 sheets their manifests hash), .pytest_cache/, .venv/, __pycache__/, and emulator downloads
 (a tools/ subdirectory with an .exe or .dll at its top). Only paths git ignores and doesn't track; a tools/ subdirectory
 holding a BIOS or Firmware folder is kept. rom/, release/, saves and savestates are never touched.
@@ -16,7 +16,7 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-KEEP = ("states", "saves", "tl", "exe", "qa/verdicts", "qa/story", "qa/review", "qa/plog2", "qa/manifest.tsv",
+KEEP = ("states", "saves", "tl", "review", "story", "exe", "qa/verdicts", "qa/story", "qa/review", "qa/plog2", "qa/manifest.tsv",
         "qa/manifest.tsv.build", "qa/manifest.tsv.waive")
 SAVES = {".sav", ".srm", ".state", ".mss", ".sstate", ".ppst", *(f".ds{i}" for i in range(10))}  # as in .gitignore
 
