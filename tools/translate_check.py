@@ -18,6 +18,7 @@ from pathlib import Path
 
 import batches
 import gfx_en
+import pictures
 import review
 from skill import SKILL
 
@@ -78,6 +79,10 @@ def graphics():
     out = []
     rows = re.findall(r"^\| (G\d+) \| `([\w./~]+)`(?: :(\d+)-:(\d+))?", survey, re.M)
     for ident, leaf, first, last in rows:
+        if leaf.startswith(pictures.FILE):      # whole pictures, no sprite cells: gfx/pictures.tsv, tests/test_pictures.py
+            drawn = {int(r[0]) for r in batches.tsv(ROOT / "gfx/pictures.tsv")}
+            out += [f"{ident} {pictures.FILE}/{n} has no image" for n in sorted(drawn ^ set(pictures.patches()))]
+            continue
         cells = range(int(first or 0), int(last or 0) + 1)
         done = [c for c in cells if (leaf, c) in have]
         empty = [c for c in cells if c not in done and gfx_en.originals(leaf)[c].getbbox()]
@@ -92,7 +97,7 @@ def main():
         lint = pool.submit(run, "tools/batches.py", "lint")
         story = pool.submit(run, gate, "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts",
                             "--polish", "docs/polish.md")
-        tests = pool.submit(run, "-m", "pytest", "-q", "tests/test_gfx.py")
+        tests = pool.submit(run, "-m", "pytest", "-q", "tests/test_gfx.py", "tests/test_pictures.py")
         bad = reviews() + chapters() + graphics()
         for name, job in (("lint", lint), ("story pass", story), ("graphics test", tests)):
             code, text = job.result()

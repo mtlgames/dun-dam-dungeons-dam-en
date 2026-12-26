@@ -40,9 +40,11 @@ local GETTER = { ["013"] = 0x0203ee18, ["032"] = 0x0203ee30, ["029"] = 0x0203ee6
                  -- ExplanationData by file: name the item table beside it and both get the same row
                  expl0 = 0x0203fa64, expl1 = 0x0203fa78, expl2 = 0x0203fa8c, expl3 = 0x0203faa0, expl4 = 0x0203fab4,
                  expl5 = 0x0203fac8, expl8 = 0x0203fadc, expl9 = 0x0203fb18 }
-local function sweep(tables, from, to)
+-- sweep:TABLE:FROM-TO@FRAME starts at that frame: a book tab picks its rows by kind when it opens and needs the real ones.
+local function sweep(tables, from, to, start)
   local rows, next_row, last = {}, from, -100
   local function give()
+    if L.frame < start then return end
     if L.frame - last > 10 then rows = {} end
     last = L.frame
     local row = memory.getregister("arm9.r0")
@@ -55,9 +57,16 @@ local function sweep(tables, from, to)
   for name in tables:gmatch("[^,]+") do L.on_exec(assert(GETTER[name], "swap.lua: no table " .. name), give) end
 end
 
-local tables, from, to = SWAP:match("^sweep:([%w_,]+):(%d+)%-(%d+)$")
-if tables then
-  sweep(tables, tonumber(from), tonumber(to))
+-- shopmenu:N makes the menu of any facility that of facility N (4 tavern, 5 smithy, 6 lab, 7 clinic, 8 depot; r1 of the
+-- builder in overlay 6).
+local shop = SWAP:match("^shopmenu:(%d)$")
+local tables, from, to, start = SWAP:match("^sweep:([%w_,]+):(%d+)%-(%d+)@?(%d*)$")
+if shop then
+  L.on_exec(0x020e5464, function()
+    if memory.readdword(0x020e5464) == 0xe92d4ff8 then set("r1", tonumber(shop)) end
+  end)
+elseif tables then
+  sweep(tables, tonumber(from), tonumber(to), tonumber(start) or 0)
 else
   assert(swaps[SWAP], "swap.lua: no swap " .. tostring(SWAP))()
 end

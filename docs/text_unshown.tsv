@@ -1,0 +1,6 @@
+arm9@0x0209af5c	never drawn: the name of a task, given to the task starter 0x02031440 at 0x0204acfc
+arm9@0x0209b234	never drawn: goes to 0x0205a2b4, a debug print that is only "bx lr" (call at 0x02057a00)
+arm9@0x0209b23c	never drawn: goes to 0x0205a2b4, a debug print that is only "bx lr" (call at 0x02057a98)
+overlay06@0x020f1a28	never read: the ending reads only entries +0x4c, +0x50, +0x60 and +0x64 of its table 0x020f1938; this is +0x5c
+overlay06@0x020f19b8	never read: the ending reads only entries +0x4c, +0x50, +0x60 and +0x64 of its table 0x020f1938; this is +0x58
+overlay06@0x020f1ab8	never read: the ending reads only entries +0x4c, +0x50, +0x60 and +0x64 of its table 0x020f1938; this is +0x54

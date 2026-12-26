@@ -28,7 +28,16 @@ WILD = re.compile(rb"\xff[\x00\x01]\x04\x00|\xff\x01\x03\x00..|\xff\xff\x00\x00\
 BREAK = b"\xff\x00\x00\x00"
 NUMBER = re.compile(rb"[ \xb0-\xbc]*-?\d+$")                 # "Quality 35": the label and its number in one text
 COLUMNS = re.compile(rb"[ \xb0-\xbc]{2,}")                  # a row with its columns in one text: name, blanks, "Free"
-BLANKS = re.compile(rb"^[ \xb0-\xbc]+|[ \xb0-\xbc]+$")     # padding (tools/engine.py, PAD)
+BLANKS = re.compile(rb"^[ \n\xb0-\xbc]+|[ \n\xb0-\xbc]+$")   # padding (tools/engine.py, PAD), a break added at the end
+DIGIT = rb"(?:\d|\x82[\x4f-\x58])"                           # ASCII or full-width, which the font draws alike
+# Pieces the game glues into one text without a blank between them: the text that proves each was drawn
+BOARD = rb"Raid \d+ defense: went missing"                   # "%s%d%s%s", the missing-persons board
+GLUED = {
+    "overlay06@0x020ee908": BOARD, "overlay06@0x020eeb18": BOARD, "overlay06@0x020eeca4": BOARD,
+    "arm9@0x0209b580": rb"[A-Za-z' ]+\+" + DIGIT + rb"$",    # "%s%s+%D": prefix, item and level
+    "ResultPhase.fbe/036:23": rb"Got: \w+ x" + DIGIT,        # "%s x%D"
+    **{f"arm9@0x0209b0{at:x}": rb"[A-Za-z' ]+\+%d$" % n for n, at in enumerate(range(0x60, 0x81, 8), 1)},  # worn gear
+}
 
 
 def entries():
@@ -46,7 +55,7 @@ def pattern(text):
     parts = WILD.split(text)
     if len(parts) == 1:
         return None
-    if not any(re.search(rb"[A-Za-z]{2}", p) for p in parts):
+    if not any(re.search(rb"[A-Za-z\xbd-\xbf]{2}", p) for p in parts):    # 0xBD-0xBF: "'s Squad" in narrow letters
         return False                                       # nothing left to recognise it by
     return re.compile(b".*?".join(re.escape(p) for p in parts) + rb"\Z", re.S)
 
@@ -80,7 +89,8 @@ def main():
     ap.add_argument("--missing", action="store_true")
     a = ap.parse_args()
     known = entries()
-    rows, plain, wild = {}, collections.defaultdict(set), []
+    rows, plain = {}, collections.defaultdict(set)
+    wild = [(ident, re.compile(rule)) for ident, rule in GLUED.items()]
     for ident, (e, text) in known.items():
         leaf, _, n = ident.rpartition(":")
         for line in e.get("lines") or ([int(n)] if n.isdigit() else []):

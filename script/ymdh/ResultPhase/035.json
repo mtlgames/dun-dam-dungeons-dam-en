@@ -564,7 +564,7 @@
    "id": "ResultPhase.fbe/035:62",
    "ptr": 62,
    "jp": "{ctl:03000000}{ctl:03000100}手に入れたよ。",
-   "en": "Got {ctl:03000000}{ctl:03000100}!",
+   "en": "Got: {ctl:03000000}{ctl:03000100}",
    "max": 0,
    "box": "ymdh_result_035",
    "status": "done"

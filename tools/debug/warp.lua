@@ -153,6 +153,7 @@ end
 
 -- --var STRESS=1 (with RICH): the widest of everything. All 6 x 100 gear slots of the depot full, the items with the
 -- longest names first, the widest prefixes, +9, some worn; every member named with eight wide letters; the most money.
+-- STRESS=5: the same with +5 to +1, the levels the lists of worn gear write behind the name (0x0205091c).
 -- Gear: 4 bytes {kind + 16 * N of "+N", row, prefix, quality}, an array of 100 for each kind (docs/re/flow.md).
 local GEAR = { { 3, 0xefa, 178, { 145, 22, 56, 147 } }, { 4, 0x108a, 32, { 29, 26, 13, 14 } },
                { 5, 0x121a, 64, { 60, 63, 59, 41 } }, { 6, 0x13aa, 64, { 60, 63, 59 } },
@@ -169,7 +170,7 @@ local function stress()
     for i = 0, 99 do
       local row = widest[i + 1] or math.floor(i * rows / 100) + 1
       local a = PLAYER + at + 4 * i
-      memory.writebyte(a, kind + 16 * 9)
+      memory.writebyte(a, kind + 16 * (STRESS == 1 and 9 or STRESS - i % STRESS))
       memory.writebyte(a + 1, row)
       memory.writebyte(a + 2, PREFIXES[i % #PREFIXES + 1])
       memory.writebyte(a + 3, i % 3 == 0 and 35 or 100)

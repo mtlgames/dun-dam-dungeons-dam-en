@@ -108,6 +108,8 @@ SQUAD_NAME = 0x02035FA8              # the same with the squad's number in r0
 SQUAD_ROOM = 41                      # px a name may have before "'s Squad" (41 px) in the party panel (82 px, FIT_SQUAD)
 # A string that starts with TIGHT (the font's 0 px blank) is drawn with its letters 1 px closer (MISSION_ROWS).
 DRAW_TEXT, TIGHT = 0x0206FE0C, 0xB0
+GEAR_NAME = 0x0205091C               # r0 gear record, r1 buffer: prefix, name and, up to +5, the level
+WORN_ROOM = 164                      # px of a row in the list of worn gear, x 84 to 248 (WORN_GEAR)
 PAD = f"""
     b pad_name                  @ RESIDENT
     b fix_name                  @ RESIDENT + 4: r0 NUL-terminated buffer, r1 = N, r2 = px; returns max(N, length)
@@ -115,6 +117,7 @@ PAD = f"""
     b leader_name               @ RESIDENT + 12: r0 squad, r1 buffer
     b tight_text                @ RESIDENT + 16: r1 text layer, r2 text item: DRAW_TEXT, tighter after a TIGHT byte
     b fit_squad                 @ RESIDENT + 20: r0 squad, r1 buffer, r2 name source: SQUAD_NAME, bare if too wide
+    b worn_name                 @ RESIDENT + 24: r0 gear, r1 buffer: GEAR_NAME, tight if too wide
 pad_name:
     push {{r4, r5, r6, r7, r8, lr}}
     cmp r0, #0
@@ -340,6 +343,44 @@ squad_end:
     movgt r6, #0
     strbgt r6, [r4]
     pop {{r4, r5, r6, r7, r8, pc}}
+worn_name:
+    push {{r4, r5, r6, r7, r8, lr}}
+    mov r8, r1
+    bl {GEAR_NAME}
+    mov r4, r8
+    mov r5, #0                  @ px of the name
+    adr r7, widths
+worn_char:
+    ldrb r6, [r4], #1
+    cmp r6, #0
+    beq worn_end
+    cmp r6, #0x81
+    blo worn_one
+    cmp r6, #0xa0
+    blo worn_two
+    cmp r6, #0xe0
+    bhs worn_two
+worn_one:
+    sub r12, r6, #0x20
+    ldrb r12, [r7, r12]
+    b worn_px
+worn_two:
+    ldrb r12, [r4], #1
+    bl wide_px
+worn_px:
+    add r5, r5, r12
+    b worn_char
+worn_end:
+    cmp r5, #{WORN_ROOM}
+    pople {{r4, r5, r6, r7, r8, pc}}
+worn_shift:                   @ r4 = behind the NUL: everything one byte on, TIGHT in front
+    ldrb r6, [r4, #-1]!
+    strb r6, [r4, #1]
+    cmp r4, r8
+    bhi worn_shift
+    mov r6, #{TIGHT}
+    strb r6, [r8]
+    pop {{r4, r5, r6, r7, r8, pc}}
 wide_px:                      @ r6, r12 = a two-byte character -> r12 = its advance
     cmp r6, #0x82               @ 82 4f-9a: full-width digits and letters (an item's "+5"), drawn like ASCII
     bne kana
@@ -488,6 +529,9 @@ COMPARE = [(0x0209B710 + 4 * i, old, new) for i, (old, new) in enumerate(zip(
     struct.unpack("<3I", b"   \x81\x40%3d\0\0\0\0"), struct.unpack("<3I", b"      \x81\x40%3d\0")))]
 # The worn gear is written from x 88 (128 - 40) in a cell of 68-248: "Unbowed Fangbeast Greatshield" is 162 px. From 84.
 WORN_GEAR = [(0x020B625C, 0xE3E01027, 0xE3E0102B), (0x020B6264, 0xE2812022, 0xE2812026)]  # mvn r1, #43; add r2, r1, #38
+# With "+5" behind it that name is 174 px and left its end on the pages after it: the six rows (64-byte buffer) go TIGHT.
+WORN_GEAR += [(at, branch_link(at, GEAR_NAME), branch_link(at, RESIDENT + 24))
+              for at in (0x020B6D18, 0x020B6D4C, 0x020B6D80, 0x020B6DB4, 0x020B6DE8, 0x020B6E1C)]
 
 MOV_R0_R4, MOV_R0_R6, ADD_R0_R4_12 =0xE1A00004, 0xE1A00006, 0xE284000C
 LOOP_R4 = (0xE59F2050, 0xE59F1050, 0xE1D230D0, 0xE084C000, 0xE7C43000)

@@ -21,6 +21,11 @@ arm9@0x0209b320	13	1
 arm9@0x0209b354	13	1
 arm9@0x0209b358	13	1
 arm9@0x0209b580	210	1
+arm9@0x0209b6ac	16	1
+arm9@0x0209b6b0	16	1
+arm9@0x0209b6b4	16	1
+arm9@0x0209b6b8	16	1
+arm9@0x0209b6bc	16	1
 arm9@0x0209b75c	30	1
 arm9@0x0209b760	13	1
 arm9@0x0209b770	30	1
@@ -164,7 +169,7 @@ overlay05@0x020be010	72	1
 overlay05@0x020be018	72	1
 overlay05@0x020be038	128	1
 overlay06@0x020ee904	30	1
-overlay06@0x020ee908	13	1
+overlay06@0x020ee908	50	1
 overlay06@0x020ee90c	30	1
 overlay06@0x020ee910	19	1
 overlay06@0x020ee914	30	1
@@ -231,7 +236,7 @@ overlay06@0x020eeaec	48	1
 overlay06@0x020eeaf4	64	1
 overlay06@0x020eeb00	72	1
 overlay06@0x020eeb0c	72	1
-overlay06@0x020eeb18	52	1
+overlay06@0x020eeb18	50	1
 overlay06@0x020eeb24	64	1
 overlay06@0x020eeb30	64	1
 overlay06@0x020eeb3c	64	1
@@ -262,7 +267,7 @@ overlay06@0x020eec64	78	1
 overlay06@0x020eec74	78	1
 overlay06@0x020eec84	78	1
 overlay06@0x020eec94	168	1
-overlay06@0x020eeca4	78	1
+overlay06@0x020eeca4	90	1
 overlay06@0x020eecb4	78	1
 overlay06@0x020eecc4	78	1
 overlay06@0x020eecd4	72	1

@@ -33,7 +33,8 @@ MENUS, SCENES = ROOT / "tools/debug/menus.tsv", ROOT / "tools/debug/scenes.tsv"
 ORIGINAL = "Dun-Dam - Dungeons & Dam.nds"
 # start scenes "late:SCENE": every building, mission and event unlocked; "full:SCENE": also full gear lists, the widest
 # names and the most money (warp.lua, PROGRESS and STRESS)
-KINDS = {"": [], "late": ["PROGRESS=1", "TOWN_PRESSES=0"], "full": ["PROGRESS=1", "TOWN_PRESSES=0", "STRESS=1"]}
+KINDS = {"": [], "late": ["PROGRESS=1", "TOWN_PRESSES=0"], "full": ["PROGRESS=1", "TOWN_PRESSES=0", "STRESS=1"],
+         "plus5": ["PROGRESS=1", "TOWN_PRESSES=0", "STRESS=5"]}      # gear at +5, a level lists of worn gear show
 WAIT, HOLD = 40, 8
 COLUMNS, TILES = 4, 12     # a sheet: whole frames at full size, 1030 px wide
 EMU = [sys.executable, "-X", "utf8", SKILL + "/scripts/emu.py"]
@@ -149,10 +150,11 @@ def main():
         parts = [h for h in helpers.split("+") if h != "-"]
         swap = [h for h in parts if h != "loot"]
         load, shows = "dofile(ROOT .. 'tools/debug/{}.lua')\n", ""
-        for s in [s for s in swap if s.startswith("poke:")]:      # poke:ADDRESS=BITS, both hex
+        for s in [s for s in swap if s.startswith("poke:")]:      # poke:ADDRESS=BITS or poke:ADDRESS==VALUE, all hex
             swap.remove(s)
             address, _, bits = s.partition(":")[2].partition("=")
-            shows += f"POKE = {{ 0x{address}, 0x{bits} }}\n" + load.format("poke")
+            shows += (f"POKE = {{ 0x{address}, 0x{bits.lstrip('=')}, {str(bits[0] == '=').lower()} }}\n"
+                      + load.format("poke"))
         for i, s in enumerate([s for s in swap if s.startswith("show:")]):
             swap.remove(s)
             _, group, x, ys, *size = s.split(":")                # show:GROUP:X:Y[-Y][:[WIDTHx]HEIGHT of the canvas]

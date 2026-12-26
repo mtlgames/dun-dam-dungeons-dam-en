@@ -65,6 +65,11 @@ KIN = {
     224: ((r"arm9@0x0209bb90|overlay06@0x020ee(c38|f4c)|overlay06@0x020ef158|overlay12@0x020bd(6ac|728)"), 3),
     220: ((r"overlay06@0x020ee(f00)|overlay06@0x020ef584"), 2),  # the same message box; the source has at most two lines
 }
+KIN[16] = (r"arm9@0x0209b6(ac|b0|b4|b8|bc)", 1)      # " 1" to " 5" behind a skill's name (80 px) in a column of 112
+# The missing-persons board joins "Raid " + number + " defense" + ": went missing" on a line of 224 px, or a dungeon's
+# name + ": went missing" ("%s%d%s%s", "%s%s" at overlay 6 0x020f1558).
+KIN[50] = (r"overlay06@0x020ee(908|b18)", 1)
+KIN[90] = (r"overlay06@0x020eeca4", 1)
 # Mission names stand in the mission list's second column, x = 89 to 181 (tools/engine.py, MISSION_LIST).
 KIN[92] = (r"arm9@0x0209b(960|96c|984|990|99c|9cc|9f0|a2c|a38|a44)", 1)
 KIN[81] = (r"arm9@0x0209b(948|954)", 1)      # "Town Defense", "Repair Work": the first column, x = 4 to 85
