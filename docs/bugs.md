@@ -21,3 +21,12 @@ garbled glyph or clipped box was found.
 - [x] wording - exploration tutorial: "retreat", orders elsewhere "Fall Back" - waived: the original uses two words
       (撤退 withdraw at once, 後退 walk back to the entrance)
 - [x] wording - event 87 report: a sentence runs over two pages - waived: the original splits it the same way
+
+## Visual QA of the final build (Codex reviewer)
+
+- [x] "Owned" ran over the materials table's frame -> "Have" again
+- [x] ending cards with a lone last word ("went.", "them.") -> lines rebalanced
+- [x] waived, as in the original (`work/qa/sheets_jp`): sword cursor over the keyboard tab above it; report lines whose
+      building name the forced route leaves empty; placeholders run into the next word on forced `show_` pages
+- [x] waived, not a fault: no opening quote on Chico's shout (the Japanese has only the closing one); "Beast Hair" and
+      "Beast Fur" are two materials (体毛, 毛); the Guide highlight on a route that opens no entry

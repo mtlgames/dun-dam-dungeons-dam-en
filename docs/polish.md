@@ -118,3 +118,4 @@
 - [x] DataBase.fbe/038:23 - 「ＭＰ不足時」 becomes "Low MP", which elsewhere denotes a stat condition. The other Enchant Force descriptions specify insufficient MP to perform the action. -> damage heals the ally. Short on MP? Just strikes (waived: style preference, chapter passed in round 5; the current line is accurate and fits)
 - [x] DataBase.fbe/038:73 - 「ＭＰ不足時」 repeats the ambiguous Low MP condition in the second Regenerate Assault description. -> damage heals the ally. Short on MP? Just strikes (waived: style preference, chapter passed in round 5; the current line is accurate and fits)
 - [x] DataBase.fbe/015@0x1ea6 - batch review b004: "turns damage to MP" reads like gaining MP -> (waived: gaining MP is the effect, ダメージをＭＰ化; the later story review asked for this wording)
+- [x] overlay06@0x020eea3c - story review: "Have" should be "Owned" -> (waived: the column is narrow, Owned runs over the table frame; seen in the visual QA)
