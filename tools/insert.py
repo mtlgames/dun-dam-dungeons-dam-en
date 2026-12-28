@@ -29,6 +29,9 @@ NAME_BOXES = {"myu0_name_entry_007"}
 # leaves the field blank and the screen can't be left) and the records of the eleven party members with their own names
 NAME_IDS = {"arm9@0x0209a4b8", "overlay06@0x020f0540", "overlay06@0x020f1608"} | {f"DataBase.fbe/013:{i}" for i in range(83, 94)}
 NAME_LENGTH = 8
+# A choice is copied (overlay 6, 0x020cb530) to +0x14 of a 0x34-byte record. A longer one runs over the pointer at the start
+# of the next record: DeSmuME plays on, a console stops (event 150 in v1.0). tools/batches.py checks it.
+CHOICE_BYTES = 0x34 - 0x14 - 1
 # The daily report's building rows: the game writes a label ("Damage" or "Repair", ResultPhase 036) over the start of this
 # template, then three digits at byte 6 (tools/engine.py, REPORT_DIGITS): two more blanks keep the "%" behind them.
 REPORT_TEMPLATE = "ResultPhase.fbe/021@0x4d7"

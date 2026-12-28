@@ -19,10 +19,15 @@ Code: `tools/build.py` → `tools/insert.py` (text), `tools/engine.py` (code pat
 | Set | Why |
 |---|---|
 | `UNALIGNED_CODES` (arm9) | A control code after an odd number of one-byte letters sits at an odd address; the expander (`0x020316c8`) read halfwords there, got a wrong number and called a garbage address (freeze). It reads bytes now. |
+| `EMPTY_LINE` (ov6) | A page with fewer English lines than Japanese ones leaves its last strings empty (1,691 pages). The getter `0x020496fc` returns 0 for an empty string, and the line command (`0x020cc170`) gave that to strcat, which read address 0: a data abort on a console (issue #1, "What the!? What's going on?"), nothing in DeSmuME. `add_line` adds nothing. Verified in melonDS, which froze at the same page before. Names and choices use the same getter without a guard: they must not be empty (`tests/test_resident.py`). |
 | `NAME_ENTRY` (ov6) | Name screen: 8 letters instead of 5. |
 | `0x020341fc` (arm9) | The hero's record holds 12 bytes. The setter `0x020341f8` branches to `set_name` (resident block): full-width letters and digits are stored as ASCII; kana and symbols stay two bytes. At most 10 bytes, whole characters, so a name fits every 10-byte column and 16-byte squad buffer. |
 | `RECRUIT_NAME` (ov6) | A recruit's 16-byte record had no room for the end mark after 8 two-byte letters; the name goes through the same setter. |
 | `NAME_IN_USE` (ov6) | The check for a name in use compares with strcmp: it gets the ASCII form too. |
+
+**Choices hold 31 bytes**, the hero's name included: `0x020cb530` copies them to `+0x14` of a `0x34`-byte record with strcpy,
+and a longer one runs over the next record's sprite pointer. v1.0 had four (events 93, 150, 153): a wild read in event 150,
+which stops a console. `batches.py` lint checks it (`insert.CHOICE_BYTES`).
 
 Verified: typed names, suggested names and the refusal of a used name on screen; names survive save and load.
 

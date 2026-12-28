@@ -8,8 +8,10 @@ import unicorn
 from unicorn import arm_const
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import ai33  # noqa: E402
 import engine  # noqa: E402
 import insert  # noqa: E402
+import leafcache  # noqa: E402
 
 BUF, SRC, STACK, END = 0x02100000, 0x02101000, 0x02110000, 0x02120000
 HERO = 0x020ACB78    # the hero's name
@@ -214,6 +216,49 @@ def test_a_shout_does_not_move_the_wipe_of_the_name_plate():
         mu.reg_write(arm_const.UC_ARM_REG_LR, END)
         mu.emu_start(engine.RESIDENT + 48, END, count=20)
         assert mu.reg_read(arm_const.UC_ARM_REG_R1) == plate
+
+
+def test_an_empty_line_is_added_without_reading_address_0():
+    strcat = ("end: ldrb r2, [r0], #1; cmp r2, #0; bne end; sub r0, r0, #1;"
+              "copy: ldrb r2, [r1], #1; strb r2, [r0], #1; cmp r2, #0; bne copy; bx lr")
+    for line, page in ((SRC, b"Flames.\nTown"), (0, b"Flames.\n")):
+        mu = unicorn.Uc(unicorn.UC_ARCH_ARM, unicorn.UC_MODE_ARM)
+        mu.mem_map(0x02000000, 0x200000)      # nothing at 0: a read there raises, as it stops a console
+        mu.mem_write(engine.RESIDENT, engine.resident(Font()))
+        mu.mem_write(engine.STRCAT, engine.assemble(strcat, engine.STRCAT))
+        mu.mem_write(BUF, b"Flames.\n\0")
+        mu.mem_write(SRC, b"Town\0")
+        mu.reg_write(arm_const.UC_ARM_REG_R0, BUF)
+        mu.reg_write(arm_const.UC_ARM_REG_R1, line)
+        mu.reg_write(arm_const.UC_ARM_REG_LR, END)
+        mu.emu_start(engine.RESIDENT + 52, END, count=200)
+        assert cstr(mu.mem_read(BUF, 64)) == page
+    (at, old, new), = engine.EMPTY_LINE
+    assert old == engine.branch_link(at, engine.STRCAT) and new == engine.branch_link(at, engine.RESIDENT + 52)
+
+
+def test_only_message_lines_become_empty():
+    """The getter of script strings returns 0 for an empty one. The line command is guarded (EMPTY_LINE), names and choices
+    are not, so no string that the original fills may be empty unless only the line command shows it."""
+    checked = 0
+    scripts = {path: ai33.instructions(data) for pack in ("EventScriptPack.fbe", "CharaScriptPack.fbe", "ShopScriptPack.fbe")
+               for path, data in leafcache.leaves(pack) if data[:4] == b"AI33"}
+    for d in insert.docs():
+        if d["format"] != "ymdh":
+            continue
+        emptied = set()
+        for e in d["entries"]:
+            if e.get("lines") and e.get("en"):
+                parts = insert.split_page(e["en"].encode("cp932", "replace"), e["lines"])
+                emptied |= {n for n, s in zip(e["lines"], parts) if not s}
+        if not emptied:
+            continue
+        code = scripts[d["source"].rsplit("/", 1)[0] + "/000"]
+        users = {n: {op for _, op, args in code if args and args[0] == (1, n) and op in (ai33.LINE, ai33.NAME, ai33.CHOICE)}
+                 for n in emptied}
+        assert all(ops == {ai33.LINE} for ops in users.values()), (d["source"], users)
+        checked += len(emptied)
+    assert checked > 1600
 
 
 def test_squad_names_fit_their_16_byte_buffers():

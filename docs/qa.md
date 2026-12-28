@@ -8,6 +8,9 @@ Everything goes to `work/qa/` (gitignored). `python -X utf8 tools/qa_check.py` p
 2. `python -X utf8 tools/menutour.py --jobs 6` runs every route of `tools/debug/menus.tsv` from cold-boot states
    (`work/qa/menus`). Routes on the original, for comparison: `--rom "rom/Dun-Dam - Dungeons & Dam.nds" --out
    work/qa/menus_jp`.
+   Both tours load `tools/debug/nullread.lua` and fail on an access through a null pointer: a console stops there, DeSmuME
+   does not (issue #1). `python -X utf8 tools/debug/melon.py ROM --exe melonDS.exe --out DIR --keys ...` plays a route in
+   melonDS, which stops like the console; play the opening there before a release.
 3. `tools/qa_cover.py --missing`, `tools/cut_labels.py`, `tools/runon.py`, `tools/ink_check.py`, `tools/gfx_seen.py`: text
    coverage, labels cut by a wipe, names cut or run together by a small buffer, centred labels, redrawn sprites.
 4. `python -X utf8 tools/qa_sheets.py`, then the reviewer:

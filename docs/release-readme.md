@@ -33,7 +33,7 @@ this patch, keep the old code in memory and will show wrong text. Normal in-game
 
 ## Notes
 
-- Tested in DeSmuME. Not tried on real hardware.
+- Tested in DeSmuME, the opening also in melonDS. Not tried on real hardware by us.
 - A typed name of 8 wide letters ("WWWWWWWW") loses the "'s Squad" after it in narrow lists.
 - The green highlight on the name screen is slightly narrower than its page label.
 

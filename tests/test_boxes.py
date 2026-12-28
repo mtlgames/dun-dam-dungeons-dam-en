@@ -21,6 +21,14 @@ def test_every_string_has_a_box():
     assert all(min(batches.limit(e)) > 0 for e in shown)
 
 
+def test_a_choice_fits_its_record():
+    entry = ENTRIES["EventScriptPack.fbe/001/150~11/001:55"]
+    assert any("record" in p for p in batches.width_problems(entry, "A. Let's think about it together"))
+    choices = [e for e in ENTRIES.values() if e["box"].endswith("_choice") and e["en"]]
+    assert len(choices) > 50
+    assert not [e["id"] for e in choices if batches.width_problems(e, e["en"])]
+
+
 def test_groups_with_their_own_limits_have_one_per_string():
     limited = {r[0] for r in batches.tsv(batches.LIMITS)}
     own = {r[0] for r in batches.tsv(batches.BOXES) if r[4].startswith("own limits")}

@@ -33,6 +33,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import engine
 import font_en
 import insert
 import marker
@@ -250,6 +251,11 @@ def width_problems(entry, en):
             out.append(f"over the {insert.NAME_LENGTH} letter limit")
     elif entry.get("max") and len(textcodec.encode_text(en)) > entry["max"]:
         out.append(f"over the {entry['max']} byte limit")
+    if entry["box"].endswith("_choice"):
+        # the hero's name can take NAME_BYTES of it
+        stored = insert.stored(entry, en).replace("{var:04}", "X" * engine.NAME_BYTES)
+        if (size := len(textcodec.encode_text(stored))) > insert.CHOICE_BYTES:
+            out.append(f"{size} bytes, a choice's record holds {insert.CHOICE_BYTES}")
     return out
 
 

@@ -120,6 +120,7 @@ SHORT_TRAITS = ["ATK↑", "DEF↑", "HP↑", "MP↑", "MATK↑", "MDEF↑", "ACC
 MESSAGE_LINE = 0x0204A314            # r0 window, r1 string, r2 flag: types one line
 MESSAGE_NAME = 0x0204A35C            # r0 window, r1 string: the name plate's text, 8 px left of where the lines start
 SHOUT_IN = 3                         # px (SHOUT_LINE)
+STRCAT = 0x0201C950                  # r0 string, r1 string to add (EMPTY_LINE)
 LABEL_AT, LABEL_X = 0x0204E684, 19  # r0 menu item, r1 x, r2 y of its label; the x behind the key icon
 PAD = f"""
     b pad_name                 @ RESIDENT
@@ -135,6 +136,7 @@ PAD = f"""
     b short_trait               @ RESIDENT + 40: r0 trait number -> pointer to a pointer to its short name
     b message_name              @ RESIDENT + 44: r0 window, r1 name -> MESSAGE_NAME, its x not moved by a shout
     b plate_x                   @ RESIDENT + 48: r1 where the window's lines start -> where its name plate does
+    b add_line                  @ RESIDENT + 52: r0 page, r1 line or 0 -> STRCAT, nothing for 0
 pad_name:
     push {{r4, r5, r6, r7, r8, lr}}
     cmp r0, #0
@@ -549,6 +551,10 @@ plate_x:
     moveq r1, #8
     sub r1, r1, #8
     bx lr
+add_line:
+    cmp r1, #0
+    bxeq lr
+    b {STRCAT:#x}
 widths_at:
     .word widths
 wide_px:                   @ r6, r12 = a two-byte character -> r12 = its advance
@@ -678,6 +684,11 @@ MESSAGE_WIPE = [(0x0204A8D0, 0xE3A030DC, 0xE3A030E0),
 # message_line starts it SHOUT_IN px further in. The name plate is drawn at that x - 8: message_name moves it back first.
 SHOUT_LINE = [(0x020CC2D0, branch_link(0x020CC2D0, MESSAGE_LINE), branch_link(0x020CC2D0, RESIDENT + 36)),
               (0x020CC4B4, branch_link(0x020CC4B4, MESSAGE_NAME), branch_link(0x020CC4B4, RESIDENT + 44))]
+# A page with fewer English lines than Japanese ones leaves its last strings empty (tools/insert.py, split_page), and the
+# getter of a script's strings (0x020496fc) returns 0 for an empty one. The script's line command added that to the page
+# with strcat, which read address 0: nothing lies there, so a console stops with a data abort (issue #1, the prologue's
+# fifth page). DeSmuME reads zeros and plays on; melonDS stops too (tools/debug/melon.py). add_line adds nothing.
+EMPTY_LINE = [(0x020CC17C, branch_link(0x020CC17C, STRCAT), branch_link(0x020CC17C, RESIDENT + 52))]
 SQUAD_TRAITS = [(0x020DC670, branch_link(0x020DC670, TRAIT), branch_link(0x020DC670, RESIDENT + 40))]
 # Bestiary: a description is wiped 210 px (lines 1-2) and 200 px wide, from 8; English lines have up to 239. The
 # column of resistances at 192 is wiped 32 px wide; "Vulnerable" has 53.
@@ -765,7 +776,7 @@ PATCHES = {  # module (overlay number): [(address, old word, new word)]
     + call_fix(0x0206CA18, (0xE59F2040, 0xE59F1040, 0xE1D230D0, 0xE084C000, 0xE7C43000), MOV_R0_R4, 195, 0x0206CA40)
     + call_fix(0x0206CA84, (0xE59F2068, 0xE59F1068, 0xE1D230D0, 0xE086C000, 0xE7C63000), MOV_R0_R6, 160, 0x0206CAAC),
     5: REPORT_DIGITS,
-    6: END_SCREEN + SHOUT_LINE +SQUAD_TRAITS + EMPTY_LIST + FIT_SQUAD + WORN_GEAR + MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
+    6: END_SCREEN + SHOUT_LINE + EMPTY_LINE + SQUAD_TRAITS + EMPTY_LIST + FIT_SQUAD + WORN_GEAR + MISSION_ROWS + MISSION_BOX + NAME_ENTRY + RECRUIT_NAME + NAME_IN_USE + LIST_CUT + SQUAD_COLUMN + PAD_CUTS + EQUIP_NAME
     + moved([(0x020B6EFC, 0xE350001C)], 0x1C)
     + call_fix(0x020B6F04, (0xE59F2048, 0xE59F1048, 0xE1D230D0, 0xE084C000, 0xE2800002), ADD_R0_R4_12, 182, 0x020B6F2C),
 }

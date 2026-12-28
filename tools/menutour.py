@@ -35,6 +35,8 @@ ORIGINAL = "Dun-Dam - Dungeons & Dam.nds"
 # names and the most money (warp.lua, PROGRESS and STRESS)
 KINDS = {"": [], "late": ["PROGRESS=1", "TOWN_PRESSES=0"], "full": ["PROGRESS=1", "TOWN_PRESSES=0", "STRESS=1"],
          "plus5": ["PROGRESS=1", "TOWN_PRESSES=0", "STRESS=5"]}      # gear at +5, a level lists of worn gear show
+# routes whose forced rows or loot make the original read through null pointers too, at the same places (compared 2026-12-28)
+MADE_UP = {"report_loot", "report_loot31", "sweep_charms", "sweep_feet", "sweep_tools2"}
 WAIT, HOLD = 40, 8
 COLUMNS, TILES = 4, 12     # a sheet: whole frames at full size, 1030 px wide
 EMU = [sys.executable, "-X", "utf8", SKILL + "/scripts/emu.py"]
@@ -168,7 +170,7 @@ def main():
                       f"w = {width or 'nil'}, h = {height or 'nil'}, step = {16 if '/' in group else 'nil'} }}\n"
                       + load.format("show"))
         lua = folder / "route.lua"
-        lua.write_text(shows + load.format("drawlog") + load.format("loot") * ("loot" in parts) +
+        lua.write_text(shows + load.format("drawlog") + load.format("nullread") +load.format("loot") * ("loot" in parts) +
                        "".join(f"SWAP = '{s}'\n" + load.format("swap") for s in swap), encoding="utf-8", newline="\n")
         code = pool.run_cmd([*EMU, str(a.rom), "--out", str(folder), "--debugger", "--state-in",
                              str(state(out / "_states", scene)), "--route", str(folder / "route.txt"), "--script",
@@ -185,7 +187,7 @@ def main():
     def key(name):
         parts = [h for h in routes[name][1].split("+") if h != "-"]
         kinds = {h.partition(":")[0] for h in parts}
-        used = {"drawlog", "warp"} | {k if k in ("loot", "show", "poke") else "swap" for k in kinds}
+        used = {"drawlog", "nullread", "warp"} | {k if k in ("loot", "show", "poke") else "swap" for k in kinds}
         text = "\t".join(routes[name]) + "".join((ROOT / f"tools/debug/{f}.lua").read_text(encoding="utf-8")
                                                  for f in sorted(used))
         return hashlib.sha1((stamp + text).encode()).hexdigest()
@@ -198,7 +200,13 @@ def main():
     for name, result in sorted(bad.items()):
         print(name, result, sep="\t")
     print(f"menutour.py: {len(results) - len(bad)} of {len(names)} routes ran, rom {a.rom}")
-    return 1 if bad or unreached else 0
+    nulls = [(n, line) for n in names if (out / n / "log.txt").is_file()
+             for line in re.findall(r"^NULL.*", (out / n / "log.txt").read_text(encoding="utf-8"), re.M)
+             if n not in MADE_UP]
+    for name, line in nulls:
+        print(name, line, sep="\t")
+    print(f"menutour.py: {len(nulls)} accesses through a null pointer (tools/debug/nullread.lua)")
+    return 1 if bad or unreached or nulls else 0
 
 
 if __name__ == "__main__":

@@ -37,7 +37,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **`explore.py` reads files from `build/marker.nds` unless given `--rom`**; pass the ROM the state was made with.
 - **Keystone raises now and then** on code it takes the next time ("invalid operand", "missing CPU feature"; seen twice
   in `tests/test_resident.py`, 60 builds were identical): assemble through `engine.assemble`, which tries three times.
-- **Open bugs:** none known. Accepted: a typed name of 8 wide letters ("WWWWWWWW's Squad") loses its "'s Squad" in narrow
+- **Issue #1 (2026-12-28), fixed in the source, not released:** v1.0 freezes on consoles and in melonDS at the prologue's
+  page after "What the!? What's going on?", and could at any page with fewer English lines than Japanese ones. Cause and
+  fix: `docs/re/insert.md`, EMPTY_LINE. The sweep for the same kind of fault found a second one: four choices too long for
+  their record (events 93, 150, 153), reworded; their chapters need the story pass again. Not confirmed on hardware. Next, for the owner: a v1.1 release and the reply to the
+  reporter; the phase 8 and 9 checks need the tours and review of the new build first (`docs/qa.md`).
+- **melonDS** (`tools/debug/melon.py`) shows faults DeSmuME hides; it is not in the repo:
+  pass its exe with `--exe` (1.1 was used).
+- **Open bugs:** issue #1 until a release carries its fix. Accepted: a typed name of 8 wide letters ("WWWWWWWW's Squad") loses its "'s Squad" in narrow
   lists; the name screen's green highlight is two tiles narrower than its page label; layout quirks of the original
   itself, listed in `docs/visual-qa-brief.md`.
 - **Waiting on the user:** (not blocking) keyboard input in the DeSmuME window was not tried by hand; scripted input

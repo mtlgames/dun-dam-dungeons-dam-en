@@ -31,6 +31,9 @@ FRAMES = 600, 500          # a run: at most this many frames per script, plus th
 #                            type themselves out, 7 frames a letter, and are played three times)
 BATCH = 160                # messages one emulator plays before the next batch
 TOUR_LUA = ROOT / "tools/debug/tour.lua"
+NULL_LUA = ROOT / "tools/debug/nullread.lua"      # accesses that stop a console, not DeSmuME
+# the tour's own: the wait command asks after a scene (0x020ae614) that the tour skipped; the original does the same here
+NO_SCENE = "lr=020c59e4", "lr=020c59f4"
 
 
 def scripts(rom):
@@ -51,7 +54,7 @@ def scripts(rom):
 
 def engine_hash(rom):
     """What every script shares: code, overlays, font and the tour itself."""
-    h = hashlib.sha1(bytes(rom.arm9) + bytes(rom.arm9OverlayTable) + TOUR_LUA.read_bytes())
+    h = hashlib.sha1(bytes(rom.arm9) + bytes(rom.arm9OverlayTable) + TOUR_LUA.read_bytes() + NULL_LUA.read_bytes())
     for overlay in rom.loadArm9Overlays().values():
         h.update(bytes(overlay.data))
     h.update(rom.getFileByName("FontData.NFTR"))
@@ -136,7 +139,7 @@ def main():
         listing.write_text("".join(f"{n} {known[n][0]} {known[n][1]} {count(n)}\n" for n in batch), encoding="ascii",
                            newline="\n")
         total = sum(map(count, batch))
-        pool.run_cmd(emu(a.rom, run, "--state-in", str(state), "--script", str(TOUR_LUA),
+        pool.run_cmd(emu(a.rom, run, "--state-in", str(state), "--script", str(TOUR_LUA), "--script", str(NULL_LUA),
                          "--var", f"JOBS='{listing.as_posix()}'", "--var", f"STATE='{state.as_posix()}'",
                          "--timeout", str(300 + 3 * total),
                          "--frames", str(FRAMES[0] * len(batch) + FRAMES[1] * total)), run / "emu.txt", 600 + 3 * total)
@@ -159,7 +162,13 @@ def main():
         print(name, said[-1] if said else "never ran", sep="\t")
     print(f"tour.py: {len(names) - len(bad)} of {len(names)} scripts ran to their last message "
           f"({len(todo)} toured now), rom {a.rom}")
-    return 1 if bad else 0
+    nulls = [(n, line) for n in names if (out / n / "log.txt").is_file()
+             for line in re.findall(r"^NULL.*", (out / n / "log.txt").read_text(encoding="utf-8"), re.M)
+             if not line.endswith(NO_SCENE)]
+    for name, line in nulls:
+        print(name, line, sep="\t")
+    print(f"tour.py: {len(nulls)} accesses through a null pointer (tools/debug/nullread.lua)")
+    return 1 if bad or nulls else 0
 
 
 if __name__ == "__main__":

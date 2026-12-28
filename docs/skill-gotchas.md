@@ -38,6 +38,12 @@ One line each: the skill reference file it belongs in, then the fact.
 - platform-nds.md: moving where a window's lines start also moves every wipe computed from the same field (name plate, page); compare the DRAW and CLEAR logs of both ROMs after such a patch, the screenshots of the next frame look fine.
 - emulator-qa.md: names copied into small stack buffers lose their end or run into the next string only on the screens that copy them; scan the draw log for "starts like a known name but isn't one" (this repo's `tools/runon.py`).
 - emulator-qa.md: a wider hyphen or percent glyph changes line widths everywhere; rerun the text lint right after any font edit.
+- platform-nds.md §Real hardware: DeSmuME reads zeros through a null pointer, a console (and melonDS with the JIT off) stops
+  with a data abort. Emptied strings are the usual source: a string getter that returns the length or 0 gives 0 for "".
+  Hook ARM9 accesses to 0-0xffffff during the tours (this repo's `tools/debug/nullread.lua`), skipping 0x18-0x37 (ARM7
+  BIOS), and play the opening in melonDS before a release (`tools/debug/melon.py`).
+- pipeline.md §Width gate: a line that fits in pixels can still be too long in bytes for the record the game copies it to
+  (choices: 32 bytes); narrow English letters pass the width gate at 33. Find the strcpy target's size per text group.
 - assets/release.py: a harness that re-runs the phase check needs `--force` (the version's files exist after the first
   run) and `stdin=subprocess.DEVNULL` in every subprocess call, hooks/guard_bash.py's page_shots included.
 - references/translation.md §Review: a different review agent on an already passed game reopens many findings; budget
