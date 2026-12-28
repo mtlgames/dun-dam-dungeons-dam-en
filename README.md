@@ -19,8 +19,15 @@ helps most.
 | Credits | English |
 | Name entry | Latin keyboard first, 8 letters; the kana pages are kept behind it |
 
-Tested in DeSmuME, not on real hardware. Start from a cold boot: a savestate from the Japanese game or from another
-build shows wrong text.
+Tested in DeSmuME; the opening, a town scene and the formation screens also in melonDS. Not tried on real hardware by
+us. Start from a cold boot: a savestate from the Japanese game or from another build shows wrong text.
+
+## Changes
+
+- **v1.1**: fixed a freeze early in the prologue on consoles and strict emulators, which could also have happened at
+  other text boxes; shortened four answer choices that were too long for the game's memory; two lines of dialogue
+  corrected.
+- **v1.0**: first release.
 
 ## What's here
 

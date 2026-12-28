@@ -33,9 +33,16 @@ this patch, keep the old code in memory and will show wrong text. Normal in-game
 
 ## Notes
 
-- Tested in DeSmuME, the opening also in melonDS. Not tried on real hardware by us.
+- Tested in DeSmuME; the opening, a town scene and the formation screens also in melonDS. Not tried on real hardware by us.
 - A typed name of 8 wide letters ("WWWWWWWW") loses the "'s Squad" after it in narrow lists.
 - The green highlight on the name screen is slightly narrower than its page label.
+
+## Changes
+
+- v1.1: fixed a freeze early in the prologue on consoles and strict emulators, which could also have happened at other
+  text boxes; shortened four answer choices that were too long for the game's memory; two lines of dialogue corrected.
+  Thanks to KaroNiko for the report.
+- v1.0: first release.
 
 ## Credits
 

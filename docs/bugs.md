@@ -30,3 +30,12 @@ garbled glyph or clipped box was found.
       building name the forced route leaves empty; placeholders run into the next word on forced `show_` pages
 - [x] waived, not a fault: no opening quote on Chico's shout (the Japanese has only the closing one); "Beast Hair" and
       "Beast Fur" are two materials (体毛, 毛); the Guide highlight on a route that opens no entry
+
+## Release candidate 1.1 (2026-12-28)
+
+One scene per story chapter (events 5, 20, 39, 50, 65, 80, 93, 100, 112, 130, 143, 150, 153, 165, 185, 210) and four shop
+scenes, 36 presses each with `play.py` on the final build, every finished page read; the opening (150 presses from a cold
+boot), a town scene and the formation screens in melonDS. A sample, not the full playthrough v1.0's playtesters did: the
+text of all other scenes is unchanged and was toured.
+
+- [x] nothing found: no freeze, leftover Japanese, garbled glyph or clipped box

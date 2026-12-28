@@ -37,15 +37,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **`explore.py` reads files from `build/marker.nds` unless given `--rom`**; pass the ROM the state was made with.
 - **Keystone raises now and then** on code it takes the next time ("invalid operand", "missing CPU feature"; seen twice
   in `tests/test_resident.py`, 60 builds were identical): assemble through `engine.assemble`, which tries three times.
-- **Issue #1 (2026-12-28), fixed in the source, not released:** v1.0 freezes on consoles and in melonDS at the prologue's
-  page after "What the!? What's going on?", and could at any page with fewer English lines than Japanese ones. Cause and
-  fix: `docs/re/insert.md`, EMPTY_LINE. The sweep for the same kind of fault found a second one: four choices too long for
-  their record (events 93, 150, 153), reworded; their chapters need the story pass again. Not confirmed on hardware. Next, for the owner: a v1.1 release and the reply to the
-  reporter; the phase 8 and 9 checks need the tours and review of the new build first (`docs/qa.md`).
+- **Issue #1 (2026-12-28), fix ships in v1.1:** v1.0 freezes on consoles and in melonDS at the prologue's page after "What
+  the!? What's going on?", and could at any page with fewer English lines than Japanese ones. Cause and fix:
+  `docs/re/insert.md`, EMPTY_LINE. The sweep for the same kind of fault found a second one: four choices too long for
+  their record (events 93, 150, 153), reworded. Checked in DeSmuME and melonDS, not confirmed on hardware.
+- **Before the next release:** the box gate (`tools/box_check.py`) needs `work/qa/shots/boxes`, which `clean.py` deletes.
+  `measure.py --shots` can't remake them now that every string has English (the marker build shows no numbers); for v1.1
+  they were picked from the tours of the final build, per group a frame with one of its strings on screen. The check
+  stored for phase 9 in `docs/status.json` is for version 1.0 with `--force`: it would overwrite the local v1.0 files.
 - **melonDS** (`tools/debug/melon.py`) shows faults DeSmuME hides; it is not in the repo:
   pass its exe with `--exe` (1.1 was used).
-- **Open bugs:** issue #1 until a release carries its fix. Accepted: a typed name of 8 wide letters ("WWWWWWWW's Squad") loses its "'s Squad" in narrow
-  lists; the name screen's green highlight is two tiles narrower than its page label; layout quirks of the original
+- **Open bugs:** issue #1 stays open until the reporter confirms v1.1 on a console. Accepted: a typed name of 8 wide
+  letters ("WWWWWWWW's Squad") loses its "'s Squad" in narrow lists; the name screen's green highlight is two tiles narrower than its page label; layout quirks of the original
   itself, listed in `docs/visual-qa-brief.md`.
 - **Waiting on the user:** (not blocking) keyboard input in the DeSmuME window was not tried by hand; scripted input
   works (`emu.py --selfcheck`). To test: open `tools/desmume/`'s exe, load the ROM and press the Start key.

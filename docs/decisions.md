@@ -29,3 +29,4 @@ D1-D7 come from the owner's standing answers for unattended runs (2026-12-25).
 | D19 | 2026-12-26 | Review agent from phase 9 on (replaces D7's review agent) | antigravity, codex | `codex`: the harness names it for this run, and it wins over D7. |
 | D20 | 2026-12-26 | Title in the console's menu (NDS banner) | stay Japanese, English | "Dun-Dam / Dungeons & Dam / ACQUIRE" in all six language slots, the Japanese one included (unattended default under D5). |
 | D21 | 2026-12-27 | Publish v1.0 | - | The owner asked to publish, then clean up: repo public, GitHub release v1.0. Lifts D6's ban for v1.0 only; ask before any later release. |
+| D22 | 2026-12-28 | Publish v1.1 (fix for issue #1) | - | The owner: "Yes, release v1.1", only if the phase 8 and 9 checks pass. Push, GitHub release and the reply on issue #1; the issue stays open, no hardware test is claimed, other sites are left alone. For v1.1 only; ask before any later release. |

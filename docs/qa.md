@@ -16,8 +16,9 @@ Everything goes to `work/qa/` (gitignored). `python -X utf8 tools/qa_check.py` p
 4. `python -X utf8 tools/qa_sheets.py`, then the reviewer:
    - `qa_gate.py init work/qa/manifest.tsv work/qa/sheets work/qa/graphics --glob "*sheet*.png" --build build/dun-dam_en.nds`
    - `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir work/qa/chunks --size 40`
-   - `vqa.py antigravity:gemini-4-neon-high work/qa/chunks/chunk_*.txt --verdicts work/qa/verdicts --brief
-     docs/visual-qa-brief.md --glossary glossary.md --batch 8 --jobs 8` (about two hours for all sheets)
+   - `vqa.py codex work/qa/chunks/chunk_*.txt --verdicts work/qa/verdicts --brief
+     docs/visual-qa-brief.md --glossary glossary.md --batch 8 --jobs 8` (about two hours for all sheets; not with
+     `--jp`: pairs shrink the sheets and the reviewer calls the menus unreadable)
    - Compare a flagged sheet with the same one in `work/qa/sheets_jp` before changing anything: most reports were the
      original's own behaviour (listed in the brief). A false alarm gets an `ok` line with its reason in a verdict file that
      sorts after the reviewer's.
