@@ -2,10 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Done: all phases passed (2026-12-26). `release/DunDam_EN_v1.0.zip` (xdelta patch + README, patched ROM
-  SHA-1 0e0465b37e784701b4cb29ed5dc2f86716a36968) is published (2026-12-27, D21):
-  https://github.com/mtlgames/dun-dam-dungeons-dam-en/releases/tag/v1.0, in a public repo.
-- **Cleaned after publishing** with `tools/clean.py --yes`: `build/`, `tools/xdelta3/` and most of `work/` are gone;
+- **Phase:** 9. Done: all phases passed. v1.1 (2026-12-28, D22; patched ROM SHA-1
+  fa2a88be8a323e9c4f1792c96152da2213199d19) is the latest release:
+  https://github.com/mtlgames/dun-dam-dungeons-dam-en/releases/tag/v1.1. The reporter of issue #1 was asked to try it on a
+  DSi. v1.0 (2026-12-27, D21; ROM SHA-1 0e0465b37e784701b4cb29ed5dc2f86716a36968) stays up.
+- **Cleaned after v1.0** (not yet after v1.1) with `tools/clean.py --yes`: `build/`, `tools/xdelta3/` and most of `work/` are gone;
   states, saves, translator batches and QA records stay. Run `tools/build.py` before anything that needs the ROM,
   `fetch_emu.py xdelta3` before a release, and the tours again (`docs/qa.md`) before the phase 8 and 9 checks.
 - **Done:** repo wired; recon in `docs/re/`; debug tool `tools/debug/` (warps to every scene, string viewer `view.py`,
@@ -13,7 +14,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   insertion, engine patches, English font, all text boxes measured; the whole script translated (20,850 entries),
   batch-reviewed, story-reviewed in 18 chapters; 120 sprites and 63 tutorial pictures redrawn and built in; the whole game
   toured and reviewed on screen, its layout bugs fixed (`docs/re/insert.md`, Layout changes of phases 7 and 8).
-- **How phase 9 was proven:** `python -X utf8 tools/release.py --version 1.0 --force` (needs `work/`: verdicts, coverage
+- **How phase 9 was proven:** `python -X utf8 tools/release.py --version 1.1` (needs `work/`: verdicts, coverage
   logs). Agent playtests of the candidate and their rulings: `docs/bugs.md`; the wording fixes that came out of them and
   of the last reviews were checked by the tours and reviewers, not replayed by a playtester. No further
   `gh release create` without the owner.
